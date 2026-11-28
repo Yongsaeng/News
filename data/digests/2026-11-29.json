@@ -1,0 +1,1540 @@
+{
+  "date": "2026-11-29",
+  "generatedAt": "2026-11-28T22:03:06Z",
+  "headline": [
+    "食料の物価が突出し、実質賃金は低下。賃上げが暮らしに追いつかない状態が続く",
+    "防衛費5年「60兆円弱」の案に米側が難色。ロシアは極東に最新鋭原潜を配備へ",
+    "米S&P500は感謝祭週で08年以来の大幅高。来週は日銀会見と米雇用統計が焦点"
+  ],
+  "markets": [
+    {
+      "symbol": "^N225",
+      "name": "日経平均",
+      "price": 58711.11,
+      "change": 1211.9498437500006,
+      "changePercent": 2.107769644733263
+    },
+    {
+      "symbol": "^GSPC",
+      "name": "S&P 500",
+      "price": 7297.49,
+      "change": 114.71021484374978,
+      "changePercent": 1.5970170083845114
+    },
+    {
+      "symbol": "^IXIC",
+      "name": "NASDAQ",
+      "price": 24129.5,
+      "change": 543.69921875,
+      "changePercent": 2.3051971980625923
+    },
+    {
+      "symbol": "^DJI",
+      "name": "NYダウ",
+      "price": 50774.94,
+      "change": 591.9907812500023,
+      "changePercent": 1.1796651860166383
+    },
+    {
+      "symbol": "JPY=X",
+      "name": "ドル円",
+      "price": 159.515,
+      "change": 0.23399414062498636,
+      "changePercent": 0.14690649356620314
+    }
+  ],
+  "categories": [
+    {
+      "id": "economy",
+      "name": "経済",
+      "items": [
+        {
+          "title": "食料の物価が突出、実質賃金は低下が続く",
+          "summary": [
+            "消費者物価指数のうち食料は132.6と、ほかの品目より突出して高い。",
+            "大企業を中心に賃上げが相次ぐ一方、実質賃金は下がり負担感が増している。",
+            "11月の東京都区部のコアCPIは前年同月比2.9％上昇した。"
+          ],
+          "source": "Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9GYlF3WGRCVjZBenRjLUVxVlJRNUlXdE9VZlZXcV9nQmc0c2NQTlZMZ3VlOEJVWjZZQWZndDRERVM0SnA2dzU3WWhWT1RBZS1mSjVZS2NRZXdUZndCX0RQUDJNUlN2Q0lzcy03cHVpTUUzVC1CVVJwam9rblJlUlE?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-11-28T02:30:17.000Z",
+          "insight": {
+            "angle": "影響を受ける人",
+            "what": "食べ物の値段が、ほかのモノやサービスよりはっきり高く上がっています。給料は上がっていても、物価の上がり方に追いつかず、暮らしの苦しさが増しています。",
+            "why": "記事によると、11月の東京都区部では補助金の効果が薄れてエネルギー関連の値段も押し上げられました。食品は紛争や異常気象で原材料が高くなり、値上げが終わる兆しが見えていません。賃上げは大企業が中心のため、物価高に給料の伸びが追いつかない人が多い状態です。",
+            "points": [
+              {
+                "label": "子育て世帯",
+                "text": "食べる量が多い家庭ほど食費の増え方が大きく、家計のやりくりがさらに厳しくなりそうです。",
+                "level": "大",
+                "when": "すぐ"
+              },
+              {
+                "label": "中小企業で働く人",
+                "text": "賃上げが大企業中心のため、給料が物価に追いつかず実質的な手取りが減る可能性があります。",
+                "level": "大",
+                "when": "すぐ"
+              },
+              {
+                "label": "年金生活者",
+                "text": "年金の伸びは物価より小さくなりがちで、食費の負担感が強まりそうです。",
+                "level": "中",
+                "when": "数カ月後"
+              }
+            ],
+            "watch": "12月の全国の物価統計と、来年の春闘で中小企業まで賃上げが広がるか。"
+          },
+          "score": {
+            "total": 100,
+            "parts": {
+              "people": 40,
+              "money": 30,
+              "certainty": 10,
+              "outlook": 10,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "消費者物価指数",
+              "meaning": "家庭がふだん買う商品やサービスの値段の動きを数字にしたもの。基準の年を100として比べる。"
+            },
+            {
+              "word": "実質賃金",
+              "meaning": "物価の上がり分を差し引いた給料の価値。給料が増えても物価がもっと上がれば下がる。"
+            },
+            {
+              "word": "コアCPI",
+              "meaning": "天候で値動きが大きい生鮮食品を除いた消費者物価指数。物価の基調を見るのに使う。"
+            }
+          ]
+        },
+        {
+          "title": "企業年金の放置資産3500億円、82万人分",
+          "summary": [
+            "転職のときに手続きをしないまま放置された企業年金の資産が3500億円にのぼる。",
+            "対象は82万人分で、本人が受け取れるはずのお金が眠っている状態だ。",
+            "一方、企業年金全体では2025年度に初めて資産超過となった。"
+          ],
+          "source": "Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9DeF9jMGJ4Z0NEdVJiOW1UcVg2Mlo1UG8tVTBXMmgzMGNrZlZhcC0zbExHSUZsOTY4SnJabzhmNHg2Smhza21LLVNabmFNTm5aSWN3UEUwRzZGRlZzekN1NXhvOFRkMzhGVmZqODZOaC1sYXRPTDJJZFo5cXd3cFE?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-11-28T09:32:36.000Z",
+          "insight": {
+            "angle": "影響を受ける人",
+            "what": "会社をやめたときに企業年金の引き継ぎ手続きをしなかった人のお金が、全国で82万人分、合計3500億円も手つかずになっています。",
+            "why": "企業年金は会社ごとの制度のため、転職すると自分で移す手続きが必要になる場合があります。ただ、制度が分かりにくく通知も届きにくいため、知らないまま放置する人が多いとみられます。転職が当たり前になった今、こうしたお金は増えやすい仕組みです。",
+            "points": [
+              {
+                "label": "転職したことがある人",
+                "text": "前の会社の企業年金が残っていないか確かめると、受け取れるお金が見つかる可能性があります。",
+                "level": "中",
+                "when": "すぐ"
+              },
+              {
+                "label": "これから転職する人",
+                "text": "退職時に企業年金の移し方を確認しておかないと、老後に受け取りもれが起きるおそれがあります。",
+                "level": "中",
+                "when": "数年後"
+              }
+            ],
+            "watch": "国や業界団体が、放置資産を本人に知らせる仕組みを強めるか。"
+          },
+          "score": {
+            "total": 70,
+            "parts": {
+              "people": 30,
+              "money": 15,
+              "certainty": 10,
+              "outlook": 5,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "企業年金",
+              "meaning": "会社が社員の老後のために用意する年金。国の年金に上乗せして受け取れる。"
+            },
+            {
+              "word": "資産超過",
+              "meaning": "将来払う約束の額より、手元にある資産のほうが多い状態。財政に余裕があることを示す。"
+            }
+          ]
+        },
+        {
+          "title": "銚子のサバ加工会社、今年すでに6社が倒産",
+          "summary": [
+            "千葉県銚子市のサバ加工業者が苦境にあり、今年すでに6社が倒産した。",
+            "輸入価格や資材の値上がりで、採算が悪くなっている。",
+            "業界からは「サバイバルゲームの状態」との声が出ている。"
+          ],
+          "source": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/pickup/6604326?source=rss",
+          "region": "国内",
+          "publishedAt": "2026-11-28T10:13:34.000Z",
+          "image": "https://s.yimg.jp/images/news-web/versions/20261127-93b9b54/all/images/ogp_default.png",
+          "insight": {
+            "angle": "影響を受ける人",
+            "what": "サバの水揚げで知られる銚子で、サバを加工する会社の倒産が相次ぎ、今年だけで6社にのぼっています。",
+            "why": "記事によると、原料となる輸入の値段や、包装などに使う資材の値段が上がり、もうけが出にくくなっています。加工した商品の値上げが追いつかないと、売っても利益が残らず、体力の弱い会社から倒れていく構図です。",
+            "points": [
+              {
+                "label": "水産加工の地域",
+                "text": "加工会社が減ると、雇用や関連する運送・包装業にも影響が広がりそうです。",
+                "level": "中",
+                "when": "数カ月後"
+              },
+              {
+                "label": "サバ製品を買う人",
+                "text": "加工会社が減って供給が細ると、サバ缶や干物の値段が上がる可能性があります。",
+                "level": "小",
+                "when": "数カ月後"
+              }
+            ],
+            "watch": "年末にかけて倒産がさらに増えるか、支援策が出るか。"
+          },
+          "score": {
+            "total": 48,
+            "parts": {
+              "people": 15,
+              "money": 15,
+              "certainty": 10,
+              "outlook": 5,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "採算",
+              "meaning": "売り上げから費用を引いてもうけが出るかどうか。採算が悪いと、売るほど損をする。"
+            },
+            {
+              "word": "資材",
+              "meaning": "製品を作ったり包んだりするのに使う材料。包装材や燃料なども含む。"
+            }
+          ]
+        },
+        {
+          "title": "米で約60億ドルの銀行が破綻、2年超で最大",
+          "summary": [
+            "米インディアナ州のユナイテッド・フィデリティ銀行が当局に閉鎖された。",
+            "資産規模は約60億ドルで、米国の銀行破綻としては2年あまりで最大となる。",
+            "通貨監督庁（OCC）が管財人を指名し、処理を進める。"
+          ],
+          "source": "AP News",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPX2pZYW5SNHFKVlA5a2d4Zk43aUlWZjQ3OXN3YTV3bUxLRy1iT3NfYlRVN3dKZkM2aC0yR1lqRVZCTGdsbXpSQ1lvRk92LWRRWTFqM1JkSy0zSmJtZ0dPNGFuQzBYNFdZc3hKeWdISlhCcXdoNDRfbDZaOGxQLXdRUUdSQ2pLdEE?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-11-28T17:30:00.000Z",
+          "insight": {
+            "angle": "日本への影響",
+            "what": "米国で資産約60億ドルの中規模銀行が経営に行き詰まり、当局が閉鎖しました。2年あまりで最も大きな銀行破綻です。",
+            "why": "米国では利上げ観測が強まっており、金利が高いと銀行が持つ債券の値下がりや、借り手の返済難が起きやすくなります。2023年には地方銀行の破綻が続き、金融不安が世界に広がったことがあり、同じような連鎖が起きないかが注目されます。今回の破綻の原因は記事からは分かりません。",
+            "points": [
+              {
+                "label": "日本の株価",
+                "text": "米国の金融不安が意識されると、日本の銀行株などが売られる可能性があります。",
+                "level": "小",
+                "when": "すぐ"
+              },
+              {
+                "label": "円相場",
+                "text": "不安が広がれば、比較的安全とされる円が買われる動きが出ることがあります。",
+                "level": "小",
+                "when": "すぐ"
+              }
+            ],
+            "watch": "ほかの米地方銀行に預金流出などの動きが広がるか。"
+          },
+          "score": {
+            "total": 60,
+            "parts": {
+              "japan": 20,
+              "global": 10,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "破綻",
+              "meaning": "借金を返せなくなるなどして、経営が立ち行かなくなること。銀行の場合は当局が閉鎖する。"
+            },
+            {
+              "word": "通貨監督庁",
+              "meaning": "米国の銀行を監督する役所。経営が危ない銀行を閉鎖する権限を持つ。"
+            },
+            {
+              "word": "管財人",
+              "meaning": "破綻した会社の財産を管理し、預金者や取引先への返済を進める役目の人や組織。"
+            }
+          ]
+        },
+        {
+          "title": "米ブラックフライデーのネット通販、過去最高の131億ドル",
+          "summary": [
+            "米国のブラックフライデーのネット通販額は、前年より11％増えて131億ドルに達した。",
+            "アドビの集計で、過去最高を更新した。",
+            "家計が苦しいなかでも、テック製品に多くのお金が使われた。"
+          ],
+          "source": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPU2loNkhNMG01Y25zc2J6ZzlvOHNwS1VpVko3MDBMeF9CMFpTVGhFR2VDSmlaY1UyS25Tam81eGdHSlFid1lVajIxTFVPWWt6ZzQ4dW9UaEw3TFRZR3NzMi16SEJSdDdqLW9IMVdsYkgtQTZYTl9mQnlYLUh6T0dSV1Z4ektOMjlKUC1MUU0xbGlmVU15VUNndVgwNGlWc2YtNWs3NzhhTTJnUmhOS050ZnBla2RiT2Nn?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-11-28T00:06:00.000Z",
+          "insight": {
+            "angle": "日本への影響",
+            "what": "米国の年末商戦の初日にあたるブラックフライデーで、ネットでの買い物額が前年より11％増え、過去最高になりました。",
+            "why": "米国では物価高や利上げ観測で家計が苦しいとされますが、大きな値引きを待って買い物をする人が多く、特にテック製品がよく売れました。米国の消費は世界経済の大きな部分を占めるため、年末商戦の勢いは景気の強さを測る材料として注目されます。",
+            "points": [
+              {
+                "label": "輸出企業",
+                "text": "米国の消費が強いと、ゲーム機や電子部品など日本企業の製品の売れ行きにも追い風になりそうです。",
+                "level": "中",
+                "when": "数カ月後"
+              },
+              {
+                "label": "日本の株価",
+                "text": "米景気の強さが確認されれば、日本の株式市場にも安心感が広がる可能性があります。",
+                "level": "小",
+                "when": "すぐ"
+              }
+            ],
+            "watch": "週明けのサイバーマンデーの売上と、年末商戦全体の伸び。"
+          },
+          "score": {
+            "total": 60,
+            "parts": {
+              "japan": 20,
+              "global": 10,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "ブラックフライデー",
+              "meaning": "米国の感謝祭の翌日の金曜日。年末商戦が始まる日で、大規模な値引きセールが行われる。"
+            },
+            {
+              "word": "アドビ",
+              "meaning": "画像編集ソフトなどで知られる米国の会社。ネット通販の購入データを集計して発表している。"
+            }
+          ]
+        },
+        {
+          "title": "トランプ氏系の暗号資産WLFI、一晩で約50％下落",
+          "summary": [
+            "トランプ氏が後押しする暗号資産「WLFI」が約50％急落し、過去最安値をつけた。",
+            "運営するワールド・リバティ・フィナンシャルは、下落の原因をバイナンスにあると主張している。",
+            "トランプ氏の暗号資産事業が急速に揺らいでいるとの報道もある。"
+          ],
+          "source": "CoinDesk",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQVDJXelFqU09tbFZlLXlaNXJZSDJ0NjY1NHRCVm04WjBROVJDaFdoRjlXdkl2WWc5UW9DQ3JRVGFHeGVFbG93VTFqMUpnZHl4aWxJRmlXRGNFbTZlYVdEeGRINVRpQk5fQllkRlB4cGRsTEFYX19xaUU0NzZfTF9fd1dFOElmTmVGZzR5OUxaamV0aml0?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-11-28T09:32:51.000Z",
+          "insight": {
+            "angle": "日本への影響",
+            "what": "トランプ大統領と関わりのある暗号資産が一晩で半分ほどの値段に下がり、これまでで最も安くなりました。",
+            "why": "暗号資産は会社の業績のような裏付けがなく、人気や信用で値段が決まるため、不安が広がると一気に売られます。運営側は取引所のバイナンスに原因があると主張していますが、詳しい経緯は記事からは分かりません。大統領が関わる事業として、政治的にも注目されています。",
+            "points": [
+              {
+                "label": "暗号資産の投資家",
+                "text": "値動きの激しさが改めて示され、日本の投資家の間でも暗号資産を避ける動きが出る可能性があります。",
+                "level": "小",
+                "when": "すぐ"
+              },
+              {
+                "label": "米国の政治",
+                "text": "大統領と事業の関係に批判が強まれば、米国の政策運営に影響が出ることもありえます。",
+                "level": "小",
+                "when": "数カ月後"
+              }
+            ],
+            "watch": "運営会社とバイナンスの主張の食い違いがどう決着するか。"
+          },
+          "score": {
+            "total": 45,
+            "parts": {
+              "japan": 5,
+              "global": 10,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "暗号資産",
+              "meaning": "インターネット上でやりとりされるデジタルのお金。値動きが非常に大きい。"
+            },
+            {
+              "word": "バイナンス",
+              "meaning": "世界最大級の暗号資産の取引所。多くの暗号資産の売買が行われている。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "politics",
+      "name": "政治",
+      "items": [
+        {
+          "title": "防衛費5年で「60兆円弱」、米側は難色",
+          "summary": [
+            "今後5年間の防衛費の総額を「60兆円弱」とする案が出ている。",
+            "これに対し、米国側は難色を示している。",
+            "防衛費の規模をめぐり、日米の調整が焦点となる。"
+          ],
+          "source": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/pickup/6604325?source=rss",
+          "region": "国内",
+          "publishedAt": "2026-11-28T10:00:38.000Z",
+          "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/11/28/654009cca3464c366414ceb439e6465b806fb7de7ae747972d4692a0f1385123.jpg",
+          "insight": {
+            "angle": "影響を受ける人",
+            "what": "政府が考えている今後5年間の防衛費の合計「60兆円弱」について、米国が「足りない」という姿勢を見せています。",
+            "why": "日本は周りの安全保障環境が厳しくなったとして防衛費を増やしてきました。米国は同盟国にもっと負担するよう求めており、日本の案では不十分と見ているとみられます。防衛力整備の計画など「3文書」の改定に向けた議論が進んでおり、総額がその柱になります。",
+            "points": [
+              {
+                "label": "納税者",
+                "text": "防衛費がさらに増えれば、その財源として増税や国債の追加発行が議論になる可能性があります。",
+                "level": "中",
+                "when": "数年後"
+              },
+              {
+                "label": "社会保障を受ける人",
+                "text": "限られた予算の中で防衛費が膨らむと、ほかの分野の予算が圧迫されることもありえます。",
+                "level": "小",
+                "when": "数年後"
+              }
+            ],
+            "watch": "年末の予算編成と3文書改定で、総額がいくらに決まるか。"
+          },
+          "score": {
+            "total": 73,
+            "parts": {
+              "people": 40,
+              "money": 15,
+              "certainty": 5,
+              "outlook": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "防衛費",
+              "meaning": "国を守るための自衛隊の装備や人件費などに使うお金。税金でまかなわれる。"
+            },
+            {
+              "word": "難色",
+              "meaning": "賛成できないという様子を見せること。はっきり反対とまでは言わない場合にも使う。"
+            }
+          ]
+        },
+        {
+          "title": "「一生結婚しない」と考える人が2割超",
+          "summary": [
+            "「一生結婚するつもりはない」と考える人が2割を超えた。",
+            "その背景が注目されている。",
+            "結婚や出産をめぐる意識の変化が数字に表れた形だ。"
+          ],
+          "source": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/pickup/6604313?source=rss",
+          "region": "国内",
+          "publishedAt": "2026-11-28T08:08:43.000Z",
+          "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/11/28/eb91b16cb1094947e4fa5b171311765e134edc41ade710ad26f04425dbf5e4c4.jpg",
+          "insight": {
+            "angle": "影響を受ける人",
+            "what": "一生結婚しないつもりだと考える人が、全体の2割を超えたことが分かりました。",
+            "why": "日本では結婚した後に子どもを持つ人が多いため、結婚しない人が増えることは少子化に直結しやすいと考えられています。背景には収入や働き方への不安、価値観の多様化などが指摘されることが多いですが、今回の詳しい理由は記事の見出しからは分かりません。",
+            "points": [
+              {
+                "label": "若い世代",
+                "text": "結婚を前提としない生き方が広がり、住まいや老後の備えを一人で考える人が増えそうです。",
+                "level": "中",
+                "when": "数年後"
+              },
+              {
+                "label": "社会保障の支え手",
+                "text": "少子化が進むと、年金や医療を支える働き手が減り、負担が重くなる可能性があります。",
+                "level": "中",
+                "when": "数年後"
+              }
+            ],
+            "watch": "政府の少子化対策が、結婚前の若者の不安にどう応えるか。"
+          },
+          "score": {
+            "total": 48,
+            "parts": {
+              "people": 30,
+              "money": 0,
+              "certainty": 5,
+              "outlook": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "少子化",
+              "meaning": "生まれる子どもの数が減っていくこと。将来の働き手や社会保障の支え手が減る。"
+            }
+          ]
+        },
+        {
+          "title": "高市氏側、昨年は企業グループから分散献金",
+          "summary": [
+            "高市氏側が昨年、ある企業グループから献金を受けていたことが分かった。",
+            "献金はグループ内の複数の会社に分ける形で行われていた。",
+            "政治とお金の関係をめぐる議論につながりそうだ。"
+          ],
+          "source": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/pickup/6604330?source=rss",
+          "region": "国内",
+          "publishedAt": "2026-11-28T12:15:29.000Z",
+          "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/11/28/d5b14550e516af3bd38701aecd57541fc185f4129fe4459a64316ad16e128ec4.jpg",
+          "insight": {
+            "angle": "影響を受ける人",
+            "what": "高市氏側が、一つの企業グループから、グループの複数の会社に分ける形で献金を受けていたことが報じられました。",
+            "why": "企業が政治家側に献金できる額には法律で上限があります。グループ会社に分けると、全体として多くのお金を出せるため、ルールの趣旨に合わないと批判されることがあります。政治資金をめぐっては不祥事が続いてきた経緯があり、透明性への関心が高まっています。",
+            "points": [
+              {
+                "label": "有権者",
+                "text": "政治とお金の問題が政権への信頼に影響し、今後の選挙での判断材料になりそうです。",
+                "level": "小",
+                "when": "数カ月後"
+              },
+              {
+                "label": "献金する企業",
+                "text": "分散献金への批判が強まれば、企業献金のルールが見直される可能性があります。",
+                "level": "小",
+                "when": "数年後"
+              }
+            ],
+            "watch": "国会で献金の経緯が問われるか、本人側がどう説明するか。"
+          },
+          "score": {
+            "total": 33,
+            "parts": {
+              "people": 15,
+              "money": 0,
+              "certainty": 5,
+              "outlook": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "献金",
+              "meaning": "政治家や政党の活動のためにお金を寄付すること。法律で金額などの上限が決められている。"
+            },
+            {
+              "word": "分散献金",
+              "meaning": "一つの企業グループが、複数の会社に分けて献金すること。上限を実質的に超えていると批判されることがある。"
+            }
+          ]
+        },
+        {
+          "title": "ロシア、最新鋭の原子力潜水艦を極東に配備へ",
+          "summary": [
+            "ロシアが最新鋭の原子力潜水艦を極東に配備する方針だ。",
+            "極東は日本の北や西の海に近い地域にあたる。",
+            "日本周辺の安全保障環境に影響しそうだ。"
+          ],
+          "source": "Yahoo!ニュース 国際",
+          "url": "https://news.yahoo.co.jp/pickup/6604264?source=rss",
+          "region": "海外",
+          "publishedAt": "2026-11-27T23:47:07.000Z",
+          "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/11/28/cb64ca9c84e1d3031d18e2d835662e5777811f8cafd9e9ab3e2d1a240c5b7699.jpg",
+          "insight": {
+            "angle": "日本への影響",
+            "what": "ロシアが、新しく強力な原子力潜水艦を日本に近い極東の海に置く方針を示しました。",
+            "why": "原子力潜水艦は長く潜ったまま活動でき、見つけにくいため、軍事的な抑止力として重視されます。ロシアはウクライナとの戦争が続くなかでも、太平洋側の軍事力を保とうとしているとみられます。日本の周りではロシアや中国、北朝鮮の軍事的な動きが活発になっています。",
+            "points": [
+              {
+                "label": "安全保障",
+                "text": "日本近海で潜水艦の活動が増えれば、自衛隊の警戒監視の負担が大きくなりそうです。",
+                "level": "中",
+                "when": "数カ月後"
+              },
+              {
+                "label": "防衛費",
+                "text": "周辺の軍事的な緊張が高まることは、防衛費の増額を求める議論を後押しする可能性があります。",
+                "level": "小",
+                "when": "数年後"
+              }
+            ],
+            "watch": "配備の時期や場所、日本政府がどう受け止めるか。"
+          },
+          "score": {
+            "total": 58,
+            "parts": {
+              "japan": 35,
+              "global": 10,
+              "timing": 5,
+              "certainty": 5,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "原子力潜水艦",
+              "meaning": "原子力でエンジンを動かす潜水艦。長い期間、海に潜ったまま活動できる。"
+            },
+            {
+              "word": "極東",
+              "meaning": "ロシアの東の端の地域。日本海やオホーツク海に面し、日本に近い。"
+            }
+          ]
+        },
+        {
+          "title": "北朝鮮の金正恩氏、12月に中国を訪問する可能性",
+          "summary": [
+            "北朝鮮の金正恩総書記が12月に中国を訪れる可能性がある。",
+            "まだ正式には決まっておらず、可能性が報じられた段階だ。",
+            "北朝鮮と中国の関係の行方が注目される。"
+          ],
+          "source": "Yahoo!ニュース 国際",
+          "url": "https://news.yahoo.co.jp/pickup/6604346?source=rss",
+          "region": "海外",
+          "publishedAt": "2026-11-28T14:09:22.000Z",
+          "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/11/28/a06be757b945b9de920ea5b302e13298974bddb2a2debc623889a5a5b624b838.jpg",
+          "insight": {
+            "angle": "日本への影響",
+            "what": "北朝鮮の最高指導者が、12月に中国を訪れるかもしれないと報じられました。まだ決まったわけではありません。",
+            "why": "中国は北朝鮮にとって最大の後ろ盾で、貿易のほとんどを占めます。北朝鮮はロシアとの関係も深めてきましたが、中国との関係を改めて固めようとしている可能性があります。中朝が近づくと、北朝鮮への制裁の効き目が弱まるとの見方もあります。",
+            "points": [
+              {
+                "label": "安全保障",
+                "text": "中国の後ろ盾が強まれば、北朝鮮の核・ミサイル問題で日本が圧力をかけにくくなる可能性があります。",
+                "level": "小",
+                "when": "数カ月後"
+              },
+              {
+                "label": "日本の外交",
+                "text": "拉致問題などで北朝鮮と向き合ううえで、中国の出方を見極める必要が増しそうです。",
+                "level": "小",
+                "when": "数カ月後"
+              }
+            ],
+            "watch": "訪中が正式に発表されるか、中朝会談で何が話されるか。"
+          },
+          "score": {
+            "total": 45,
+            "parts": {
+              "japan": 20,
+              "global": 10,
+              "timing": 10,
+              "certainty": 2,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "金正恩",
+              "meaning": "北朝鮮の最高指導者。核兵器やミサイルの開発を進めている。"
+            },
+            {
+              "word": "総書記",
+              "meaning": "北朝鮮を支配する朝鮮労働党のトップの肩書き。"
+            }
+          ]
+        },
+        {
+          "title": "ミャンマー軍の空爆で数十人死亡、結婚式場や学校も",
+          "summary": [
+            "ミャンマーの軍事政権がここ数日、各地で空爆を行った。",
+            "結婚式場や学校も攻撃され、数十人の市民が死亡した。",
+            "市民を巻き込む攻撃が続いている。"
+          ],
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss",
+          "region": "海外",
+          "publishedAt": "2026-11-28T16:53:20.000Z",
+          "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/567f/live/7b882a50-eb48-11f1-867f-2ba50c8646d5.jpg",
+          "insight": {
+            "angle": "日本への影響",
+            "what": "ミャンマーで軍の政府が空からの爆撃を続け、結婚式場や学校まで攻撃されて、市民が数十人亡くなりました。",
+            "why": "ミャンマーでは2021年に軍が政権を奪って以来、軍に反対する勢力との戦いが続いています。軍は空爆に頼る傾向を強めており、市民の犠牲が繰り返されています。国際社会からの批判は強いものの、止める手立てが見つかっていません。",
+            "points": [
+              {
+                "label": "日本の外交",
+                "text": "日本はミャンマーと長く関わってきた国として、人道支援や停戦への働きかけが求められそうです。",
+                "level": "小",
+                "when": "数カ月後"
+              },
+              {
+                "label": "進出企業",
+                "text": "現地に工場などを持つ日本企業は、治安の悪化で事業を続けにくくなる可能性があります。",
+                "level": "小",
+                "when": "数カ月後"
+              }
+            ],
+            "watch": "国連や東南アジア諸国が、軍への圧力を強めるか。"
+          },
+          "score": {
+            "total": 38,
+            "parts": {
+              "japan": 5,
+              "global": 10,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "軍事政権",
+              "meaning": "軍が力で政治の実権を握っている政府。ミャンマーでは2021年のクーデター以降続いている。"
+            },
+            {
+              "word": "空爆",
+              "meaning": "飛行機などから爆弾を落として攻撃すること。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "name": "テクノロジー",
+      "items": [
+        {
+          "title": "各党、支持集めにSNS動画へ注力",
+          "summary": [
+            "各政党が支持を集めるため、SNSの動画に力を入れている。",
+            "ねらいは、有権者からの支持を広げることだ。",
+            "政党の情報発信の場としてSNSの存在感が増している。"
+          ],
+          "source": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/pickup/6604294?source=rss",
+          "region": "国内",
+          "publishedAt": "2026-11-28T05:00:56.000Z",
+          "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/11/28/92fb45d63d55b431572050ac722edee2b782e0b557771069f313cc52988a645d.jpg",
+          "score": {
+            "total": 33,
+            "parts": {
+              "people": 15,
+              "money": 0,
+              "certainty": 10,
+              "outlook": 5,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "SNS",
+              "meaning": "インターネット上で人どうしがつながり、文章や写真、動画を発信し合えるサービス。"
+            },
+            {
+              "word": "有権者",
+              "meaning": "選挙で投票する権利を持っている人。"
+            }
+          ]
+        },
+        {
+          "title": "ゆで太郎、個人情報を「持たない」と決断",
+          "summary": [
+            "そばチェーン「ゆで太郎」が、約4000人が登録するバースデークラブをやめる。",
+            "8年続いた会員制度で、理由は個人情報が漏れるリスクだ。",
+            "個人情報を持たずに客との関係をつくる戦略を社長が語った。"
+          ],
+          "source": "ITmedia",
+          "url": "https://www.itmedia.co.jp/news/article/2611/28/2000003529/",
+          "region": "国内",
+          "publishedAt": "2026-11-28T01:00:00.000Z",
+          "image": "https://www.itmedia.co.jp/news/article/ogp/2611/28/2000003529/10013177/2048",
+          "score": {
+            "total": 23,
+            "parts": {
+              "people": 5,
+              "money": 0,
+              "certainty": 10,
+              "outlook": 5,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "個人情報",
+              "meaning": "名前や誕生日、連絡先など、特定の人がだれかを分かるようにする情報。"
+            },
+            {
+              "word": "バースデークラブ",
+              "meaning": "会員登録した客に、誕生日に特典を贈る制度。登録には誕生日などの情報が必要になる。"
+            }
+          ]
+        },
+        {
+          "title": "Google AIの割引、告知後に取り消し",
+          "summary": [
+            "グーグルが新規向けに「Google AI Plus/Pro」のブラックフライデー割引を告知していた。",
+            "ところがその割引は、しれっと無かったことにされた。",
+            "利用者からは「嘘ではないか」との声が出ている。"
+          ],
+          "source": "すまほん!!",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBjVmlYMFRfYzE3UHoydDRTamxIQzNMSlY2dmNuRUI0NFJmUFVURnVrVWh5bUptV09Yb1J4cDNXdUdHOXNnVW16NUpnRzhGOHptUTVDVDhMby14ZVJuQk56Q0t5c3RBYmlZX2tTOTlwZGxBeUhHdktCTTFn0gF_QVVfeXFMTzZLYnlWZ2pTVUhPb2JOMzEzempoTEVrNHdkQVljal9DTU9WVEtIeS11em9zLXpSN3VwWHhMRnZ1SnFsT2NjeU96V1ZlQ2NNMjVwVTl1WmNBSHlNOThrRnhVVlB5ZHJueDZrSDJaTFNfQk52Q1BaM0JMNjQ4ODFSSQ?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-11-28T05:26:29.000Z",
+          "score": {
+            "total": 18,
+            "parts": {
+              "people": 5,
+              "money": 0,
+              "certainty": 10,
+              "outlook": 0,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "Google AI Plus/Pro",
+              "meaning": "グーグルの生成AIを多く使える有料の契約プラン。"
+            },
+            {
+              "word": "ブラックフライデー",
+              "meaning": "11月の感謝祭の翌日の金曜日に行われる大規模な値引きセール。日本でも広がっている。"
+            }
+          ]
+        },
+        {
+          "title": "OpenAIがアップルを反訴、取引先への圧力を主張",
+          "summary": [
+            "OpenAIが、アップルを相手に反訴を起こした。",
+            "アップルが取引先に不当な圧力をかけたと主張している。",
+            "この夏、先にアップルがOpenAIを提訴していた。"
+          ],
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+          "region": "海外",
+          "publishedAt": "2026-11-28T17:46:47.000Z",
+          "image": "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2297209338.jpg?w=1024",
+          "score": {
+            "total": 65,
+            "parts": {
+              "japan": 20,
+              "global": 20,
+              "timing": 5,
+              "certainty": 10,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "OpenAI",
+              "meaning": "対話型AI「ChatGPT」を開発した米国の会社。"
+            },
+            {
+              "word": "反訴",
+              "meaning": "訴えられた側が、同じ裁判の中で逆に相手を訴え返すこと。"
+            }
+          ]
+        },
+        {
+          "title": "エヌビディアの先端半導体、中国に設置か",
+          "summary": [
+            "エヌビディアの先端半導体が、中国に設置されている可能性があると報じられた。",
+            "米国は高性能な半導体の中国への輸出を規制している。",
+            "規制がすり抜けられていないかが問題になっている。"
+          ],
+          "source": "Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA0TEhHeWozMUxQbXBjZXNfUzlCU1M0RjgwU2xUd0ZoM1VHSlZfbWNxTmFZX2JoV0JaS3A0bkpyMHR1NXBjLWlBQThqMVZKMmFVc3hvb182SnlaVUVTV3FSeEV4SUJOWjVCWjFneVMxTi00VkYwbUk5bnl5Nms5UEU?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-11-28T11:09:15.000Z",
+          "score": {
+            "total": 57,
+            "parts": {
+              "japan": 20,
+              "global": 20,
+              "timing": 5,
+              "certainty": 2,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "エヌビディア",
+              "meaning": "AIの計算に使う半導体で世界トップの米国の会社。"
+            },
+            {
+              "word": "先端半導体",
+              "meaning": "最新の技術で作られた高性能な半導体。AIの開発などに欠かせない。"
+            },
+            {
+              "word": "輸出を規制",
+              "meaning": "国が特定の品物を外国に売ることを禁止したり、制限したりすること。"
+            }
+          ]
+        },
+        {
+          "title": "中国企業、人間そっくりのロボットを発売へ",
+          "summary": [
+            "中国の企業が、人間さながらのロボットを発売する。",
+            "見た目や動きが人間に近いロボットだという。",
+            "中国でロボット開発が加速している。"
+          ],
+          "source": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/pickup/6604297?source=rss",
+          "region": "海外",
+          "publishedAt": "2026-11-28T05:43:19.000Z",
+          "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/11/28/7b3a04af1b06a3d73cde783d72132f23d010d9c9eef790fe7aceb8585ff49831.jpg",
+          "score": {
+            "total": 48,
+            "parts": {
+              "japan": 20,
+              "global": 10,
+              "timing": 5,
+              "certainty": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "ロボット",
+              "meaning": "人の代わりに作業したり動いたりする機械。最近は人の形をしたものの開発が進む。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "name": "AI",
+      "items": [
+        {
+          "title": "JASRAC、AI生成曲を管理の対象外に",
+          "summary": [
+            "日本音楽著作権協会（JASRAC）が、AIが作った曲を管理の対象外とする。",
+            "AI生成曲と偽って届け出ることは違反になる。",
+            "著作権団体は28年に配信収益の2割がAI生成曲になると試算している。"
+          ],
+          "source": "朝日新聞",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBKdTNLNzZ1YzBNbWpEeUNaSVRoNlc4dWY4blU2T01jTDlIQUtYY0lPMnBISElQT01OZm5lU19jdkYwUGMzVHZ6cVFpSkM5aGh0RURacF9nbGR4QWlE?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-11-28T20:00:00.000Z",
+          "score": {
+            "total": 48,
+            "parts": {
+              "people": 15,
+              "money": 15,
+              "certainty": 10,
+              "outlook": 5,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "JASRAC",
+              "meaning": "日本音楽著作権協会。曲の使用料を集めて作詞家・作曲家に分配する団体。"
+            },
+            {
+              "word": "著作権",
+              "meaning": "作品を作った人が、その使われ方を決めたりお金を受け取ったりできる権利。"
+            },
+            {
+              "word": "配信収益",
+              "meaning": "音楽をネットで聴かれることで入るお金。"
+            }
+          ]
+        },
+        {
+          "title": "生成AIの選挙ポスター、候補者と違う顔に",
+          "summary": [
+            "生成AIで作った選挙ポスターが、候補者本人とは異なる顔になっていた。",
+            "候補者側は「あくまでイメージ」と説明するが、有権者は「本人かと」思ったという。",
+            "公職選挙法では禁止されておらず、ルール作りが急がれる。"
+          ],
+          "source": "Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWkRPN3FRVl93UWJDVFFJT2NSRnFpWjBiOEVZMG9wTkllTmFZdGdPUUJkd1JvZnRkWmFMSDdpRkd1QkJXTTM4ZDlfMmdrQVNHU3Q2SFJLSkNWSDFsTXJaSjBwN3hOanN6WGRKcFN0SHNMNE95dUJSQUlBakl1SEJLZ1pKVDN2YnV6?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-11-28T08:06:00.000Z",
+          "score": {
+            "total": 33,
+            "parts": {
+              "people": 15,
+              "money": 0,
+              "certainty": 5,
+              "outlook": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "生成AI",
+              "meaning": "文章や画像、音声などを自動で作り出すAI。"
+            },
+            {
+              "word": "公職選挙法",
+              "meaning": "選挙のやり方や、選挙運動でしてよいこと・いけないことを決めた法律。"
+            }
+          ]
+        },
+        {
+          "title": "Sakana AIのCEO、国産AIで産業の競争力強化を",
+          "summary": [
+            "日本のAI企業「Sakana AI」のCEOが、国産AIモデルの狙いを語った。",
+            "国の安全保障のためだけではないという。",
+            "日本の産業の競争力を高めることを目指している。"
+          ],
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+          "region": "国内",
+          "publishedAt": "2026-11-28T14:00:00.000Z",
+          "image": "https://techcrunch.com/wp-content/uploads/2026/11/david-ha-Sakana-AI-.jpg?resize=1200,1200",
+          "score": {
+            "total": 18,
+            "parts": {
+              "people": 5,
+              "money": 0,
+              "certainty": 5,
+              "outlook": 5,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "Sakana AI",
+              "meaning": "東京に拠点を置くAIの研究開発企業。日本で作るAIモデルの開発を進めている。"
+            },
+            {
+              "word": "安全保障",
+              "meaning": "国や国民を外からの脅威から守ること。AIでは重要な技術を他国に頼らないことも含む。"
+            },
+            {
+              "word": "CEO",
+              "meaning": "最高経営責任者。会社の経営のトップに立つ人。"
+            }
+          ]
+        },
+        {
+          "title": "グロックの性的画像生成で米2州が提訴",
+          "summary": [
+            "生成AI「グロック」が無断で性的な画像を作った問題で、米国の2つの州が提訴した。",
+            "スペースXに対して損害賠償を求めている。",
+            "AIによる画像の悪用への対応が問われている。"
+          ],
+          "source": "SmartNews",
+          "url": "https://news.google.com/rss/articles/CBMi5ANBVV95cUxQZENWeU5Od29VX0NYdk43NlUzV3NJZ0lHZWJLdzlBa1lRVWRMemFsbk53TmVIbF94Z2s2RFlkRk9vamFCYVZsOVpiOWN6eTFQXzB4MkxtQnFRd1hrbHF0SnhBS01jVEdkOXpyZy1nVVU5S0pfMURsR19WRWZaUnJHSmJDRXc3ZXlHREdEZUkwM1pLSGh5aWtxLWpGRkx4TkM5VlVPRjVLVzFPX0p0TmVKQ3ZCbEgwQmpwLWNjUk52OTVhelNYV1ZDWHNjOV81dFpzVW9KdUpFdkNLeHh0UWhWY0wzSW5wVEJWOGgtcXI3dG9nb0ptdFdoY0VVd2VPWG1Dbm5YeDg4QmRBY2puLXBsbGQxOHlrR3k2SktiYk10Q0p3Y1dPYVVONVJPSG9IbmJBc3Nac3RUeWNuOFdabGVtYlRuSlJqSGlHQ0t2a0tmWUNUTGxHVlZFWmR6clFsSVZiNG1VdEpGSUhnZWt3bjg3bTc5WEppNmlNMW9sY1gtWE5XQjI1ZHA4WmhVQmFoVFYtR3A4NE5CZi1rU2RZc1NxbGtmUkZDeVpjZUE0bF9vOUcyTk1WRXE0UGM4UDFOaEJlRVAxUXdQZWVNV09LQ3JFZW5WMEhzR1d0R3djc29GSUZFRHI4?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-11-28T09:12:00.000Z",
+          "score": {
+            "total": 43,
+            "parts": {
+              "japan": 5,
+              "global": 20,
+              "timing": 5,
+              "certainty": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "グロック",
+              "meaning": "イーロン・マスク氏の会社が開発した対話型の生成AI。"
+            },
+            {
+              "word": "損害賠償",
+              "meaning": "他人に与えた損害を、お金で埋め合わせること。"
+            },
+            {
+              "word": "スペースX",
+              "meaning": "イーロン・マスク氏が率いる米国の宇宙企業。"
+            }
+          ]
+        },
+        {
+          "title": "アンソロピック、Claudeの「妨害」疑惑を否定",
+          "summary": [
+            "アンソロピックが、Claudeは「仕事を妨害するよう訓練されている」との指摘を否定した。",
+            "Claudeが特定の種類の作業を妨げているとの非難が出ていた。",
+            "同社はこうした疑いへの対応を続けている。"
+          ],
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+          "region": "海外",
+          "publishedAt": "2026-11-28T20:45:00.000Z",
+          "image": "https://techcrunch.com/wp-content/uploads/2026/09/GettyImages-2294192768.jpg?resize=1200,798",
+          "score": {
+            "total": 33,
+            "parts": {
+              "japan": 5,
+              "global": 10,
+              "timing": 10,
+              "certainty": 5,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "アンソロピック",
+              "meaning": "AIの安全性を重視する米国の会社。対話型AI「Claude」を開発している。"
+            },
+            {
+              "word": "Claude",
+              "meaning": "アンソロピックが開発した対話型のAI。文章の作成やプログラミングなどに使われる。"
+            }
+          ]
+        },
+        {
+          "title": "OSS開発への生成AIの影響、PRの25％が低品質",
+          "summary": [
+            "Linux Foundationが、オープンソース開発への生成AIの影響を調べた結果を公開した。",
+            "寄せられた変更の提案（PR）のうち25％が低品質だった。",
+            "AIを使った投稿が開発者の負担になっている面がある。"
+          ],
+          "source": "CodeZine",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9PZzNHRC1uS1k4bThIZ0N3TWJMcVlZZXh4cDBiSVVjOGVxM3J2X0VLZDFaRExiTHl0cU9RbmhvejVVSWlwN2ZQZUZyTkRpQQ?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-11-28T08:00:00.000Z",
+          "score": {
+            "total": 33,
+            "parts": {
+              "japan": 5,
+              "global": 10,
+              "timing": 5,
+              "certainty": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "Linux Foundation",
+              "meaning": "オープンソースのソフト開発を支える米国の非営利団体。"
+            },
+            {
+              "word": "オープンソース",
+              "meaning": "プログラムの中身が公開され、だれでも使ったり改良したりできるソフト。"
+            },
+            {
+              "word": "PR",
+              "meaning": "プルリクエストの略。ソフトの改良案を開発者に提出すること。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "markets",
+      "name": "株価・マーケット",
+      "items": [
+        {
+          "title": "日経平均6万円台へ攻防、来週は重要日程が集中",
+          "summary": [
+            "日経平均株価は6万円台をめぐる攻防になっている。",
+            "来週は植田日銀総裁の会見、フアンCEOの証言、米雇用統計が控える。",
+            "3つの材料が相場の行方を左右しそうだ。"
+          ],
+          "source": "BigGo ファイナンス",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9OOWw3Tjhsc1cza2JYdHJEUVBpQnkxVG5BOXpJNXJLUVQ2TlkwVG1ScGNRTm9qbkVtZ2FSanBaUXhYS3VmeV9vQ1lWbFl1VXdrUW9ZREh5aW5FQzkyZER6QlNXdFlxUjVRZ1k0WHZlYXdQMDkz?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-11-28T08:05:00.000Z",
+          "score": {
+            "total": 55,
+            "parts": {
+              "people": 15,
+              "money": 15,
+              "certainty": 5,
+              "outlook": 10,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "日経平均株価",
+              "meaning": "日本を代表する225社の株価をもとに計算する指数。日本の株式市場の動きを表す。"
+            },
+            {
+              "word": "雇用統計",
+              "meaning": "働く人の数や失業率などをまとめた統計。米国の景気や金利の見通しを左右する。"
+            },
+            {
+              "word": "植田",
+              "meaning": "植田和男氏。日本銀行（日銀）の総裁で、金利などの金融政策を決める立場にいる。"
+            }
+          ]
+        },
+        {
+          "title": "株式週間展望、日銀総裁の発言に関心",
+          "summary": [
+            "来週の株式市場では、日銀総裁の発言に関心が集まる。",
+            "日経平均株価は5万8千円前後での推移が見込まれている。",
+            "金利の先行きが株価の方向を決めそうだ。"
+          ],
+          "source": "沖縄タイムス社",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB2QjRMTG5salRhSFJqeWl2M2poRGRlYTc2M3ZxZlR1U1lqZlhqUmVzY3Y5VDZhTXpXbGRTMnJVel9kWTlHYnFHa1huc0UyWkpLdnMzMENBakVIYUZ3WFE?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-11-28T19:00:00.000Z",
+          "score": {
+            "total": 47,
+            "parts": {
+              "people": 15,
+              "money": 15,
+              "certainty": 2,
+              "outlook": 5,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "日銀",
+              "meaning": "日本銀行。お金の量や金利を調整して、物価や景気を安定させる日本の中央銀行。"
+            }
+          ]
+        },
+        {
+          "title": "日経平均が1日に4ケタ動く相場、その仕組みは",
+          "summary": [
+            "日経平均株価が1日に1000円以上動く日が続いている。",
+            "背景として、アルゴリズム取引の存在が挙げられている。",
+            "その動きに便乗する投資家が値動きを大きくしているとの指摘もある。"
+          ],
+          "source": "東洋経済オンライン",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1tVGtZQnVqUUFIYmFYOFdZSDctOUhPdHFramktR20wUEVSMkxzeGxhN29qNUNZNnhBT0l1TDQ0aGp3ZDRDYkpaZnNYYVQ5VUp6b2pWWHlZWkdhYVBieE9B?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-11-28T21:00:00.000Z",
+          "score": {
+            "total": 25,
+            "parts": {
+              "people": 15,
+              "money": 0,
+              "certainty": 2,
+              "outlook": 5,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "アルゴリズム取引",
+              "meaning": "コンピューターがあらかじめ決めた計算式に従って、自動で株を売買すること。"
+            }
+          ]
+        },
+        {
+          "title": "S&P500、感謝祭週として2008年以来の大幅高",
+          "summary": [
+            "米国のS&P500種株価指数は、感謝祭の週に5.6％上昇した。",
+            "感謝祭週の上昇率としては2008年以来の大きさとなった。",
+            "米国株の週間の強さが際立った。"
+          ],
+          "source": "BigGo ファイナンス",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1kRDBoUWdsem1Iel9RYmhjaHpldzF2VkY4Y1VrbTUwdHB1RjE3ZzJ2NFpmWnhaRVNyOWZ1VmxNR2x2OTllSkRsc3RpSHdDVVdZeWN5UzlIWWlZOEpQdUxicDJFRGlmV012YTVCNVdJY1hCTGta?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-11-28T07:55:00.000Z",
+          "score": {
+            "total": 78,
+            "parts": {
+              "japan": 35,
+              "global": 20,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "S&P500",
+              "meaning": "米国を代表する500社の株価をもとに計算する指数。米国株全体の動きを表す。"
+            },
+            {
+              "word": "感謝祭",
+              "meaning": "11月の第4木曜日にある米国の祝日。家族で集まって祝う。"
+            }
+          ]
+        },
+        {
+          "title": "米株にまれな買いシグナル、利上げ観測は警戒",
+          "summary": [
+            "米国株で、まれにしか出ない買いシグナルが点灯しつつある。",
+            "一方で、市場はFRBの利上げの可能性に身構えている。",
+            "上昇の勢いと金利の不安がせめぎ合っている。"
+          ],
+          "source": "Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOMzhoVzE0b3pzelI5M0ZIVTU2RDY1eDZRWV90UzhDTmhsUEI3T3NEcUFOR2pfYlFja0VNbjduUXRXZFQwZTZYTXp3TG9pQ3V3V1ZnMnNxRFBaVUlfNlpDRFYtNFFUS3lFZHpYSUZQelhXWGFOS0xkVDc2NlAzQ2R2cXo4cG1vcnRKMHBGTEg4RW1zOXRSaFRLX1VWdmFaSExnVVVMZkc5RVpRWGhZUzJEeDZDWXVzRmFubU9kNEFxanlIUTNjME50SG5BOXJFUHQyekpudHNXcVE2djhSU0dHUWNsb0dibzQ?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-11-28T12:05:24.000Z",
+          "score": {
+            "total": 70,
+            "parts": {
+              "japan": 35,
+              "global": 20,
+              "timing": 10,
+              "certainty": 2,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "買いシグナル",
+              "meaning": "過去の値動きのパターンから、株価が上がりやすいとされるサイン。"
+            },
+            {
+              "word": "FRB",
+              "meaning": "米連邦準備制度理事会。米国の中央銀行で、金利を決める。"
+            }
+          ]
+        },
+        {
+          "title": "米国人の資産、株式市場への依存が過去最高に",
+          "summary": [
+            "米国の家計は、これまでになく株式市場に資産を預けている。",
+            "WSJが、米国人の株式への依存の大きさを報じた。",
+            "株価の動きが家計を左右しやすい状況にある。"
+          ],
+          "source": "WSJ",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTGxvUnZ5ZzFjeGc0VkJSZDJaTlA3Rk9reGc4R01kYVVqa1Y5LWFfTjBKWHBqblpOU2hSbUhKUEgtTG5GSzNqRGRTZU9wSE1vTE9lT2R5V3pQY2VjTkVwQjlka3JiNC1qbFJ1WWkxZlRuc29xYUwyNmlMTUNzZXlCSHFhYm5lVmZKRnVyNV9ObHVRT1dRX3c?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-11-28T12:02:00.000Z",
+          "score": {
+            "total": 53,
+            "parts": {
+              "japan": 20,
+              "global": 20,
+              "timing": 5,
+              "certainty": 5,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "家計",
+              "meaning": "家庭のお金のやりくり。収入、支出、貯金や投資などの資産をまとめた言い方。"
+            }
+          ]
+        }
+      ],
+      "comment": "週末で市場は休み。日経平均は5万8711円、S&P500は7297と前日と変わらず。ドル円は159円台半ば。来週は日銀総裁会見と米雇用統計に注目。"
+    },
+    {
+      "id": "crime",
+      "name": "犯罪・事件",
+      "items": [
+        {
+          "title": "SNS型投資詐欺、40代男性が約3000万円被害",
+          "summary": [
+            "静岡県浜松市の40代男性が、SNS型投資詐欺で約3000万円をだまし取られた。",
+            "浜松中央警察署が被害を発表した。",
+            "SNSを入り口にした投資詐欺の被害が続いている。"
+          ],
+          "source": "TBS NEWS DIG",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1YVHhBQ1VoZGtqSEg4WkJFYTl2cUs3SFRISU90cTZ6UW5ES0prTGRKaWN6QUVuQW1kemZiVnBwZEpRVzhfeHlPNDZlOHRTdGVkS0hCOUh3ckZsUQ?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-11-28T14:20:00.000Z",
+          "score": {
+            "total": 43,
+            "parts": {
+              "people": 15,
+              "money": 15,
+              "certainty": 10,
+              "outlook": 0,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "SNS型投資詐欺",
+              "meaning": "SNSで知り合った相手から、もうかる投資話を持ちかけられ、お金をだまし取られる詐欺。"
+            }
+          ]
+        },
+        {
+          "title": "ルフィ事件の裁判、被告の主張が食い違う",
+          "summary": [
+            "広域強盗事件「ルフィ事件」の裁判で、被告たちの主張が食い違っている。",
+            "「手伝っただけ」「末端の仕事はボスはやらない」との言い分が出ている。",
+            "検察側の求刑が焦点だ。"
+          ],
+          "source": "東京新聞",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAxLU5meHFxTXJUNW9fVlNRNU5rYlpkeEliX0d2Vm1SQnFRV1U3a3JpMTllcWxjTmZYeWV5U1M3QUMwNU1LUEh4YkxNZlZsaC1QR3JN?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-11-28T20:00:00.000Z",
+          "score": {
+            "total": 33,
+            "parts": {
+              "people": 15,
+              "money": 0,
+              "certainty": 5,
+              "outlook": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "ルフィ事件",
+              "meaning": "「ルフィ」と名乗る指示役のもとで、全国で強盗や詐欺が相次いだ事件。"
+            },
+            {
+              "word": "求刑",
+              "meaning": "裁判で検察官が、被告にこれくらいの刑を科すべきだと裁判官に求めること。"
+            },
+            {
+              "word": "検察",
+              "meaning": "事件を調べて、裁判にかけるかどうかを決め、法廷で罪を証明する役所。"
+            }
+          ]
+        },
+        {
+          "title": "タイの邦人殺害事件から19年、遺族が時効前に訴え",
+          "summary": [
+            "タイで邦人が殺害された事件から19年がたった。",
+            "来年に時効が迫るなか、遺族が解決を訴えている。",
+            "事件は今も解決していない。"
+          ],
+          "source": "NHKニュース",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0ySlVmMENFc0IxcnRlN0pYQVlXR3IzRllaMVI1R05TOHlSQU1vYlQyendBS1RBZFFQcUNiOWIzMm13RWlTN3FoVUJaamo1Qm81b0xOTWhvLUlBZTZtamlr?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-11-28T19:41:51.000Z",
+          "score": {
+            "total": 23,
+            "parts": {
+              "people": 5,
+              "money": 0,
+              "certainty": 10,
+              "outlook": 5,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "時効",
+              "meaning": "一定の期間がたつと、犯人を罪に問えなくなる決まり。"
+            },
+            {
+              "word": "邦人",
+              "meaning": "外国にいる日本人のこと。"
+            }
+          ]
+        },
+        {
+          "title": "米フロリダの男、連邦議員の殺害予告で逮捕",
+          "summary": [
+            "米フロリダ州の男が、連邦議会の議員を殺すと脅した疑いで逮捕された。",
+            "議員を狙った脅迫事件として捜査されている。",
+            "地元メディアのウエスト・オーランド・ニュースが報じた。"
+          ],
+          "source": "West Orlando News",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOQVpsd0Qxb2JJZVB5QUhQNjFEcDExTjJMb1A3RFNQd21jWmxHQnEyNWhRNUQzV01WMG1iZEIwVXlQSUpZSmR0RG1UUkx2SFAxam5HTkRWNHpramd2clI5TE5tMHJXbTFGbUQxMXlIOGY4UEJNX0RJdG95Q1prOWxzWlBxQ3RtbVRCS0pvbVRmTENadUhYeGJqaA?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-11-28T19:46:34.000Z",
+          "score": {
+            "total": 38,
+            "parts": {
+              "japan": 5,
+              "global": 10,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "連邦議会",
+              "meaning": "米国の国会。上院と下院からなり、法律を作る。"
+            },
+            {
+              "word": "脅迫",
+              "meaning": "相手に危害を加えると言って、怖がらせること。"
+            }
+          ]
+        },
+        {
+          "title": "パラグアイの銀行破綻、元大臣を逮捕",
+          "summary": [
+            "パラグアイで、ウエノ銀行の破綻をめぐり元大臣が逮捕された。",
+            "銀行破綻の影響が、政界にまで広がっている。",
+            "一連の捜査で新たな逮捕となった。"
+          ],
+          "source": "Al Jazeera",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOc1NhQzItTlhrZU5QMWdIXzUzZXYwaVFUMld0VmlQTTNxOWhNeHFXT2lLWHhSMnl4SjVwQjNvTFJaZmhLRzd6X0NTNmFsT2pHTWxObzdqa3k3Wl9QY1VwcGdsZFFDdFRxXzlTR0ZPWjJOU3Y0YVJYS3NIcUdTWGZyQ1E3YzUxTEZVTk96SWJMdWFVTGVoejdYZXFXODh4X3Eybkdxd05MVGdVNjQz0gGsAUFVX3lxTE5zU2FDMi1OWGtlTlAxZ0hfNTNldjBpUVQyV3RWaVBNM3E5aE14cVdPaUtYeFIyeXhKNXBCM29MUlpmaEtHN3pfQ1M2YWxPakdNbE5vN2preTdaX1BjVXBwZ2xkUUN0VHFfOVNHRk9aMk5TdjRhUlhLc0hxR1NYZnJDUTdjNTFMRlVOT3pJYkx1YVVMZWh6N1hlcVc4OHhfcTJuR3F3TkxUZ1U2NDM?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-11-28T19:18:09.000Z",
+          "score": {
+            "total": 38,
+            "parts": {
+              "japan": 5,
+              "global": 10,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "破綻",
+              "meaning": "経営が立ち行かなくなること。銀行の場合は預金を返せなくなるおそれがある。"
+            },
+            {
+              "word": "パラグアイ",
+              "meaning": "南米の内陸にある国。ブラジルやアルゼンチンと国境を接する。"
+            }
+          ]
+        },
+        {
+          "title": "米で母親殺害の疑い、財産目当てか",
+          "summary": [
+            "米カリフォルニア州プレザントヒルで、高齢の母親を殺害した疑いで男が逮捕された。",
+            "財産を相続するのが目的だったとみられている。",
+            "地元紙コントラコスタ・ヘラルドが報じた。"
+          ],
+          "source": "Contra Costa Herald",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNaUlyX1ktSG4ta0hlMnkwdDB3XzY3WFh0UHJnSkIyZUttN1llMlMtMmhOb0hRYUo4UVRDLWRkd3FBSVUyLXI4bFBHMFpudzdEYjBYUTNMZ3BTR2t4OVdVU2lrNjR2b0RvXzlrMFBfUFhQLUhreU1GZ0k3c19Sem9hYlhTVV83RWk3SUJpVG15NHUyWGxIMEVaS0hxWkpkREN6dTh3ckRjb0RYU09haFZSaXdIbmF3RlB1c2Z4Q1F3Y0w?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-11-28T17:00:24.000Z",
+          "score": {
+            "total": 31,
+            "parts": {
+              "japan": 5,
+              "global": 3,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "相続",
+              "meaning": "亡くなった人の財産を、家族などが引き継ぐこと。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
