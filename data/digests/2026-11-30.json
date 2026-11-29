@@ -1,0 +1,1599 @@
+{
+  "date": "2026-11-30",
+  "generatedAt": "2026-11-29T22:04:21Z",
+  "headline": [
+    "政府が国内の通信監視の検討を本格化。毎日新聞の調査で内閣の不支持率が支持率を上回る",
+    "AI悪用でゼロデイ攻撃が倍増の恐れ。NHK文化センターでは121万人分の情報漏えいか",
+    "台湾地方選で台北市長は野党が維持。今週はフアン氏の米議会証言とFRBの動きに注目"
+  ],
+  "markets": [
+    {
+      "symbol": "^N225",
+      "name": "日経平均",
+      "price": 58711.11,
+      "change": 1211.9498437500006,
+      "changePercent": 2.107769644733263
+    },
+    {
+      "symbol": "^GSPC",
+      "name": "S&P 500",
+      "price": 7297.49,
+      "change": 114.71021484374978,
+      "changePercent": 1.5970170083845114
+    },
+    {
+      "symbol": "^IXIC",
+      "name": "NASDAQ",
+      "price": 24129.5,
+      "change": 543.69921875,
+      "changePercent": 2.3051971980625923
+    },
+    {
+      "symbol": "^DJI",
+      "name": "NYダウ",
+      "price": 50774.94,
+      "change": 591.9907812500023,
+      "changePercent": 1.1796651860166383
+    },
+    {
+      "symbol": "JPY=X",
+      "name": "ドル円",
+      "price": 159.461,
+      "change": 0.17999414062501273,
+      "changePercent": 0.11300414613398713
+    }
+  ],
+  "categories": [
+    {
+      "id": "economy",
+      "name": "経済",
+      "items": [
+        {
+          "title": "NHK文化センター、121万人分の個人情報が漏えいか",
+          "summary": [
+            "NHK文化センターで、約121万人分の個人情報が漏えいした可能性がある。",
+            "外部からの不正アクセスを受けたことが原因とされる。",
+            "NHKや日本経済新聞など複数のメディアが報じている。"
+          ],
+          "source": "47NEWS",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE90eU5idlIxWnI4SS1qMHBpblczQjg2X3V1SzJ5RV9Pd0dlY2t2dFBkMUJOVThBXzVmUUwweUxBdk1OZ3U3T3lNYlNuQQ?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-11-29T12:13:59.000Z",
+          "insight": {
+            "angle": "影響を受ける人",
+            "what": "習い事の講座を開いているNHK文化センターが不正アクセスを受け、約121万人分の個人情報が外に漏れたおそれがあると分かりました。",
+            "why": "会社や団体が持つ顧客の名簿は、外から侵入されると一度に大量に盗まれてしまいます。サイバー攻撃は急増していると報じられており、講座の受講者のように多くの会員を抱える団体ほど被害が大きくなりがちです。漏れた情報が詐欺に使われるおそれもあります。",
+            "points": [
+              {
+                "label": "講座の受講者・元受講者",
+                "text": "名前や連絡先を使った不審なメールや電話が届くおそれがあり、注意が必要です。",
+                "level": "中",
+                "when": "すぐ"
+              },
+              {
+                "label": "会員情報を持つ企業",
+                "text": "顧客情報の守り方を見直す動きが広がり、対策の費用が増える可能性があります。",
+                "level": "小",
+                "when": "数カ月後"
+              }
+            ],
+            "watch": "漏れた情報の中身と、本人への通知や補償の方針。"
+          },
+          "score": {
+            "total": 60,
+            "parts": {
+              "people": 20,
+              "money": 15,
+              "certainty": 10,
+              "outlook": 5,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "不正アクセス",
+              "meaning": "許可なく他人のコンピューターやシステムに入り込むこと。情報を盗む目的のことが多い。"
+            },
+            {
+              "word": "個人情報",
+              "meaning": "名前・住所・電話番号など、特定の人が誰なのか分かる情報。"
+            }
+          ]
+        },
+        {
+          "title": "造船業の再生へ「フィジカルAI」、日米でロボット開発",
+          "summary": [
+            "造船業の立て直しに向け、日米で「フィジカルAI」を使うロボットの開発が進む。",
+            "川崎重工業やJMUも研究に加わり、熟練工の技をロボットに担わせる狙い。",
+            "船の外壁を登りながら溶接できる四足歩行のロボットも開発されている。"
+          ],
+          "source": "Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1PQ2NBMFFnQ3RpcEF5cEQyc2RLOFpNRjNxREZyTWh2Wi1GazQ4SUxsa2dzS1hBRFRjVjYzY04xb25wS1BHb29yNHF0QXNza3JYVXlwNjEtWXUzWnB6RVFCVVZuMmNCTHctRVZZSjdFbURfT19yT0t2STVlYlhDZzg?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-11-29T06:06:37.000Z",
+          "insight": {
+            "angle": "影響を受ける人",
+            "what": "船をつくる現場で、AIで動くロボットに溶接などの職人の仕事を任せる研究が、日本と米国の協力で進んでいます。",
+            "why": "造船は溶接など熟練の技が必要な作業が多く、人の手に頼ってきました。記事では九州大学や大島造船所がAIを使った溶接や検査手法の刷新に挑んでいるとも伝えています。熟練工の技をロボットに置き換えられれば、人に頼る部分を減らし、造船業を立て直せる可能性があります。",
+            "points": [
+              {
+                "label": "造船・製造業で働く人",
+                "text": "危険な溶接や高い所での作業をロボットが担えば、仕事の中身が検査や管理に移る可能性があります。",
+                "level": "中",
+                "when": "数年後"
+              },
+              {
+                "label": "造船所のある地域",
+                "text": "造船業が持ち直せば、地域の雇用や取引先の仕事が守られることにつながりそうです。",
+                "level": "中",
+                "when": "数年後"
+              }
+            ],
+            "watch": "日米で開発したロボットが、いつ実際の造船所で使われ始めるか。"
+          },
+          "score": {
+            "total": 55,
+            "parts": {
+              "people": 15,
+              "money": 15,
+              "certainty": 5,
+              "outlook": 10,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "フィジカルAI",
+              "meaning": "現実の世界で機械の体を動かすAI。ロボットが周りを見て自分で判断し、作業をこなす。"
+            },
+            {
+              "word": "JMU",
+              "meaning": "ジャパン マリンユナイテッドの略。日本の大手造船会社の一つ。"
+            },
+            {
+              "word": "熟練工",
+              "meaning": "長年の経験で高い技術を身につけた職人。"
+            }
+          ]
+        },
+        {
+          "title": "焼肉店の倒産が高止まり、逆風が続く",
+          "summary": [
+            "焼肉店の倒産が、高い水準のまま続いている。",
+            "焼肉店を取り巻く逆風はやんでいない。",
+            "外食業界の厳しさを示す動きの一つといえる。"
+          ],
+          "source": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/pickup/6604438?source=rss",
+          "region": "国内",
+          "publishedAt": "2026-11-29T09:17:14.000Z",
+          "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/11/29/d7df849f42312df2b35e69bbb1768ac150ff76fd8ebd44166a4db75d192d43e8.jpg",
+          "insight": {
+            "angle": "影響を受ける人",
+            "what": "焼肉店がつぶれる件数が、多い状態のまま下がらずに続いています。",
+            "why": "記事の詳しい内容は見出し以外に分かりませんが、焼肉店は牛肉などの仕入れ値や電気・ガス代、人件費の影響を受けやすい業種です。費用が上がっても、値上げをすると客足が遠のくおそれがあり、小さな店ほど利益を出しにくい状況にあると考えられます。",
+            "points": [
+              {
+                "label": "飲食店の経営者",
+                "text": "仕入れ値や光熱費の上昇を価格に乗せにくく、経営が苦しい店がさらに増える可能性があります。",
+                "level": "中",
+                "when": "すぐ"
+              },
+              {
+                "label": "外食する人",
+                "text": "なじみの店が閉店したり、残った店で値上げが進んだりするおそれがあります。",
+                "level": "小",
+                "when": "数カ月後"
+              }
+            ],
+            "watch": "年末にかけての倒産件数の集計と、肉の仕入れ値の動き。"
+          },
+          "score": {
+            "total": 48,
+            "parts": {
+              "people": 15,
+              "money": 15,
+              "certainty": 10,
+              "outlook": 5,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "倒産",
+              "meaning": "会社やお店がお金を払えなくなり、事業を続けられなくなること。"
+            },
+            {
+              "word": "人件費",
+              "meaning": "働く人に払う給料などの費用。"
+            }
+          ]
+        },
+        {
+          "title": "OPEC＋、2027年の生産方針で前進なし　内部の対立が表面化",
+          "summary": [
+            "主要な産油国でつくるOPEC＋は、2027年に向けた重要な決定で前進できなかった。",
+            "生産量の見直しは2027年に持ち越され、当面の生産量は据え置かれる見通し。",
+            "イランでの戦争や生産能力をめぐる対立があり、イラクは割り当ての拡大を求めている。"
+          ],
+          "source": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNLVd0djVRVUhUenVMUUhzbUtiV1JDbEozenJyMTNwUHRuMFdQdi16bGVrT0Y4SFN2UmFIcG1YSC0tYWRTVWdKLThRUUY3dGFHano0XzlLeUNmelIxS0pGR0xHdVpKVXIwTVNPdTByQ3M5MjFGMDV2VngySXJzM3ZoTG1tOWFaeDdyRTJJcUtHMUxHNFNvcVhqa2hxZHZtaUNsZWRRcFRlbTlMVVgtUEQ5Sm9xRHpCYl92Ync?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-11-29T19:13:52.000Z",
+          "insight": {
+            "angle": "日本への影響",
+            "what": "石油を多く産出する国々のグループが、2027年の生産量をどうするかで意見がまとまらず、話し合いを先送りしました。",
+            "why": "OPEC＋は加盟国ごとに生産量の上限を割り当て、原油価格を支えています。生産能力が増えた国は枠を増やしたいと考えるため、ほかの国と対立しやすくなります。今回はイラクが割り当ての拡大を求めたうえ、イランをめぐる戦争で先行きが読みにくく、決定を見送った形です。",
+            "points": [
+              {
+                "label": "ガソリン・灯油価格",
+                "text": "生産が据え置かれれば原油価格は下がりにくく、冬の灯油代などの負担が続く可能性があります。",
+                "level": "中",
+                "when": "数カ月後"
+              },
+              {
+                "label": "電気・ガス料金",
+                "text": "発電の燃料費は原油価格の影響を受けるため、料金の動きを左右しそうです。",
+                "level": "小",
+                "when": "数カ月後"
+              },
+              {
+                "label": "日本のエネルギー政策",
+                "text": "中東の不安定さが続けば、輸入先の分散や備蓄の重要性が改めて問われそうです。",
+                "level": "小",
+                "when": "数年後"
+              }
+            ],
+            "watch": "OPEC＋の次の会合で、2027年の割り当てがまとまるか。"
+          },
+          "score": {
+            "total": 75,
+            "parts": {
+              "japan": 35,
+              "global": 20,
+              "timing": 5,
+              "certainty": 5,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "OPEC＋",
+              "meaning": "石油輸出国機構（OPEC）にロシアなどを加えた産油国のグループ。生産量を調整して原油価格に影響を与える。"
+            },
+            {
+              "word": "割り当て",
+              "meaning": "グループ内で決める、各国が生産してよい原油の量の上限。"
+            }
+          ]
+        },
+        {
+          "title": "米当局、スペースXの「100万基のデータ衛星」計画を承認",
+          "summary": [
+            "米国の当局が、スペースXのデータ衛星100万基を宇宙に送る計画を承認した。",
+            "宇宙にデータセンターを置く構想で、「Starmind」と呼ばれている。",
+            "衛星事業で競うアマゾンにとっては、課題がさらに大きくなったとの見方が出ている。"
+          ],
+          "source": "TheStreet",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPck1ONWt5WGItTGt4Q1N4X2ZhTno2Y3BuSEh1RXNES2FNYy01c25kdE1TSjhxNFVmUklsanhMU3c3VVJ3UzhLY0I1d0NiMzd4bGxVMzVrS2RYUkJMWkJUQktWQVVPUVh4Tm9ja3Bnd3BBdk5RQk1mTkVWYXZmSVpxbjQ5YVJEQy11OUFUY1lsQXJYM2tNTzFPb1Z3?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-11-29T14:47:00.000Z",
+          "insight": {
+            "angle": "日本への影響",
+            "what": "イーロン・マスク氏のスペースXが、データを処理する衛星を100万基打ち上げる計画について、米国の通信の監督当局（FCC）から承認を得ました。",
+            "why": "AIの普及で、計算に使うデータセンターの需要が急増しています。地上では電力や土地の確保が難しくなりつつあり、宇宙に置けば太陽光を使えるといった狙いがあるとみられます。衛星事業ではアマゾンも競っており、スペースXが規模で大きく先行する形になります。",
+            "points": [
+              {
+                "label": "日本の通信・宇宙企業",
+                "text": "衛星を使った通信やデータ処理の競争が激しくなり、日本企業は提携先選びを迫られそうです。",
+                "level": "小",
+                "when": "数年後"
+              },
+              {
+                "label": "宇宙の利用環境",
+                "text": "衛星が急増すると、天体観測への影響や宇宙ごみの問題への懸念が強まる可能性があります。",
+                "level": "小",
+                "when": "数年後"
+              }
+            ],
+            "watch": "スペースXが最初の衛星をいつ打ち上げるか。"
+          },
+          "score": {
+            "total": 62,
+            "parts": {
+              "japan": 20,
+              "global": 20,
+              "timing": 2,
+              "certainty": 10,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "FCC",
+              "meaning": "米連邦通信委員会。米国で電波や通信のルールを決め、許可を出す役所。"
+            },
+            {
+              "word": "データセンター",
+              "meaning": "大量のコンピューターを集めて、ネットのサービスやAIの計算を動かす施設。"
+            }
+          ]
+        },
+        {
+          "title": "グーグル、ベルギーのAIデータセンター建設を中断",
+          "summary": [
+            "グーグルは、ベルギーで進めていたAI向けデータセンターの建設を止めた。",
+            "建設の許可をめぐる争いがあり、当局から建設をやめるよう求められていた。",
+            "同じ週に米バージニア州の計画も止めており、AIをめぐる欧米の政策の違いが浮き彫りに。"
+          ],
+          "source": "POLITICO.eu",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOUDQ4X0pmOGRVQXg1cGxQMTc3NlVVVVo4aDJGQ1VXVzEzandjb25kV3BFNjNZa3IyWEZuYlItTEllRDhEM0lreXdma2ZGWVA4SlNvbjNXX1p1Qm5lSmkzZmpEd0dnZkJfNm5GbzdNYkMyUndfVnF4WFNYc2hTdWFyYXN5SzdsT0hIb1prNHNWbUxVNG91UzhvZG5vREo2MGs?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-11-29T14:08:00.000Z",
+          "insight": {
+            "angle": "日本への影響",
+            "what": "グーグルがベルギーで建てていたAI用の大型施設について、建設の許可をめぐる問題から工事を止めました。",
+            "why": "AIを動かすデータセンターは多くの電気を使い、地元の環境への影響が問題になりやすい施設です。世界では環境への懸念からデータセンターへの反発が強まっていると報じられています。今回は許可の手続きをめぐって争いになり、当局に工事の停止を求められた形です。",
+            "points": [
+              {
+                "label": "日本のデータセンター計画",
+                "text": "日本でも建設が増えており、地元の理解や電力の確保が一段と問われそうです。",
+                "level": "小",
+                "when": "数年後"
+              },
+              {
+                "label": "日本の株価",
+                "text": "AI投資の勢いに陰りが見えると、半導体など関連銘柄の値動きに影響する可能性があります。",
+                "level": "小",
+                "when": "すぐ"
+              }
+            ],
+            "watch": "許可をめぐる争いの決着と、グーグルが工事を再開するか。"
+          },
+          "score": {
+            "total": 45,
+            "parts": {
+              "japan": 5,
+              "global": 10,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "データセンター",
+              "meaning": "大量のコンピューターを集めて、ネットのサービスやAIの計算を動かす施設。"
+            },
+            {
+              "word": "バージニア州",
+              "meaning": "米国東部の州。多くのデータセンターが集まる地域として知られる。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "politics",
+      "name": "政治",
+      "items": [
+        {
+          "title": "政府、国内の通信の監視に向けて検討を本格化",
+          "summary": [
+            "政府は、国内どうしの通信を監視する仕組みの検討を本格化させる。",
+            "サイバー攻撃の急増を受け、「能動的サイバー防御」として情報収集を強める狙い。",
+            "年内にも有識者会議を開く。被害を抑えるための支援チームも発足した。"
+          ],
+          "source": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/pickup/6604474?source=rss",
+          "region": "国内",
+          "publishedAt": "2026-11-29T13:52:09.000Z",
+          "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/11/29/284cec17b88921bc477ccda33e30b6ec90bcb1149302ee50a44fabf4df9aa440.jpg",
+          "insight": {
+            "angle": "影響を受ける人",
+            "what": "外国とのやり取りだけでなく、国内どうしの通信も対象にサイバー攻撃の兆しを探る仕組みについて、政府が本格的に検討を始めます。",
+            "why": "サイバー攻撃が急増するなか、政府は攻撃される前に相手の動きをつかんで防ぐ「能動的サイバー防御」を進めています。これまでは主に海外との通信が対象とされてきましたが、攻撃は国内を経由することもあるため、範囲を広げる案が検討されています。",
+            "points": [
+              {
+                "label": "ネットを使うすべての人",
+                "text": "通信の監視が広がると、プライバシーがどこまで守られるかが大きな論点になりそうです。",
+                "level": "中",
+                "when": "数年後"
+              },
+              {
+                "label": "企業・自治体",
+                "text": "攻撃の兆しを早くつかめれば、情報漏えいや業務停止の被害を減らせる可能性があります。",
+                "level": "中",
+                "when": "数年後"
+              },
+              {
+                "label": "通信会社",
+                "text": "監視への協力を求められ、設備や手続きの負担が増える可能性があります。",
+                "level": "小",
+                "when": "数年後"
+              }
+            ],
+            "watch": "有識者会議で、監視の範囲と行き過ぎを防ぐ歯止めがどう示されるか。"
+          },
+          "score": {
+            "total": 65,
+            "parts": {
+              "people": 40,
+              "money": 0,
+              "certainty": 5,
+              "outlook": 10,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "能動的サイバー防御",
+              "meaning": "攻撃を受けてから対処するのでなく、攻撃の兆しを先につかんで防ぐ取り組み。"
+            },
+            {
+              "word": "有識者会議",
+              "meaning": "専門家などを集め、政府の政策について意見をまとめてもらう会議。"
+            },
+            {
+              "word": "サイバー攻撃",
+              "meaning": "ネットを通じて他人のコンピューターに侵入したり、壊したりする攻撃。"
+            }
+          ]
+        },
+        {
+          "title": "毎日新聞の世論調査、内閣の不支持率が支持率を上回る",
+          "summary": [
+            "毎日新聞の世論調査で、内閣を支持しない人の割合が支持する人を上回った。",
+            "不支持率が支持率を逆転した形になった。",
+            "政権の運営に影響する可能性がある。"
+          ],
+          "source": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/pickup/6604454?source=rss",
+          "region": "国内",
+          "publishedAt": "2026-11-29T11:36:02.000Z",
+          "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/11/29/d94ccf7c1e09220549ed44a827d13bc0d38469aec0e98a8b37c85866b9e9ee18.jpg",
+          "insight": {
+            "angle": "影響を受ける人",
+            "what": "毎日新聞が行った世論調査で、今の内閣を「支持しない」と答えた人が「支持する」人より多くなりました。",
+            "why": "内閣の支持率は、政策や不祥事への受け止めで上下します。記事の詳しい内容は見出し以外に分かりませんが、物価高への対応などへの評価が反映されている可能性があります。支持率が下がると、与党は選挙を意識して政策の打ち出し方を見直すことが多くなります。",
+            "points": [
+              {
+                "label": "有権者",
+                "text": "政権が支持を取り戻そうと、物価対策など暮らしに直接届く政策を急ぐ可能性があります。",
+                "level": "中",
+                "when": "数カ月後"
+              },
+              {
+                "label": "予算や法案の行方",
+                "text": "支持が弱まると、国会での法案の扱いや予算の調整が難しくなる場合があります。",
+                "level": "小",
+                "when": "数カ月後"
+              }
+            ],
+            "watch": "ほかの報道機関の世論調査でも同じ傾向が出るか。"
+          },
+          "score": {
+            "total": 63,
+            "parts": {
+              "people": 40,
+              "money": 0,
+              "certainty": 10,
+              "outlook": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "世論調査",
+              "meaning": "多くの人に質問して、社会全体の考えを推し量る調査。"
+            },
+            {
+              "word": "支持率",
+              "meaning": "調査で内閣を「支持する」と答えた人の割合。"
+            },
+            {
+              "word": "与党",
+              "meaning": "政権を担っている政党。"
+            }
+          ]
+        },
+        {
+          "title": "検察、配慮が必要な個人情報の漏えいが2025年度に61件",
+          "summary": [
+            "検察で、特に配慮が必要な個人情報が漏れた例が2025年度に61件あった。",
+            "捜査や裁判を担う機関で、情報管理の問題が相次いだことになる。",
+            "情報の扱い方が改めて問われそうだ。"
+          ],
+          "source": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/pickup/6604466?source=rss",
+          "region": "国内",
+          "publishedAt": "2026-11-29T13:05:57.000Z",
+          "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/11/29/90bd8981ad14af9de30d5f5eec033ab9e93fbf8a35f7cc9380919311f484dfe6.jpg",
+          "insight": {
+            "angle": "影響を受ける人",
+            "what": "事件の捜査や裁判を担う検察で、慎重に扱うべき個人情報が外に漏れた例が、2025年度だけで61件あったと分かりました。",
+            "why": "検察は事件の被害者や容疑者、証人などの情報を多く扱います。なかでも「要配慮個人情報」と呼ばれる病歴や犯罪歴などは、漏れると差別や不利益につながるため、法律で特に慎重な扱いが求められています。件数が明らかになり、管理のあり方が問われています。",
+            "points": [
+              {
+                "label": "事件の被害者や証人",
+                "text": "自分の情報が漏れる不安から、捜査への協力をためらう人が出るおそれがあります。",
+                "level": "中",
+                "when": "すぐ"
+              },
+              {
+                "label": "裁判に関わる人",
+                "text": "情報管理の見直しが進めば、書類の扱いなど手続きが厳しくなる可能性があります。",
+                "level": "小",
+                "when": "数カ月後"
+              }
+            ],
+            "watch": "検察が漏えいの原因と再発防止策をどう示すか。"
+          },
+          "score": {
+            "total": 23,
+            "parts": {
+              "people": 5,
+              "money": 0,
+              "certainty": 10,
+              "outlook": 5,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "要配慮個人情報",
+              "meaning": "病歴や犯罪歴など、知られると差別や不利益を受けるおそれがあり、特に慎重な扱いが必要な個人情報。"
+            },
+            {
+              "word": "検察",
+              "meaning": "事件を調べ、裁判にかけるかどうかを決める国の機関。"
+            }
+          ]
+        },
+        {
+          "title": "台湾地方選、台北市長は野党が維持　与党も野党の地盤で勝利",
+          "summary": [
+            "台湾の地方選挙で、野党は北京に批判的な候補を退け、台北市長の座を守った。",
+            "一方、中国が「独立派」とみなす与党・民進党は、野党の地盤とされた地域で勝った。",
+            "中国は選挙の結果を受けて声明を出した。"
+          ],
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c58j4mw1ndwyo?at_medium=RSS&at_campaign=rss",
+          "region": "海外",
+          "publishedAt": "2026-11-29T02:17:31.000Z",
+          "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/0581/live/5cbbafc0-eb93-11f1-a094-5fdc692f3e33.jpg",
+          "insight": {
+            "angle": "日本への影響",
+            "what": "台湾で地方のトップなどを選ぶ選挙があり、中心都市・台北の市長は野党が守る一方、与党も野党が強いとされた地域で勝ちました。",
+            "why": "台湾では、中国と距離を置く与党・民進党と、中国との対話を重んじる野党が争っています。中国は民進党を「独立派」とみなして警戒しており、地方選の結果は次の総統選を占う材料として注目されます。結果を受けて中国が声明を出したのも、関心の高さの表れです。",
+            "points": [
+              {
+                "label": "安全保障",
+                "text": "台湾海峡の緊張が高まるか和らぐかは、日本の防衛政策や南西諸島の守りに直結します。",
+                "level": "中",
+                "when": "数年後"
+              },
+              {
+                "label": "日本の外交",
+                "text": "台湾の政治の流れが変われば、中国と台湾の双方と向き合う日本の外交にも影響しそうです。",
+                "level": "小",
+                "when": "数年後"
+              },
+              {
+                "label": "半導体の調達",
+                "text": "台湾は半導体の一大生産地で、情勢の安定は日本企業の部品調達に関わります。",
+                "level": "小",
+                "when": "数年後"
+              }
+            ],
+            "watch": "中国の声明の中身と、次の総統選に向けた各党の動き。"
+          },
+          "score": {
+            "total": 80,
+            "parts": {
+              "japan": 35,
+              "global": 20,
+              "timing": 5,
+              "certainty": 10,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "民進党",
+              "meaning": "台湾の与党・民主進歩党。中国とは距離を置く立場で、中国は「独立派」とみなしている。"
+            },
+            {
+              "word": "台北",
+              "meaning": "台湾の中心都市。政府の機関が集まり、首都の役割を持つ。"
+            },
+            {
+              "word": "総統選",
+              "meaning": "台湾のトップである総統を選ぶ選挙。"
+            }
+          ]
+        },
+        {
+          "title": "フーシ派、サウジのガス施設とジッダ港を攻撃と主張",
+          "summary": [
+            "イエメンの武装組織フーシ派は、サウジアラビアのガス施設とジッダ港を狙ったと発表した。",
+            "サウジ主導の連合軍も、フーシ派が支配するイエメンのラスイサ港を攻撃したとしている。",
+            "双方による攻撃の応酬となっている。"
+          ],
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cmx2rd4glgy0o?at_medium=RSS&at_campaign=rss",
+          "region": "海外",
+          "publishedAt": "2026-11-29T21:25:49.000Z",
+          "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/383d/live/c25c24c0-ec30-11f1-8af5-9744093ca9e9.jpg",
+          "insight": {
+            "angle": "日本への影響",
+            "what": "イエメンの武装組織が、隣国サウジアラビアのガス関連施設と港を攻撃したと主張しました。サウジ側もイエメンの港を攻撃したとしています。",
+            "why": "フーシ派はイエメンの一部を支配する武装組織で、サウジアラビアが率いる連合軍と長く戦ってきました。エネルギー施設や港は相手の経済に打撃を与えやすく、標的になりがちです。中東ではイランをめぐる戦争も続いていると報じられ、緊張が広がりやすい状況です。",
+            "points": [
+              {
+                "label": "ガソリン・電気代",
+                "text": "中東のエネルギー施設が攻撃されると原油やガスの値段が上がりやすく、日本の燃料費に響く可能性があります。",
+                "level": "中",
+                "when": "すぐ"
+              },
+              {
+                "label": "海上輸送",
+                "text": "港の周辺が不安定になると、船の航路変更で輸送費が上がり、輸入品の値段に響くおそれがあります。",
+                "level": "小",
+                "when": "数カ月後"
+              }
+            ],
+            "watch": "攻撃の応酬が続くか、原油やガスの価格が反応するか。"
+          },
+          "score": {
+            "total": 73,
+            "parts": {
+              "japan": 35,
+              "global": 20,
+              "timing": 10,
+              "certainty": 5,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "フーシ派",
+              "meaning": "イエメンの武装組織。国の一部を支配し、サウジアラビアなどと戦っている。"
+            },
+            {
+              "word": "連合軍",
+              "meaning": "複数の国の軍がまとまってつくる部隊。ここではサウジアラビアが率いている。"
+            }
+          ]
+        },
+        {
+          "title": "スペインで総選挙、極右が政権に返り咲く可能性",
+          "summary": [
+            "スペインで総選挙があり、数百万人が投票した。",
+            "結果しだいでは、極右が再び政権に加わる可能性がある。",
+            "住宅問題が大きな争点になった。"
+          ],
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/videos/cke8905v712no?at_medium=RSS&at_campaign=rss",
+          "region": "海外",
+          "publishedAt": "2026-11-29T08:41:47.000Z",
+          "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/502e/live/8af2aa00-ebd0-11f1-99b6-a35a62fa4264.jpg",
+          "insight": {
+            "angle": "日本への影響",
+            "what": "スペインで国会の議員を選ぶ総選挙が行われ、極右政党が政権に戻る可能性がある選挙として注目されています。",
+            "why": "スペインでは家賃や住宅価格の上昇が暮らしを圧迫し、住宅問題が争点になりました。暮らしへの不満が強いと、既存の政党に代わる受け皿として極右政党が支持を集めやすくなります。欧州では右派の勢いが増しており、結果はその流れを占う材料になりそうです。",
+            "points": [
+              {
+                "label": "日本の外交",
+                "text": "スペインの政権の顔ぶれが変わると、EUの対外政策や日本との協力の進め方に影響する可能性があります。",
+                "level": "小",
+                "when": "数カ月後"
+              },
+              {
+                "label": "欧州との貿易",
+                "text": "欧州で自国優先の政策が強まれば、日本企業の輸出や投資の環境が変わるおそれがあります。",
+                "level": "小",
+                "when": "数年後"
+              }
+            ],
+            "watch": "開票結果と、どの政党の組み合わせで政権ができるか。"
+          },
+          "score": {
+            "total": 45,
+            "parts": {
+              "japan": 5,
+              "global": 20,
+              "timing": 5,
+              "certainty": 5,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "極右",
+              "meaning": "自国や自民族を強く優先し、移民の受け入れなどに厳しい立場をとる政治勢力。"
+            },
+            {
+              "word": "総選挙",
+              "meaning": "国会の議員をいっせいに選び直す選挙。"
+            },
+            {
+              "word": "EU",
+              "meaning": "欧州連合。ヨーロッパの国々がつくる、政治や経済の協力の仕組み。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "name": "テクノロジー",
+      "items": [
+        {
+          "title": "未知の欠陥を狙う「ゼロデイ攻撃」が倍増、AI悪用で拡大の恐れ",
+          "summary": [
+            "ソフトの未知の欠陥を突く「ゼロデイ攻撃」が倍増している。",
+            "AIが悪用されると、不正侵入の被害がさらに広がる恐れがある。",
+            "米FBIは、中国のAI「DeepSeek」で攻撃を自動化するツールについて警告した。"
+          ],
+          "source": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/pickup/6604473?source=rss",
+          "region": "国内",
+          "publishedAt": "2026-11-29T13:42:25.000Z",
+          "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/11/29/ff6883cbb4d4d1a24a359c7b3df7f16c67967f38fb6eb0e5a30a0a42b600e05b.jpg",
+          "score": {
+            "total": 77,
+            "parts": {
+              "people": 40,
+              "money": 15,
+              "certainty": 2,
+              "outlook": 10,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "ゼロデイ攻撃",
+              "meaning": "ソフトの欠陥が見つかって直される前に、その穴を突く攻撃。防ぐ手段がない状態を狙う。"
+            },
+            {
+              "word": "FBI",
+              "meaning": "米連邦捜査局。米国の大きな事件やサイバー犯罪を捜査する機関。"
+            },
+            {
+              "word": "DeepSeek",
+              "meaning": "中国のAI企業、またはその企業が作った対話型のAI。"
+            }
+          ]
+        },
+        {
+          "title": "ネットの「ダークパターン」の手口、識者が指摘",
+          "summary": [
+            "利用者を意図しない契約や購入に誘う「ダークパターン」の手口について、識者が指摘した。",
+            "ウェブサイトやアプリの画面の作り方で、消費者が不利な選択をしてしまう仕組みだ。",
+            "ネットで買い物や契約をするときは注意が必要になる。"
+          ],
+          "source": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/pickup/6604470?source=rss",
+          "region": "国内",
+          "publishedAt": "2026-11-29T13:26:06.000Z",
+          "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/eternal/2023/10/2/979f0e6916c8763690189f3f15a5e5533095db8f042d2464b08821dbc15116d9.jpg",
+          "score": {
+            "total": 55,
+            "parts": {
+              "people": 30,
+              "money": 15,
+              "certainty": 2,
+              "outlook": 5,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "ダークパターン",
+              "meaning": "画面の見せ方で利用者を惑わせ、意図しない購入や登録をさせるウェブやアプリの仕掛け。"
+            },
+            {
+              "word": "識者",
+              "meaning": "その分野に詳しく、意見を求められる専門家。"
+            }
+          ]
+        },
+        {
+          "title": "東京コミコンが謝罪、手数料を過剰に請求",
+          "summary": [
+            "イベント「東京コミコン」の運営側が、手数料を過剰に請求していたとして謝罪した。",
+            "本来より多い手数料を請求していたことになる。",
+            "対象となった人への対応が注目される。"
+          ],
+          "source": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/pickup/6604427?source=rss",
+          "region": "国内",
+          "publishedAt": "2026-11-29T07:56:33.000Z",
+          "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/11/29/4d170ccb2384af893412ddebf2dbe5d4b16722202175b5bed22e8c2503fa1d44.jpg",
+          "score": {
+            "total": 33,
+            "parts": {
+              "people": 5,
+              "money": 15,
+              "certainty": 10,
+              "outlook": 0,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "東京コミコン",
+              "meaning": "映画やアメコミ、アニメなどのファンが集まる大型イベント。米国の人気イベントの日本版。"
+            },
+            {
+              "word": "手数料",
+              "meaning": "チケットの購入や支払いなどの手続きにかかる料金。"
+            }
+          ]
+        },
+        {
+          "title": "Galaxy S25に米国で輸入禁止命令、日本企業の特許侵害で",
+          "summary": [
+            "サムスンのスマートフォン「Galaxy S25」に、米国で輸入禁止命令が出た。",
+            "日本企業の特許を侵害したと判断されたことが理由。",
+            "米国での販売に影響が出る可能性がある。"
+          ],
+          "source": "すまほん!!",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9tQlhWaGdIUTRvRkhzWWZ6M1l6REVYM0tDRy1GY0xnUXFlQjdDQnAySThkc1pOOHBPdzhRTUNvRGFGVzVRMVB5bEg5QW5hdlc5Qng0WGVoc2t3S2dXVFhvMWxqVmc1cHF6WDNlQk5kTk1yM3dnWlHSAXtBVV95cUxPTHd5NjhKY3FzazM4emJINHRBZUJ6cE1nU1BkUUp5TmlTZ3lSYWotcXRnMUNMWDR6SFJXb3hIbHZ6bnpqUThocktGeU1vYWlkTTMwMUF4amJnVURobm5uOXUxQlBza2NvX3A1OTBZX3NrQlFReFZUOWxsZlU?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-11-29T03:00:30.000Z",
+          "score": {
+            "total": 83,
+            "parts": {
+              "japan": 50,
+              "global": 10,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "特許",
+              "meaning": "発明をした人や会社が、その技術を一定の期間、独り占めして使える権利。"
+            },
+            {
+              "word": "輸入禁止命令",
+              "meaning": "外国で作られた製品を国内に持ち込むことを禁じる命令。"
+            }
+          ]
+        },
+        {
+          "title": "スペースX、スターリンクがイラン軍に使われたとの見方を否定",
+          "summary": [
+            "スペースXは、衛星通信「スターリンク」がイラン軍によって米国に対して使われたとの見方を否定した。",
+            "イーロン・マスクCEOは、この件を知って不快に感じた様子だという。",
+            "衛星通信が軍事に使われることへの懸念が改めて注目されている。"
+          ],
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/29/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
+          "region": "海外",
+          "publishedAt": "2026-11-29T19:46:59.000Z",
+          "image": "https://techcrunch.com/wp-content/uploads/2025/06/GettyImages-2217852528.jpg?resize=1200,800",
+          "score": {
+            "total": 43,
+            "parts": {
+              "japan": 5,
+              "global": 20,
+              "timing": 10,
+              "certainty": 5,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "スターリンク",
+              "meaning": "スペースXが運営する衛星インターネット。多数の小さな衛星で世界中に通信を届ける。"
+            },
+            {
+              "word": "CEO",
+              "meaning": "最高経営責任者。会社の経営のトップに立つ人。"
+            }
+          ]
+        },
+        {
+          "title": "人気ゲーム「RuneScape」に不正アクセス、数百万人のメールが流出",
+          "summary": [
+            "人気オンラインゲーム「RuneScape」が、不正アクセスを受けて土曜日に停止した。",
+            "開発元のJagexは、数百万人分のメールアドレスなどが流出したと認めた。",
+            "ハッシュ化されたパスワードなども漏れた可能性があり、すぐに変更するよう呼びかけている。"
+          ],
+          "source": "The Verge",
+          "url": "https://www.theverge.com/tech/1045947/runescape-breach",
+          "region": "海外",
+          "publishedAt": "2026-11-29T20:02:26.000Z",
+          "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/lgrheader.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+          "score": {
+            "total": 31,
+            "parts": {
+              "japan": 5,
+              "global": 3,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "ハッシュ化",
+              "meaning": "パスワードなどを、元に戻しにくい別の文字列に変えて保存すること。"
+            },
+            {
+              "word": "Jagex",
+              "meaning": "英国のゲーム会社。オンラインゲーム「RuneScape」を開発・運営している。"
+            },
+            {
+              "word": "不正アクセス",
+              "meaning": "許可なく他人のコンピューターやシステムに入り込むこと。情報を盗む目的のことが多い。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "name": "AI",
+      "items": [
+        {
+          "title": "楽天証券の情報漏えい、生成AIが詐欺を加速させる恐れ",
+          "summary": [
+            "楽天証券で起きた情報漏えいに、生成AIが追い打ちをかけると指摘された。",
+            "生成AIを使えば、詐欺の準備にかかる期間が数カ月から数日に縮まるという。",
+            "漏れた情報を悪用した詐欺への警戒が必要になる。"
+          ],
+          "source": "Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPSTJoS0lLUXE3c3JWVzNxYjM2ektQTUFrNVpjRlZoMVV4ZG1qMUtpSjJKX0t4R0J0LUlWSHQ0amhQZGNydFBzQTFnSlozNjdPWVB1R25YWENvLWNrRVhnU3YweFF6bFU4VnBxZzFjU3BaWndzLTE2Y2RCOXpZUVpLMzVueFZtNlZHOFFBZ0RR?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-11-29T11:48:20.000Z",
+          "score": {
+            "total": 55,
+            "parts": {
+              "people": 30,
+              "money": 15,
+              "certainty": 2,
+              "outlook": 5,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "生成AI",
+              "meaning": "文章や画像などを自動で作り出すAI。ChatGPTなどが代表例。"
+            },
+            {
+              "word": "情報漏えい",
+              "meaning": "会社などが管理する情報が、外に漏れてしまうこと。"
+            },
+            {
+              "word": "楽天証券",
+              "meaning": "ネットで株や投資信託を売り買いできる、大手の証券会社。"
+            }
+          ]
+        },
+        {
+          "title": "生成AI企業「Sakana AI」、早ければ来年の上場を目指す",
+          "summary": [
+            "生成AIを専門に開発する日本のSakana AIが、株式の上場を目指している。",
+            "上場は早ければ来年になる見通し。",
+            "国内のAI企業による資金集めの動きとして注目される。"
+          ],
+          "source": "NHKニュース",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA4XzhsYmNsQkZrYWhzb2FoMUNqN1NzLXFLZnpReVBwcU9NUW5rRF81TFRMQzhjRGhSYWJ5NFlEWmxPWGNEUDNBYl9Cei1PZ0U2SmptMkxKenNUMFZJejI4?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-11-29T21:38:40.000Z",
+          "score": {
+            "total": 33,
+            "parts": {
+              "people": 15,
+              "money": 0,
+              "certainty": 5,
+              "outlook": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "上場",
+              "meaning": "会社の株を証券取引所で売り買いできるようにすること。広く資金を集められるようになる。"
+            },
+            {
+              "word": "生成AI",
+              "meaning": "文章や画像などを自動で作り出すAI。ChatGPTなどが代表例。"
+            }
+          ]
+        },
+        {
+          "title": "「SaaS終焉論」に結論は？　ITRが国内147市場の見通しを分析",
+          "summary": [
+            "AIエージェントの台頭で「SaaSは終わる」とする見方が出ている。",
+            "調査会社ITRが、国内のソフトウェアやクラウドサービス147市場を調べた。",
+            "2029年度までの市場の見通しから、SaaSとAIの関係を探っている。"
+          ],
+          "source": "ITmedia AI+",
+          "url": "https://www.itmedia.co.jp/enterprise/articles/2611/29/news005.html",
+          "region": "国内",
+          "publishedAt": "2026-11-28T23:00:00.000Z",
+          "image": "https://image.itmedia.co.jp/enterprise/articles/2611/29/cover_news005.jpg",
+          "score": {
+            "total": 30,
+            "parts": {
+              "people": 15,
+              "money": 0,
+              "certainty": 2,
+              "outlook": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "SaaS",
+              "meaning": "ネット経由で使うソフトウェアのサービス。買い切りでなく、月額などの料金で利用する。"
+            },
+            {
+              "word": "AIエージェント",
+              "meaning": "指示を受けると、自分で手順を考えながら仕事を進めるAI。"
+            },
+            {
+              "word": "ITR",
+              "meaning": "日本のIT分野の調査会社。企業の情報システムについて調べ、助言している。"
+            }
+          ]
+        },
+        {
+          "title": "エヌビディアのフアンCEO、今週米議会で証言へ",
+          "summary": [
+            "エヌビディアのジェンスン・フアンCEOが、今週、米議会の上下両院で証言する予定。",
+            "同社の法務責任者も、水曜日に下院委員会の非公開の場で質問を受ける。",
+            "CEOの職を離れたり戻ったりした経緯もあり、発言に注目が集まる。"
+          ],
+          "source": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week",
+          "region": "海外",
+          "publishedAt": "2026-11-29T21:43:48.000Z",
+          "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/Nvidia_Jensen_huang_04.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+          "score": {
+            "total": 70,
+            "parts": {
+              "japan": 20,
+              "global": 20,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "上下両院",
+              "meaning": "米国議会の上院と下院のこと。法律づくりや政府の監視を担う。"
+            },
+            {
+              "word": "エヌビディア",
+              "meaning": "AI向けの半導体で世界最大手の米国企業。"
+            },
+            {
+              "word": "CEO",
+              "meaning": "最高経営責任者。会社の経営のトップに立つ人。"
+            }
+          ]
+        },
+        {
+          "title": "インドのAIアプリ開発サービス「Rocket」が事業を終了へ",
+          "summary": [
+            "LovableやReplitと競うインドのスタートアップ「Rocket」が、事業を終えると発表した。",
+            "米国のAccelやSalesforce Venturesが出資していた。",
+            "予定していた資金調達を投資家に取り消され、資金が数カ月分しか残らなかったという。"
+          ],
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+          "region": "海外",
+          "publishedAt": "2026-11-29T15:36:00.000Z",
+          "image": "https://techcrunch.com/wp-content/uploads/2025/09/rocket-new-startup.jpg?resize=1200,800",
+          "score": {
+            "total": 38,
+            "parts": {
+              "japan": 5,
+              "global": 10,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "スタートアップ",
+              "meaning": "新しい技術やアイデアで、短い期間での急成長を目指す若い企業。"
+            },
+            {
+              "word": "資金調達",
+              "meaning": "事業に必要なお金を、投資家などから集めること。"
+            }
+          ]
+        },
+        {
+          "title": "AIでデートを隠し録り、「やってはいけない」と警鐘",
+          "summary": [
+            "あるヘッジファンドのマネジャーが、恋愛を効率よく進めようとデートを密かに録音していた。",
+            "AIを恋愛の効率化に使おうとした、行き過ぎた例として取り上げられた。",
+            "記事は、AIを使うにしても相手に無断で記録してはいけないと訴えている。"
+          ],
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/",
+          "region": "海外",
+          "publishedAt": "2026-11-29T21:29:31.000Z",
+          "image": "https://techcrunch.com/wp-content/uploads/2024/02/variston-spyware-barcelona.jpg?resize=1200,675",
+          "score": {
+            "total": 31,
+            "parts": {
+              "japan": 5,
+              "global": 3,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "ヘッジファンド",
+              "meaning": "投資家から集めたお金を、さまざまな手法で運用して大きな利益を狙う投資会社。"
+            },
+            {
+              "word": "無断",
+              "meaning": "相手の許しを得ないで何かをすること。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "markets",
+      "name": "株価・マーケット",
+      "items": [
+        {
+          "title": "為替の変動と企業の行動、規模でリスク回避の方法に差",
+          "summary": [
+            "日本経済新聞の連載「為替変動と企業の行動」の第6回。",
+            "企業の規模によって、為替の変動に対するリスク回避の方法が異なると論じている。",
+            "為替の動きにどう備えるかが、企業の課題になっている。"
+          ],
+          "source": "日本経済新聞",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9YZ3QxSkNLWGJ6UWJLNmpvQ2N6VFFyNmlCZWhobHB0NkNNVmt1LXByV2c3dHBnWEY4YkdZLVRXX3F0Q3FfdWJiV0hBa29iTF9xMG5UcTRuMDVwbGJEMXBjRkJiT09LbFRHeWNkSQ?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-11-29T17:00:00.000Z",
+          "score": {
+            "total": 40,
+            "parts": {
+              "people": 15,
+              "money": 15,
+              "certainty": 2,
+              "outlook": 5,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "為替",
+              "meaning": "円とドルなど、異なる通貨を交換するときの比率や、その取引のこと。"
+            },
+            {
+              "word": "リスク回避",
+              "meaning": "損をする危険を避けたり、小さくしたりすること。"
+            }
+          ]
+        },
+        {
+          "title": "アーティエンス株、214％上昇後も「割安」との分析",
+          "summary": [
+            "東証に上場するアーティエンス（銘柄コード4634）の株価は214％上昇した。",
+            "それでも株価はなお割安に見えるとの分析が出た。",
+            "米ヤフーファイナンスが伝えた。"
+          ],
+          "source": "Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPc0pTSU5FYXhJSXlDdmxSaXB1M0M5SXBYUGNyZ3dtdVQxei1RNXZrVEJMNzBjUkRNSEZQR19xeGxtLUFOSHluUjNhVzNmUHVwbFRIaU5EZzFxbEFpZW1lYWZLY2JSbE9mMWZ4WmJVcEppcTVldjctRm9VXzktZ0sxNHk1VEFfaE4yOTg5VUxKZFh4OU82Mm9YdDF3?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-11-29T19:08:01.000Z",
+          "score": {
+            "total": 20,
+            "parts": {
+              "people": 15,
+              "money": 0,
+              "certainty": 2,
+              "outlook": 0,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "割安",
+              "meaning": "会社の実力や利益に比べて、株価が低いと考えられる状態。"
+            },
+            {
+              "word": "東証",
+              "meaning": "東京証券取引所。日本の株を売り買いする中心的な市場。"
+            }
+          ]
+        },
+        {
+          "title": "ワークマン株、キャッシュフローに比べ16％割高の可能性",
+          "summary": [
+            "東証に上場するワークマン（銘柄コード7564）の株価が、16％割高な可能性があるとの分析が出た。",
+            "会社が生み出すお金（キャッシュフロー）の伸びが、株価に追いついていないという。",
+            "米ヤフーファイナンスが伝えた。"
+          ],
+          "source": "Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOOUZiWHpNdW9OeGs2RWtqRVpISTYxOWFVWmRTQXNjVDZMM2dYZWdfcG51c3VSZUFkQWFlcXVnTUlDeHh2LW9sbUcxMV9PbzNHdVNtMms4b3NvVVE1Wmhvb1NuUGUzM3Vrd3hqQXFDX1JENUVXRmhTQy1xNzM3QWVrMXlpaW1tWEY0UDBpZmtESV82bzJQa24zaQ?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-11-29T20:07:37.000Z",
+          "score": {
+            "total": 20,
+            "parts": {
+              "people": 15,
+              "money": 0,
+              "certainty": 2,
+              "outlook": 0,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "キャッシュフロー",
+              "meaning": "会社に実際に入ってくるお金と、出ていくお金の流れ。"
+            },
+            {
+              "word": "割高",
+              "meaning": "会社の実力に比べて、株価が高すぎると考えられる状態。"
+            }
+          ]
+        },
+        {
+          "title": "米株は底入れの兆しも、FRBの動きが不確定要素",
+          "summary": [
+            "米国の株式市場で、底を打ちつつある可能性があるとの見方が出ている。",
+            "ただし、FRBの金融政策の行方は読めない要素として残っている。",
+            "米マーケットウォッチが伝えた。"
+          ],
+          "source": "MarketWatch",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQYnBOLWFqYURfdG14ZU9kbjdnUUtCMUdQYTNucWt3eDV0WWV4YVZVNDFQb2lpdnJvTDJyTG90VExDNmtGamdPVEtBa0RuN3dFXzVmMVVRdDhJTWtwRlBRWVVwTEp3OWNVNlJrQWRHNlNnM1lSbUN0bkFkeVE3STUyY1BpNWRtaXBVYXZNQjhDMF9GbGlEXy1EaEVWS0lZMFVoanVzalJqRnlOd2cyV0lvaldNRQ?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-11-29T14:00:00.000Z",
+          "score": {
+            "total": 70,
+            "parts": {
+              "japan": 35,
+              "global": 20,
+              "timing": 10,
+              "certainty": 2,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "FRB",
+              "meaning": "米連邦準備制度理事会。米国の中央銀行として、金利などを決める。"
+            },
+            {
+              "word": "金融政策",
+              "meaning": "中央銀行が金利やお金の量を調整して、物価や景気を安定させる取り組み。"
+            }
+          ]
+        },
+        {
+          "title": "米株の上昇は続くか、フアン氏の議会証言に注目",
+          "summary": [
+            "ダウ平均の先物市場では、株価の上昇が続くかどうかが焦点になっている。",
+            "エヌビディアのフアンCEOが米議会で証言する予定だ。",
+            "証言の内容が市場の雰囲気を左右する可能性がある。"
+          ],
+          "source": "Investor's Business Daily",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxORUw2UENCSElIblk0WmtuRDBlTTg4UE5OWWlHcmpWanQ4TFpyX0tRRWxSRnNyNHA4ZkhBOWlVWkFOeVFsNWRqOE5mUG1icVVEeF9YQ0RWN1FEMUtjYjBiSmJrSHQtUWpqNGFqdUhtd1l6eGpaZzU1YnNQY0VWcTNlelBCNlhrSFYzajloem02ODd2YXpmZFZWVmNtLXhoWFVQMnJnSF9FY2xKNzYwRWhxS1cwVHJPdFF5LVJxVjJIQ1VLMjlmclpXVERoQzY1VFI1NWNZ?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-11-29T19:40:00.000Z",
+          "score": {
+            "total": 70,
+            "parts": {
+              "japan": 35,
+              "global": 20,
+              "timing": 10,
+              "certainty": 2,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "先物",
+              "meaning": "将来の決まった日に、今決めた値段で売り買いする約束の取引。相場の先行きを映す。"
+            },
+            {
+              "word": "ダウ平均",
+              "meaning": "米国を代表する30社の株価から計算する指数。"
+            },
+            {
+              "word": "CEO",
+              "meaning": "最高経営責任者。会社の経営のトップに立つ人。"
+            }
+          ]
+        },
+        {
+          "title": "ナスダック、取引時間を拡大へ",
+          "summary": [
+            "米国の株式市場ナスダックが、取引できる時間を広げる。",
+            "取引時間の拡大が投資家にとって何を意味するかが注目されている。",
+            "米ニュースネーションが伝えた。"
+          ],
+          "source": "NewsNation",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxORkkta2tGQnpUVVYzR1VPMXgxRjRHXzdZLThiN0hDRTc0X0xxeFE2ZFJycGJDcWd5cWFkQmVMUF9qeENWVFBIMGFRSnhfWm0tZFdEMW5IN2V5aFlmOEozSFFhN2dOSGhpeDk0SXJEMTdwajY5LUgweEJYMTZzU2Z6d2piWGpWYzdSdlHSAY8BQVVfeXFMTWdRN29SelpSXzZlaHBsM0dtbkRVUE1LZE1oc0RGOG5mZWNLMlAzTl80NDBRR2tlU3FBZC1mWnp2VVR2MTJNY1I2VnVEOVVnSURMVG1OeHJrLUJnU2J4bTRYLXNvdzFBRXdNOEtmV2Y1bmFFTlZSamxrTnZ1b3h1aWs2Um04Q1g2MTNaVlc4MXc?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-11-29T19:52:47.000Z",
+          "score": {
+            "total": 43,
+            "parts": {
+              "japan": 20,
+              "global": 10,
+              "timing": 5,
+              "certainty": 5,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "ナスダック",
+              "meaning": "米国の株式市場の一つ。IT企業が多く上場している。"
+            },
+            {
+              "word": "投資家",
+              "meaning": "利益を期待して、株などにお金を出す人や会社。"
+            }
+          ]
+        }
+      ],
+      "comment": "指数は先週末の水準のまま。日経平均は5万8711円、ドル円は159円台。今週はフアン氏の議会証言やFRBの動きが焦点。"
+    },
+    {
+      "id": "crime",
+      "name": "犯罪・事件",
+      "items": [
+        {
+          "title": "三軒茶屋駅の通路で男性が殴られ死亡、出頭した32歳男を逮捕",
+          "summary": [
+            "東京の三軒茶屋駅の地下通路で、56歳の男性が殴られて死亡した。",
+            "警視庁は、出頭した福岡市の32歳の会社員の男を傷害致死の疑いで逮捕した。",
+            "肩がぶつかって口論になったとみられ、男は「倒れたのは認識していた」と話している。"
+          ],
+          "source": "時事ドットコム",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBfWXJiR0tyZmxtcU0yaHRtdWZ2ZzlSNjlQdWV0RkVPZ09CZ1FDUUtxM0E1NnNBTTl6UktLZ2pzMmhIRXY5QnJDa1hmbmJBNWpzaGhpU2M3aWZQMWFmRWlfZTFMTQ?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-11-29T10:29:00.000Z",
+          "score": {
+            "total": 30,
+            "parts": {
+              "people": 5,
+              "money": 0,
+              "certainty": 10,
+              "outlook": 5,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "傷害致死",
+              "meaning": "相手にけがを負わせ、その結果死なせてしまう罪。殺すつもりがなかった場合に問われる。"
+            },
+            {
+              "word": "出頭",
+              "meaning": "容疑者が自分から警察に出向くこと。"
+            },
+            {
+              "word": "警視庁",
+              "meaning": "東京都を受け持つ警察の組織。"
+            }
+          ]
+        },
+        {
+          "title": "16年前の佐賀・基山町の強盗事件、中国から帰国した男を逮捕",
+          "summary": [
+            "佐賀県基山町で16年前に起きた強盗事件で、警察が男を逮捕した。",
+            "男は70代の女性の家に侵入し、現金を奪った疑いが持たれている。",
+            "逮捕されたのは、中国から帰国した男だった。"
+          ],
+          "source": "TBS NEWS DIG",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE40b3Q0VGdPdjU4TW9KdjRVQWYyaWctSjc0azJhb0xGRlZCekdMVlY4c2t4S1RiWk5kVzMyVkNTYWFWSnZndEJnMWxKRkQ2U09BSXoxV2hCOA?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-11-29T20:57:00.000Z",
+          "score": {
+            "total": 30,
+            "parts": {
+              "people": 5,
+              "money": 0,
+              "certainty": 10,
+              "outlook": 5,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "強盗",
+              "meaning": "暴力や脅しを使って、他人のお金や物を奪うこと。"
+            },
+            {
+              "word": "侵入",
+              "meaning": "許可なく他人の家などに入り込むこと。"
+            }
+          ]
+        },
+        {
+          "title": "JESSE、「悪夢の再逮捕」と釈放を自ら告白",
+          "summary": [
+            "ミュージシャンのJESSEが、自らの肉声で再逮捕と釈放について明かした。",
+            "本人は再逮捕を「悪夢」と表現した。",
+            "捜査当局による「嫌がらせ」があったことも示唆した。"
+          ],
+          "source": "Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9Od29lanplM0NUOTRrY192QnU1bkdleFNsQXdfRDRiMldZYVNGLW42TkxfemNqd1lQZ2lXNTd5Vm5tN1NjNWRTM1d5UllkYVF6V2dUWllYVk04RTBHdnBGcmtCTDlpVjRuNHRsalhUX1dTS2RDS0c3WGExU1BpMXc?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-11-29T14:05:25.000Z",
+          "score": {
+            "total": 15,
+            "parts": {
+              "people": 5,
+              "money": 0,
+              "certainty": 2,
+              "outlook": 5,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "再逮捕",
+              "meaning": "一度逮捕された人を、別の疑いで改めて逮捕すること。"
+            },
+            {
+              "word": "釈放",
+              "meaning": "捕らえていた人を自由にすること。"
+            },
+            {
+              "word": "捜査当局",
+              "meaning": "事件を調べる警察や検察のこと。"
+            }
+          ]
+        },
+        {
+          "title": "米フォートワースの麻薬捜査官、薬物所持の疑いで逮捕",
+          "summary": [
+            "米テキサス州フォートワースの警察で麻薬を取り締まる捜査官が逮捕された。",
+            "重罪にあたる薬物所持の疑いが持たれている。",
+            "複数の地元メディアが伝えた。"
+          ],
+          "source": "Dallas News",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPWUpodXQ2V3FoSUJqQm5YVHdEVTRWNHlDUGY2Z1B2X09VcWtJN1E2OTlxYlRsQk5sVzNodnFjU3Z4aVpMWmZaSm5GNkRvYmV0WGpVUmNOWFI2YnNZVUNINEE4WWtYN1RFYUlGcU92eUdtOWJpMDNObUhnS3JmSFYtaDlYMzgwVXpuQmFCajhDSXdMckZYTWRuZXMwbjdRX01md2plaUd0SmZPYnk3?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-11-29T17:09:15.000Z",
+          "score": {
+            "total": 38,
+            "parts": {
+              "japan": 5,
+              "global": 3,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "重罪",
+              "meaning": "刑罰の重い犯罪。米国では1年を超える刑務所での刑が科されうる罪を指す。"
+            },
+            {
+              "word": "所持",
+              "meaning": "物を手元に持っていること。違法な薬物は持っているだけで罪になる。"
+            }
+          ]
+        },
+        {
+          "title": "NY・ブルックリンの電車内で男性が重傷、12歳を逮捕",
+          "summary": [
+            "米ニューヨークのブルックリンを走る電車内で、男性が暴行を受けて重傷を負った。",
+            "警察は12歳の子どもを逮捕した。",
+            "もう1人の容疑者の行方を追っている。"
+          ],
+          "source": "FOX 5 New York",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQRllHc2h0amNQd0xCWkdxSTlRel9OZXpMeHRkLUVmNXRxdHNwamVvTnhfSnpramo2VkxUcGkyMXNfTlpVOEtFeUdwSUFjWXh0NXRwc04zQTl6c0ktT1NWZHFBQThUakNDRDNweEVLbUdqMGdNRmNsNVIzaHprN2RGbDVSZE8zNjB6N0VoMS16cmZHYWhEa0E5VG1ZS2ZBNmxwMVhGcG13Z2RKYzZ2WkpKZkp5OA?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-11-29T18:57:57.000Z",
+          "score": {
+            "total": 31,
+            "parts": {
+              "japan": 5,
+              "global": 3,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "容疑者",
+              "meaning": "罪を犯した疑いがあるとして、捜査されている人。"
+            },
+            {
+              "word": "暴行",
+              "meaning": "人を殴るなど、体に乱暴な力を加えること。"
+            }
+          ]
+        },
+        {
+          "title": "子どもへの性的勧誘の容疑者、AIで性的コンテンツ作成の疑いも",
+          "summary": [
+            "米国で子どもを性的に勧誘した疑いのある容疑者が、AIで性的なコンテンツを作った疑いも持たれている。",
+            "地元テレビ局のWHNTが伝えた。",
+            "AIを悪用した性的コンテンツの問題が改めて注目されている。"
+          ],
+          "source": "WHNT.com",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNT3VhQmQ2UjhYVklKVUhQcm5NcXpvZm1hLWRoRmh1ZTJHXzVySVdILVg0aW1YWXJBdW1kak95SHhCVzYxcUxtRUFwaVNSTnRLZUxKdW9UQzhRQmZUTl9Ba2NWcjNzZGpDSmljeHgzaDR5S2JlYlh5cG53ZDV3aERNQkRRdUZKcFXSAYwBQVVfeXFMUEJnVWlpQ0VPTjJVSlctdDg2ZFRsYXRCTU1JbUJSYkgtNzBOaDNuRXhDZk5FQXJlQ21mMnFzaV9iblZNRXYwQTBUN3BFcXBJQ21fakxCQ04yclRCQVVkNEZqY3lsNXhlNncxRUJYVjVJTk1mNUtZWEVKVkVtQUdrYlg2NnVpNEVnNU5kVUU?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-11-29T20:18:44.000Z",
+          "score": {
+            "total": 31,
+            "parts": {
+              "japan": 5,
+              "global": 3,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "勧誘",
+              "meaning": "相手を誘って、何かをさせようとすること。"
+            },
+            {
+              "word": "容疑者",
+              "meaning": "罪を犯した疑いがあるとして、捜査されている人。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
