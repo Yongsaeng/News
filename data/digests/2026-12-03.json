@@ -1,0 +1,1539 @@
+{
+  "date": "2026-12-03",
+  "generatedAt": "2026-12-02T21:57:36.000Z",
+  "headline": [
+    "ガソリン補助が縮小し基準価格は172円に。円安が進み、日米財務相が3日夜に会談へ",
+    "著名投資家バフェット氏が死去。エヌビディアのフアンCEOは米議会で12時間の聴取",
+    "日経平均は6万632円で小幅高。米国はダウが上昇する一方、AI関連株は伸び悩み"
+  ],
+  "markets": [
+    {
+      "symbol": "^N225",
+      "name": "日経平均",
+      "price": 60632.73,
+      "change": 561.9800000000032,
+      "changePercent": 0.9355301873207896
+    },
+    {
+      "symbol": "^GSPC",
+      "name": "S&P 500",
+      "price": 7408.61,
+      "change": 4.409804687499673,
+      "changePercent": 0.05955815038998352
+    },
+    {
+      "symbol": "^IXIC",
+      "name": "NASDAQ",
+      "price": 24658.555,
+      "change": -141.4957812499997,
+      "changePercent": -0.5705463367719277
+    },
+    {
+      "symbol": "^DJI",
+      "name": "NYダウ",
+      "price": 51361.67,
+      "change": 426.34187499999825,
+      "changePercent": 0.8370258731890682
+    },
+    {
+      "symbol": "JPY=X",
+      "name": "ドル円",
+      "price": 160.873,
+      "change": 1.2620075683593655,
+      "changePercent": 0.79067710132801
+    }
+  ],
+  "categories": [
+    {
+      "id": "economy",
+      "name": "経済",
+      "items": [
+        {
+          "title": "ガソリンの基準価格が172円に、補助金を縮小",
+          "summary": [
+            "政府はガソリンの補助金を縮小し、「基準価格」を1リットル172円に引き上げる。",
+            "3日から石油元売り各社への補助金を段階的に減らし、今後は毎月5円ずつ減額する方針。",
+            "中国地方の給油所では、今月中に5円値上げするなど段階的な値上げが始まる。"
+          ],
+          "source": "Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5UMFEzbWxlTlVJZWFwUEJ4WHYtb21TWm41blN6OFJDWWlScmo3OUNZQjVTeEM0RzFFd09xdXRXb0hDeVdWUW8yV2VCMHlFZThQQzdkcUF3MV90Q19LUVBNOUwzeHZkYzE5Slh3OWt6Z2dDTHFnc3R1UkhUS29GQ00?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-02T09:36:33.000Z",
+          "insight": {
+            "angle": "影響を受ける人",
+            "what": "ガソリン価格を抑えるための国の補助金が減らされ、目安となる基準価格が172円に上がります。今後も毎月5円ずつ補助が減る方針です。",
+            "why": "政府は石油元売りに補助金を出し、店頭のガソリン価格が上がりすぎないようにしてきました。ただ補助には多くの税金が使われるため、段階的に縮小して市場の値段に戻していく流れです。円安が進むと原油の輸入価格が上がるため、値上がり幅が大きくなる可能性もあります。",
+            "points": [
+              {
+                "label": "車を使う人",
+                "text": "給油のたびに支払う金額が少しずつ増えていきそうです。地方で車が欠かせない世帯ほど負担が重くなります。",
+                "level": "大",
+                "when": "すぐ"
+              },
+              {
+                "label": "運送業・農業など",
+                "text": "燃料代の上昇が経営を圧迫し、運賃や商品の値段に転嫁される可能性があります。",
+                "level": "中",
+                "when": "数カ月後"
+              },
+              {
+                "label": "すべての家計",
+                "text": "物流コストが上がると、食品や日用品の値上がりにつながることがあります。",
+                "level": "中",
+                "when": "数カ月後"
+              }
+            ],
+            "watch": "毎月5円ずつの減額がいつまで続き、店頭価格がどこまで上がるか。"
+          },
+          "score": {
+            "total": 100,
+            "parts": {
+              "people": 40,
+              "money": 30,
+              "certainty": 10,
+              "outlook": 10,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "基準価格",
+              "meaning": "補助金を出すときの目安となるガソリンの値段。これを超えた分を国が補助する仕組み。"
+            },
+            {
+              "word": "石油元売り",
+              "meaning": "原油からガソリンなどを作り、ガソリンスタンドに卸す大手の石油会社。"
+            }
+          ]
+        },
+        {
+          "title": "円安で日米財務相が3日夜に会談へ",
+          "summary": [
+            "片山財務相とベッセント米財務長官が、3日夜にオンラインで会談する。",
+            "協調介入以来4カ月ぶりの円安水準となるなか、円安相場について意見を交わすとみられる。",
+            "報道を受けてNY市場では円買いが強まり、為替介入への警戒も出ている。"
+          ],
+          "source": "日本経済新聞",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE13aEJnUV8xNnkzcUVNQWh2dEU4QVU1R2VLRUlDYS1FV2dSQktFbGhCVEc4YWJWeDZOU0FzbjJEM2JTQl9RRkQ0bXM1SWVob1JtNmNFQ2xQLUJuOEkzU09PV2RuNkpnaHBFYUJwYw?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-02T14:31:03.000Z",
+          "insight": {
+            "angle": "影響を受ける人",
+            "what": "円安が進むなか、日本と米国の財務相が3日夜にオンラインで話し合います。円安相場についての意見交換が焦点とみられます。",
+            "why": "円の価値が下がると輸入品の値段が上がり、暮らしの負担が増えます。日本単独で円を買い支えても効果が限られるため、米国の理解を得て協調して対応できるかが重要です。4カ月前には協調介入を行っており、同じ水準まで円安が進んだことで、再び足並みをそろえる姿勢を示す狙いがありそうです。",
+            "points": [
+              {
+                "label": "家計全般",
+                "text": "円安が止まれば、食品やエネルギーなど輸入品の値上がりが和らぐ可能性があります。",
+                "level": "大",
+                "when": "数カ月後"
+              },
+              {
+                "label": "海外旅行をする人",
+                "text": "円安が続くと、旅行先での買い物やホテル代が割高になります。",
+                "level": "中",
+                "when": "すぐ"
+              },
+              {
+                "label": "輸出企業",
+                "text": "円高に振れると、海外での売上を円に直したときの利益が目減りします。",
+                "level": "中",
+                "when": "数カ月後"
+              }
+            ],
+            "watch": "会談後に為替介入を示す発言が出て、円相場がどう動くか。"
+          },
+          "score": {
+            "total": 85,
+            "parts": {
+              "people": 40,
+              "money": 15,
+              "certainty": 10,
+              "outlook": 10,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "協調介入",
+              "meaning": "複数の国の政府・中央銀行が足並みをそろえて為替市場で通貨を売買し、相場を動かすこと。"
+            },
+            {
+              "word": "為替介入",
+              "meaning": "政府・日銀が円を売り買いして、急な円安や円高を抑えようとすること。"
+            },
+            {
+              "word": "ベッセント米財務長官",
+              "meaning": "米国の財務長官。為替や財政の政策を担当する米政府の閣僚。"
+            }
+          ]
+        },
+        {
+          "title": "75歳以上の元被扶養者、所得に応じて保険料",
+          "summary": [
+            "厚生労働省は、75歳以上の「元被扶養者」から所得に応じた保険料を集める案をまとめた。",
+            "元被扶養者の医療保険料は、引き上げになる見通し。",
+            "厚労省が検討している段階で、今後具体的な制度づくりが進む。"
+          ],
+          "source": "毎日新聞",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE96ekU5d1BFaXV2Uy1ndUN1dExiRjRMU1AySGQ1cF8yNGR4ZDc3V2NhNUhJdEJMNndyWk5kaHRNMGhBS0s5TmF6dXFGSVR0N3dXY1JiTFI4Q3pDcXNNTDJOQ0t1VXdka3ct?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-02T09:39:11.000Z",
+          "insight": {
+            "angle": "影響を受ける人",
+            "what": "会社員の家族として保険料を払っていなかった人が75歳になった後、所得に応じて保険料を払ってもらう案が示されました。負担は引き上げになる見通しです。",
+            "why": "75歳になると全員が後期高齢者医療制度に移ります。これまで家族の扶養に入っていた人は、移った後も保険料が軽く抑えられてきました。高齢者の医療費が増え続けるなか、支払える人には所得に応じて負担してもらい、制度を支える財源を確保しようという考えです。",
+            "points": [
+              {
+                "label": "75歳以上の元被扶養者",
+                "text": "所得がある人を中心に、毎月の保険料が上がる可能性があります。",
+                "level": "大",
+                "when": "数カ月後"
+              },
+              {
+                "label": "その家族",
+                "text": "親の保険料が上がると、仕送りなど家族の負担が増えることもありそうです。",
+                "level": "小",
+                "when": "数カ月後"
+              },
+              {
+                "label": "現役世代",
+                "text": "高齢者の負担が増えれば、現役世代が支える分の伸びが抑えられる可能性があります。",
+                "level": "小",
+                "when": "数年後"
+              }
+            ],
+            "watch": "所得のいくらから、いつから保険料が上がるのかの具体案。"
+          },
+          "score": {
+            "total": 70,
+            "parts": {
+              "people": 15,
+              "money": 30,
+              "certainty": 5,
+              "outlook": 10,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "被扶養者",
+              "meaning": "家族の健康保険に入れてもらい、自分では保険料を払っていない人。会社員の妻や親など。"
+            },
+            {
+              "word": "厚生労働省",
+              "meaning": "医療や年金、働き方など、暮らしと健康に関わる仕事をする国の役所。"
+            }
+          ]
+        },
+        {
+          "title": "米民間の雇用、11月は7万6000人増",
+          "summary": [
+            "米国の民間企業の雇用は、11月に7万6000人増えた。",
+            "給与計算大手ADPの調べで、市場の予想をわずかに下回った。",
+            "雇用の伸びは緩やかで、景気の勢いを見るうえで注目される。"
+          ],
+          "source": "Fox Business",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQYWRack43S1B5cGE0bWFkRGVlZ054WlVjTURoM19Pa2xvQXhVVm5UY2xGRG5UOEpkOHlnM3k0ZGNYSVFWTEhxSllqM2pGR09KdDBIbjFmQlV3OVY3ak5YOUNOQVpzSUFub2tJZ3dBS1BuUWRXdUk4WEdJdW42TE1Pa0F5SWswLTJvWGJEU1VYajMxcmZQc2RzUjZhcWlRbzZmRy1SQ3VKZ9IBrAFBVV95cUxNTF9yZG42NWNFcktRUHhyNzU3eXlRWkhYQXA0MGlhOC0tNk1RZll4TUc2VnRjUXM1T0NiOUx5N3VJX1g3WnpJZklnUkVOYm5tVmFwOWZOVVBTdWxmZGJQQ0M1VkZxUnlKSGZvVEc5UHJ3M3lhX0QzYjlKdVdKckVUZER0aW5KdFhySlZaZ2c2VmhFaF9aaks4LVlwNnZTQlRmdlhIeG1uRkwySVdU?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-02T14:05:00.000Z",
+          "insight": {
+            "angle": "日本への影響",
+            "what": "米国の民間企業で11月に増えた働き手は7万6000人で、市場の予想よりやや少ない結果でした。",
+            "why": "米国の雇用の強さは、米国の中央銀行であるFRBが金利をどうするかを決める大きな材料です。雇用の伸びが鈍ると景気を支えるため金利を上げにくくなり、逆に強ければ利上げの観測が出ます。米国の金利は日米の金利差を通じて円相場を動かすため、日本の暮らしにもつながります。",
+            "points": [
+              {
+                "label": "円相場",
+                "text": "米国の金利見通しが変わると日米の金利差が動き、円安・円高の方向に影響します。",
+                "level": "中",
+                "when": "すぐ"
+              },
+              {
+                "label": "日本の株価",
+                "text": "米国の景気の先行きが、日本の輸出企業の株価や業績の見方を左右します。",
+                "level": "中",
+                "when": "すぐ"
+              },
+              {
+                "label": "輸出企業",
+                "text": "米国の消費が弱まると、自動車など日本からの輸出が伸び悩む可能性があります。",
+                "level": "小",
+                "when": "数カ月後"
+              }
+            ],
+            "watch": "今週末の米雇用統計で、雇用の伸びが確認されるか。"
+          },
+          "score": {
+            "total": 85,
+            "parts": {
+              "japan": 35,
+              "global": 20,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "ADP",
+              "meaning": "米国の給与計算サービス大手。毎月、民間企業の雇用の増減を調べて発表している。"
+            },
+            {
+              "word": "FRB",
+              "meaning": "米国の中央銀行にあたる連邦準備制度理事会。金利を上げ下げして景気や物価を調整する。"
+            }
+          ]
+        },
+        {
+          "title": "フアン氏の議会証言、共和党議員が「言い逃れ」と批判",
+          "summary": [
+            "エヌビディアのフアンCEOが、米議会の議員から約12時間にわたって聴取を受けた。",
+            "共和党議員は、中国のスパイ問題をめぐる証言が言い逃れで、「意図的な無知」があったと批判した。",
+            "フアン氏は水曜日に、下院の情報委員会とも会う予定。"
+          ],
+          "source": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/ckjrej1x8zdno?at_medium=RSS&at_campaign=rss",
+          "region": "海外",
+          "publishedAt": "2026-12-02T15:50:37.000Z",
+          "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/7fb9/live/6cba1a30-ee0c-11f1-b760-c51fdbdff9e2.jpg",
+          "insight": {
+            "angle": "日本への影響",
+            "what": "AI半導体大手エヌビディアのトップが、中国をめぐるスパイ問題で米議会から長時間の聴取を受け、議員から厳しい批判を受けました。",
+            "why": "エヌビディアの先端半導体はAIの開発に欠かせず、米国は中国への輸出を制限しています。最近、制限された半導体が中国で見つかったとの報道が相次ぎ、管理の甘さが問われています。議会の追及が強まると、輸出規制の強化や同社の経営への影響が懸念されます。",
+            "points": [
+              {
+                "label": "日本の株価",
+                "text": "エヌビディアの株価が下がると、半導体関連を中心に日本の株価も下がりやすくなります。",
+                "level": "中",
+                "when": "すぐ"
+              },
+              {
+                "label": "半導体関連企業",
+                "text": "米国の規制が厳しくなれば、製造装置や材料を供給する日本企業の受注に響く可能性があります。",
+                "level": "中",
+                "when": "数カ月後"
+              }
+            ],
+            "watch": "下院の情報委員会との面会後、規制強化の動きが出るか。"
+          },
+          "score": {
+            "total": 80,
+            "parts": {
+              "japan": 35,
+              "global": 20,
+              "timing": 10,
+              "certainty": 5,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "エヌビディア",
+              "meaning": "AI向けの半導体で世界トップの米国企業。株価が世界の市場を大きく動かす。"
+            },
+            {
+              "word": "CEO",
+              "meaning": "最高経営責任者。会社の経営に最終的な責任を持つトップ。"
+            },
+            {
+              "word": "下院",
+              "meaning": "米国議会の二つの院の一つ。人口に応じて州ごとに議員が選ばれる。"
+            }
+          ]
+        },
+        {
+          "title": "著名投資家バフェット氏が死去、追悼が相次ぐ",
+          "summary": [
+            "「オマハの賢人」と呼ばれた投資家ウォーレン・バフェット氏が亡くなった。",
+            "後継者のグレッグ・アベル氏やアップルのティム・クックCEOらが追悼の言葉を寄せた。",
+            "1570億ドルにのぼる資産の行方にも関心が集まっている。"
+          ],
+          "source": "Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOV2NodjBlWDkxWlFhZmNZR1JJaUhMbFBuMUVVRngwUmR3cC1NUmxvR3JwSGZlNmE2aG5mZ3lNYjE1c1oyd1BKSzE3VzJSY1VXYlNXUkw1RzBqVkdWb2dFWHByb0xJdVNjeDJSVks3dURxVGtURWxGaDFSTTZPVXAyOTVISTRkQ0xVLVZpZldsaG14UzloaTkzZEFSeEY0X2J1NHl2eGpCSnZNaGlnRDZfM0x3OGtjMjdpZE55WkNNbzV4MXFPZGtvVi1Qc2hqcU1ZX2s5Q3ptU2I0emRYUVVUaUxzeTRYdDVpTXc?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-02T14:00:18.000Z",
+          "insight": {
+            "angle": "日本への影響",
+            "what": "世界で最も有名な投資家の一人、バフェット氏が亡くなり、米国の経済界から追悼の声が相次いでいます。",
+            "why": "バフェット氏は長年、投資会社バークシャー・ハサウェイを率い、その投資判断は世界中の投資家に注目されてきました。日本の大手商社の株を買ったことでも知られています。すでに後継体制は整っていますが、同社の投資方針が変わるかどうかに関心が集まりそうです。",
+            "points": [
+              {
+                "label": "日本の株価",
+                "text": "同社が持つ日本の商社株の扱いが変わるかに、投資家の注目が集まる可能性があります。",
+                "level": "中",
+                "when": "数カ月後"
+              },
+              {
+                "label": "個人投資家",
+                "text": "長期で持ち続ける投資の考え方を広めた人物で、投資を考えるきっかけになりそうです。",
+                "level": "小",
+                "when": "数年後"
+              }
+            ],
+            "watch": "後継のアベル氏のもとで、投資の方針が変わるかどうか。"
+          },
+          "score": {
+            "total": 80,
+            "parts": {
+              "japan": 30,
+              "global": 20,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "オマハの賢人",
+              "meaning": "バフェット氏のあだ名。米国の地方都市オマハに住み、優れた投資判断で知られたことから。"
+            },
+            {
+              "word": "グレッグ・アベル",
+              "meaning": "バフェット氏の後継者。バフェット氏が率いた投資会社のトップを引き継いだ人物。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "politics",
+      "name": "政治",
+      "items": [
+        {
+          "title": "新しい教科書、デジタルと紙の併用へ　大臣が指針",
+          "summary": [
+            "新しい教科書について、大臣が指針を示した。",
+            "デジタルの教科書と併用する方針となる。",
+            "授業での具体的な使い方は、今後の検討で詰められる見通し。"
+          ],
+          "source": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/pickup/6604752?source=rss",
+          "region": "国内",
+          "publishedAt": "2026-12-02T00:54:52.000Z",
+          "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/12/2/3c842b0f7acabe194712c9a7a3fcb49d6236c3328dae631d5fe90abe6bf6cd58.jpg",
+          "insight": {
+            "angle": "影響を受ける人",
+            "what": "新しい教科書について、紙だけでなくデジタルの教科書も合わせて使う方向の指針が示されました。",
+            "why": "学校では1人1台のタブレットが配られ、デジタル教科書の活用が進められてきました。一方で、画面だけでは目が疲れる、内容が頭に残りにくいといった懸念もあります。そのため、紙とデジタルのどちらか一方ではなく、それぞれの良さを生かして組み合わせる考え方が示されたとみられます。",
+            "points": [
+              {
+                "label": "小中学生",
+                "text": "紙とタブレットを使い分けながら学ぶ形が広がりそうです。",
+                "level": "中",
+                "when": "数年後"
+              },
+              {
+                "label": "保護者",
+                "text": "端末の管理や家庭での学習のさせ方に、気を配る場面が増える可能性があります。",
+                "level": "小",
+                "when": "数年後"
+              },
+              {
+                "label": "学校の先生",
+                "text": "授業で紙とデジタルをどう使い分けるか、準備の負担が増えるかもしれません。",
+                "level": "中",
+                "when": "数年後"
+              }
+            ],
+            "watch": "どの教科・学年から、いつ新しい教科書が使われるか。"
+          },
+          "score": {
+            "total": 53,
+            "parts": {
+              "people": 30,
+              "money": 0,
+              "certainty": 10,
+              "outlook": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "デジタル",
+              "meaning": "紙ではなく、タブレットやパソコンの画面で見る形のこと。"
+            },
+            {
+              "word": "指針",
+              "meaning": "物事を進めるときの方向や基本的な考え方を示したもの。"
+            }
+          ]
+        },
+        {
+          "title": "SNSの年齢制限、導入の見送りで調整",
+          "summary": [
+            "SNSの利用に年齢制限を設けることについて、導入を見送る方向で調整している。",
+            "子どもとSNSの関わり方をどう守るかが論点になってきた。",
+            "最終的な判断や代わりの対策は、今後明らかになる見通し。"
+          ],
+          "source": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/pickup/6604829?source=rss",
+          "region": "国内",
+          "publishedAt": "2026-12-02T10:14:01.000Z",
+          "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/12/2/2de6f1cff8968525f265277a5f1d7be59ff152bbfa1dd5cf180dc28503d36ad0.jpg",
+          "insight": {
+            "angle": "影響を受ける人",
+            "what": "子どものSNS利用に年齢の制限を設ける仕組みについて、導入を見送る方向で調整が進んでいます。",
+            "why": "海外では、子どもがSNSで有害な情報に触れたり、いじめや犯罪に巻き込まれたりするのを防ぐため、年齢で利用を制限する国が出ています。日本でも検討されてきましたが、本当に年齢を確認できるのか、表現の自由や利用者の手間との兼ね合いをどうするかなど、課題が多く、慎重な判断になったとみられます。",
+            "points": [
+              {
+                "label": "子育て世帯",
+                "text": "法律での制限がない分、家庭でのルールづくりや見守りが引き続き大切になります。",
+                "level": "中",
+                "when": "すぐ"
+              },
+              {
+                "label": "中高生",
+                "text": "今までどおりSNSを使える一方、トラブルへの注意は自分たちにも求められます。",
+                "level": "小",
+                "when": "すぐ"
+              },
+              {
+                "label": "SNS運営会社",
+                "text": "年齢制限の代わりに、自主的な保護の取り組みを求められる可能性があります。",
+                "level": "小",
+                "when": "数カ月後"
+              }
+            ],
+            "watch": "年齢制限の代わりにどんな子ども保護の対策が示されるか。"
+          },
+          "score": {
+            "total": 48,
+            "parts": {
+              "people": 30,
+              "money": 0,
+              "certainty": 5,
+              "outlook": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "SNS",
+              "meaning": "インスタグラムやXなど、ネット上で人とつながり、投稿をやり取りするサービス。"
+            },
+            {
+              "word": "年齢制限",
+              "meaning": "一定の年齢に満たない人は使えないようにする決まり。"
+            }
+          ]
+        },
+        {
+          "title": "陸上自衛隊の再編案、10年で定員1万人減",
+          "summary": [
+            "陸上自衛隊の組織を見直す再編案が明らかになった。",
+            "今後10年で、隊員の定員を1万人減らす内容となっている。",
+            "案の段階で、正式に決まるのはこれから。"
+          ],
+          "source": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/pickup/6604760?source=rss",
+          "region": "国内",
+          "publishedAt": "2026-12-02T02:03:46.000Z",
+          "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/12/2/95c303ae2719ac5076eb3fdbc7b427a414e65b7fbe2ccf998e796d27ae54c94c.jpg",
+          "insight": {
+            "angle": "影響を受ける人",
+            "what": "陸上自衛隊の組織を組み替える案で、10年かけて隊員の定員を1万人減らす方向が示されました。",
+            "why": "自衛隊は少子化の影響で、隊員の募集が年々難しくなっています。一方で、ミサイルやサイバー、宇宙など新しい分野への備えが求められています。人を増やせないなか、陸上の部隊を絞り、限られた人員を必要な分野に回す狙いがあるとみられます。",
+            "points": [
+              {
+                "label": "自衛隊のある地域",
+                "text": "部隊の統合や縮小で、駐屯地の人員が減り地元経済に影響する可能性があります。",
+                "level": "中",
+                "when": "数年後"
+              },
+              {
+                "label": "災害の多い地域",
+                "text": "災害のときの救助の体制がどう保たれるかが課題になりそうです。",
+                "level": "中",
+                "when": "数年後"
+              },
+              {
+                "label": "自衛隊員",
+                "text": "配置換えや仕事の内容の変化が出てくる可能性があります。",
+                "level": "小",
+                "when": "数年後"
+              }
+            ],
+            "watch": "再編案が防衛計画にどう盛り込まれ、正式に決まるか。"
+          },
+          "score": {
+            "total": 33,
+            "parts": {
+              "people": 15,
+              "money": 0,
+              "certainty": 5,
+              "outlook": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "陸上自衛隊",
+              "meaning": "陸上で日本を守る自衛隊の組織。災害のときの救助活動も担う。"
+            },
+            {
+              "word": "定員",
+              "meaning": "組織で置くことのできる人数の上限。"
+            }
+          ]
+        },
+        {
+          "title": "中国が宇宙での新兵器を試験、米国防総省",
+          "summary": [
+            "米国防総省は、中国が宇宙空間で使う新しい兵器を試験したと明らかにした。",
+            "中国は米国の安全保障上の利益を脅かす兵器を開発していると指摘した。",
+            "米国自身も、宇宙での兵器の試験を行ってきた。"
+          ],
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cqzjr0mk9g1do?at_medium=RSS&at_campaign=rss",
+          "region": "海外",
+          "publishedAt": "2026-12-02T11:10:28.000Z",
+          "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/ae7e/live/b483fd50-edf7-11f1-a33e-c34faf513a6e.jpg",
+          "insight": {
+            "angle": "日本への影響",
+            "what": "中国が宇宙で使う新たな兵器の試験を行ったと、米国防総省が発表しました。",
+            "why": "通信、天気予報、カーナビのGPSなど、私たちの暮らしは人工衛星に支えられています。衛星を壊したり妨害したりする兵器が使われると、軍事だけでなく社会全体に大きな影響が出ます。米中は宇宙でも競い合っており、互いに警戒を強めています。",
+            "points": [
+              {
+                "label": "安全保障",
+                "text": "日本も多くの衛星を使っており、宇宙での防衛体制づくりを急ぐ必要が出てきそうです。",
+                "level": "中",
+                "when": "数年後"
+              },
+              {
+                "label": "日本の外交",
+                "text": "米国と歩調を合わせて中国への対応を求められる場面が増える可能性があります。",
+                "level": "中",
+                "when": "数カ月後"
+              },
+              {
+                "label": "防衛費",
+                "text": "宇宙分野の防衛に使うお金が増える方向に働く可能性があります。",
+                "level": "小",
+                "when": "数年後"
+              }
+            ],
+            "watch": "中国の宇宙兵器に対し、米国と同盟国がどんな対策をとるか。"
+          },
+          "score": {
+            "total": 65,
+            "parts": {
+              "japan": 35,
+              "global": 20,
+              "timing": 2,
+              "certainty": 5,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "国防総省",
+              "meaning": "米国の軍を担当する役所。建物の形から「ペンタゴン」とも呼ばれる。"
+            },
+            {
+              "word": "安全保障",
+              "meaning": "外国からの攻撃や脅威から、国や国民の安全を守ること。"
+            }
+          ]
+        },
+        {
+          "title": "ルビオ米国務長官、ウクライナ戦争の拡大に警鐘",
+          "summary": [
+            "米国のルビオ国務長官は、ウクライナでの戦争がほかの国に広がる危険があると警告した。",
+            "ブリュッセルで開かれたNATOの会合で発言した。",
+            "NATOの領域で敵対的な行動が広がっているとの懸念が、同盟国の間で強まっている。"
+          ],
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cqe85n2mmkg3o?at_medium=RSS&at_campaign=rss",
+          "region": "海外",
+          "publishedAt": "2026-12-02T15:39:51.000Z",
+          "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/8744/live/e5c79fb0-ee52-11f1-99a1-253766e7ad8b.jpg",
+          "insight": {
+            "angle": "日本への影響",
+            "what": "米国の外交トップが、ウクライナの戦争がほかの国にも広がる恐れがあると、NATOの会合で警告しました。",
+            "why": "ロシアによるウクライナ侵攻は長引いており、最近はNATO加盟国の領域でも、無人機の侵入など敵対的な行動が疑われる出来事が起きています。戦争が広がれば、欧州だけでなく世界の経済や安全保障に影響します。",
+            "points": [
+              {
+                "label": "ガソリン・食品価格",
+                "text": "戦争が広がると、エネルギーや穀物の値段が上がり、日本の物価に響く可能性があります。",
+                "level": "中",
+                "when": "数カ月後"
+              },
+              {
+                "label": "日本の外交",
+                "text": "日本も欧米と連携してロシアへの制裁やウクライナ支援を続けることが求められます。",
+                "level": "小",
+                "when": "数カ月後"
+              }
+            ],
+            "watch": "NATOがロシアへの抑止をどう強めるか。"
+          },
+          "score": {
+            "total": 57,
+            "parts": {
+              "japan": 20,
+              "global": 20,
+              "timing": 5,
+              "certainty": 2,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "NATO",
+              "meaning": "北大西洋条約機構。米国と欧州の国々による軍事同盟で、加盟国が互いに守り合う。"
+            },
+            {
+              "word": "国務長官",
+              "meaning": "米国の外交を担当する閣僚。日本の外務大臣にあたる。"
+            }
+          ]
+        },
+        {
+          "title": "EU部隊、ロシアの「影の船団」とみられる船に乗り込み",
+          "summary": [
+            "EUの部隊が、アラビア海でロシアの「影の船団」とみられる船に乗り込んだ。",
+            "BBCが船の運航データを分析したところ、このタンカーはイランとも長く関わりがあった。",
+            "制裁を逃れて石油を運ぶ船への監視が強まっている。"
+          ],
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/ckvg2j1ze5xzo?at_medium=RSS&at_campaign=rss",
+          "region": "海外",
+          "publishedAt": "2026-12-02T13:50:57.000Z",
+          "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/f12e/live/0e0882c0-ee4c-11f1-99a1-253766e7ad8b.jpg",
+          "insight": {
+            "angle": "日本への影響",
+            "what": "EUの部隊が、制裁逃れに使われているとみられるロシアのタンカーにアラビア海で乗り込みました。",
+            "why": "ロシアは各国の制裁で石油を自由に売れなくなり、持ち主をあいまいにした船を使って輸出を続けているとされます。欧州はこうした船の取り締まりを強め、ロシアの戦費のもとになる石油の収入を減らそうとしています。",
+            "points": [
+              {
+                "label": "ガソリン・食品価格",
+                "text": "取り締まりで原油の流れが滞ると、原油価格が上がり日本の燃料代に響く可能性があります。",
+                "level": "小",
+                "when": "数カ月後"
+              },
+              {
+                "label": "輸入企業",
+                "text": "中東周辺の海の安全が揺らぐと、日本向けの輸送にも影響するおそれがあります。",
+                "level": "小",
+                "when": "数カ月後"
+              }
+            ],
+            "watch": "影の船団への取り締まりがほかの海域にも広がるか。"
+          },
+          "score": {
+            "total": 53,
+            "parts": {
+              "japan": 20,
+              "global": 10,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "影の船団",
+              "meaning": "制裁を逃れて石油を運ぶため、持ち主や船籍をあいまいにして使われる古いタンカーの群れ。"
+            },
+            {
+              "word": "タンカー",
+              "meaning": "石油などの液体を大量に運ぶための船。"
+            },
+            {
+              "word": "EU",
+              "meaning": "欧州連合。欧州の多くの国が加わる政治・経済の共同体。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "name": "テクノロジー",
+      "items": [
+        {
+          "title": "スマホのロック解除だけ求める運用は「違法」、最高裁",
+          "summary": [
+            "最高裁は、スマホのロック解除だけを求めてデータを取り出した運用を「違法」と判断した。",
+            "捜査機関が令状に基づいて電子データを出させる「電磁的記録提供命令」をめぐる初の判断。",
+            "最高裁第1小法廷が決定を出した。"
+          ],
+          "source": "ITmedia",
+          "url": "https://www.itmedia.co.jp/news/article/2612/02/2000003647/",
+          "region": "国内",
+          "publishedAt": "2026-12-02T08:38:42.000Z",
+          "image": "https://www.itmedia.co.jp/news/article/ogp/2612/02/2000003647/10013525/2048",
+          "score": {
+            "total": 70,
+            "parts": {
+              "people": 40,
+              "money": 0,
+              "certainty": 10,
+              "outlook": 10,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "電磁的記録提供命令",
+              "meaning": "捜査機関が裁判所の令状をもとに、持ち主にパソコンやスマホのデータを出させる命令。"
+            },
+            {
+              "word": "令状",
+              "meaning": "捜査で家宅捜索や差し押さえなどをするために、裁判所が出す許可の書類。"
+            },
+            {
+              "word": "最高裁",
+              "meaning": "最高裁判所。日本で一番上の裁判所で、その判断はほかの裁判の基準になる。"
+            }
+          ]
+        },
+        {
+          "title": "高校生がクレカ情報475万件を公開か、逮捕",
+          "summary": [
+            "京都府警は、秘匿性の高い通信アプリでクレジットカード情報などを公開・売買したとして、16歳の高校生を逮捕した。",
+            "容疑は不正アクセス禁止法違反。",
+            "約475万件の情報が無料で公開されていたとみられる。"
+          ],
+          "source": "ITmedia",
+          "url": "https://www.itmedia.co.jp/news/article/2612/02/2000003646/",
+          "region": "国内",
+          "publishedAt": "2026-12-02T08:20:27.000Z",
+          "image": "https://www.itmedia.co.jp/news/article/ogp/2612/02/2000003646/10013524/2048",
+          "score": {
+            "total": 70,
+            "parts": {
+              "people": 30,
+              "money": 15,
+              "certainty": 10,
+              "outlook": 5,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "不正アクセス禁止法",
+              "meaning": "他人のIDやパスワードを勝手に使ったり、それを売買したりすることを禁じる法律。"
+            },
+            {
+              "word": "秘匿性",
+              "meaning": "中身が外から見えないように隠されていること。"
+            }
+          ]
+        },
+        {
+          "title": "京都銀行、1万人超の個人情報が漏えい",
+          "summary": [
+            "京都銀行で、1万人を超える人の個人情報が漏えいした。",
+            "銀行から個人情報が漏れたことで、利用者への影響が心配される。",
+            "漏えいの原因や詳しい範囲は、続報で明らかになる見通し。"
+          ],
+          "source": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/pickup/6604828?source=rss",
+          "region": "国内",
+          "publishedAt": "2026-12-02T10:13:04.000Z",
+          "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/12/2/0008d5c43789f428bfc64d903a49b2f178215e2c0b301889a5df18523253a5aa.jpg",
+          "score": {
+            "total": 48,
+            "parts": {
+              "people": 15,
+              "money": 15,
+              "certainty": 10,
+              "outlook": 5,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "個人情報",
+              "meaning": "名前や住所、電話番号など、特定の人が誰かを見分けられる情報。"
+            },
+            {
+              "word": "漏えい",
+              "meaning": "外に漏れてしまうこと。情報が本来知られるべきでない人の手に渡ること。"
+            }
+          ]
+        },
+        {
+          "title": "インスタ、本物と見分けにくいAI画像に表示を義務化",
+          "summary": [
+            "インスタグラムは、本物の写真と見間違えるようなAI生成コンテンツに、AIである表示を求める。",
+            "表示のないリアルなAIコンテンツは、おすすめ欄に出さないようにする。",
+            "制限された場合、投稿者に通知が届く。"
+          ],
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/",
+          "region": "海外",
+          "publishedAt": "2026-12-02T16:00:00.000Z",
+          "image": "https://techcrunch.com/wp-content/uploads/2026/05/instagram-header.jpg?resize=1200,800",
+          "score": {
+            "total": 70,
+            "parts": {
+              "japan": 20,
+              "global": 20,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "AI生成コンテンツ",
+              "meaning": "AIが作った画像や動画、文章などのこと。"
+            },
+            {
+              "word": "インスタグラム",
+              "meaning": "写真や動画を投稿して共有するSNS。米国のメタが運営している。"
+            }
+          ]
+        },
+        {
+          "title": "Kindle Scribe、手書きの文字を整える機能を追加",
+          "summary": [
+            "アマゾンは、昨年出した11インチの「Kindle Scribe」の大型アップデートを発表した。",
+            "書類や機能の新しい操作方法が加わる。",
+            "読みにくい手書きのメモを整えるなど、メモ機能が強化される。"
+          ],
+          "source": "The Verge",
+          "url": "https://www.theverge.com/tech/1048444/amazon-kindle-scribe-update-2025-clean-up-handwriting-voice-dictation",
+          "region": "海外",
+          "publishedAt": "2026-12-02T14:00:00.000Z",
+          "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/kindlescribe1.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+          "score": {
+            "total": 46,
+            "parts": {
+              "japan": 20,
+              "global": 3,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "Kindle Scribe",
+              "meaning": "アマゾンの電子書籍端末。ペンで書き込みやメモができる。"
+            },
+            {
+              "word": "アップデート",
+              "meaning": "ソフトを新しくして、機能を追加したり不具合を直したりすること。"
+            }
+          ]
+        },
+        {
+          "title": "ヒョンデ系モーショナル、ラスベガスで無人タクシー",
+          "summary": [
+            "ヒョンデ自動車グループが過半を出資する自動運転企業モーショナルが、ラスベガスで完全無人のロボタクシーを始めた。",
+            "配車はウーバーのアプリを通じて行う。",
+            "安全のための運転手を乗せない形での運行となる。"
+          ],
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/",
+          "region": "海外",
+          "publishedAt": "2026-12-02T13:00:00.000Z",
+          "image": "https://techcrunch.com/wp-content/uploads/2026/12/motional-las-vegas.jpg?resize=1200,800",
+          "score": {
+            "total": 45,
+            "parts": {
+              "japan": 5,
+              "global": 10,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "ロボタクシー",
+              "meaning": "運転手がいなくても、自動運転で客を運ぶタクシー。"
+            },
+            {
+              "word": "ウーバー",
+              "meaning": "スマホのアプリで車を呼べる、米国の配車サービス大手。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "name": "AI",
+      "items": [
+        {
+          "title": "生成AIの利用率63.7％、1年でほぼ倍増",
+          "summary": [
+            "博報堂DYの調査で、生成AIの利用率が63.7％になった。",
+            "1年でほぼ倍に増えた。",
+            "生活者はAIを「疑いながら使う」実態も見えてきた。"
+          ],
+          "source": "電波タイムズ",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1GZlloRmpSNTdYV3VtdVBaU0pKV1UwWHpFMDJ0d0prdVhNd3NmX1FUYXg5TzF4T0RRX21Tam1wd0daMEhFTnN3NlVYM3oycjY4bXRROVNYUXpHU2JCaEE?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-02T11:17:13.000Z",
+          "score": {
+            "total": 58,
+            "parts": {
+              "people": 40,
+              "money": 0,
+              "certainty": 10,
+              "outlook": 5,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "生成AI",
+              "meaning": "文章や画像などを自動で作り出すAI。ChatGPTなどが代表例。"
+            },
+            {
+              "word": "博報堂DY",
+              "meaning": "大手広告会社の博報堂などをまとめるグループ。消費者の調査も行っている。"
+            }
+          ]
+        },
+        {
+          "title": "ZOZOTOWNが生成AI機能、質感やサイズの疑問に答える",
+          "summary": [
+            "ファッション通販のZOZOTOWNが、生成AIの機能を導入した。",
+            "サイトにAIのチャットが登場し、商品の質感やサイズの疑問を解決できる。",
+            "買う前にAIへ質問して、疑問を解消できるようにする。"
+          ],
+          "source": "日本経済新聞",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5KLU54X0ZLQ2gtMFNEX3V4RXhzTEJKYXRaXzlMWExLUnFJRWdyVVZMSFVTSFExZVBxRmpKYUpVUVJnSVBuSjREZlBOZ2V3eHJieGZxTEsyaFpMR0ctQjQyaElBUDh2ZXFfLVd3Zw?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-02T08:13:35.000Z",
+          "score": {
+            "total": 55,
+            "parts": {
+              "people": 30,
+              "money": 0,
+              "certainty": 10,
+              "outlook": 5,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "ZOZOTOWN",
+              "meaning": "服や靴などを扱う日本最大級のファッション通販サイト。"
+            },
+            {
+              "word": "チャット",
+              "meaning": "文字で会話するようにやり取りする仕組み。"
+            }
+          ]
+        },
+        {
+          "title": "病院の勤務医、8割が診療の疑問に生成AIを利用",
+          "summary": [
+            "ユビーの調査で、8診療科の病院勤務医321人のうち81.3％が生成AIを使っていた。",
+            "診療上の疑問を調べるのに利用している。",
+            "医療の現場でもAIの活用が広がっている。"
+          ],
+          "source": "医療テックニュース",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB6T04taTVVNkprQjVncmdjNWhhaXZMREdleVRsVFJQQXpYamxVOHZhREstWnVaMkJwaWdzc29hN2lyMHNNaHlIdnp1SkU5LXd6a091MzZWWGRkUHdZbjJHRFpB?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-02T12:49:39.000Z",
+          "score": {
+            "total": 33,
+            "parts": {
+              "people": 15,
+              "money": 0,
+              "certainty": 10,
+              "outlook": 5,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "ユビー",
+              "meaning": "医療とAIを組み合わせたサービスを開発する日本の企業。"
+            },
+            {
+              "word": "診療科",
+              "meaning": "内科や外科など、病院で病気の種類ごとに分かれた担当。"
+            }
+          ]
+        },
+        {
+          "title": "OpenAIのAIエージェント「Dots」、月20ドルのPlusで利用可能に",
+          "summary": [
+            "OpenAIは、AIエージェント「Dots」を月20ドルのChatGPT Plusで使えるようにした。",
+            "Dotsは9月に始まったサービスで、利用の費用が月80ドル下がった。",
+            "活動を記録する機能も新しく加わる予定。"
+          ],
+          "source": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1048500/openai-chatgpt-dots-plus-mobile-redesign",
+          "region": "海外",
+          "publishedAt": "2026-12-02T14:30:00.000Z",
+          "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Activity-view-coming-soon.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+          "score": {
+            "total": 60,
+            "parts": {
+              "japan": 20,
+              "global": 10,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "AIエージェント",
+              "meaning": "人の代わりに、調べ物や手続きなどの作業を自分で考えて進めるAI。"
+            },
+            {
+              "word": "ChatGPT Plus",
+              "meaning": "OpenAIの対話AI「ChatGPT」の有料プラン。"
+            }
+          ]
+        },
+        {
+          "title": "AWS、Claudeを顧客のデータセンターで初提供",
+          "summary": [
+            "AWSは、AIの「Claude」を顧客のデータセンターで使えるようにする。",
+            "AWSが管理するAI基盤「AI Factories」の選択肢の一つとして提供する。",
+            "Anthropicが自社のAIを顧客の施設に置くのは初めて。"
+          ],
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+          "region": "海外",
+          "publishedAt": "2026-12-02T14:00:00.000Z",
+          "image": "https://techcrunch.com/wp-content/uploads/2026/04/GettyImages-2269811684.jpg?w=1024",
+          "score": {
+            "total": 53,
+            "parts": {
+              "japan": 20,
+              "global": 10,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "AWS",
+              "meaning": "アマゾンのクラウドサービス。ネット経由でサーバーなどを貸し出す。"
+            },
+            {
+              "word": "データセンター",
+              "meaning": "たくさんのサーバーを置き、データの保存や計算をする専用の建物。"
+            },
+            {
+              "word": "Anthropic",
+              "meaning": "米国のAI企業。対話AI「Claude」を開発している。"
+            }
+          ]
+        },
+        {
+          "title": "グーグル、検索履歴を残したままAI学習を拒否できる設定",
+          "summary": [
+            "グーグルは、検索履歴を消さずにAIの学習への利用を拒否できる新しい設定を導入する。",
+            "これまでは、学習を止めるには検索履歴の保存もやめる必要があった。",
+            "今年初めの方針変更を見直す形になる。"
+          ],
+          "source": "The Verge",
+          "url": "https://www.theverge.com/tech/1048416/google-ai-training-settings-search-history",
+          "region": "海外",
+          "publishedAt": "2026-12-01T22:15:33.000Z",
+          "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/01/STK093_GOOGLE_B.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+          "score": {
+            "total": 53,
+            "parts": {
+              "japan": 20,
+              "global": 10,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "AIの学習",
+              "meaning": "AIが大量のデータを読み込んで、答え方や判断の仕方を身につけること。"
+            },
+            {
+              "word": "検索履歴",
+              "meaning": "過去に検索した言葉などの記録。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "markets",
+      "name": "株価・マーケット",
+      "items": [
+        {
+          "title": "日経平均、6万632円で小幅高",
+          "summary": [
+            "日経平均株価は6万632円73銭となった。",
+            "前日の6万355円から、約277円の上昇。",
+            "6万円台を保っている。"
+          ],
+          "source": "Yahoo!ファイナンス",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5SRDk1ZENIQUIzSUZyMHZRNHpCR2xlcTI5UTJRYXVoMDBrM3BmNndBT29vV0dDZWdQazZHb2tURGZNYy1OMU93R0kyUUZUT3VmU2VhbA?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-02T12:54:42.000Z",
+          "score": {
+            "total": 73,
+            "parts": {
+              "people": 40,
+              "money": 15,
+              "certainty": 10,
+              "outlook": 5,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "日経平均株価",
+              "meaning": "日本を代表する225社の株価をもとに計算する指標。日本の株式市場の動きを表す。"
+            },
+            {
+              "word": "前日",
+              "meaning": "ひとつ前の取引日のこと。"
+            }
+          ]
+        },
+        {
+          "title": "米株、AI関連の反発が一服しS&P500は足踏み",
+          "summary": [
+            "S&P500は、AI関連株の反発が勢いを失い、伸び悩んだ。",
+            "ウォール街の多くの銘柄は上がったが、エヌビディアなどAI関連株が下がり、相場はまちまちだった。",
+            "市場の関心はFRBの動きに向かっている。"
+          ],
+          "source": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZVBkREQyVjMwa0N1eVlydkVsQ0Vla3lYYjRoMWs2UWluQWsxTWhya2ZteVEyRFNRbVBfQUthbE50ekJsa3dHNUR4VVJ2ZERnX3QtRFljTERIOVkyMUk2TS1PN1dBS3gxTUptYzB4WmVXVGRMVGJxdldDMEt4WWdVTjB1MWpCTkdlSmtZZDhXc0dOWmRw?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-02T15:12:22.000Z",
+          "score": {
+            "total": 85,
+            "parts": {
+              "japan": 35,
+              "global": 20,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "S&P500",
+              "meaning": "米国の代表的な500社の株価をもとにした指数。米国株全体の動きを表す。"
+            },
+            {
+              "word": "FRB",
+              "meaning": "米国の中央銀行にあたる連邦準備制度理事会。金利を上げ下げして景気や物価を調整する。"
+            },
+            {
+              "word": "銘柄",
+              "meaning": "株式市場で売り買いされる個々の会社の株のこと。"
+            }
+          ]
+        },
+        {
+          "title": "バフェット氏死去、株式市場の転換点で",
+          "summary": [
+            "投資家のウォーレン・バフェット氏が亡くなった。",
+            "記事は「カジノが人々にとってとても魅力的になった」という言葉を見出しに掲げた。",
+            "株式市場が重要な局面を迎えるなかでの訃報となった。"
+          ],
+          "source": "MarketWatch",
+          "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOX1pMdHlrRDdhemo1Z3hwYlV3Qko4dDlISUR4eHhFZWk2VlM3WC16WU9NUkxYQTQ0VTd3RHlzWFRTY1pGR1YyM3AyNUlwWF9Eck13dUEzNUFPUzVpTHVLeXhQbVFRQ1Q3N3BxNWhqaXFLYWdyLUN1VjFKV1pncWZtMkVBbzV1c1R4RUd3eUdIMXJHelQtVWZEN1J1bnVmWTF5bzl6QzVkTjZGWXZEQ0tPblFsWFF4TWp6U0JuSW5HUnN2ZF9IMktYRDMwal9kQ0drWmtuT1NWZXhWMDdrcE5iMk5sZ3N4dGIyQ3VsWWZMSlI?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-02T13:40:00.000Z",
+          "score": {
+            "total": 65,
+            "parts": {
+              "japan": 20,
+              "global": 20,
+              "timing": 5,
+              "certainty": 10,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "訃報",
+              "meaning": "人が亡くなったという知らせ。"
+            },
+            {
+              "word": "株式市場",
+              "meaning": "会社の株を売り買いする場所。"
+            }
+          ]
+        },
+        {
+          "title": "米株、12月6日から1日23時間の取引に",
+          "summary": [
+            "米国株の1日23時間・週5日の取引が12月6日から始まる。",
+            "投資家にとって何が変わるのかが注目されている。",
+            "取引できる時間が大きく広がる。"
+          ],
+          "source": "Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOSS16SzlrVlBKWUZyS041M2lfc1NrZzFwdmVwbEJrWHBFMlY4MzVmWGNNTUFxcFBpcjRVQ3lrYVdubjRkY09ISEZiZ3hYYjRqZDNmb1hMMUp6WDg4dzJ4Nmx6S0dPRG5iRW10bktTaHNRY05oNDNFdDEzOXN1RUpGOThZWGZwN1RWU21pcUV5WV9RZllZbGlOQ1JXUTNyMk5hZjY2RnpZNFpGeW1SQm5oWnJUVTFWaDZtb0htZDF2dFVoVUdCN0xWc2p4VGZ0Nkk?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-02T13:00:00.000Z",
+          "score": {
+            "total": 23,
+            "parts": {
+              "japan": 20,
+              "global": 10,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 3
+            },
+            "penalty": -30
+          },
+          "terms": [
+            {
+              "word": "投資家",
+              "meaning": "利益を期待して、株などにお金を出す人や会社。"
+            },
+            {
+              "word": "取引",
+              "meaning": "株などを売ったり買ったりすること。"
+            }
+          ]
+        }
+      ],
+      "comment": "日経平均は前日比約280円高の6万632円。米国はダウが上がる一方、AI関連株が売られナスダックは下落。ドル円は160円台後半と円安が進む。"
+    },
+    {
+      "id": "crime",
+      "name": "犯罪・事件",
+      "items": [
+        {
+          "title": "西村あさひの元外国弁護士、インサイダー容疑で逮捕",
+          "summary": [
+            "東京地検は、大手法律事務所・西村あさひの元外国弁護士らを逮捕した。",
+            "TOBの情報をもとにしたインサイダー取引の疑いが持たれている。",
+            "逮捕されたのは、元外国弁護士を含む複数の人物。"
+          ],
+          "source": "日本経済新聞",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1NLVBPb3hFRFlGU0o2UWVEZ2c3QjYzUlZ1Yl9sOWpDUlBEN2U2OWtvRnktNWdKQjE5MnY4UXV6YzVueUdTTjBjNFk5YUhxZndTWGkyZFZBeWZrTHRJNTdveGlhY3IyM2dOcEExVQ?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-02T09:38:05.000Z",
+          "score": {
+            "total": 55,
+            "parts": {
+              "people": 15,
+              "money": 15,
+              "certainty": 10,
+              "outlook": 5,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "インサイダー取引",
+              "meaning": "公表前の会社の重要な情報を知った人が、それを使って株を売り買いすること。法律で禁止されている。"
+            },
+            {
+              "word": "TOB",
+              "meaning": "株式公開買い付け。ある会社の株を、期間や値段を示して市場の外でまとめて買うこと。"
+            },
+            {
+              "word": "東京地検",
+              "meaning": "東京地方検察庁。事件を捜査し、裁判にかけるかどうかを決める役所。"
+            }
+          ]
+        },
+        {
+          "title": "馬喰町駅の殺人事件、「当日夕方に突き落とすと決めた」と供述",
+          "summary": [
+            "東京の馬喰町駅で19歳の女性が突き落とされて亡くなった事件で、男が供述した。",
+            "男は「当日夕方に突き落とすことを決めた」と話している。",
+            "中国籍の男は、事件当日も母親と電話で口論のような会話をしていたという。"
+          ],
+          "source": "NHKニュース",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1aNEFKRWRmZ19OaFNYeG5GWlphejdmSHg1VG9GMngtQVN3NUpoUlEtMENORDJLOGoydmczU2E0RGwtUUZXMlJWOTV5ekRKLTE1WTBmWXdIbW9VdDRZcmFF?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-02T10:07:45.000Z",
+          "score": {
+            "total": 40,
+            "parts": {
+              "people": 15,
+              "money": 0,
+              "certainty": 10,
+              "outlook": 5,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "供述",
+              "meaning": "事件の容疑者などが、取り調べで話した内容。"
+            },
+            {
+              "word": "中国籍",
+              "meaning": "中国の国籍を持っていること。"
+            }
+          ]
+        },
+        {
+          "title": "ルフィ事件、異例の死刑求刑",
+          "summary": [
+            "一連の強盗事件「ルフィ事件」の裁判で、検察が死刑を求めた。",
+            "異例の求刑となった。",
+            "なぜ死刑が求められたのかに注目が集まっている。"
+          ],
+          "source": "Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1rS19wUUpTRDVWUDlSendKeUpfTFgtd2hRaUsxaS1Vejd2SndOblBuNllRVXJmMUVDNEN1LVg4TTR5X2dUendMYUo5WnVNRXk1?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-02T13:45:22.000Z",
+          "score": {
+            "total": 38,
+            "parts": {
+              "people": 15,
+              "money": 0,
+              "certainty": 10,
+              "outlook": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "求刑",
+              "meaning": "裁判で、検察官が被告にふさわしい刑を裁判官に求めること。"
+            },
+            {
+              "word": "ルフィ事件",
+              "meaning": "「ルフィ」などと名乗る指示役が、闇バイトで集めた実行役に全国で強盗をさせた一連の事件。"
+            }
+          ]
+        },
+        {
+          "title": "インターポールの国際手配犯の一斉捜索、21人を逮捕",
+          "summary": [
+            "インターポールが各国と連携して逃亡犯の一斉捜索を行った。",
+            "その結果、21人が逮捕された。",
+            "国境を越えて逃げる犯罪者への取り締まりが進んでいる。"
+          ],
+          "source": "Interpol",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQZkZ1SGJXVnRyQ2V3bE5la1ltbFU4MS1ZVVJLaEhsYmQzYkViQVo5eElsRnNzcEJnaTJpOE02MXU3RzlHNTEtVGY4d2E1cjBHeEtUNkVfNFAtQ2J1c1JpY0Rrdll1YWxNQ21OZ0xBQU1kQXV4dzMwTlg4SjZ6SGhwSkUxWUlJaXgwNTBMcHZlVWVwZW1TUG0wbmd2N0NhNFVRdXB1VXRnWXVHSVplNThZejVkRTBIZw?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-02T06:34:44.000Z",
+          "score": {
+            "total": 38,
+            "parts": {
+              "japan": 5,
+              "global": 10,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "インターポール",
+              "meaning": "国際刑事警察機構。各国の警察が協力して国境を越える犯罪を捜査するための組織。"
+            },
+            {
+              "word": "逃亡犯",
+              "meaning": "罪を犯して捕まらずに逃げている人。"
+            }
+          ]
+        },
+        {
+          "title": "米フロリダの感謝祭のバー銃撃、4人を逮捕",
+          "summary": [
+            "米フロリダ州ブレーデントンで、感謝祭の日にバーで起きた銃撃事件で4人が逮捕された。",
+            "銃撃では死者が出た。",
+            "5人目の人物はまだ逃げている。"
+          ],
+          "source": "Bradenton Herald",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE8tZENiU0Q4cUszenZPUC1WNHRkeFBTel90SUx2TjlqYzhCcWFEYnlxejR3S2p0azFBTm5VWGlDRWstS29iNnVHX0djSFJ0SkhaQ1hvYWxoZ1Q4WWhxRW1lcHA2aHVpUThfLS1WUHl2ZVhrd9IBckFVX3lxTE9LQUZ1ckNEUTY2YXRiQm9TYVUzeXI1UEhYMWVXTFQwcXMtWXd0eVJaWTJRaXNRXzZ2MlVEXzNnUzJYc3FLckR2emNXQVpxdmlrOVdvb1ZMbzEwNW9ZQ2xGMy1Ib3gxUzI0b3h0OUNZbGpKdw?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-02T15:39:14.000Z",
+          "score": {
+            "total": 38,
+            "parts": {
+              "japan": 5,
+              "global": 3,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "感謝祭",
+              "meaning": "米国で11月の第4木曜日に家族で集まって祝う祝日。"
+            },
+            {
+              "word": "銃撃",
+              "meaning": "人や建物などに向けて、銃を撃つこと。"
+            }
+          ]
+        },
+        {
+          "title": "欧州の指名手配キャンペーン、性犯罪の前科者2人を逮捕",
+          "summary": [
+            "ユーロポールの「EU最重要指名手配」キャンペーンを通じて、2人が逮捕された。",
+            "2人は、子どもへの性犯罪で有罪判決を受けていた。",
+            "市民への情報提供の呼びかけが逮捕につながった。"
+          ],
+          "source": "Europol",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPZ2ZoT00xOU9YUU1iYzlWMEJCWUQ3N05EMEpOMmFnTHNXUllmbk5NNEg0Yy0wQ3BWZjJMSkZkeFF4Mm1UOW1wZ2FQLXlZSndLVzVwRHNsTWJHY2JVZ1Fub19wQ3VjVm1wOEdwOEVKd1ViUERiN0s4dUwwT2VVSjlKQ3daY1JueGRhbmpQalZLUXFMUkl1cEg1TEJwN0RCVk9qd25PcUlkbkJQamk0RnhVb3N3Wi1teHpTckkwLUJDRUNNZnl4YnJqMFMwanE1MHhD?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-02T09:01:25.000Z",
+          "score": {
+            "total": 38,
+            "parts": {
+              "japan": 5,
+              "global": 10,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "ユーロポール",
+              "meaning": "欧州刑事警察機構。EUの国々の警察が協力して犯罪を捜査するための組織。"
+            },
+            {
+              "word": "指名手配",
+              "meaning": "警察が逃げている容疑者を探すため、名前や顔写真を公開して情報を求めること。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
