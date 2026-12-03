@@ -1,0 +1,1540 @@
+{
+  "date": "2026-12-04",
+  "generatedAt": "2026-12-03T21:56:55Z",
+  "headline": [
+    "円が4カ月ぶりの160円台後半に。日米財務相が会談し、為替への強い警戒で一致",
+    "消費減税に合わせ政府が外食店を支援へ。高市首相は介護報酬の引き上げに意欲",
+    "AIで暗号が破られる懸念からビットコインが急落。米大手8社が耐量子暗号を支持"
+  ],
+  "markets": [
+    {
+      "symbol": "^N225",
+      "name": "日経平均",
+      "price": 61609.9,
+      "change": 1254.0484375000015,
+      "changePercent": 2.07775783960467
+    },
+    {
+      "symbol": "^GSPC",
+      "name": "S&P 500",
+      "price": 7402.66,
+      "change": 1.4002343749998545,
+      "changePercent": 0.01891886542752106
+    },
+    {
+      "symbol": "^IXIC",
+      "name": "NASDAQ",
+      "price": 24767.766,
+      "change": 78.75623437499962,
+      "changePercent": 0.31899308689428885
+    },
+    {
+      "symbol": "^DJI",
+      "name": "NYダウ",
+      "price": 51123.66,
+      "change": -133.6603124999965,
+      "changePercent": -0.2607633635256603
+    },
+    {
+      "symbol": "JPY=X",
+      "name": "ドル円",
+      "price": 160.786,
+      "change": 0.07599328613281386,
+      "changePercent": 0.04728597035535848
+    }
+  ],
+  "categories": [
+    {
+      "id": "economy",
+      "name": "経済",
+      "items": [
+        {
+          "title": "日米財務相が会談、円安への警戒で一致",
+          "summary": [
+            "片山財務相が米国のベッセント財務長官とオンラインで会談した",
+            "為替の動きに強い警戒感を持つことで一致し、緊密な連携を確認",
+            "片山氏は一方的な変動に「断固とした措置」をとると強調した"
+          ],
+          "source": "NHKニュース",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9BcVlnS29FZ1hTeGVuRW5EejJTSTRsb1AwZzFBYU1URWtvTzlsckt6ei11R1RHdHVyWkNIUlpsNy1QejV4YURjZ3FqazFnYzgtekhzaEtFbVBmZFEyNkJB?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-03T19:04:17.000Z",
+          "insight": {
+            "angle": "影響を受ける人",
+            "what": "円安が進むなか、日本の片山財務相と米国のベッセント財務長官がオンラインで話し合い、為替の動きに強い警戒感を持つことで一致しました。片山氏は一方的な変動には断固とした措置をとると述べています。",
+            "why": "ドル円は約4カ月ぶりに1ドル＝160円台後半まで円安が進みました。円安は輸入品の値上がりにつながるため、政府は急な動きを嫌います。為替介入をするには米国の理解が大切なので、事前に米側と認識をそろえておくことで、いざというときに動きやすくする狙いがあるとみられます。",
+            "points": [
+              {
+                "label": "家計（買い物をする人）",
+                "text": "円安が続くと、食品やガソリンなど輸入品の値上がりが続く可能性がある。会談で円安が止まるかが焦点",
+                "level": "大",
+                "when": "数カ月後"
+              },
+              {
+                "label": "輸入に頼る企業",
+                "text": "原材料を海外から買う企業はコストが上がりやすい。急な円高に振れれば負担は和らぐ",
+                "level": "中",
+                "when": "すぐ"
+              },
+              {
+                "label": "外貨で投資している人",
+                "text": "政府が為替介入に動けば円高に振れ、外貨建ての資産の円での価値が下がることもある",
+                "level": "中",
+                "when": "すぐ"
+              }
+            ],
+            "watch": "160円台後半から円安がさらに進むか、政府が為替介入に動くかが注目点"
+          },
+          "score": {
+            "total": 85,
+            "parts": {
+              "people": 40,
+              "money": 15,
+              "certainty": 10,
+              "outlook": 10,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "ベッセント財務長官",
+              "meaning": "アメリカの財務省のトップ。日本の財務大臣にあたり、ドルや経済政策を担当する"
+            },
+            {
+              "word": "為替介入",
+              "meaning": "円が急に安くなりすぎたとき、政府と日銀が手持ちのドルを売って円を買い、円の値下がりを抑えること"
+            }
+          ]
+        },
+        {
+          "title": "消費減税に合わせ、政府が外食店を支援へ",
+          "summary": [
+            "消費税を1％に下げる議論に合わせ、政府が外食産業の支援に乗り出す",
+            "定食店や街中華などに対象を絞り、商店街のイベント補助などで集客を後押し",
+            "費用は補正予算に計上する方向で、片山財務相は追加対策にも含みを残した"
+          ],
+          "source": "Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9RcFRscy1vOGRlQ3BsVFVEYUpxVFN2ZnR5c2p6RE9KMDMxbUpXU05Qd090X1UzdkZJRE94amRST1BRUVNKQ0Z0dE0yT0xmWGZG?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-03T12:26:20.000Z",
+          "insight": {
+            "angle": "影響を受ける人",
+            "what": "消費税を1％に引き下げる議論が進むなか、政府は飲食店の集客を支援する方針を固めました。定食店や街中華などに対象を絞り、商店街のイベントへの補助などを補正予算に入れる方向です。",
+            "why": "スーパーで買う食品と違い、店内での外食は今の仕組みでも税率が別に決まっているため、消費減税の恩恵の受け方が業種によって変わる可能性があります。外食店の客離れを心配する声に応える狙いとみられます。一方、コロナ禍の支援が「ばらまき」と批判された経験や財源の限りもあり、対象を絞った形になりました。",
+            "points": [
+              {
+                "label": "飲食店の経営者",
+                "text": "定食店や街中華など対象になる店は、イベント補助などで集客の後押しを受けられる可能性がある",
+                "level": "中",
+                "when": "数カ月後"
+              },
+              {
+                "label": "外食をよく利用する人",
+                "text": "商店街のイベントなどで、お得に食事できる機会が増えることも考えられる",
+                "level": "小",
+                "when": "数カ月後"
+              },
+              {
+                "label": "納税者",
+                "text": "支援の費用は補正予算から出るため、財源の使い道として妥当かが国会で問われそう",
+                "level": "小",
+                "when": "数カ月後"
+              }
+            ],
+            "watch": "補正予算の審議で、支援の対象や金額がどう決まるかに注目"
+          },
+          "score": {
+            "total": 70,
+            "parts": {
+              "people": 30,
+              "money": 15,
+              "certainty": 5,
+              "outlook": 10,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "消費減税",
+              "meaning": "買い物のときにかかる消費税の税率を下げること。今回は1％への引き下げが議論されている"
+            },
+            {
+              "word": "補正予算",
+              "meaning": "年度の途中で、急に必要になったお金を追加するために組み直す予算"
+            }
+          ]
+        },
+        {
+          "title": "高市首相、介護報酬の引き上げに意欲",
+          "summary": [
+            "高市首相が介護報酬の引き上げに強い意欲を示した",
+            "麻生副総裁らの自民党議員連盟から提言を受けた際に発言",
+            "「財務省をなぎ倒すのを手伝って」と述べ、介護離職への対応も話題に"
+          ],
+          "source": "産経ニュース",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5TQUJYWXgtc28xei00UEpZdTEyYmJnQXhSSmNmQVR5dHNvY0xTaFktWC1haU92VEZtdFM2UlZrZFJFYzNqLTFuNlVoY0tTWVNZeEUyUDg5LTZkdXZ1RTVpdFV3Vk1jUTc2cUktZEt4VThGWC1DRlE?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-03T12:09:32.000Z",
+          "insight": {
+            "angle": "影響を受ける人",
+            "what": "高市首相は、介護を応援する自民党の議員連盟から提言を受けた際、介護報酬の引き上げに意欲を示しました。出席議員によると「財務省をなぎ倒すのを手伝って」と述べたといいます。",
+            "why": "介護報酬は国が決める介護サービスの値段で、介護職員の給料に直結します。人手不足が深刻な介護現場では給料を上げる必要がある一方、報酬を上げると税金や保険料、利用者の自己負担も増えるため、お金を管理する財務省は慎重になりがちです。首相が財務省を押し切る姿勢を見せたのはこのためです。",
+            "points": [
+              {
+                "label": "介護職員",
+                "text": "介護報酬が上がれば、給料の引き上げにつながる可能性がある",
+                "level": "大",
+                "when": "数年後"
+              },
+              {
+                "label": "介護サービスの利用者",
+                "text": "報酬が上がると、利用するときの自己負担額も少し上がる可能性がある",
+                "level": "中",
+                "when": "数年後"
+              },
+              {
+                "label": "親の介護をする働き手",
+                "text": "介護の担い手が増えれば、介護離職を防ぐ助けになることが期待される",
+                "level": "中",
+                "when": "数年後"
+              }
+            ],
+            "watch": "年末の予算編成で、介護報酬の改定率がどこまで上がるかが焦点"
+          },
+          "score": {
+            "total": 67,
+            "parts": {
+              "people": 30,
+              "money": 15,
+              "certainty": 2,
+              "outlook": 10,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "介護報酬",
+              "meaning": "介護サービスを提供した事業所に支払われる料金。国が決めていて、介護職員の給料のもとになる"
+            },
+            {
+              "word": "介護離職",
+              "meaning": "家族の介護のために、働いている人が仕事を辞めざるを得なくなること"
+            }
+          ]
+        },
+        {
+          "title": "米国の非製造業の景況感が上昇、受注は5年ぶり高水準",
+          "summary": [
+            "米国の11月のISM非製造業景況指数は55.8に上がり、予想を上回った",
+            "受注は5年ぶりの高い水準で、10月の製造業受注も予想を上回った",
+            "一方でISM製造業は振るわず、景気は強弱が混ざった状態との見方も"
+          ],
+          "source": "ザイFX！",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9iVS1pUGhfWTBvdUxQUXRuU3k1UXdoaFZid2hMSnM0Q3JvNGU2WHBvdFd2S2FvOG5kX0JwYnA0WkY3VWdaRjJlaDhZMVlfMVZWZkE?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-03T15:34:00.000Z",
+          "insight": {
+            "angle": "日本への影響",
+            "what": "米国で11月のサービス業などの景気の実感を示すISM非製造業景況指数が55.8に上がり、予想を上回りました。受注は5年ぶりの高水準です。ただし製造業の指数は予想を下回り、ドルは伸び悩みました。",
+            "why": "米国の景気が強いと、物価を抑えるため米国の中央銀行が利上げを続けるとの見方が強まります。米国の金利が高いと、金利の低い円を売ってドルを買う動きが出やすく、円安につながります。一方で製造業ではAI部品の駆け込み需要に一服感があるとの指摘もあり、景気の先行きは見方が割れています。",
+            "points": [
+              {
+                "label": "円相場",
+                "text": "米国の景気の強さが確認されると、日米の金利差が意識されて円安が続きやすくなる",
+                "level": "中",
+                "when": "すぐ"
+              },
+              {
+                "label": "輸出企業",
+                "text": "米国のサービス需要が強ければ、米国向けに売る日本企業には追い風になりうる",
+                "level": "小",
+                "when": "数カ月後"
+              },
+              {
+                "label": "日本の株価",
+                "text": "米国の利上げ観測が強まると、世界の株価の重しになることもある",
+                "level": "中",
+                "when": "すぐ"
+              }
+            ],
+            "watch": "米国の雇用統計など次の経済指標と、米国の金利政策の行方に注目"
+          },
+          "score": {
+            "total": 85,
+            "parts": {
+              "japan": 35,
+              "global": 20,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "ISM非製造業景況指数",
+              "meaning": "米国のサービス業などの企業に景気の良しあしを聞いた指数。50を上回ると景気が良い側とされる"
+            },
+            {
+              "word": "利上げ",
+              "meaning": "中央銀行が政策金利を引き上げること。お金を借りにくくして物価の上がりすぎを抑える"
+            }
+          ]
+        },
+        {
+          "title": "AIで暗号が破られる懸念、暗号資産が急落",
+          "summary": [
+            "AIがデジタルの安全を損なうとの懸念から、暗号資産の価格が急落した",
+            "ビットコインは13％下がり、時価総額は約1.5兆ドル消える寸前に",
+            "米政府と大手IT企業が暗号の強化を呼びかけたことがきっかけとされる"
+          ],
+          "source": "NBC News",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOYmhfcGlYLUdtZWxMbW96UXZYVGItQXFBSlE2S0VlcVRCQVF2X3c3dThSTDlCVDJUck9WZzdsMVJnUk5vLXppTFJtLTk4LTRSbVFvNmhJcXc1Vk10UjE5c3RIUlhRMjA3MVR1dUlmektsTXRxYndPSXhqcGJEdHk0WkpQT3NzSlVSSE85QndBTTg?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-03T15:35:03.000Z",
+          "insight": {
+            "angle": "日本への影響",
+            "what": "AIによってデジタルの安全が揺らぐのではとの心配から、ビットコインなどの暗号資産が急落しました。ビットコインは13％下がり、失われた時価総額は1.5兆ドル近くに達しました。",
+            "why": "米政府と大手IT企業が、今の暗号の仕組みを新しいものに切り替えるよう警告を出しました。ビットコインは暗号の技術で取引の安全を守っているため、暗号が破られるおそれがあると受け止められると、仕組みそのものへの信頼が揺らぎます。そのため売りが広がったとみられます。",
+            "points": [
+              {
+                "label": "暗号資産を持つ人",
+                "text": "日本でも暗号資産を持つ人は多く、価格の急落で資産が目減りしている可能性がある",
+                "level": "中",
+                "when": "すぐ"
+              },
+              {
+                "label": "日本の株価",
+                "text": "暗号資産の急落で投資家が慎重になれば、株式などにも売りが広がることがある",
+                "level": "小",
+                "when": "すぐ"
+              },
+              {
+                "label": "日本企業のセキュリティ",
+                "text": "暗号の切り替えの動きが広がれば、日本の企業や金融機関も対応を迫られそう",
+                "level": "中",
+                "when": "数年後"
+              }
+            ],
+            "watch": "暗号資産の下落が止まるか、暗号の切り替えに向けた具体的な動きが出るかに注目"
+          },
+          "score": {
+            "total": 70,
+            "parts": {
+              "japan": 20,
+              "global": 20,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "暗号資産",
+              "meaning": "ネット上でやり取りされるデジタルのお金。ビットコインが代表的で、値動きが大きい"
+            },
+            {
+              "word": "ビットコイン",
+              "meaning": "最も有名な暗号資産。暗号の技術で取引の安全を守っている"
+            },
+            {
+              "word": "時価総額",
+              "meaning": "その資産の値段に量をかけた、市場での全体の価値"
+            }
+          ]
+        },
+        {
+          "title": "米国の失業保険申請、1969年以来の少なさ",
+          "summary": [
+            "米国で新たに失業保険を申請した人が18万1000人に大きく減った",
+            "1969年以来の低い水準になった",
+            "企業による解雇が少ない状態が続いていることを示している"
+          ],
+          "source": "AP News",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQczJ0WTBRc1JjS282SEowTFQ0VEVvTWFaV0lycllvek5keml0SjNEaU5UUG1nOHdKS1lxOGVNRmZvV1ZLQjdSS2RQMGlaLXdYZDUwSldRTy1WWlVSQ2lpNjJUMVhTMG5iMUs0S2RCZkYxejhCY0Q1RlBnOUxDU0dKV1pIcXBRcmhGS2ZwclU3blc2TkdX?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-03T17:46:00.000Z",
+          "insight": {
+            "angle": "日本への影響",
+            "what": "米国で新たに失業保険を申請した人が18万1000人に減り、1969年以来の少なさになりました。企業が人を減らす動きが少ないことを示しています。",
+            "why": "失業保険の申請数は毎週発表され、米国の雇用の状態を早く知る手がかりになります。申請が少ないのは、企業が人手を手放したがらず、働く人が職を失いにくい状態だからです。雇用が強いと消費も続きやすく、物価が下がりにくいとの見方につながります。",
+            "points": [
+              {
+                "label": "円相場",
+                "text": "米国の雇用が強いと米国の金利が高いままになりやすく、円安が続く一因になる",
+                "level": "中",
+                "when": "すぐ"
+              },
+              {
+                "label": "日本の輸出企業",
+                "text": "米国の消費が底堅ければ、米国向けの販売には支えになる",
+                "level": "小",
+                "when": "数カ月後"
+              }
+            ],
+            "watch": "米国の雇用統計で、働く人の数や賃金の伸びがどうなるかに注目"
+          },
+          "score": {
+            "total": 63,
+            "parts": {
+              "japan": 20,
+              "global": 20,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "失業保険",
+              "meaning": "仕事を失った人が、次の仕事が見つかるまでの生活費として受け取れるお金の仕組み"
+            },
+            {
+              "word": "金利",
+              "meaning": "お金を借りるときにかかる料金の割合。国ごとの金利の差は為替相場を動かす"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "politics",
+      "name": "政治",
+      "items": [
+        {
+          "title": "失業後に早く再就職すれば手当を増やす方向",
+          "summary": [
+            "失業した人が早く再就職した場合に受け取れる手当を増やす方向となった",
+            "早めの再就職を後押しする狙いとみられる",
+            "具体的な金額や始まる時期などは、今後の議論で決まる見通し"
+          ],
+          "source": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/pickup/6604947?source=rss",
+          "region": "国内",
+          "publishedAt": "2026-12-03T09:13:30.000Z",
+          "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/eternal/2019/6/26/1561537863_1561537849_aflo_92044812.jpg",
+          "insight": {
+            "angle": "影響を受ける人",
+            "what": "仕事を失った人が早く次の仕事に就いた場合に受け取れる手当を、増やす方向となりました。",
+            "why": "雇用保険では、失業中に手当を受け取れるほか、手当の期間を残して早く再就職すると再就職手当が出ます。人手不足が続くなかで、失業した人が早く次の職に就けるよう、早めの再就職ほど得になる仕組みを強める狙いがあるとみられます。",
+            "points": [
+              {
+                "label": "転職・失業中の人",
+                "text": "早く再就職するほど受け取れる手当が増える可能性があり、職探しの計画に影響しそう",
+                "level": "中",
+                "when": "数カ月後"
+              },
+              {
+                "label": "会社員",
+                "text": "雇用保険に入っている人は誰でも将来の対象になりうる。財源の保険料の行方も気になる点",
+                "level": "小",
+                "when": "数年後"
+              },
+              {
+                "label": "人手不足の企業",
+                "text": "求職者が早く職に就くよう促されれば、人材の確保に追い風になる可能性がある",
+                "level": "小",
+                "when": "数カ月後"
+              }
+            ],
+            "watch": "手当の上乗せ幅や開始時期がいつ正式に決まるかが注目点"
+          },
+          "score": {
+            "total": 78,
+            "parts": {
+              "people": 30,
+              "money": 30,
+              "certainty": 5,
+              "outlook": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "雇用保険",
+              "meaning": "働く人と会社が保険料を払い、失業したときなどに手当を受け取れる国の保険"
+            },
+            {
+              "word": "再就職手当",
+              "meaning": "失業手当をもらえる期間を残して早く再就職した人に、残りの一部が支払われるお金"
+            }
+          ]
+        },
+        {
+          "title": "在留資格「高度専門職」を厳しくする方向",
+          "summary": [
+            "外国人の在留資格「高度専門職」を厳しくする方向となった",
+            "高い技術や知識を持つ外国人を受け入れるための資格",
+            "条件をどう変えるかが今後の焦点になる"
+          ],
+          "source": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/pickup/6604970?source=rss",
+          "region": "国内",
+          "publishedAt": "2026-12-03T13:45:55.000Z",
+          "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/12/3/af97d96b4714cb3c76a6e11e4d5f4d3c5f765d29707249644ee517bcdb07aba4.jpg",
+          "insight": {
+            "angle": "影響を受ける人",
+            "what": "日本で働く外国人のうち、高い能力を持つ人向けの在留資格「高度専門職」について、条件を厳しくする方向となりました。",
+            "why": "高度専門職は、研究者や技術者などを呼び込むために、永住しやすくなるなどの優遇がある資格です。優遇がある分、本来の目的に合わない形で使われていないかが課題になりやすく、外国人政策全体の見直しの流れのなかで条件の引き締めが検討されているとみられます。",
+            "points": [
+              {
+                "label": "日本で働く外国人",
+                "text": "これから資格を取ろうとする人は、条件が厳しくなれば取得しにくくなる可能性がある",
+                "level": "中",
+                "when": "数カ月後"
+              },
+              {
+                "label": "外国人を雇う企業",
+                "text": "優秀な外国人材の採用計画に影響が出ることも考えられる",
+                "level": "中",
+                "when": "数カ月後"
+              }
+            ],
+            "watch": "どの条件がどう厳しくなり、いつから適用されるかが注目点"
+          },
+          "score": {
+            "total": 55,
+            "parts": {
+              "people": 15,
+              "money": 15,
+              "certainty": 5,
+              "outlook": 10,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "在留資格",
+              "meaning": "外国人が日本に住んで活動するための許可の種類。働き方や目的ごとに決まっている"
+            },
+            {
+              "word": "高度専門職",
+              "meaning": "研究者や技術者、経営者など、高い能力を持つ外国人向けの在留資格。優遇措置がある"
+            }
+          ]
+        },
+        {
+          "title": "南鳥島のレアアース開発、政府が投資へ",
+          "summary": [
+            "南鳥島周辺の海底にあるレアアースの開発に、政府が投資する方向となった",
+            "レアアースはハイテク製品の材料になる貴重な資源",
+            "国産の資源開発に国がお金を出して後押しする形になる"
+          ],
+          "source": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/pickup/6604918?source=rss",
+          "region": "国内",
+          "publishedAt": "2026-12-03T06:00:21.000Z",
+          "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/12/3/22dc3a6330eb7cf39084db858f57cebd8294c01d11ff4a66bf283bf48046c155.jpg",
+          "insight": {
+            "angle": "影響を受ける人",
+            "what": "日本の最東端にある南鳥島の周辺で、海底にあるレアアースを開発する事業に政府が投資する方向となりました。",
+            "why": "レアアースはハイテク製品に欠かせませんが、日本は多くを中国などからの輸入に頼っています。輸出を止められると産業が困るため、国内で資源を確保しようとする動きが続いています。ただ深い海底から取り出すには多額の費用がかかるため、国がお金を出して開発を後押しする必要があるとみられます。",
+            "points": [
+              {
+                "label": "製造業の企業",
+                "text": "国内で資源を確保できれば、輸入が止まるリスクに備えやすくなる可能性がある",
+                "level": "中",
+                "when": "数年後"
+              },
+              {
+                "label": "納税者",
+                "text": "国の投資は税金でまかなわれるため、採算がとれるかどうかが問われそう",
+                "level": "小",
+                "when": "数年後"
+              }
+            ],
+            "watch": "投資額や、実際にレアアースを取り出す試験の進み具合が注目点"
+          },
+          "score": {
+            "total": 48,
+            "parts": {
+              "people": 15,
+              "money": 15,
+              "certainty": 5,
+              "outlook": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "レアアース",
+              "meaning": "スマホや電気自動車のモーターなどに欠かせない、量の少ない金属の仲間。輸入に頼っている"
+            },
+            {
+              "word": "南鳥島",
+              "meaning": "東京から約1900キロ離れた日本最東端の島。周辺の海底にレアアースを含む泥がある"
+            }
+          ]
+        },
+        {
+          "title": "ロシアがキーウの商業施設を攻撃、大きな被害",
+          "summary": [
+            "ロシアがウクライナの首都キーウのショッピングセンターを攻撃した",
+            "大量の無人機やミサイルで防空が追いつかず、死者が出ている",
+            "相次ぐ攻撃でキーウは混乱に陥っている"
+          ],
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
+          "region": "海外",
+          "publishedAt": "2026-12-03T20:08:37.000Z",
+          "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/635a/live/60a3e8c0-eefc-11f1-a5b4-fff2d6983830.jpg",
+          "insight": {
+            "angle": "日本への影響",
+            "what": "ロシアがウクライナの首都キーウのショッピングセンターを攻撃しました。大量の無人機やミサイルに防空が追いつかず、多くの死傷者が出て混乱が広がっています。",
+            "why": "ロシアとウクライナの戦争は続いており、ロシアは一度に大量の無人機やミサイルを撃ち込むことで、迎え撃つ側の能力を上回ろうとしています。市民が集まる場所が攻撃されたことで、停戦に向けた話し合いの行方にも影を落としそうです。",
+            "points": [
+              {
+                "label": "日本の外交",
+                "text": "日本はウクライナを支援しており、追加の支援やロシアへの対応が問われる可能性がある",
+                "level": "中",
+                "when": "数カ月後"
+              },
+              {
+                "label": "エネルギー価格",
+                "text": "戦争が長引けば、資源価格を通じて日本の電気・ガス代に影響が続くこともある",
+                "level": "小",
+                "when": "数カ月後"
+              }
+            ],
+            "watch": "攻撃がさらに広がるか、停戦に向けた動きが出てくるかに注目"
+          },
+          "score": {
+            "total": 63,
+            "parts": {
+              "japan": 20,
+              "global": 20,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "キーウ",
+              "meaning": "ウクライナの首都。ロシアによる攻撃の標的になっている"
+            },
+            {
+              "word": "防空",
+              "meaning": "飛んでくる無人機やミサイルを迎え撃って撃ち落とし、被害を防ぐこと"
+            }
+          ]
+        },
+        {
+          "title": "サウジでの演習中にシリア海軍トップ死亡、フーシ派が攻撃主張",
+          "summary": [
+            "シリアは、海軍のトップがサウジアラビアでの演習中に死亡したと明らかにした",
+            "シリア当局者によると、イエメンのフーシ派による攻撃で死亡したという",
+            "フーシ派はサウジの2つの基地を攻撃したと主張している"
+          ],
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cmwy8161dg59o?at_medium=RSS&at_campaign=rss",
+          "region": "海外",
+          "publishedAt": "2026-12-03T19:10:57.000Z",
+          "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/dd73/live/433764a0-ef4d-11f1-8981-7532b4bad465.jpg",
+          "insight": {
+            "angle": "日本への影響",
+            "what": "シリアは、海軍のトップがサウジアラビアでの演習中に死亡したと発表しました。シリア当局者はイエメンのフーシ派による攻撃だと説明し、フーシ派もサウジの2つの基地を攻撃したと主張しています。",
+            "why": "フーシ派はこれまでもサウジアラビアの施設などへの攻撃を主張してきました。今回は他国の軍の幹部が演習に参加していた場で犠牲が出たとされ、中東の緊張がさらに高まるおそれがあります。サウジは世界有数の産油国のため、攻撃が続けば石油の供給への不安につながります。",
+            "points": [
+              {
+                "label": "ガソリン・電気代",
+                "text": "中東の緊張で原油価格が上がれば、日本のガソリン代や電気代の上昇につながりうる",
+                "level": "中",
+                "when": "数カ月後"
+              },
+              {
+                "label": "エネルギーの安定供給",
+                "text": "日本は原油の多くを中東から輸入しており、地域の不安定化はリスクになる",
+                "level": "中",
+                "when": "数カ月後"
+              }
+            ],
+            "watch": "サウジアラビアの反応と、フーシ派の攻撃がさらに続くかに注目"
+          },
+          "score": {
+            "total": 58,
+            "parts": {
+              "japan": 20,
+              "global": 20,
+              "timing": 10,
+              "certainty": 5,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "フーシ派",
+              "meaning": "イエメンの反政府武装勢力。サウジアラビアなどへの攻撃をくり返している"
+            },
+            {
+              "word": "中東",
+              "meaning": "西アジアからアフリカ北東部の地域。石油の産出が多く、日本は原油の多くを輸入している"
+            }
+          ]
+        },
+        {
+          "title": "イスラエルの新政権づくり、ベネット氏が条件突きつけ",
+          "summary": [
+            "イスラエルで新しい連立政権をつくる動きが、ベネット氏の通告で揺れている",
+            "アラブ系政党の支持に頼る政権には加わらないと表明した",
+            "超正統派のユダヤ教政党が加わるにも厳しい条件を示した"
+          ],
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cxr5g723j55ro?at_medium=RSS&at_campaign=rss",
+          "region": "海外",
+          "publishedAt": "2026-12-03T13:51:18.000Z",
+          "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/64df/live/76eea8e0-ef15-11f1-99b6-a35a62fa4264.jpg",
+          "insight": {
+            "angle": "日本への影響",
+            "what": "イスラエルで新しい連立政権をつくる動きのなか、有力政治家のベネット氏が、アラブ系政党の支持に頼る政権には加わらないと表明しました。超正統派の政党が加わる場合にも厳しい条件を付けました。",
+            "why": "イスラエルは政党の数が多く、1つの党だけでは過半数をとれないため、複数の党が組む必要があります。考え方の違う政党同士の条件がぶつかると、政権づくりは難航します。誰が政権を握るかで、中東の和平や周辺国との関係が変わる可能性があります。",
+            "points": [
+              {
+                "label": "中東情勢",
+                "text": "政権の行方次第で、パレスチナや周辺国との関係が変わり、地域の安定に影響しうる",
+                "level": "小",
+                "when": "数カ月後"
+              },
+              {
+                "label": "日本の外交",
+                "text": "日本は中東の安定を重視しており、新政権の方針を見極める必要がありそう",
+                "level": "小",
+                "when": "数カ月後"
+              }
+            ],
+            "watch": "どの政党の組み合わせで連立がまとまるかが注目点"
+          },
+          "score": {
+            "total": 28,
+            "parts": {
+              "japan": 5,
+              "global": 10,
+              "timing": 5,
+              "certainty": 5,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "連立政権",
+              "meaning": "1つの政党だけでは過半数に届かないとき、複数の政党が組んでつくる政権"
+            },
+            {
+              "word": "超正統派",
+              "meaning": "ユダヤ教の教えを特に厳しく守る人たち。兵役の扱いなどをめぐり政治の争点になってきた"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "name": "テクノロジー",
+      "items": [
+        {
+          "title": "AOKIのネット通販で個人情報漏えいか",
+          "summary": [
+            "AOKIのネット通販で、個人情報が漏えいした可能性がある",
+            "原因は、不正ログインを防ぐサービスへの第三者の不正アクセス",
+            "サービスは再委託先のアクルが提供する「ASUKA Account Protection」"
+          ],
+          "source": "ITmedia",
+          "url": "https://www.itmedia.co.jp/news/article/2612/03/2000003677/",
+          "region": "国内",
+          "publishedAt": "2026-12-03T02:46:17.000Z",
+          "image": "https://www.itmedia.co.jp/news/article/ogp/2612/03/2000003677/10013630/2048",
+          "score": {
+            "total": 33,
+            "parts": {
+              "people": 15,
+              "money": 0,
+              "certainty": 10,
+              "outlook": 5,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "不正アクセス",
+              "meaning": "許可なく他人のシステムに入り込むこと。情報を盗む目的で行われることが多い"
+            },
+            {
+              "word": "再委託先",
+              "meaning": "仕事を引き受けた会社が、さらに別の会社に任せた先のこと"
+            }
+          ]
+        },
+        {
+          "title": "トイザらスのアプリに不正アクセス、個人情報流出のおそれ",
+          "summary": [
+            "「トイザらス」の公式アプリに不正アクセスがあった",
+            "ポイント残高を確認するための顧客情報管理システムのサーバが狙われた",
+            "認証情報が悪用された可能性があり、個人情報が流出したおそれがある"
+          ],
+          "source": "ITmedia",
+          "url": "https://www.itmedia.co.jp/news/article/2612/03/2000003672/",
+          "region": "国内",
+          "publishedAt": "2026-12-03T01:34:37.000Z",
+          "image": "https://www.itmedia.co.jp/news/article/ogp/2612/03/2000003672/10013598/2048",
+          "score": {
+            "total": 33,
+            "parts": {
+              "people": 15,
+              "money": 0,
+              "certainty": 10,
+              "outlook": 5,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "サーバ",
+              "meaning": "データを保存したり、アプリにデータを渡したりするコンピューター"
+            },
+            {
+              "word": "認証情報",
+              "meaning": "IDやパスワードなど、本人であることを確かめるための情報"
+            }
+          ]
+        },
+        {
+          "title": "スーパーコンピューター「富岳」に不正アクセス、理研が謝罪",
+          "summary": [
+            "スーパーコンピューター「富岳」への不正アクセスがあった",
+            "富岳を運用する理化学研究所が謝罪した",
+            "国を代表する研究用コンピューターの安全対策が問われる"
+          ],
+          "source": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/pickup/6604969?source=rss",
+          "region": "国内",
+          "publishedAt": "2026-12-03T13:42:02.000Z",
+          "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/12/3/ed6abfd3f79773358f8ff431473c0232821946a667a3be5d66002d1f918bec5d.jpg",
+          "score": {
+            "total": 23,
+            "parts": {
+              "people": 5,
+              "money": 0,
+              "certainty": 10,
+              "outlook": 5,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "富岳",
+              "meaning": "理化学研究所が運用する日本のスーパーコンピューター。研究や開発に広く使われている"
+            },
+            {
+              "word": "理化学研究所",
+              "meaning": "日本最大級の自然科学の研究機関。略して理研と呼ばれる"
+            }
+          ]
+        },
+        {
+          "title": "ソニー、整備済みPS5の予約販売を始める",
+          "summary": [
+            "ソニーが整備済みのPS5の予約販売を始めた",
+            "年末の贈り物や新作ゲームを前に、PS5は手に入りにくい状態が続いている",
+            "転売業者が値段をつり上げるなか、安く買える選択肢になる"
+          ],
+          "source": "The Verge",
+          "url": "https://www.theverge.com/gadgets/1049862/sony-playstation-5-refurbished-preorders",
+          "region": "海外",
+          "publishedAt": "2026-12-03T20:13:23.000Z",
+          "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25072864/110923_new_Playstation_5_Slim_ADiBenedetto_0001.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+          "score": {
+            "total": 76,
+            "parts": {
+              "japan": 50,
+              "global": 3,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "整備済み",
+              "meaning": "一度使われたり返品されたりした製品を、メーカーが点検・修理して売り直したもの"
+            },
+            {
+              "word": "転売業者",
+              "meaning": "人気の商品を買い集め、高い値段で売り直して利益を得る業者"
+            }
+          ]
+        },
+        {
+          "title": "「耐量子暗号へ移行を」米大手8社が政府勧告を支持",
+          "summary": [
+            "米政府が、耐量子暗号への移行を急ぐよう勧告した",
+            "アマゾンやアップル、グーグル、OpenAIなど8社が「強く支持する」と声明",
+            "クラウドフレアのCEOは「軽く見ないで」と呼びかけた"
+          ],
+          "source": "ITmedia",
+          "url": "https://www.itmedia.co.jp/news/article/2612/03/2000003702/",
+          "region": "海外",
+          "publishedAt": "2026-12-03T08:34:37.000Z",
+          "image": "https://www.itmedia.co.jp/news/article/ogp/2612/03/2000003702/10013721/2048",
+          "score": {
+            "total": 65,
+            "parts": {
+              "japan": 20,
+              "global": 20,
+              "timing": 5,
+              "certainty": 10,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "耐量子暗号",
+              "meaning": "将来の高性能なコンピューターでも解読されにくいように作られた新しい暗号の方式。PQCとも呼ぶ"
+            },
+            {
+              "word": "勧告",
+              "meaning": "従うべき方向を公式に示して、そうするよう強くすすめること"
+            }
+          ]
+        },
+        {
+          "title": "OpenAI、「Grok Build」へのモデル提供を続けることに",
+          "summary": [
+            "OpenAIが、SpaceX傘下のAIコーディングツール「Grok Build」へのモデル提供を続ける",
+            "8月に示した提供終了の方針を撤回し、最上位の「Astra」も提供する",
+            "新しい契約では、モデルや出力の使い方に関する保護策を強めた"
+          ],
+          "source": "ITmedia",
+          "url": "https://www.itmedia.co.jp/news/article/2612/03/2000003683/",
+          "region": "海外",
+          "publishedAt": "2026-12-03T04:06:27.000Z",
+          "image": "https://www.itmedia.co.jp/news/article/ogp/2612/03/2000003683/10013655/2048",
+          "score": {
+            "total": 48,
+            "parts": {
+              "japan": 5,
+              "global": 20,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "コーディングツール",
+              "meaning": "プログラムを書く作業を手伝うソフト。AIがコードを提案したり書いたりする"
+            },
+            {
+              "word": "モデル",
+              "meaning": "AIの中身にあたる仕組み。大量のデータで学習し、文章やコードを作り出す"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "name": "AI",
+      "items": [
+        {
+          "title": "安川電機、両手で作業するAIロボットを発売",
+          "summary": [
+            "安川電機が、人協働型の双腕AIロボットを売り出した",
+            "計15軸の自由度や内蔵カメラ、新開発のトルクセンサーを備える",
+            "これまで人に頼っていた複雑な作業の自動化を後押しする"
+          ],
+          "source": "ITmedia AI+",
+          "url": "https://monoist.itmedia.co.jp/mn/articles/2612/03/news051.html",
+          "region": "国内",
+          "publishedAt": "2026-12-03T05:00:00.000Z",
+          "image": "https://image.itmedia.co.jp/mn/articles/2612/03/mn1203_yaskawa_001_w490.jpg",
+          "score": {
+            "total": 48,
+            "parts": {
+              "people": 15,
+              "money": 15,
+              "certainty": 10,
+              "outlook": 5,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "双腕",
+              "meaning": "人間の両腕のように、2本の腕を持つこと。両手を使った作業ができる"
+            },
+            {
+              "word": "人協働型",
+              "meaning": "安全柵で囲わずに、人のすぐ近くで一緒に作業できるように作られたロボットのこと"
+            },
+            {
+              "word": "トルクセンサー",
+              "meaning": "腕にかかるひねりの力を測る部品。力加減の調整や、人にぶつかったときの安全に役立つ"
+            }
+          ]
+        },
+        {
+          "title": "au PAY マーケット、生成AIの買い物支援を本格開始",
+          "summary": [
+            "通販サイトのau PAY マーケットが、生成AIのパートナー機能を本格的に始めた",
+            "機能の名前は「ナラティブサポートAI」",
+            "生成AIを使って買い物を手助けする仕組みを広げる"
+          ],
+          "source": "ECのミカタ",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9oMWt3Y25Vb1FXME5yRjl6aEQ2WFhCRzBZRkhuUDJGbWg1ek9EeUpoWUZ2c2JvdGpFdzNLenM2QlJNY3YyZExIVVRtTWszc2I1V0w5dFJR?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-03T07:00:00.000Z",
+          "score": {
+            "total": 33,
+            "parts": {
+              "people": 15,
+              "money": 0,
+              "certainty": 10,
+              "outlook": 5,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "au PAY マーケット",
+              "meaning": "KDDIグループが運営するネット通販サイト"
+            },
+            {
+              "word": "生成AI",
+              "meaning": "文章や画像などを自動で作り出すAI。質問に答えたり提案したりできる"
+            }
+          ]
+        },
+        {
+          "title": "訪日客の84％、生成AIで予定外の観光地を追加",
+          "summary": [
+            "訪日旅行で生成AIを使った人の84％が、予定になかった訪問先を追加していた",
+            "電通などの「ジャパンブランド調査2026」で分かった",
+            "地方に人を呼ぶ鍵は「移動案内」と「周遊商品」だとしている"
+          ],
+          "source": "トラベルボイス",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA5THpuWEsxeldkV3M4VlUwQk5pX1c1bmVHZWVZRWUxWDVUY0h4UnFqekplZWY1OHZmbWUwUGxnMlpsQy11Y3NWRXozaE5PX29pUzZiNw?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-03T05:17:34.000Z",
+          "score": {
+            "total": 28,
+            "parts": {
+              "people": 15,
+              "money": 0,
+              "certainty": 10,
+              "outlook": 0,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "訪日旅行",
+              "meaning": "外国の人が日本を訪れる旅行。インバウンドとも呼ばれる"
+            },
+            {
+              "word": "周遊商品",
+              "meaning": "複数の観光地をめぐる旅行プランや、乗り放題の切符などのこと"
+            }
+          ]
+        },
+        {
+          "title": "アマゾン、不適切な会話をしたAIおもちゃを販売禁止",
+          "summary": [
+            "アマゾンが、子ども向けに不適切な内容を話したAIおもちゃの販売を禁じた",
+            "研究者が、子どもとのやり取りに十分な安全策がない製品を見つけていた",
+            "今後、AIおもちゃを出品するには事前にアマゾンの承認が必要になる"
+          ],
+          "source": "The Verge",
+          "url": "https://www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns",
+          "region": "海外",
+          "publishedAt": "2026-12-03T16:24:27.000Z",
+          "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/12/258215_AI_toys_are_telling_kids_how_to_find_knives_and_senators_are_mad_CVirginia2.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+          "score": {
+            "total": 53,
+            "parts": {
+              "japan": 20,
+              "global": 10,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "AIおもちゃ",
+              "meaning": "AIを組み込み、子どもと会話などができるおもちゃ"
+            },
+            {
+              "word": "安全策",
+              "meaning": "危ない使われ方や不適切な答えを防ぐための仕組み"
+            }
+          ]
+        },
+        {
+          "title": "グーグル、AIと一緒にゲームを作るツールを発表",
+          "summary": [
+            "グーグルが、AIと共同でゲームを作る実験的なツール「Pillowfort」を発表した",
+            "AIモデル「Gemini 4」を使い、2Dや3Dのゲームを作って公開できる",
+            "18歳以上のユーザー向けに提供を始める"
+          ],
+          "source": "The Verge",
+          "url": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming",
+          "region": "海外",
+          "publishedAt": "2026-12-03T18:00:00.000Z",
+          "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/videoframe_28221.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+          "score": {
+            "total": 45,
+            "parts": {
+              "japan": 5,
+              "global": 10,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "Gemini 4",
+              "meaning": "グーグルが開発したAIモデルのシリーズ。文章の理解や作成などができる"
+            },
+            {
+              "word": "実験的",
+              "meaning": "正式なサービスになる前に、試しに公開して反応を確かめている段階のこと"
+            }
+          ]
+        },
+        {
+          "title": "OpenAIに国連への人権の訴え、AIの気候への影響で",
+          "summary": [
+            "OpenAIが、AIのデータセンターによる気候変動の害を防げていないと訴えられた",
+            "訴えは国連人権理事会に出された",
+            "電力を大量に使うデータセンターが人権を損なうと主張している"
+          ],
+          "source": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
+          "region": "海外",
+          "publishedAt": "2026-12-03T20:22:46.000Z",
+          "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/02/STK155_OPEN_AI_CVirginia__A.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+          "score": {
+            "total": 35,
+            "parts": {
+              "japan": 5,
+              "global": 20,
+              "timing": 2,
+              "certainty": 5,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "データセンター",
+              "meaning": "たくさんのコンピューターを集めて動かす施設。AIの計算に大量の電力を使う"
+            },
+            {
+              "word": "国連人権理事会",
+              "meaning": "世界の人権問題を話し合い、改善を求める国連の機関"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "markets",
+      "name": "株価・マーケット",
+      "items": [
+        {
+          "title": "日米財務相会談、円は4カ月ぶりの160円台後半",
+          "summary": [
+            "ドル円は約4カ月ぶりに1ドル＝160円台後半まで円安が進んだ",
+            "片山財務相とベッセント米財務長官が会談し、為替への警戒感で一致",
+            "円安阻止へ「断固たる措置」をとる考えを示し、市場の反応が焦点に"
+          ],
+          "source": "NHKニュース",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9BcVlnS29FZ1hTeGVuRW5EejJTSTRsb1AwZzFBYU1URWtvTzlsckt6ei11R1RHdHVyWkNIUlpsNy1QejV4YURjZ3FqazFnYzgtekhzaEtFbVBmZFEyNkJB?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-03T19:04:17.000Z",
+          "score": {
+            "total": 85,
+            "parts": {
+              "people": 40,
+              "money": 15,
+              "certainty": 10,
+              "outlook": 10,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "ドル円",
+              "meaning": "1ドルを買うのに何円必要かを示す為替相場。数字が大きいほど円安"
+            },
+            {
+              "word": "円安",
+              "meaning": "円の価値が下がること。輸入品が高くなる一方、輸出企業の利益は増えやすい"
+            }
+          ]
+        },
+        {
+          "title": "日経平均、来年3月末に6万7000円の予想",
+          "summary": [
+            "みずほ証券の弘中孝明氏が、日経平均の見通しを示した",
+            "2027年3月末に6万7000円になると予想している",
+            "日本経済新聞が報じた"
+          ],
+          "source": "日本経済新聞",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4zcjJfb1hUV0w4eXNQSWtPX3Z0bE9jYmhRMWFhcl9sZlpWd2U2OTl0R05Jc2hFZlhrRm9qNmpjeDN1dzZfb3NIdkR5c2ZZWENNMEFUVkk1MGhoZWlDUnhGM0dhdlJjWFg0X0Zqcw?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-03T19:00:00.000Z",
+          "score": {
+            "total": 35,
+            "parts": {
+              "people": 15,
+              "money": 15,
+              "certainty": 2,
+              "outlook": 0,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "日経平均",
+              "meaning": "日本を代表する225社の株価をもとに計算する指数。日本の株式市場の値動きの目安"
+            },
+            {
+              "word": "みずほ証券",
+              "meaning": "みずほフィナンシャルグループの証券会社"
+            }
+          ]
+        },
+        {
+          "title": "米株、AI関連の流れが変わりサイバー株が急伸",
+          "summary": [
+            "12月3日の米国株式市場で、AI関連株の流れに変化が出た",
+            "サイバーセキュリティ関連の株が大きく上がった",
+            "エヌビディアのCEOが議会で証言するなか、市場の注目が集まった"
+          ],
+          "source": "Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNaWI1aE95TVMybmtVVHdUTXFpY2dvdTlyTTZScktqNmtEY0d5bGJtTlp5c1hPSElLWXNxd1A4eFBvTjFlRl9IV1FOUF9tTWVmTzBtSEFuQW1pTDhwSGhwNmhoUGVqaUJMSGpKR3VjUW5EVnZEM2RuaFJjZ252d2dRNEJLaHdubWVPZU9mQ05fcmV1YWs?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-03T17:42:31.000Z",
+          "score": {
+            "total": 63,
+            "parts": {
+              "japan": 20,
+              "global": 20,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "サイバーセキュリティ",
+              "meaning": "コンピューターやネットを攻撃から守る技術やサービス"
+            },
+            {
+              "word": "エヌビディア",
+              "meaning": "AIの計算に使う半導体で世界最大手の米企業"
+            }
+          ]
+        },
+        {
+          "title": "エヌビディア株は下げ幅縮小、ほかの半導体株は上昇",
+          "summary": [
+            "エヌビディアの株価は下げ幅を縮めた",
+            "フアンCEOの米議会での証言が注目された",
+            "エヌビディア以外の半導体株は上昇した"
+          ],
+          "source": "Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOMkhYN1p4ZEVZM1dySWE4LTMxMV9LcC1HTVlHRTg4LUVtOEZpR0VNLVR0OGVmVHh2SFNpbFJHcnh2NzJJeW04LTVKOElIdWZwd3VEYzFRYzJaYkNrWkN6SUtpbkxWc2V1cktkNlp5T1RIbGpUdnkybkJRNF8zd2ZMNHBkQ2RtZzBxazRUWnFKc0dCcTdaVkM0ckNocUg4NFh5QkZkRkllRkFPZXNmbzlmYlRwUXJKSFE1dXpubGhLeXB4UQ?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-03T17:04:49.000Z",
+          "score": {
+            "total": 48,
+            "parts": {
+              "japan": 35,
+              "global": 20,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 3
+            },
+            "penalty": -30
+          },
+          "terms": [
+            {
+              "word": "半導体",
+              "meaning": "電気を通したり止めたりする部品。AIやスマホ、車などあらゆる電子機器に使われる"
+            },
+            {
+              "word": "フアンCEO",
+              "meaning": "エヌビディアの共同創業者で最高経営責任者のジェンスン・フアン氏"
+            }
+          ]
+        },
+        {
+          "title": "米SEC、24時間取引に向け「空売り」の規制を緩める",
+          "summary": [
+            "米証券取引委員会（SEC）が、株の24時間取引に向けた対応をとった",
+            "株を借りる手当てをせずに売る「ネイキッド・ショート」を認める形になる",
+            "これを問題視する団体が批判している"
+          ],
+          "source": "Better Markets",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMnJ0Rk5HZG9MZVZ3dmFhTmlyQV9MNDNjUENORHhjVzZVMEo5NWR2VG1QUHdUN1ZXNW1CSnpKRDM3SnRscmx4TTByUVJDcnM1VXVuZDNxbmhfZU5GeUtpS2dfVFB3VDNRMU9RaWcyd1JpNUhhN0dfVkgyeUtwSjJ4WlhvemQzdjdVZUd0R0ZuUE5oQUdlRUdGeERlaGVFNy1kU3c?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-03T17:04:37.000Z",
+          "score": {
+            "total": 43,
+            "parts": {
+              "japan": 5,
+              "global": 20,
+              "timing": 5,
+              "certainty": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "SEC",
+              "meaning": "米証券取引委員会。アメリカの株式市場のルールを決めて取り締まる役所"
+            },
+            {
+              "word": "ネイキッド・ショート",
+              "meaning": "売る株を借りる手当てをしないまま空売りすること。値下がりを過度に招くと問題視される"
+            }
+          ]
+        }
+      ],
+      "comment": "日経平均は6万1609円と前日より約977円上昇。米国はナスダックが小幅高、ダウは下落。ドル円は160円台後半"
+    },
+    {
+      "id": "crime",
+      "name": "犯罪・事件",
+      "items": [
+        {
+          "title": "妻の遺体を遺棄した疑い、三重で55歳の夫逮捕",
+          "summary": [
+            "三重県いなべ市で、妻の遺体を遺棄した疑いで55歳の夫が逮捕された",
+            "遺体をセメント製造工場に運んだとみられている",
+            "遺体はまだ見つかっていない"
+          ],
+          "source": "テレ朝NEWS",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9NZ05PUk9MOTVPb09aNWg0QV8tX2VEMkZlcDhRa1lsbnFYWUFNZjNvaTA2U0ZEcFNfSFA5dm91SnpwSkg0UG1NYUs2alJYZnIyT3pWREw2TE1uWU1meWhuSl9QWG4yUkEzSmFNcnlZdVRidw?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-03T11:08:00.000Z",
+          "score": {
+            "total": 30,
+            "parts": {
+              "people": 5,
+              "money": 0,
+              "certainty": 10,
+              "outlook": 5,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "遺棄",
+              "meaning": "死体などを捨てたり隠したりすること。死体遺棄は犯罪になる"
+            },
+            {
+              "word": "逮捕",
+              "meaning": "罪を犯した疑いのある人を、警察などが身柄を押さえること"
+            }
+          ]
+        },
+        {
+          "title": "柏市の夫婦刺殺放火事件、79歳被告に無期懲役",
+          "summary": [
+            "千葉県柏市で夫婦が刺殺され家に火を付けられた事件の裁判で判決が出た",
+            "千葉地裁は79歳の被告に無期懲役を言い渡した",
+            "動機は「幼稚で身勝手」とし、生涯かけて償わせるのが相当と述べた"
+          ],
+          "source": "Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9CYXY5N0pKcFpZWmdZWTFDdkJ1cGxwRzVGSWxZWERHUWVrWWtJbGlyWGVPdkduTWJVZ1p2Qlhnb3p4dlVxZTh6RmsyeEpTQzJKaEs3UlZUa1pGZGw4MlZLM0piUUJqQjJtNkxrVXAtRzdaNW1FOE5HUjQtYVJ2SEU?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-03T13:17:18.000Z",
+          "score": {
+            "total": 18,
+            "parts": {
+              "people": 5,
+              "money": 0,
+              "certainty": 10,
+              "outlook": 0,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "無期懲役",
+              "meaning": "期限を決めずに刑務所に入れる刑。死刑の次に重い"
+            },
+            {
+              "word": "被告",
+              "meaning": "罪を犯したとして起訴され、裁判にかけられている人"
+            }
+          ]
+        },
+        {
+          "title": "福岡の駐輪場刺殺事件、容疑者宅を殺人容疑で捜索",
+          "summary": [
+            "福岡市の駐輪場で人が刺されて亡くなった事件で捜査が進んだ",
+            "別の事件で逮捕された容疑者の自宅を、警察が殺人容疑で捜索した",
+            "事件とのかかわりを調べている"
+          ],
+          "source": "NHKニュース",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9ObVVNdzh6ank1N2FHazlvQThrZk5OWElOZTdKOHJfcVFZNUcxOXZEQmlJWlVlZjNyVlpqX29LazliYnlBTmxybGFuY2ExMWhHdXVVZkdGb2dZZEJ6bHhV?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-03T16:30:09.000Z",
+          "score": {
+            "total": 18,
+            "parts": {
+              "people": 5,
+              "money": 0,
+              "certainty": 5,
+              "outlook": 5,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "捜索",
+              "meaning": "証拠を見つけるため、警察が裁判所の許可を得て家などを調べること"
+            },
+            {
+              "word": "容疑者",
+              "meaning": "罪を犯した疑いがあるとして、警察などに調べられている人"
+            }
+          ]
+        },
+        {
+          "title": "メキシコの高級リゾートの市長ら4人、恐喝容疑で逮捕",
+          "summary": [
+            "メキシコで、高級リゾート地として知られる町の市長が逮捕された",
+            "「オペレーション・スウォーム」と呼ばれる捜査で、市の幹部4人が逮捕",
+            "容疑は恐喝とされる"
+          ],
+          "source": "CBS News",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOY1pZcVhLVVRKZjNxV3BMRUNPM1cyYkJLMDZVb1Q1cVJ2T1NVMGl0Z0dXbjZ0LWNqWWkxWkpUc0ZBcXFma1oyWjJEWHdhLXRPWlNwY3Jlby1FRTdhSHdtQUZpVE1ueERaMzVMZlVHeHMwd0l5Y1FYV05EU3RwWHVLdGdlXzg?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-03T19:57:00.000Z",
+          "score": {
+            "total": 38,
+            "parts": {
+              "japan": 5,
+              "global": 10,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "恐喝",
+              "meaning": "おどして相手からお金や物を出させること"
+            },
+            {
+              "word": "市長",
+              "meaning": "市の行政のトップ。選挙で選ばれる"
+            }
+          ]
+        },
+        {
+          "title": "米ラッパーのブルーフェイス、家庭内暴力の疑いで逮捕",
+          "summary": [
+            "米国のラッパー、ブルーフェイスが逮捕された",
+            "ビバリーヒルズで家庭内暴力をした疑いがもたれている",
+            "音楽誌ローリング・ストーンが報じた"
+          ],
+          "source": "Rolling Stone",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOOUhhTVZ5cVYzN01vTzdCTEVWS18ydzRQVWliYWY1WDBWcTY3SG5SVDd2TllObXV4UlhtR3FRSEJxWlViNEY5MGQ0RndkbzFsOC1rN01wb0JkNXBwYnJjbXNBTEdQaEQwak5RTG1xcF9XdE1XaEZIcjZDRWlKWnM2Y1hseEtLMjNndDBKYUZWSGR0VjFSMnNEellTbW1ReTlJRUNHMFBqdFVIanc?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-03T18:25:19.000Z",
+          "score": {
+            "total": 31,
+            "parts": {
+              "japan": 5,
+              "global": 3,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "家庭内暴力",
+              "meaning": "家族やパートナーなど、一緒に暮らす身近な人に対する暴力。DVとも呼ばれる"
+            },
+            {
+              "word": "ビバリーヒルズ",
+              "meaning": "米ロサンゼルス近くの、有名人が多く住む高級住宅地"
+            }
+          ]
+        },
+        {
+          "title": "米オースティンの7月4日の銃撃事件で逮捕",
+          "summary": [
+            "米テキサス州オースティン北部のスポーツバーの外で起きた銃撃事件で逮捕者が出た",
+            "事件は7月4日に起き、死者が出ていた",
+            "地元テレビ局KVUEが報じた"
+          ],
+          "source": "KVUE",
+          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNakRhejRHSG8tUjNmanlQb1NaUDAzR1JQQkR5TG5XVl9QTl9lWjlYcEJWSEZVQmtvYlc3SC1KaWZteWVrMW9qNkVwSk44T3BrOFcwNHAzbjNMbmJzRU1mNnczMlRMNGUxcTluSl9CeVVMdXVKMXFrYWlfODFpdFFFOVVoeC04ejZCZnlhc2lTSk1YdWo4V1J3aFZ3T2FyYjJGbzdXWUlhaWViOFlFQmV3bEFJRk9qZDlPRzdfRVlLaWdWamgyRlVaTHltd3dWaE9FeC1Vb1Y0SFRPVWZpSVE?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-03T16:35:21.000Z",
+          "score": {
+            "total": 31,
+            "parts": {
+              "japan": 5,
+              "global": 3,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "銃撃",
+              "meaning": "銃で人を撃つこと。米国では銃による事件が多い"
+            },
+            {
+              "word": "逮捕者",
+              "meaning": "警察などに逮捕された人"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
