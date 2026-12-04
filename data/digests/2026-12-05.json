@@ -1,0 +1,1515 @@
+{
+  "date": "2026-12-05",
+  "generatedAt": "2026-12-04T22:01:47.000Z",
+  "headline": [
+    "米雇用統計が予想外の減少。利上げ観測が後退し、円高ドル安に",
+    "AI関連株の売りで米ナスダック2.4％安、日経平均も2.7％下落",
+    "楽天証券が被害補償を検討、LINEヤフーでは最長7年の情報流出"
+  ],
+  "markets": [
+    {
+      "symbol": "^N225",
+      "name": "日経平均",
+      "price": 59944.73,
+      "change": -688.0004687499968,
+      "changePercent": -1.134701444963939
+    },
+    {
+      "symbol": "^GSPC",
+      "name": "S&P 500",
+      "price": 7297.07,
+      "change": -108.90998046875029,
+      "changePercent": -1.4705681186820734
+    },
+    {
+      "symbol": "^IXIC",
+      "name": "NASDAQ",
+      "price": 24186.78,
+      "change": -586.2395312500012,
+      "changePercent": -2.366443583958296
+    },
+    {
+      "symbol": "^DJI",
+      "name": "NYダウ",
+      "price": 50760.79,
+      "change": -396.0810937499991,
+      "changePercent": -0.7742480829684473
+    },
+    {
+      "symbol": "JPY=X",
+      "name": "ドル円",
+      "price": 160.708,
+      "change": 0.1299970703124984,
+      "changePercent": 0.08095571494273746
+    }
+  ],
+  "categories": [
+    {
+      "id": "economy",
+      "name": "経済",
+      "items": [
+        {
+          "title": "高速道路の深夜割引、来年2月4日から変更",
+          "summary": [
+            "高速道路の深夜割引が、来年2月4日0時から変わることが決まった",
+            "午後10時〜翌午前5時に走った分だけが3割引きの対象になる",
+            "割引は後から戻ってくる「後日還元」の方式に変わる"
+          ],
+          "source": "読売新聞",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1SNk5yQ0RuVU1RdnVuMDFYRFpnd2Q0VXpGdHM3LTRvYmtuajdkRjd4ODJoZGUzcWtqNlJZUHBLMDZXWHBpbkhQeTY5dU1Sazg1R2NWWFFnaUo0WGJPRUVjQ1licGE?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-04T17:13:00.000Z",
+          "insight": {
+            "angle": "影響を受ける人",
+            "what": "高速道路の深夜割引のルールが来年2月4日から変わります。午後10時から翌午前5時までに走った分だけが3割引きになり、割引分は後から戻ってくる方式になります。",
+            "why": "これまでの深夜割引は、深夜の時間帯に少しでも高速道路にいれば全体の料金が割り引かれる仕組みだったため、割引を受けようと料金所の手前で時間待ちをする車が並ぶ問題が指摘されてきました。走った時間に応じて割り引く形にすることで、こうした混雑を減らす狙いがあるとみられます。",
+            "points": [
+              {
+                "label": "夜に走るトラック運転手",
+                "text": "深夜帯の外を走った分は割引されなくなり、運行の時間の組み方によっては実質の料金が上がる可能性がある",
+                "level": "大",
+                "when": "数カ月後"
+              },
+              {
+                "label": "物流会社",
+                "text": "高速代の負担が変わるため、運行計画の見直しが必要になりそう。コストが上がれば運賃に影響することも",
+                "level": "中",
+                "when": "数カ月後"
+              },
+              {
+                "label": "夜に車で出かける人",
+                "text": "帰省や旅行で深夜に走る人も、割引の対象時間と還元の受け取り方を確かめておく必要がある",
+                "level": "小",
+                "when": "数カ月後"
+              }
+            ],
+            "watch": "2月4日の変更に向けた、NEXCO各社の還元方法の詳しい案内が注目点"
+          },
+          "score": {
+            "total": 85,
+            "parts": {
+              "people": 30,
+              "money": 30,
+              "certainty": 10,
+              "outlook": 5,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "深夜割引",
+              "meaning": "高速道路を夜中に走る車の料金を安くする仕組み。夜の物流を支える目的がある"
+            },
+            {
+              "word": "後日還元",
+              "meaning": "料金を払ったあとで、割引分をポイントなどで後から戻す方式"
+            }
+          ]
+        },
+        {
+          "title": "楽天証券、情報漏えいの被害に補償を検討",
+          "summary": [
+            "楽天証券が、顧客情報の漏えいで資産に被害が出た場合の補償を検討",
+            "顧客の資産残高の情報も168万件分が流出していた",
+            "調査チームに外部の専門家を入れ、対策の不十分さも指摘された"
+          ],
+          "source": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/pickup/6605053?source=rss",
+          "region": "国内",
+          "publishedAt": "2026-12-04T09:52:30.000Z",
+          "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/12/4/5eb94e18ca7a449c8d9dc07cb6af720f15b9d36714805f101c07fbeaff5a1a07.jpg",
+          "insight": {
+            "angle": "影響を受ける人",
+            "what": "楽天証券から顧客情報が漏れた問題で、同社は預けている資産に被害が出た場合に補償することを検討すると発表しました。資産残高の情報も168万件分が流出していました。",
+            "why": "報道によると、社内の規定に反して本物の顧客情報を検証用の環境で使い、そこでの設定に漏れがあったことが原因とされています。証券口座は老後資金やNISAの資産を預ける場所でもあるため、情報が悪用されて不正な取引に使われることへの不安が高まっています。",
+            "points": [
+              {
+                "label": "楽天証券の利用者",
+                "text": "資産残高まで知られたことで、詐欺メールや不正ログインの標的になるおそれがある。パスワード変更や二段階認証の確認が大切",
+                "level": "大",
+                "when": "すぐ"
+              },
+              {
+                "label": "NISAで投資する人",
+                "text": "証券会社選びで安全対策を重視する人が増えそう。補償の範囲がはっきりするまで不安が続く可能性",
+                "level": "中",
+                "when": "数カ月後"
+              },
+              {
+                "label": "ほかの証券会社",
+                "text": "管理の不備が問われたことで、業界全体でデータの扱いの見直しが進む可能性がある",
+                "level": "小",
+                "when": "数カ月後"
+              }
+            ],
+            "watch": "補償の範囲と、一律の見舞金を出すかどうかの判断が注目点"
+          },
+          "score": {
+            "total": 70,
+            "parts": {
+              "people": 30,
+              "money": 15,
+              "certainty": 5,
+              "outlook": 10,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "顧客情報",
+              "meaning": "会社が持っている客の名前や連絡先、取引の内容などの情報"
+            },
+            {
+              "word": "外部の専門家",
+              "meaning": "その会社に属していない、セキュリティーなどに詳しい人。中立の立場で調べる役"
+            }
+          ]
+        },
+        {
+          "title": "備蓄米の保管期間、3年に短縮する方針",
+          "summary": [
+            "政府が備蓄米を保管する期間を3年に短くする方針を示した",
+            "備蓄米は不作などに備えて国が蓄えておくコメ",
+            "古くなる前に入れ替えることで品質を保ちやすくなるとみられる"
+          ],
+          "source": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/pickup/6605068?source=rss",
+          "region": "国内",
+          "publishedAt": "2026-12-04T13:29:28.000Z",
+          "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/12/4/8c5afe43225fe5f28b1af4a5869d19a07c83f9f5a0b9436a4fa88e215843a676.jpg",
+          "insight": {
+            "angle": "影響を受ける人",
+            "what": "国がためておくコメ「備蓄米」について、保管する期間を3年に短くする方針が示されました。",
+            "why": "備蓄米は不作や災害に備えて国が買い入れて倉庫に置いておくコメです。保管期間が長いと味や品質が落ちやすく、放出したときに使い道が限られることがあります。期間を短くして入れ替えを早めれば、いざというときに食べやすいコメを出せるようになる可能性がありますが、そのぶん買い入れや売却の回数が増え、費用がかかることも考えられます。",
+            "points": [
+              {
+                "label": "コメを買う家計",
+                "text": "品質のよい備蓄米を早めに市場に出せれば、コメが足りないときの値上がりを抑える助けになる可能性がある",
+                "level": "中",
+                "when": "数年後"
+              },
+              {
+                "label": "コメ農家",
+                "text": "国の買い入れの頻度が変われば、作ったコメの売り先や値段に影響が出ることがある",
+                "level": "中",
+                "when": "数年後"
+              },
+              {
+                "label": "納税者",
+                "text": "入れ替えが増えると保管・売却の費用がかさみ、税金の使い方が問われる可能性がある",
+                "level": "小",
+                "when": "数年後"
+              }
+            ],
+            "watch": "方針がいつから実施され、買い入れ量がどう変わるかが焦点"
+          },
+          "score": {
+            "total": 68,
+            "parts": {
+              "people": 40,
+              "money": 15,
+              "certainty": 5,
+              "outlook": 5,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "備蓄米",
+              "meaning": "凶作や災害でコメが足りなくなるときに備えて、国が倉庫に蓄えておくコメ"
+            }
+          ]
+        },
+        {
+          "title": "米雇用統計、就業者数が予想外の減少",
+          "summary": [
+            "米国の11月の雇用統計で、就業者数が6000人の減少に転じた",
+            "市場は増加を予想しており、予想を下回った",
+            "来年の米利上げ観測が後退し、円高ドル安が進んだ"
+          ],
+          "source": "NHKニュース",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1KeVFYVU5aZVNySXdlRXBtdEh1UHRXWFJMLWRGeTI3Y0xsU2FOODJDQzhKUHQ1Y2tPTlFEaTU4LWxwTEJ4SDRtZ1gyZ0xDX08tYUdRTWRZc202T0lhRFh3?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-04T15:41:00.000Z",
+          "insight": {
+            "angle": "日本への影響",
+            "what": "アメリカの11月の雇用統計で、働く人の数が前の月より6000人減りました。市場は増えると予想していたため驚きをもって受け止められ、ドルが売られて円高ドル安になりました。",
+            "why": "アメリカの景気が強いと、物価の上昇を抑えるために金利が上がりやすく、金利の高いドルが買われて円安が進みます。今回は雇用が弱かったため、来年の利上げ観測が後退し、ドルを持つ魅力が下がったと受け止められました。ただし報道では「雇用市場が崩れているわけではない」との見方もあります。",
+            "points": [
+              {
+                "label": "円相場",
+                "text": "1ドル＝160円台の円安に歯止めがかかるきっかけになる可能性がある。ただ流れが変わるかはまだ不透明",
+                "level": "大",
+                "when": "すぐ"
+              },
+              {
+                "label": "ガソリン・食品価格",
+                "text": "円高が進めば輸入品の値段が下がり、家計の負担が和らぐ可能性がある",
+                "level": "中",
+                "when": "数カ月後"
+              },
+              {
+                "label": "輸出企業",
+                "text": "円高は海外での稼ぎが円で目減りするため、自動車など輸出企業の利益には逆風になりやすい",
+                "level": "中",
+                "when": "数カ月後"
+              }
+            ],
+            "watch": "次の米金融政策の会合で、FRBが雇用の弱さをどう判断するかが注目点"
+          },
+          "score": {
+            "total": 85,
+            "parts": {
+              "japan": 35,
+              "global": 20,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "雇用統計",
+              "meaning": "アメリカで働く人の数や失業率をまとめた毎月の統計。景気の強さを見る重要な数字"
+            },
+            {
+              "word": "利上げ",
+              "meaning": "中央銀行が金利を引き上げること。物価の上昇を抑える効果があるが、景気は冷えやすい"
+            },
+            {
+              "word": "円高ドル安",
+              "meaning": "円の値打ちが上がり、ドルの値打ちが下がること。輸入品が安くなりやすい"
+            }
+          ]
+        },
+        {
+          "title": "ビットコイン5万ドル割れ、約3年ぶりの安値",
+          "summary": [
+            "ビットコインが5万ドルを割り込み、約3年ぶりの安値になった",
+            "AIで暗号が破られるとの不安が続き、売りが広がっている",
+            "保有者が損を確定した額は1日約6400億円と過去最大に"
+          ],
+          "source": "CoinPost",
+          "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE83X3VpVE9SdWNsYnlLVmxpNzh0X2ZDa29IbWlSbm1NQ1VCTHVWTFBWbEdhUFMzbHBablI5MGNCNHFJSGc?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-04T13:00:56.000Z",
+          "insight": {
+            "angle": "日本への影響",
+            "what": "暗号資産のビットコインの値段が5万ドルを下回り、約3年ぶりの安さになりました。保有者が売って損を確定した額は1日で約6400億円と過去最大になりました。",
+            "why": "AIや新しいコンピューターの進歩で、ビットコインを守っている暗号が破られるのではないかという不安が広がっています。米国の政府機関や大手IT企業が新しい暗号への移行を呼びかけたことも、不安を強めたとみられます。一方で、新しい暗号に対応した「耐量子」の資産には買いが入っているとの報道もあります。",
+            "points": [
+              {
+                "label": "日本の個人投資家",
+                "text": "暗号資産を持つ人は資産が目減りしている。値動きが激しく、さらに下がるおそれもある",
+                "level": "中",
+                "when": "すぐ"
+              },
+              {
+                "label": "日本の株価",
+                "text": "暗号資産の急落は投資家の不安心理を強め、ハイテク株などの売りにつながることがある",
+                "level": "小",
+                "when": "すぐ"
+              },
+              {
+                "label": "ネットの安全",
+                "text": "暗号の切り替えは銀行やネットサービスにも関わる話で、日本企業も対応を迫られる可能性がある",
+                "level": "小",
+                "when": "数年後"
+              }
+            ],
+            "watch": "暗号を新しい方式に切り替える動きが進み、売りが落ち着くかが焦点"
+          },
+          "score": {
+            "total": 70,
+            "parts": {
+              "japan": 20,
+              "global": 20,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "ビットコイン",
+              "meaning": "インターネット上でやり取りされる代表的な暗号資産（仮想通貨）。値動きが大きい"
+            },
+            {
+              "word": "暗号",
+              "meaning": "情報を他人に読めないように変換する技術。ビットコインの取引の安全もこれで守られている"
+            },
+            {
+              "word": "耐量子",
+              "meaning": "将来の高性能なコンピューターでも破られにくいように作られた暗号の性質"
+            }
+          ]
+        },
+        {
+          "title": "OECD、AI発の市場急落と中東戦争に警鐘",
+          "summary": [
+            "経済協力開発機構（OECD）が世界経済の見通しを発表した",
+            "AI関連株の急落が世界の成長の足を引っ張るおそれを警告",
+            "中東の戦争の影響にも注意を促し「余力は薄れている」とした"
+          ],
+          "source": "The Guardian",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQSEhVRVhaYy12YjNwakljZGRDNVNGNXE5ekxRRGNrRGh4TkZvUHc0Nk05X2ROZXFTUllRcEIwY3VWLWtvTk1vVjZ6UUloanVQc1lfenRYOTBSUzZVeE9SMDJva0pVa3VMS0NSQU5qaXhrTFluU1VlX1hHYUNHZHU5Z3dsTDNfS01zTmYwMVRKeFBfczN3TklFUEdIOA?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-04T19:14:00.000Z",
+          "insight": {
+            "angle": "日本への影響",
+            "what": "先進国が集まる国際機関OECDが、世界経済はAI関連株の急落や中東の戦争の影響という危険を抱えていると警告しました。一方で、エネルギー価格の上昇に耐えているとして成長見通しは引き上げたとの報道もあります。",
+            "why": "ここ数年の株高はAI関連の企業がけん引してきました。その期待がしぼんで株価が大きく下がると、投資や消費が冷え込み、経済全体が減速するおそれがあります。中東の戦争は原油などエネルギー価格を押し上げる要因で、各国が景気の落ち込みに対応する余力が少なくなっていると指摘されています。",
+            "points": [
+              {
+                "label": "日本の株価",
+                "text": "AI関連株が下がると、日本の半導体関連の株も売られやすく、日経平均の重しになる可能性がある",
+                "level": "中",
+                "when": "すぐ"
+              },
+              {
+                "label": "ガソリン・電気代",
+                "text": "中東の戦争が長引くと原油価格が上がり、日本のガソリンや電気代が高くなるおそれがある",
+                "level": "中",
+                "when": "数カ月後"
+              },
+              {
+                "label": "輸出企業",
+                "text": "世界経済が減速すると海外での売れ行きが落ち、日本の輸出企業の業績に影響する可能性がある",
+                "level": "小",
+                "when": "数カ月後"
+              }
+            ],
+            "watch": "AI関連株の下落が続くかと、中東情勢の行方が注目点"
+          },
+          "score": {
+            "total": 60,
+            "parts": {
+              "japan": 20,
+              "global": 20,
+              "timing": 5,
+              "certainty": 5,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "経済協力開発機構（OECD）",
+              "meaning": "日本や欧米など先進国を中心とする38カ国が加盟する国際機関。経済の分析や提言を行う"
+            },
+            {
+              "word": "成長見通し",
+              "meaning": "これから世界や国の経済がどれくらい大きくなるかの予想"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "politics",
+      "name": "政治",
+      "items": [
+        {
+          "title": "中低所得者への支援、最大10万円で調整",
+          "summary": [
+            "政府が中低所得者への支援策を調整している",
+            "支給額は最大10万円とする方向で検討が進んでいる",
+            "詳しい対象や時期は今後決まる見通し"
+          ],
+          "source": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/pickup/6605020?source=rss",
+          "region": "国内",
+          "publishedAt": "2026-12-04T03:46:37.000Z",
+          "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/12/4/dcaafc4755141821146c8938519f564368ad3bb2d40b5607ca81e5163ef75e4a.jpg",
+          "insight": {
+            "angle": "影響を受ける人",
+            "what": "政府が、所得が中くらいから低めの人を支える策として、最大10万円を支給する方向で調整していることが分かりました。",
+            "why": "食品や光熱費などの値上がりが続くなか、収入に余裕が少ない世帯ほど家計の負担が重くなっています。政府は物価高への対策として給付などの支援を検討しており、所得に応じて支援を手厚くする考えとみられます。ただ、誰を対象にするか、いつ配るかなどはまだ決まっていない段階です。",
+            "points": [
+              {
+                "label": "所得が低めの世帯",
+                "text": "対象になれば最大10万円の支援を受けられる可能性がある。物価高で苦しい家計の助けになりそう",
+                "level": "大",
+                "when": "数カ月後"
+              },
+              {
+                "label": "子育て世帯",
+                "text": "世帯の人数で金額が変わる仕組みになるかどうかで、受け取れる額が左右される可能性",
+                "level": "中",
+                "when": "数カ月後"
+              },
+              {
+                "label": "納税者",
+                "text": "大きな予算が必要になるため、財源をどう確保するかが議論になりそう",
+                "level": "小",
+                "when": "数年後"
+              }
+            ],
+            "watch": "対象となる所得の線引きと、支給の時期がいつ決まるかが焦点"
+          },
+          "score": {
+            "total": 78,
+            "parts": {
+              "people": 30,
+              "money": 30,
+              "certainty": 5,
+              "outlook": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "中低所得者",
+              "meaning": "所得が平均より低め、またはそれに近い人。物価高の影響を受けやすい"
+            }
+          ]
+        },
+        {
+          "title": "防衛費の総額、首相が来週にも表明へ",
+          "summary": [
+            "今後の防衛費の総額について、首相が来週にも表明する見通し",
+            "防衛力の強化に向けた予算の大枠が示されることになる",
+            "財源の確保が大きな課題になりそう"
+          ],
+          "source": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/pickup/6605073?source=rss",
+          "region": "国内",
+          "publishedAt": "2026-12-04T14:07:22.000Z",
+          "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/12/4/ffdab642a3f6bca3b5120f643ff2270581585bfbf4748a2920083e0944e5dc0a.jpg",
+          "insight": {
+            "angle": "影響を受ける人",
+            "what": "国を守るための予算である防衛費について、今後の総額を首相が来週にも表明する見通しになりました。",
+            "why": "周辺の国の軍事的な動きが活発になり、政府は防衛力の強化を進めてきました。どれくらいの予算を使うかの総額は、装備の買い入れや自衛隊の体制づくりの計画の土台になります。金額が大きくなるほど、増税や国債などでお金をどう用意するかが問題になります。",
+            "points": [
+              {
+                "label": "納税者",
+                "text": "防衛費が増えれば、その財源として税金の負担が増える可能性がある",
+                "level": "中",
+                "when": "数年後"
+              },
+              {
+                "label": "防衛関連の企業",
+                "text": "装備品の発注が増えれば、造船や電機などの企業の仕事が増える可能性",
+                "level": "中",
+                "when": "数年後"
+              },
+              {
+                "label": "ほかの予算を使う人",
+                "text": "防衛にお金を回すぶん、社会保障などほかの分野の予算が圧迫されるとの懸念もある",
+                "level": "小",
+                "when": "数年後"
+              }
+            ],
+            "watch": "首相が示す総額の水準と、財源をどう説明するかが注目点"
+          },
+          "score": {
+            "total": 73,
+            "parts": {
+              "people": 40,
+              "money": 15,
+              "certainty": 5,
+              "outlook": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "防衛費",
+              "meaning": "自衛隊の装備や人件費など、国を守るために使うお金"
+            }
+          ]
+        },
+        {
+          "title": "文科相、パーティーへの高市氏の出席認める",
+          "summary": [
+            "文部科学相が、パーティーに高市氏が出席していたことを認めた",
+            "政治家のパーティーをめぐっては説明が求められている",
+            "国会などで追及が続く可能性がある"
+          ],
+          "source": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/pickup/6605024?source=rss",
+          "region": "国内",
+          "publishedAt": "2026-12-04T05:00:15.000Z",
+          "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/12/4/e03daf5ea30e4e9f836269cea76440d28dcdf7d4e923b99fb8856099c2b98afe.jpg",
+          "insight": {
+            "angle": "影響を受ける人",
+            "what": "文部科学相が、自身に関わるパーティーに高市氏が出席していたことを認めました。",
+            "why": "政治家の資金集めのパーティーは、お金の流れが見えにくいとして、これまでも問題になってきました。首相がどのように関わっていたかは政権への信頼にも関わるため、事実関係の説明が求められています。今回の報道は見出しだけの情報で、詳しい経緯はまだはっきりしていません。",
+            "points": [
+              {
+                "label": "有権者",
+                "text": "政治とお金の問題への説明しだいで、内閣への支持が揺らぐ可能性がある",
+                "level": "小",
+                "when": "数カ月後"
+              },
+              {
+                "label": "国会",
+                "text": "野党が追及を強めれば、ほかの法案の審議の日程に影響することもある",
+                "level": "小",
+                "when": "すぐ"
+              }
+            ],
+            "watch": "国会で詳しい説明が求められるか、追加の事実が出てくるかが注目点"
+          },
+          "score": {
+            "total": 18,
+            "parts": {
+              "people": 5,
+              "money": 0,
+              "certainty": 5,
+              "outlook": 5,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "文部科学相",
+              "meaning": "学校教育や科学技術、スポーツなどを担当する大臣"
+            },
+            {
+              "word": "パーティー",
+              "meaning": "政治家が開く資金集めの会。参加費が政治活動の資金になる"
+            }
+          ]
+        },
+        {
+          "title": "トランプ氏、エヌビディアのフアン氏を擁護",
+          "summary": [
+            "トランプ米大統領が、議会で追及されたフアンCEOを擁護した",
+            "半導体を「世界で最も強力な兵器」と呼び、守る必要があると発言",
+            "前日に議会でエヌビディアCEOが厳しく問いただされていた"
+          ],
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
+          "region": "海外",
+          "publishedAt": "2026-12-04T21:13:36.000Z",
+          "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/82d3/live/a79b13e0-efea-11f1-94e8-f5fc2bd6120d.jpg",
+          "insight": {
+            "angle": "日本への影響",
+            "what": "アメリカ議会で中国への半導体の密輸をめぐり厳しく追及されたエヌビディアのフアンCEOを、トランプ大統領がかばいました。大統領は半導体を「世界で最も強力な兵器」と呼び、フアン氏は守られるべきだと述べました。",
+            "why": "AI向けの半導体は軍事にも使えるため、アメリカは中国への輸出を制限しています。エヌビディアの製品が中国に流れていたとして議会では批判が高まっていますが、大統領は半導体をアメリカの国力の柱と見ており、主要企業のトップを守る姿勢を見せたとみられます。",
+            "points": [
+              {
+                "label": "日本の株価",
+                "text": "エヌビディアをめぐる不透明感が続くと、日本の半導体関連の株も値動きが荒くなる可能性がある",
+                "level": "中",
+                "when": "すぐ"
+              },
+              {
+                "label": "輸出企業",
+                "text": "米国の対中輸出規制が厳しくなれば、半導体の製造装置を売る日本企業にも影響が及ぶ可能性",
+                "level": "中",
+                "when": "数カ月後"
+              },
+              {
+                "label": "日本の外交",
+                "text": "半導体が「兵器」として扱われる流れのなか、日本も米中の間で難しい対応を迫られそう",
+                "level": "小",
+                "when": "数年後"
+              }
+            ],
+            "watch": "議会がフアン氏への追及をさらに強めるか、輸出規制が見直されるかが焦点"
+          },
+          "score": {
+            "total": 70,
+            "parts": {
+              "japan": 20,
+              "global": 20,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "エヌビディア",
+              "meaning": "AIに欠かせない高性能な半導体をつくるアメリカの大企業"
+            },
+            {
+              "word": "CEO",
+              "meaning": "最高経営責任者。会社の経営のトップ"
+            },
+            {
+              "word": "半導体",
+              "meaning": "電気を通したり止めたりできる部品。スマホやAIなどあらゆる電子機器の頭脳になる"
+            }
+          ]
+        },
+        {
+          "title": "ロシアの核研究施設で爆発、5人死亡",
+          "summary": [
+            "ロシアの核兵器の開発・研究施設で爆発があり、5人が死亡した",
+            "当局は「脅威はない」と説明している",
+            "詳しい原因などは明らかになっていない"
+          ],
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
+          "region": "海外",
+          "publishedAt": "2026-12-04T18:19:52.000Z",
+          "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/7e8a/live/ca0dab10-eff7-11f1-99b6-a35a62fa4264.jpg",
+          "insight": {
+            "angle": "日本への影響",
+            "what": "ロシアの核兵器の開発や研究をしている施設で爆発が起き、5人が亡くなりました。ロシアの当局は周りへの「脅威はない」としています。",
+            "why": "核兵器の研究施設は国の安全保障の中心で、どんな作業中の事故だったのか外から確かめるのは難しい場所です。ウクライナでの戦争が続くなか、ロシアの核をめぐる動きには世界が神経をとがらせています。放射性物質が漏れたかどうかについても、今後の情報が注目されます。",
+            "points": [
+              {
+                "label": "安全保障",
+                "text": "ロシアの核の管理体制への不安が高まれば、北東アジアを含む安全保障の議論に影響する可能性がある",
+                "level": "小",
+                "when": "数年後"
+              },
+              {
+                "label": "日本の外交",
+                "text": "事故の情報公開を国際社会がロシアに求める動きに、日本も加わる可能性がある",
+                "level": "小",
+                "when": "数カ月後"
+              }
+            ],
+            "watch": "放射性物質の漏れの有無など、ロシア側の追加の説明があるかが注目点"
+          },
+          "score": {
+            "total": 48,
+            "parts": {
+              "japan": 5,
+              "global": 20,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "核兵器",
+              "meaning": "核分裂などの力を使った、非常に大きな破壊力を持つ兵器"
+            }
+          ]
+        },
+        {
+          "title": "ボルトン元補佐官、機密の扱いで禁錮6カ月",
+          "summary": [
+            "トランプ氏の元安全保障担当の補佐官ボルトン氏に禁錮6カ月の判決",
+            "高官の会議などを記した日記の内容を家族に共有していた",
+            "機密情報の扱いを誤ったとして収監された"
+          ],
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
+          "region": "海外",
+          "publishedAt": "2026-12-04T20:13:49.000Z",
+          "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/6c25/live/524418d0-f015-11f1-99b6-a35a62fa4264.jpg",
+          "insight": {
+            "angle": "日本への影響",
+            "what": "トランプ氏の1期目に国の安全保障を担当する補佐官だったボルトン氏が、機密情報の扱いを誤ったとして禁錮6カ月の判決を受け、収監されました。",
+            "why": "ボルトン氏は高官との会議や説明の内容を日記に書き、それを家族と共有していたとされます。ボルトン氏は退任後、トランプ氏を強く批判してきた人物で、裁判の行方は政治的にも注目されていました。アメリカ政治の対立の深さを映す出来事とも言えます。",
+            "points": [
+              {
+                "label": "日本の外交",
+                "text": "ボルトン氏は北朝鮮問題などで日本とも関わりが深かった。米政権の内情をめぐる議論が続く可能性",
+                "level": "小",
+                "when": "数カ月後"
+              },
+              {
+                "label": "安全保障",
+                "text": "機密の管理が厳しく問われる流れは、日米の情報共有のルールづくりにも関わる",
+                "level": "小",
+                "when": "数年後"
+              }
+            ],
+            "watch": "判決に対する控訴の有無や、米政界の反応が注目点"
+          },
+          "score": {
+            "total": 38,
+            "parts": {
+              "japan": 5,
+              "global": 10,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "ボルトン",
+              "meaning": "トランプ政権1期目で国家安全保障担当の大統領補佐官を務めた人物"
+            },
+            {
+              "word": "機密情報",
+              "meaning": "国の安全に関わるため、限られた人しか見てはいけない情報"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "name": "テクノロジー",
+      "items": [
+        {
+          "title": "LINEヤフー、最長7年にわたり情報流出",
+          "summary": [
+            "LINEヤフーで、利用者の情報が最長7年にわたり外部に流出していた",
+            "Yahoo!メールで名前や件名を無断で広告業者などに送っていた",
+            "原因は設定の不備で、不正利用は確認されていないという"
+          ],
+          "source": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/pickup/6605057?source=rss",
+          "region": "国内",
+          "publishedAt": "2026-12-04T12:19:34.000Z",
+          "image": "https://s.yimg.jp/images/news-web/versions/20261204-cfd3c3b/all/images/ogp_default.png",
+          "score": {
+            "total": 55,
+            "parts": {
+              "people": 30,
+              "money": 0,
+              "certainty": 10,
+              "outlook": 5,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "LINEヤフー",
+              "meaning": "LINEとヤフーが一緒になった会社。メッセージアプリやYahoo!のサービスを運営する"
+            },
+            {
+              "word": "設定の不備",
+              "meaning": "システムの設定に誤りや抜けがあること。意図せず情報が見えたり送られたりする原因になる"
+            }
+          ]
+        },
+        {
+          "title": "パスキーを導入した企業・サービスが120超に",
+          "summary": [
+            "パスワードの代わりに使う「パスキー」の導入が国内で120を超えた",
+            "フィッシング詐欺を防ぐ手段として注目されている",
+            "特に証券会社からの関心が高まっている"
+          ],
+          "source": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/pickup/6605071?source=rss",
+          "region": "国内",
+          "publishedAt": "2026-12-04T13:44:31.000Z",
+          "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/12/4/18e29a8e64341ab1f7c9020e1fd3775aa9736adb7838bd85f9ec64f64404f0d4.jpg",
+          "score": {
+            "total": 55,
+            "parts": {
+              "people": 30,
+              "money": 0,
+              "certainty": 10,
+              "outlook": 5,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "パスキー",
+              "meaning": "パスワードの代わりに、スマホの指紋や顔認証などでログインする仕組み。盗まれにくい"
+            },
+            {
+              "word": "フィッシング詐欺",
+              "meaning": "本物そっくりの偽サイトに誘い込み、IDやパスワードを盗み取る詐欺"
+            }
+          ]
+        },
+        {
+          "title": "ZOZO、取引先1506社の口座情報も漏えい",
+          "summary": [
+            "ZOZOが、取引先1506社の振込口座の情報も漏えいしたと発表した",
+            "開発環境のデータベースから取引先や従業員の情報が流出した",
+            "先に最大594万人分の注文情報が漏えいした可能性を公表していた"
+          ],
+          "source": "ITmedia",
+          "url": "https://www.itmedia.co.jp/news/article/2612/04/2000003745/",
+          "region": "国内",
+          "publishedAt": "2026-12-04T11:17:16.000Z",
+          "image": "https://www.itmedia.co.jp/news/article/ogp/2612/04/2000003745/10013844/2048",
+          "score": {
+            "total": 48,
+            "parts": {
+              "people": 30,
+              "money": 0,
+              "certainty": 10,
+              "outlook": 5,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "開発環境",
+              "meaning": "システムを作ったり試したりするための場所。本番とは別に用意される"
+            },
+            {
+              "word": "データベース",
+              "meaning": "たくさんの情報を整理して保存し、すぐ取り出せるようにした仕組み"
+            }
+          ]
+        },
+        {
+          "title": "米で新法成立、データセンター建設の許認可が変わる",
+          "summary": [
+            "米国で、データセンターなどの建設の許認可を大きく変える法律ができた",
+            "新しく成立した「BAAJA」と呼ばれる超党派の法律",
+            "データセンターやスタートアップの事業に大きな影響が出そう"
+          ],
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/04/data-centers-and-startups-face-big-changes-with-new-permitting-bill/",
+          "region": "海外",
+          "publishedAt": "2026-12-04T14:14:01.000Z",
+          "image": "https://techcrunch.com/wp-content/uploads/2024/08/GettyImages-950173010.jpg?resize=1200,861",
+          "score": {
+            "total": 58,
+            "parts": {
+              "japan": 20,
+              "global": 20,
+              "timing": 5,
+              "certainty": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "データセンター",
+              "meaning": "たくさんのコンピューターを置き、ネットのサービスやAIを動かす施設"
+            },
+            {
+              "word": "許認可",
+              "meaning": "建物を建てたり事業をしたりするのに必要な、国や自治体の許可"
+            },
+            {
+              "word": "スタートアップ",
+              "meaning": "新しい技術やアイデアで急成長を目指す、できて間もない会社"
+            }
+          ]
+        },
+        {
+          "title": "米ドアダッシュ、AIツールで不正アクセスされる",
+          "summary": [
+            "米宅配サービスのドアダッシュが、11月のサイバー攻撃で情報流出を公表",
+            "利用者の住所や連絡先の情報が漏れた",
+            "攻撃者は「自動化されたAIツール」を使って侵入したという"
+          ],
+          "source": "The Verge",
+          "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
+          "region": "海外",
+          "publishedAt": "2026-12-04T13:57:34.000Z",
+          "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/23999787/acastro_STK073_01.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+          "score": {
+            "total": 38,
+            "parts": {
+              "japan": 5,
+              "global": 10,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "ドアダッシュ",
+              "meaning": "アメリカの大手の料理宅配サービス"
+            },
+            {
+              "word": "サイバー攻撃",
+              "meaning": "ネットを通じて他人のコンピューターに侵入したり、壊したりする攻撃"
+            }
+          ]
+        },
+        {
+          "title": "インド、海外投資家向けの税ルールを明確に",
+          "summary": [
+            "インドが、海外のスタートアップ投資家向けの税のルールを明確にした",
+            "租税条約の優遇をどう受けるかの手順がはっきりした",
+            "米投資会社タイガー・グローバルの件を受け、業界が働きかけていた"
+          ],
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/04/india-gives-global-startup-investors-a-clearer-tax-playbook-after-tiger-global-setback/",
+          "region": "海外",
+          "publishedAt": "2026-12-04T20:51:06.000Z",
+          "image": "https://techcrunch.com/wp-content/uploads/2026/12/parliament-house-india-GettyImages-1257871032.jpg?w=1024",
+          "score": {
+            "total": 33,
+            "parts": {
+              "japan": 5,
+              "global": 10,
+              "timing": 5,
+              "certainty": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "租税条約",
+              "meaning": "国と国の間で、税金を二重に取られないように決めた約束"
+            },
+            {
+              "word": "スタートアップ",
+              "meaning": "新しい技術やアイデアで急成長を目指す、できて間もない会社"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "name": "AI",
+      "items": [
+        {
+          "title": "横河電機、生産スケジューラのフレクシェを子会社化",
+          "summary": [
+            "横河電機が、生産スケジューラ「FLEXSCHE」のフレクシェを買収し子会社化した",
+            "20年以上の協業をもとに、世界向けの提供体制を整える",
+            "AI活用で製品の競争力を高める方針"
+          ],
+          "source": "ITmedia AI+",
+          "url": "https://monoist.itmedia.co.jp/mn/articles/2612/04/news081.html",
+          "region": "国内",
+          "publishedAt": "2026-12-04T07:00:00.000Z",
+          "image": "https://image.itmedia.co.jp/mn/articles/2612/04/cover_news081.jpg",
+          "score": {
+            "total": 33,
+            "parts": {
+              "people": 15,
+              "money": 0,
+              "certainty": 10,
+              "outlook": 5,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "生産スケジューラ",
+              "meaning": "工場で、何をいつどの機械で作るかの計画を自動で立てるソフト"
+            },
+            {
+              "word": "子会社化",
+              "meaning": "ほかの会社の株を多く買い、自分の会社の傘下に入れること"
+            }
+          ]
+        },
+        {
+          "title": "製造業の生成AI、普及は8割も利益向上は道半ば",
+          "summary": [
+            "製造業の生成AI活用の調査で、普及率は約8割に達した",
+            "仕事は便利になったと感じる人が多い",
+            "ただ利益やROIの底上げには至っていないという"
+          ],
+          "source": "Infoseek",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE56ejNMZDZIdmI3QTlPaV92OW1YSHRzZWVORktkcFJsaFFyeGVDX05ZRDktVm81YllrUE95a3dmVDZVNTh1Wi1uSUp1blFOcjRPV3pPdFBEcC1yUFBXUE1wRTJpZVhTM3lIUlVTQzB2T0FyUQ?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-04T16:40:00.000Z",
+          "score": {
+            "total": 33,
+            "parts": {
+              "people": 15,
+              "money": 0,
+              "certainty": 10,
+              "outlook": 5,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "生成AI",
+              "meaning": "文章や画像などを新しく作り出すAI。ChatGPTなどが代表例"
+            },
+            {
+              "word": "ROI",
+              "meaning": "投資したお金に対して、どれだけの利益が返ってきたかを示す割合"
+            }
+          ]
+        },
+        {
+          "title": "TBS、生成AIで動画広告の効果を高める",
+          "summary": [
+            "TBSが生成AIを使って広告の効果を高める取り組みを始めた",
+            "動画配信サービスTVer向けの広告が対象",
+            "効果を高めることで広告の単価を引き上げる狙い"
+          ],
+          "source": "日本経済新聞",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5MVU9QaGJNbHBuckp3MDJqQVI4eGNzbGFuSjY0d0dkTGZDamh2MmJneFNmdkNrYVNjZnc5V0JBU3JMVkcyZnl5SjhDV1pfcGpKWDlzWThNWk03Z3FLLVFZbWVuQkRSRUlscTg1Ug?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-04T07:26:28.000Z",
+          "score": {
+            "total": 33,
+            "parts": {
+              "people": 15,
+              "money": 0,
+              "certainty": 10,
+              "outlook": 5,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "TVer",
+              "meaning": "民放各社の番組を無料で見られる動画配信サービス"
+            },
+            {
+              "word": "単価",
+              "meaning": "1回分や1件あたりの値段。ここでは広告1回あたりの料金"
+            }
+          ]
+        },
+        {
+          "title": "フアン氏は議会でうそ、ウォーレン議員が訴追求める",
+          "summary": [
+            "米上院のウォーレン議員が、フアンCEOは議会でうそをついたと批判",
+            "司法省に刑事訴追を求めることを同僚議員と話し合うという",
+            "公聴会では対中密輸などをめぐり信頼性が厳しく問われた"
+          ],
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
+          "region": "海外",
+          "publishedAt": "2026-12-04T00:14:12.000Z",
+          "image": "https://techcrunch.com/wp-content/uploads/2026/12/Elizabeth-Warren-Nvidia-hearings.png?resize=1200,731",
+          "score": {
+            "total": 65,
+            "parts": {
+              "japan": 20,
+              "global": 20,
+              "timing": 10,
+              "certainty": 5,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "ウォーレン議員",
+              "meaning": "アメリカ民主党の上院議員。大企業への厳しい姿勢で知られる"
+            },
+            {
+              "word": "刑事訴追",
+              "meaning": "犯罪の疑いがある人を裁判にかけること"
+            },
+            {
+              "word": "公聴会",
+              "meaning": "議会が関係者を呼んで話を聞き、問題を調べる場"
+            }
+          ]
+        },
+        {
+          "title": "OpenAI、外部の安全性評価を制限か",
+          "summary": [
+            "OpenAIが社外の評価機関の活動を制限していると、関係者が指摘",
+            "評価機関Apollo Researchの幹部が明らかにした",
+            "社内で外部評価を受け入れる試みに早くも不満が出ている"
+          ],
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+          "region": "海外",
+          "publishedAt": "2026-12-04T21:02:42.000Z",
+          "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2297239919.jpg?resize=1200,800",
+          "score": {
+            "total": 40,
+            "parts": {
+              "japan": 5,
+              "global": 20,
+              "timing": 10,
+              "certainty": 2,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "OpenAI",
+              "meaning": "ChatGPTを開発したアメリカのAI企業"
+            },
+            {
+              "word": "評価機関",
+              "meaning": "AIが危険な使われ方をしないかなどを、開発会社とは別の立場で調べる組織"
+            }
+          ]
+        },
+        {
+          "title": "アリババ、新AIモデル「Qwen4」を無償公開",
+          "summary": [
+            "中国アリババ・クラウドが新しいAIモデル「Qwen4-35B-A3B」を公開",
+            "従来のモデルの約3分の1の大きさで同等の性能をうたう",
+            "誰でも使えるApache 2.0ライセンスで公開した"
+          ],
+          "source": "ITmedia AI+",
+          "url": "https://www.itmedia.co.jp/aiplus/article/2612/04/2000003731/",
+          "region": "海外",
+          "publishedAt": "2026-12-04T07:36:58.000Z",
+          "image": "https://www.itmedia.co.jp/aiplus/article/ogp/2612/04/2000003731/10013823/2048",
+          "score": {
+            "total": 38,
+            "parts": {
+              "japan": 5,
+              "global": 10,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "アリババ・クラウド",
+              "meaning": "中国のIT大手アリババのクラウド事業部門"
+            },
+            {
+              "word": "Apache 2.0ライセンス",
+              "meaning": "ソフトを自由に使ったり改良したりしてよいと認める、代表的な利用条件"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "markets",
+      "name": "株価・マーケット",
+      "items": [
+        {
+          "title": "日経平均は荒い値動き、為替介入への警戒続く",
+          "summary": [
+            "日経平均は大きく上下する荒い値動きとなった",
+            "円安を止めるための為替介入への警戒が根強い",
+            "日経平均は5万9944円と前日より約1665円下げた"
+          ],
+          "source": "日本経済新聞",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9VZnhTWG8xaUViSkc0WXB0UjJHczNETzdqNWlWMnFDSjJ6MmtyTDhKZlpZcmE0S2RocGd3SmNtZ2Q2blVkeEs5dnVaclNwaExCLTdXWmlYa0hhVDYyb1NHdERWVmRCeHliZVY2UQ?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-04T19:00:00.000Z",
+          "score": {
+            "total": 63,
+            "parts": {
+              "people": 30,
+              "money": 15,
+              "certainty": 10,
+              "outlook": 5,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "日経平均",
+              "meaning": "日本を代表する225社の株価をもとに計算する指数。日本の株式市場の動きを表す"
+            },
+            {
+              "word": "為替介入",
+              "meaning": "円が急に安くなりすぎたとき、政府と日銀がドルを売って円を買い、値下がりを抑えること"
+            }
+          ]
+        },
+        {
+          "title": "米ナスダック586ポイント安、OpenAI巡りハイテク株売り",
+          "summary": [
+            "米ナスダック総合指数が586ポイント下げた",
+            "OpenAIをめぐる不安からハイテク株が売られた",
+            "弱い雇用統計もあり、株式市場全体が下落した"
+          ],
+          "source": "Kiplinger",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOQU85YXB0WWtZR3hjRVZjVGFWbko5Vndhd0Q2QUpZcFhfX0Qxb1Q1MVRHWGVsNmhKS2E3M0FZdzl4T2VtLWlmODZNcGNqMzFyR2RNandGdU1ua2ZpenktWkd0T3A5OFhBYlFqb0RqTHR5Vm1qZHloS1g4R0RiVzR6Nmd6YkRuYjAyb1drYUJxaVU4U1FLcWU0dU43TVpSQVlySkltTXJEdkdXR3ZlUFdYZmZwTQ?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-04T21:09:01.000Z",
+          "score": {
+            "total": 85,
+            "parts": {
+              "japan": 35,
+              "global": 20,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "ナスダック総合指数",
+              "meaning": "アメリカのハイテク企業が多く上場するナスダック市場の株価指数"
+            },
+            {
+              "word": "ハイテク株",
+              "meaning": "IT・半導体などの先端技術の会社の株"
+            },
+            {
+              "word": "雇用統計",
+              "meaning": "アメリカで働く人の数や失業率をまとめた毎月の統計"
+            }
+          ]
+        },
+        {
+          "title": "エヌビディアの書類提出遅れで米株下落",
+          "summary": [
+            "エヌビディアの書類提出が遅れたことで米国株が下落した",
+            "AI半導体の主役の動きに市場が敏感に反応した",
+            "詳しい理由は伝えられていない"
+          ],
+          "source": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNeklocFRRaDlZUFI2VEVGNDNEallYUWEyMGQ5ZXRqd1hrWWlNUEEyYVlpdDduXzJZRFozQ2oyU0NiSm1Oa2Z5cE9ESXNYel9zSUFQSm8zN0lRV1pNb1A0aExQWXVaX0NRd0hJLXdQVXNlNTlkQ0JmdkNNZndZSlJBTkhPNA?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-04T15:46:07.000Z",
+          "score": {
+            "total": 58,
+            "parts": {
+              "japan": 20,
+              "global": 20,
+              "timing": 10,
+              "certainty": 5,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "エヌビディア",
+              "meaning": "AIに欠かせない高性能な半導体をつくるアメリカの大企業"
+            },
+            {
+              "word": "米国株",
+              "meaning": "アメリカの株式市場で取引される会社の株"
+            }
+          ]
+        },
+        {
+          "title": "JPモルガン、株価の反発を回復と混同しないよう警告",
+          "summary": [
+            "米金融大手JPモルガンが、株価の反発を本格的な回復と見誤らないよう警告",
+            "過去100年の歴史もその見方を支えるという",
+            "投資家に慎重な姿勢を促す内容"
+          ],
+          "source": "Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPbjg1VHNwQ2hWT2lVV3pCMWE0cmROUVpEYWlwSkhtTGgwQTUtVE1UQ1liLTZNUm91cnlLSDNxLWhEWjhjTXVmS2EwcG41VEFHRWZrb0ZJYzYzRTdONV96NTVySk5IeC1ac3dYeFA4QUlrU0lINTc5VUpVS2hreHNuS0o0WjlVRk5JZWV4Y3BnZlZhMzlmUzA5T1FxTlQ5QQ?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-04T18:03:27.000Z",
+          "score": {
+            "total": 37,
+            "parts": {
+              "japan": 20,
+              "global": 10,
+              "timing": 2,
+              "certainty": 2,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "JPモルガン",
+              "meaning": "アメリカ最大級の銀行・金融グループ"
+            },
+            {
+              "word": "反発",
+              "meaning": "下がっていた株価が一時的に上がること"
+            }
+          ]
+        }
+      ],
+      "comment": "日経平均は5万9944円と前日より約1665円下落。米国はナスダックが2.4％安、S&P500も1.5％安。ドル円は160円台後半"
+    },
+    {
+      "id": "crime",
+      "name": "犯罪・事件",
+      "items": [
+        {
+          "title": "地銀など、詐欺の被害金を早く追跡へ",
+          "summary": [
+            "地方銀行・第二地方銀行が、詐欺の被害金を早く追う取り組みに加わる",
+            "警察庁がつくった枠組みに参加する",
+            "だまし取られたお金の流れを素早く押さえる狙い"
+          ],
+          "source": "ニッキンONLINE",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5FbTA1Z1gxaGQ2SkpmNlExZ2FpcjBuS3k5T29QOGNiMG9XWGJ5anhQZWVSNWZIZmVGWWpUcWtCMDFmQmhKNWM3N215c0hER3pvYkxnSHBB?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-04T19:50:00.000Z",
+          "score": {
+            "total": 68,
+            "parts": {
+              "people": 30,
+              "money": 15,
+              "certainty": 10,
+              "outlook": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "第二地方銀行",
+              "meaning": "もともと相互銀行だった地域の銀行。地方銀行と並んで地域の金融を支える"
+            },
+            {
+              "word": "警察庁",
+              "meaning": "全国の警察をまとめる国の機関"
+            }
+          ]
+        },
+        {
+          "title": "インフルエンサー「あっすん」再逮捕、雇用保険の疑い",
+          "summary": [
+            "インフルエンサーの「あっすん」が再逮捕された",
+            "従業員を雇用保険に加入させなかった疑い",
+            "雇用保険法違反の疑いで調べが進められている"
+          ],
+          "source": "Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1CeFdLUWs2dnpWU2t3LUQwWC1xRE8zMG5vSk9jRlNIWlhFblVhVFN3NnRBMnZRVTU4TmdlUkJIbWhra3RtN2RvR0Uwb0lmeGQyRlVmT1JId1ItSXpHSDhldkdjUEV0RkRNRGRja19IN1NJUDF6NzcyNTVYd3dpOGs?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-04T21:11:37.000Z",
+          "score": {
+            "total": 30,
+            "parts": {
+              "people": 5,
+              "money": 0,
+              "certainty": 10,
+              "outlook": 5,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "インフルエンサー",
+              "meaning": "SNSなどで多くの人に影響を与える発信者"
+            },
+            {
+              "word": "雇用保険",
+              "meaning": "失業したときなどにお金を受け取れる公的な保険。会社は条件を満たす従業員を加入させる義務がある"
+            }
+          ]
+        },
+        {
+          "title": "江戸川区でひき逃げ、ダンプ運転手を逮捕",
+          "summary": [
+            "東京・江戸川区で自転車の男性がダンプカーにひかれ死亡した",
+            "55歳の運転手の男がひき逃げなどの疑いで逮捕された",
+            "男は一時逃げたが「何かに乗り上げた感じ」と自ら通報した"
+          ],
+          "source": "Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAzNkNFNDF4dlJMT1ZoMVBWSkN2Sl9tUVBEekdfYnpCYUJreEVtclJ1ZVZ1T1p0NU1MNGFIWjFWREZPNTJCRTZuTXdlSHVad0lVMF9xdDdkNlRwTEk5M3E1c1N3WWxzcEhodFViZVBFUDR4aXY2djNrbTVLSGQ4elU?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-04T21:30:20.000Z",
+          "score": {
+            "total": 25,
+            "parts": {
+              "people": 5,
+              "money": 0,
+              "certainty": 10,
+              "outlook": 0,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "ひき逃げ",
+              "meaning": "車で人をはねたのに、救護や通報をせずにその場を去ること"
+            }
+          ]
+        },
+        {
+          "title": "米国の特殊詐欺被害、年3兆円に",
+          "summary": [
+            "アメリカの特殊詐欺の被害額が1年で3兆円に達した",
+            "日本などとの連携を強めて対策を進める",
+            "国をまたぐ詐欺グループへの対応が課題になっている"
+          ],
+          "source": "NHKニュース",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5CUzlrbUYzVTVVM0pfRTVYRnA2bENOOTllSmtIY19ESXVFbWFld0VzaXRrdFlzbXloMHFLeTVVXy1zRk5rLVA4ZzdsbFBmME1XNUpXZDk4V0I3SHQya3Y0?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-04T20:22:00.000Z",
+          "score": {
+            "total": 63,
+            "parts": {
+              "japan": 35,
+              "global": 10,
+              "timing": 5,
+              "certainty": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "特殊詐欺",
+              "meaning": "電話やメールで相手をだまし、お金をだまし取る詐欺。オレオレ詐欺などが代表例"
+            }
+          ]
+        },
+        {
+          "title": "米バージニア州、元保安官らを逮捕",
+          "summary": [
+            "米バージニア州チェサピークの元保安官と元副保安官が逮捕された",
+            "州の警察が逮捕した",
+            "容疑の詳しい内容は伝えられていない"
+          ],
+          "source": "13newsnow.com",
+          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPdm9NaE04QlJLYUU5UHBveTdQaDk0ODlxbGhCLTJvQ2ZUYTdlUTctWk5ubjQ3RjdGbkduTlo5TnhwV3BWNEtQN3lfZ0VOSWtPVVo0OEx3MUdTWkNSc210WVdMcEwzYU1RQnBaWkZJOTFqUnNVcmwyeVA3SzRYeEtuQkYzUkxBd1Rhdkk5d1pReXBScVZreGY1Tk12S2FjbFU3U3BJcEN6ZWNLYVZKcjFRZWh5eFl3ZmdlaWpiN0x3UDJOaGZtakpDUWhXa3hMWllvWHhadi14cXBXVDV0NHEzQ3RlVmwtTkFMbHRPdTlhYw?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-04T19:27:00.000Z",
+          "score": {
+            "total": 31,
+            "parts": {
+              "japan": 5,
+              "global": 3,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "保安官",
+              "meaning": "アメリカの郡などで選ばれ、治安を守る役職"
+            },
+            {
+              "word": "副保安官",
+              "meaning": "保安官を補佐する役職"
+            }
+          ]
+        },
+        {
+          "title": "NYの学校安全職員殺害事件、容疑者をフロリダで逮捕",
+          "summary": [
+            "ニューヨークで学校の安全職員を殺害した疑いの容疑者が逮捕された",
+            "逮捕されたのはフロリダ州セントジョンズ郡",
+            "ニューヨークから離れた場所で身柄が確保された"
+          ],
+          "source": "firstcoastnews.com",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQbHFncjFqem52Xzl1UGJVcHBEQThVdTdPQlZzcDNlN1doMmJMc2JmRHlMYzlveXhjYzN6Sjk3ZWI0QjVTa1FJWUlsalhEa1RyOVR1ZmI2ci1JT3FGZkVUVFR5aDF3eF9WTmNTMGdYOEpDR3RQQ2NQWmlBbmNVbjEwMk9tWFo5aHVwMXhnbUlRbG0xT1AwLXhiTWxoT2lkcUNfZUFWUllHZXBlZDNsWU5XZmdwMFhjb1d6Wk5QeVR2eUdrY2VQT0d5bjBSc1hPU0FFTUJhMU9uUQ?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-04T19:22:00.000Z",
+          "score": {
+            "total": 31,
+            "parts": {
+              "japan": 5,
+              "global": 3,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "容疑者",
+              "meaning": "犯罪をした疑いをかけられ、捜査の対象になっている人"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
