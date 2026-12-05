@@ -1,0 +1,1448 @@
+{
+  "date": "2026-12-06",
+  "generatedAt": "2026-12-05T22:03:05.000Z",
+  "headline": [
+    "フアン氏の議事録公開、「知らない」122回。エヌビディアは経営陣の姿勢に問題と認める",
+    "ビットコインが4万1000ドル割れで1カ月で半値、AIで暗号が破られる懸念が重荷",
+    "出産の基本単価は50万円台半ばで検討、都の赤ちゃんギフトは8734万円分が不正取得"
+  ],
+  "markets": [
+    {
+      "symbol": "^N225",
+      "name": "日経平均",
+      "price": 59944.73,
+      "change": -1665.1684374999968,
+      "changePercent": -2.702761211640728
+    },
+    {
+      "symbol": "^GSPC",
+      "name": "S&P 500",
+      "price": 7297.07,
+      "change": -108.90998046875029,
+      "changePercent": -1.4705681186820734
+    },
+    {
+      "symbol": "^IXIC",
+      "name": "NASDAQ",
+      "price": 24186.78,
+      "change": -586.2395312500012,
+      "changePercent": -2.366443583958296
+    },
+    {
+      "symbol": "^DJI",
+      "name": "NYダウ",
+      "price": 50760.79,
+      "change": -396.0810937499991,
+      "changePercent": -0.7742480829684473
+    },
+    {
+      "symbol": "JPY=X",
+      "name": "ドル円",
+      "price": 160.706,
+      "change": 0.12799707031248886,
+      "changePercent": 0.0797102143364774
+    }
+  ],
+  "categories": [
+    {
+      "id": "economy",
+      "name": "経済",
+      "items": [
+        {
+          "title": "都の「赤ちゃんギフト」、8734万円分が不正取得",
+          "summary": [
+            "東京都の子育て支援「赤ちゃんギフト」の電子ギフト券が不正に取得された",
+            "被害は8734万円分で、申請者以外の何者かが取得し大半が使用済み",
+            "原因は事業を委託された会社のサーバーへの不正アクセスとされる"
+          ],
+          "source": "読売新聞",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE14bXNETXE4ajczSlhiYzNKLUd4eW9MWmVQdE55OXdUMzJkRmdETUxLdTJUTjRoSy1sQWNnTm5tTFR0dms1VjdZd3p5OTA4alBBWERfREhQd29BVGdpQmJJQW9BRV9xZw?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-05T09:58:00.000Z",
+          "insight": {
+            "angle": "影響を受ける人",
+            "what": "東京都が子育て世帯に配る「赤ちゃんギフト」の電子ギフト券のうち、8734万円分を申請者ではない何者かが不正に手に入れ、その大半がすでに使われていたことが分かりました。",
+            "why": "都はこの事業の運営を外部の会社に任せていました。そのサーバーに不正アクセスがあり、本来の受け取り手に届くはずのギフトのコードが抜き取られたとみられます。行政の給付は委託先を通じて配る形が増えており、委託先の守りの弱さがそのまま住民の被害につながった形です。",
+            "points": [
+              {
+                "label": "ギフトを申請した家庭",
+                "text": "自分の分が使われていないか確認が必要。都が再発行や補償をするかどうかが焦点になりそう",
+                "level": "中",
+                "when": "すぐ"
+              },
+              {
+                "label": "都民・納税者",
+                "text": "8734万円分は税金で用意したもの。損失を誰が負担するのか、都の説明が求められそう",
+                "level": "小",
+                "when": "数カ月後"
+              },
+              {
+                "label": "自治体の委託先企業",
+                "text": "行政から仕事を受ける会社に、より厳しい安全対策が求められる流れが強まりそう",
+                "level": "中",
+                "when": "数カ月後"
+              }
+            ],
+            "watch": "被害を受けた家庭への都の対応と、委託先の責任の取り方"
+          },
+          "score": {
+            "total": 60,
+            "parts": {
+              "people": 20,
+              "money": 15,
+              "certainty": 10,
+              "outlook": 5,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "電子ギフト券",
+              "meaning": "スマホなどで受け取って使う、デジタル版の商品券。番号やコードで買い物に使える"
+            },
+            {
+              "word": "不正アクセス",
+              "meaning": "許可なく他人のコンピューターに入り込むこと。法律で禁止されている犯罪行為"
+            }
+          ]
+        },
+        {
+          "title": "大型クロマグロの漁獲枠、25％増が決定",
+          "summary": [
+            "大型のクロマグロの漁獲枠を25％増やすことが決まった",
+            "漁獲枠は、決められた期間にとってよい量の上限のこと",
+            "見出しのみの報道で、配分などの詳細は今後の発表になる"
+          ],
+          "source": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/pickup/6605174?source=rss",
+          "region": "国内",
+          "publishedAt": "2026-12-05T12:39:32.000Z",
+          "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/12/5/cfeaf543972424099ef057e4b7017146a0e2e3b08d6c3e4c756750ac87925ac2.jpg",
+          "insight": {
+            "angle": "影響を受ける人",
+            "what": "大型のクロマグロについて、とってよい量の上限である漁獲枠を25％増やすことが決まりました。",
+            "why": "クロマグロはとりすぎで数が大きく減ったため、各国が漁獲枠を決めて厳しく管理してきました。資源の回復が確認されると、枠が少しずつ広げられることがあります。今回の25％増もその流れとみられますが、背景の詳しい説明は見出しには示されていません。",
+            "points": [
+              {
+                "label": "漁業者",
+                "text": "とれる量が増えれば、収入が増える可能性がある。地域や漁法ごとの配分が焦点になりそう",
+                "level": "中",
+                "when": "数カ月後"
+              },
+              {
+                "label": "消費者",
+                "text": "出回る量が増えれば、店頭や回転ずしでの価格が落ち着く可能性がある",
+                "level": "小",
+                "when": "数カ月後"
+              }
+            ],
+            "watch": "増えた枠が国内の地域や漁法にどう配分されるか"
+          },
+          "score": {
+            "total": 48,
+            "parts": {
+              "people": 15,
+              "money": 15,
+              "certainty": 10,
+              "outlook": 5,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "漁獲枠",
+              "meaning": "魚をとりすぎないよう、国や国際的な取り決めで決める、とってよい量の上限"
+            },
+            {
+              "word": "クロマグロ",
+              "meaning": "マグロの中でも高級なもので「本マグロ」とも呼ばれる。一時は数が大きく減り、漁獲が制限されてきた"
+            }
+          ]
+        },
+        {
+          "title": "ジャパネット、正社員の月給を15％引き上げ",
+          "summary": [
+            "通販大手のジャパネットが、正社員の月給を15％引き上げる",
+            "対象は正社員で、引き上げ幅は15％と大きい",
+            "見出しのみの報道で、時期などの詳細は示されていない"
+          ],
+          "source": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/pickup/6605167?source=rss",
+          "region": "国内",
+          "publishedAt": "2026-12-05T11:17:16.000Z",
+          "image": "https://s.yimg.jp/images/news-web/versions/20261204-cfd3c3b/all/images/ogp_default.png",
+          "insight": {
+            "angle": "影響を受ける人",
+            "what": "通販大手のジャパネットが、正社員の月給を15％引き上げることになりました。",
+            "why": "物価の上昇が続き、働く人の暮らしを支えるための賃上げが各社で続いています。人手不足の中で、ほかの会社に人材をとられないよう給料を大きく上げる企業も増えています。15％という幅は一般的な賃上げより大きく、人材の確保を強く意識した判断の可能性があります。",
+            "points": [
+              {
+                "label": "ジャパネットの社員",
+                "text": "月給が15％上がれば、毎月の手取りがはっきり増える",
+                "level": "大",
+                "when": "数カ月後"
+              },
+              {
+                "label": "同業・地元企業",
+                "text": "大きな賃上げが話題になると、ほかの会社にも人材確保のための賃上げ圧力がかかりそう",
+                "level": "小",
+                "when": "数カ月後"
+              }
+            ],
+            "watch": "来年の春闘で、ほかの企業がどこまで賃上げに続くか"
+          },
+          "score": {
+            "total": 43,
+            "parts": {
+              "people": 15,
+              "money": 15,
+              "certainty": 10,
+              "outlook": 0,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "正社員",
+              "meaning": "期間の決まりがなく、会社に直接雇われてフルタイムで働く人"
+            },
+            {
+              "word": "月給",
+              "meaning": "毎月決まって支払われる給料。ボーナスとは別"
+            }
+          ]
+        },
+        {
+          "title": "フアン氏「知らない」122回、米下院が議事録公開",
+          "summary": [
+            "米下院が、エヌビディアのフアンCEOへの聴取の議事録を公開した",
+            "フアン氏は「知らない」と122回、「覚えていない」と138回答え、不信が強まる",
+            "米議会は輸出管理の責任を問うため、ラトニック商務長官の公開聴取も行う"
+          ],
+          "source": "NHKニュース",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9Wd1Vhc1NNbHFnYmxwNWM2MFVlUGotRS1WMms2RWdvWEh2eG9SZnFGSEtralpnVmNfZnh6ZHFSM21XUlNWNHZEZDEwVnJ0R0VVdDJWTmVxZmNGUkItdlAw?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-05T20:03:24.000Z",
+          "insight": {
+            "angle": "日本への影響",
+            "what": "米下院が、AI半導体大手エヌビディアのフアンCEOへの非公開の聴取の議事録を公開しました。フアン氏は「知らない」と122回、「覚えていない」と138回答えていました。",
+            "why": "米国は高性能な半導体が中国の軍事に使われないよう、輸出を制限しています。エヌビディアの半導体が規制をすり抜けて流れたのではないかという疑いがあり、議会が経営トップに説明を求めてきました。あいまいな答えが続いたことで、議会は輸出を管理する商務長官の責任も追及する構えです。",
+            "points": [
+              {
+                "label": "日本の株価",
+                "text": "エヌビディアは世界の半導体株の代表格。不安が広がると、日本の半導体関連株も下がりやすい",
+                "level": "中",
+                "when": "すぐ"
+              },
+              {
+                "label": "日本の半導体企業",
+                "text": "米国が輸出の規制を厳しくすれば、日本の装置や素材メーカーの対中取引にも影響しそう",
+                "level": "中",
+                "when": "数カ月後"
+              },
+              {
+                "label": "日本の投資家",
+                "text": "エヌビディア株を投資信託などで持つ人は多く、値動きが資産に響く可能性がある",
+                "level": "小",
+                "when": "すぐ"
+              }
+            ],
+            "watch": "ラトニック商務長官の公開聴取で、どんな責任が問われるか"
+          },
+          "score": {
+            "total": 85,
+            "parts": {
+              "japan": 35,
+              "global": 20,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "議事録",
+              "meaning": "会議や聴取で、誰が何を話したかを記録した文書"
+            },
+            {
+              "word": "輸出管理",
+              "meaning": "軍事に使われるおそれのある品物を、特定の国へ売るのを国が制限する仕組み"
+            },
+            {
+              "word": "ラトニック商務長官",
+              "meaning": "米国の商務省のトップ。半導体などの輸出のルールを担当する"
+            }
+          ]
+        },
+        {
+          "title": "ビットコイン4万1000ドル割れ、1カ月で半値",
+          "summary": [
+            "暗号資産のビットコインが4万1000ドルを下回って取引された",
+            "AIで暗号が破られるという懸念から、1カ月で値段が半分になった",
+            "ウォール街の取り込みも重荷となり、大きな損失が出ていると報じられる"
+          ],
+          "source": "CNBC",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1UdWFqbmFPVkRVOEtpcmhjX3pQNFB4Vy1CdkpqX3JzSW9adVhLSVNPR1p5MUpnZzFpYVgxUjh6UkhKQjF2d0p5OXJRbG1WSmJrbVdMVVZmN2FJYVhrTFVqaVU5NW8tVVBMdnNFdGFNUGNmQkxDVVhfQUhaRdIBgAFBVV95cUxNdm5vanVHSHNJZmJoWTdBZXdqZllTdDF0Qy11V0VYN0prTDdCQ090MXk0RkVaWEU2cThLNTdhQ2U5VHQ1Qzllelkyb2JndW9RV0tBTTJ4WTRKNkRaVzBXbThEUnBjQXJONDBIQzRkRXRIazZ0SlpUQnJpc041MDVCcA?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-05T15:23:35.000Z",
+          "insight": {
+            "angle": "日本への影響",
+            "what": "暗号資産のビットコインが4万1000ドルを下回り、この1カ月で値段がおよそ半分になりました。",
+            "why": "ビットコインは、他人に解けない「暗号」の計算の上に成り立っています。最近、AIを使った研究でその暗号に弱点が見つかったと伝えられ、安全性への不安から売りが広がりました。ウォール街の金融機関がビットコインを大きく抱えていたことも、下落を大きくした可能性があります。",
+            "points": [
+              {
+                "label": "暗号資産を持つ人",
+                "text": "日本でもビットコインを持つ人は多く、値下がりがそのまま資産の目減りにつながる",
+                "level": "中",
+                "when": "すぐ"
+              },
+              {
+                "label": "日本の株価",
+                "text": "暗号資産の急落で投資家が慎重になれば、株などほかの資産も売られやすくなる",
+                "level": "小",
+                "when": "すぐ"
+              }
+            ],
+            "watch": "暗号の弱点への対策が進み、売りが落ち着くかどうか"
+          },
+          "score": {
+            "total": 70,
+            "parts": {
+              "japan": 20,
+              "global": 20,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "暗号資産",
+              "meaning": "インターネット上でやりとりされるデジタルのお金。ビットコインが代表例"
+            },
+            {
+              "word": "暗号",
+              "meaning": "データを他人に読まれないよう、決まった計算で変換する仕組み。ネットの安全の土台"
+            }
+          ]
+        },
+        {
+          "title": "米国の消費者、食品の購入を減らすも支出増のおそれ",
+          "summary": [
+            "米国の消費者が、食料品を買う量をすでに減らしている",
+            "それでも食料品の支払額は、今後さらに増える可能性がある",
+            "食料品の値上がりにどう対応するかが関心を集めている"
+          ],
+          "source": "CNN",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5VSUVYY3dBYU1qY2tvcWdMWU5yNEZlVEJrS19GTHkyYnBGeFMxXy03MkNfbV91QWNDVDRPd1VuWXo0T0VpUDVBQUFHX3Zqc0pSSTB6VkRUVkhzOE9YWWZjaWItVWRPSGs1YkF2N1VHRnhmb1RDcnpuTQ?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-05T11:00:15.000Z",
+          "insight": {
+            "angle": "日本への影響",
+            "what": "米国の消費者は食料品を買う量をすでに減らしていますが、それでも支払う金額はさらに増えるおそれがあると報じられました。",
+            "why": "値段が上がると、人は買う量を減らして出費を抑えようとします。しかし値上がりの幅が大きいと、量を減らしても支払いは増えてしまいます。米国では物価の上昇が続いており、家計の苦しさが買い物の量に表れ始めているとみられます。",
+            "points": [
+              {
+                "label": "輸出企業",
+                "text": "米国の消費が弱まれば、日本から米国に売る食品や日用品の売れ行きにも影響しうる",
+                "level": "小",
+                "when": "数カ月後"
+              },
+              {
+                "label": "円相場",
+                "text": "米国の物価高が続くと金利が高止まりしやすく、円安が続く要因になりうる",
+                "level": "小",
+                "when": "数カ月後"
+              }
+            ],
+            "watch": "米国の次の物価の統計で、食料品の値上がりが続くか"
+          },
+          "score": {
+            "total": 40,
+            "parts": {
+              "japan": 5,
+              "global": 10,
+              "timing": 10,
+              "certainty": 5,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "食料品",
+              "meaning": "野菜や肉、パン、調味料など、家で食べるために買う食べ物"
+            },
+            {
+              "word": "値上がり",
+              "meaning": "品物の値段が以前より高くなること。物価が上がること"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "politics",
+      "name": "政治",
+      "items": [
+        {
+          "title": "出産の基本単価、50万円台半ばで検討",
+          "summary": [
+            "政府が、出産にかかる費用の基本単価を50万円台半ばとする方向で検討している",
+            "出産費用の負担のあり方を決めるための議論とみられる",
+            "見出しのみの報道で、詳しい制度の中身は示されていない"
+          ],
+          "source": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/pickup/6605092?source=rss",
+          "region": "国内",
+          "publishedAt": "2026-12-04T23:42:26.000Z",
+          "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/12/5/5cc74297e858767ff420371172d45bc9234c7c6dab415c9f85a4f1d3171f6ee8.jpg",
+          "insight": {
+            "angle": "影響を受ける人",
+            "what": "出産にかかる費用の基本単価を、50万円台半ばとする方向で検討が進んでいます。",
+            "why": "今は出産すると健康保険から出産育児一時金が支払われますが、病院ごとに費用が違い、地域によっては一時金では足りないことがありました。そこで出産費用の標準的な値段を決め、自己負担をなくす方向の議論が進められています。基本単価はその土台となる金額で、病院の収入にも直結します。",
+            "points": [
+              {
+                "label": "これから出産する家庭",
+                "text": "基本単価が決まれば、出産時の自己負担が減る可能性がある",
+                "level": "大",
+                "when": "数年後"
+              },
+              {
+                "label": "産婦人科の病院",
+                "text": "受け取る費用が基本単価に沿って決まり、経営に影響が出そう。特に費用の高い都市部",
+                "level": "中",
+                "when": "数年後"
+              },
+              {
+                "label": "健康保険の加入者",
+                "text": "出産の費用を保険で支える形になれば、保険料の負担にもつながりうる",
+                "level": "小",
+                "when": "数年後"
+              }
+            ],
+            "watch": "基本単価の正式な金額と、自己負担をなくす時期"
+          },
+          "score": {
+            "total": 78,
+            "parts": {
+              "people": 30,
+              "money": 30,
+              "certainty": 5,
+              "outlook": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "基本単価",
+              "meaning": "サービス1回あたりの基準となる値段。ここでは出産1回にかかる費用の目安"
+            },
+            {
+              "word": "出産育児一時金",
+              "meaning": "子どもを産んだときに、健康保険から支払われるお金。今は原則50万円"
+            }
+          ]
+        },
+        {
+          "title": "安全保障に関わる予算、12分野に広げる方向",
+          "summary": [
+            "政府が、安全保障に関わる予算の対象を12分野に広げる方向で調整している",
+            "防衛費とあわせて数える「安保関連費」の範囲を広げる動き",
+            "見出しのみの報道で、新たに加わる分野の詳細は示されていない"
+          ],
+          "source": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/pickup/6605188?source=rss",
+          "region": "国内",
+          "publishedAt": "2026-12-05T14:39:08.000Z",
+          "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/eternal/2023/9/28/2fd1d2e94623326b5bb4aace171d5d80c8c869de98f7e837d2185426a8c18c12.jpg",
+          "insight": {
+            "angle": "影響を受ける人",
+            "what": "政府は、安全保障に関わる予算として数える「安保関連費」の対象を12分野に広げる方向で調整しています。",
+            "why": "政府は防衛力を強めるため、防衛費とそれに関連する予算を合わせて大きく増やす目標を掲げています。港や空港、研究開発など、防衛以外の予算も安全保障に役立つものとして数える仕組みです。対象の分野を広げると、目標の金額に届きやすくなる一方、本当に安全保障に役立つのかが問われそうです。",
+            "points": [
+              {
+                "label": "納税者",
+                "text": "国の予算のうち安全保障に向く分が増え、財源をどうまかなうかで増税の議論が続きそう",
+                "level": "中",
+                "when": "数年後"
+              },
+              {
+                "label": "関連する業界",
+                "text": "新たに対象となる分野の企業や研究機関は、予算が増える可能性がある",
+                "level": "小",
+                "when": "数カ月後"
+              }
+            ],
+            "watch": "首相が表明する防衛費の総額と、12分野の中身"
+          },
+          "score": {
+            "total": 73,
+            "parts": {
+              "people": 40,
+              "money": 15,
+              "certainty": 5,
+              "outlook": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "安保関連費",
+              "meaning": "防衛費に加え、港や空港の整備、海上保安庁など、安全保障に役立つ予算をまとめて数えたもの"
+            },
+            {
+              "word": "防衛費",
+              "meaning": "自衛隊の装備や人件費など、国を守るために使うお金"
+            }
+          ]
+        },
+        {
+          "title": "美容医療めぐる財務省の提言に、医師から疑問",
+          "summary": [
+            "財務省が美容医療をめぐって提言を出した",
+            "その内容に対し、医師から疑問の声が上がっている",
+            "見出しのみの報道で、提言の具体的な中身は示されていない"
+          ],
+          "source": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/pickup/6605116?source=rss",
+          "region": "国内",
+          "publishedAt": "2026-12-05T04:30:24.000Z",
+          "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/12/5/6ad0606d91bddce46be3fe3c8e16ad2d2249edc24e9b81decef6208ecfc1c556.jpg",
+          "insight": {
+            "angle": "影響を受ける人",
+            "what": "財務省が美容医療に関する提言を出したところ、医師から疑問の声が上がっています。",
+            "why": "財務省は国の医療費をおさえる立場から、医療の仕組みについてよく提言を出します。美容医療の分野では、若い医師が保険診療を離れて美容医療に流れることが問題視されてきました。提言はこうした流れへの対応とみられますが、現場の医師との間で考え方の違いがあるようです。",
+            "points": [
+              {
+                "label": "美容医療を受ける人",
+                "text": "ルールが変われば、料金や受けられる施術に影響が出る可能性がある",
+                "level": "小",
+                "when": "数年後"
+              },
+              {
+                "label": "医師・病院",
+                "text": "働き方や診療の選び方に関わる議論で、現場の反発が強まれば制度づくりが難航しそう",
+                "level": "中",
+                "when": "数年後"
+              }
+            ],
+            "watch": "提言が来年度の予算や医療制度の見直しに反映されるか"
+          },
+          "score": {
+            "total": 40,
+            "parts": {
+              "people": 15,
+              "money": 15,
+              "certainty": 2,
+              "outlook": 5,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "美容医療",
+              "meaning": "しわ取りや脱毛など、見た目をよくするための医療。多くは健康保険が使えない"
+            },
+            {
+              "word": "財務省",
+              "meaning": "国のお金の出し入れを担当する役所。予算づくりや税の仕組みを考える"
+            }
+          ]
+        },
+        {
+          "title": "ホルムズ海峡で米戦闘機が墜落、イランは誤射と主張",
+          "summary": [
+            "ホルムズ海峡で米国の戦闘機が落ち、パイロットは救助された",
+            "トランプ大統領は「機体に何が起きたか誰も正確には分からない」と述べた",
+            "イラン軍は、別の米軍機による誤射が原因だと主張している"
+          ],
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+          "region": "海外",
+          "publishedAt": "2026-12-05T19:04:15.000Z",
+          "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/a48e/live/d8a47b20-f03f-11f1-a03b-e1b9e12fea38.jpg",
+          "insight": {
+            "angle": "日本への影響",
+            "what": "中東のホルムズ海峡で米国の戦闘機が墜落し、パイロットは救助されました。原因は分かっておらず、イラン軍は別の米軍機による誤射だと主張しています。",
+            "why": "ホルムズ海峡は、中東の産油国から石油を運ぶタンカーが通る重要な海の道です。米国とイランは長く対立しており、この周辺で軍事的な緊張が高まっています。原因がはっきりしない中で双方の主張が食い違うと、緊張がさらに高まるおそれがあります。",
+            "points": [
+              {
+                "label": "ガソリン・電気代",
+                "text": "日本は石油の多くを中東から輸入しており、海峡の緊張は原油価格の上昇につながりやすい",
+                "level": "中",
+                "when": "すぐ"
+              },
+              {
+                "label": "海運・エネルギー企業",
+                "text": "タンカーの航行に不安が出れば、保険料や輸送費が上がる可能性がある",
+                "level": "小",
+                "when": "すぐ"
+              }
+            ],
+            "watch": "墜落の原因についての米軍の調査結果"
+          },
+          "score": {
+            "total": 80,
+            "parts": {
+              "japan": 35,
+              "global": 20,
+              "timing": 10,
+              "certainty": 5,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "ホルムズ海峡",
+              "meaning": "中東のペルシャ湾の出入り口にある海の通り道。世界の石油の多くがここを通る"
+            },
+            {
+              "word": "誤射",
+              "meaning": "味方や関係ないものを、間違えて撃ってしまうこと"
+            }
+          ]
+        },
+        {
+          "title": "トランプ氏の新報道官にウォルツ氏",
+          "summary": [
+            "トランプ大統領の新しい報道官にマイク・ウォルツ氏が就く",
+            "ウォルツ氏は1月に就任する予定",
+            "前任者が10月にわずか5日で退いて以来、報道官は空席だった"
+          ],
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cwvg2vqem094o?at_medium=RSS&at_campaign=rss",
+          "region": "海外",
+          "publishedAt": "2026-12-05T10:04:08.000Z",
+          "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/220a/live/92bcbd50-f087-11f1-ba96-a9afcfe9c466.jpg",
+          "insight": {
+            "angle": "日本への影響",
+            "what": "トランプ大統領の報道官に、マイク・ウォルツ氏が1月から就くことになりました。",
+            "why": "報道官は政府の方針を毎日のように説明する重要な役です。10月に就いた前任者が5日で退いたあと、空席が続いていました。ウォルツ氏は過去に政府高官とのチャットで機密を扱った問題で注目された人物で、その起用には賛否が出そうです。",
+            "points": [
+              {
+                "label": "日本の外交",
+                "text": "報道官の発言は米政権の考えを知る手がかり。日本政府も発言を注視することになる",
+                "level": "小",
+                "when": "数カ月後"
+              },
+              {
+                "label": "日本の株価",
+                "text": "政権の説明が混乱すると市場が揺れやすく、日本株にも波及しうる",
+                "level": "小",
+                "when": "数カ月後"
+              }
+            ],
+            "watch": "1月の就任後、最初の記者会見での発信"
+          },
+          "score": {
+            "total": 55,
+            "parts": {
+              "japan": 5,
+              "global": 20,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "報道官",
+              "meaning": "政府を代表して記者会見を開き、大統領の考えや政策を説明する役職"
+            },
+            {
+              "word": "ウォルツ氏",
+              "meaning": "トランプ政権で安全保障を担当した政治家。チャットでの機密のやりとりで問題になった"
+            }
+          ]
+        },
+        {
+          "title": "英MI6長官、ロシアの破壊工作や暗殺を非難",
+          "summary": [
+            "英国の情報機関MI6のトップが、ロシアによる破壊工作や暗殺、サイバー攻撃を非難した",
+            "カタールのドーハで予定外の演説をした",
+            "2027年は対立が深まる「平和でない世界」になると警告した"
+          ],
+          "source": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/c63rgz4d957qo?at_medium=RSS&at_campaign=rss",
+          "region": "海外",
+          "publishedAt": "2026-12-05T12:57:42.000Z",
+          "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/1063/live/055ab940-f0b3-11f1-a094-5fdc692f3e33.jpg",
+          "insight": {
+            "angle": "日本への影響",
+            "what": "英国の情報機関MI6のメトレウェリ長官が、ロシアが破壊工作や暗殺、サイバー攻撃を行っていると非難し、2027年は緊張がさらに高まると警告しました。",
+            "why": "ロシアのウクライナ侵攻以降、欧州では施設の破壊や不審な事件が相次ぎ、ロシアの関与が疑われてきました。情報機関のトップが公の場で発言するのはまれで、各国に警戒を促すねらいがあるとみられます。",
+            "points": [
+              {
+                "label": "安全保障",
+                "text": "ロシアの工作は欧州だけの問題ではなく、日本も重要施設のサイバー対策を強める必要がありそう",
+                "level": "中",
+                "when": "数カ月後"
+              },
+              {
+                "label": "日本の外交",
+                "text": "英国など欧州との安全保障の協力を深める動きが強まる可能性がある",
+                "level": "小",
+                "when": "数年後"
+              }
+            ],
+            "watch": "欧州各国が対ロシアの対策をどう強めるか"
+          },
+          "score": {
+            "total": 53,
+            "parts": {
+              "japan": 20,
+              "global": 20,
+              "timing": 5,
+              "certainty": 5,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "MI6",
+              "meaning": "英国の対外情報機関。海外の情報を集めて国の安全を守る組織"
+            },
+            {
+              "word": "サイバー攻撃",
+              "meaning": "インターネットを通じて、他国や企業のコンピューターに侵入したり壊したりすること"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "name": "テクノロジー",
+      "items": [
+        {
+          "title": "ドコモの料金プラン改定、ahamoが一新",
+          "summary": [
+            "NTTドコモが料金プランを改定した",
+            "格安プランのahamoも、リニューアルの印象を強める内容になった",
+            "モバイル関連で今週もっとも読まれた話題の一つになっている"
+          ],
+          "source": "ITmedia",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5WYXJXem41WDlTSnN2TUUwUjBYVmZhaFFxdC14Q3NjSkpNYk1UUklTaWdwMzd1SGdtUkRUTFJTVjBNZm1fV2pkYk1nU3ZXWElESFRBZTY5LXB6NWxTUmdwNUJiV2RZVHM4RzhLSENEVdIBaEFVX3lxTE9BNjhKamZnN1BnNkpUaEJyVGZqbW5TZDR5ZzRKcTdqMDJkTUtvdGZVam5vSFFPT0E0VkxTeU5LTXQyX0d4LXctX3ItelVFWU1uUWc2NHJienNoRGwzd1p2aTRjcW5HWld1?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-05T04:15:00.000Z",
+          "score": {
+            "total": 58,
+            "parts": {
+              "people": 30,
+              "money": 15,
+              "certainty": 10,
+              "outlook": 0,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "ahamo",
+              "meaning": "NTTドコモのオンライン専用の料金プラン。店頭の手続きを減らして料金を安くしている"
+            },
+            {
+              "word": "料金プラン",
+              "meaning": "携帯電話の使えるデータ量や通話と、毎月の料金の組み合わせ"
+            }
+          ]
+        },
+        {
+          "title": "エアトランク、約3兆円で日本にデータセンター",
+          "summary": [
+            "データセンター大手のエアトランクが、日本に約3兆円を投じて新設する",
+            "大阪、首都圏、地方に設ける計画",
+            "電力の規模は合わせて約900メガワットになる"
+          ],
+          "source": "Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5VaDMxeldpbjdpcjg1NmpnSFdMcTVjR2ZyVGxsYVNNMG1qaXJ4QjN0TFg1R0FSZ1pvM1pXUE14TU9KYTFLMnBxSUdtcUotblM2bV9hNDhpbXJDRm53MmNOYlNQS0NSbThTUEFyX3g4cFJXc2NUZkJybnlodVk0SUE?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-05T11:55:06.000Z",
+          "score": {
+            "total": 43,
+            "parts": {
+              "people": 15,
+              "money": 15,
+              "certainty": 5,
+              "outlook": 5,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "データセンター",
+              "meaning": "大量のコンピューターを置き、ネットのサービスやAIの計算を支える建物"
+            },
+            {
+              "word": "メガワット",
+              "meaning": "電力の大きさの単位。900メガワットは大きな発電所1基分に近い規模"
+            }
+          ]
+        },
+        {
+          "title": "5.4億円の行政相談システム、AIなら1時間と問題提起",
+          "summary": [
+            "5.4億円をかけた行政相談システムが話題になっている",
+            "同じようなものを、AIを使えば1時間で作れたという問題提起があった",
+            "行政のIT調達のあり方に疑問が投げかけられている"
+          ],
+          "source": "Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5SeUZEd1g2Y1VuM3JEb1R6dHVYZDZTb1FTd1NwbUVYRjkwZkViYjM4Unh2WW8zQlpQZnBPcnNGSVRsVm1YSUFhb0VVREJrUnFUczcxNTBuZElWRWI5QlVrWGFEYk1FNHN3ZzJiVkZiYWUxUGFJcmE4OG5vOHVDUjQ?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-05T04:21:17.000Z",
+          "score": {
+            "total": 40,
+            "parts": {
+              "people": 15,
+              "money": 15,
+              "certainty": 2,
+              "outlook": 5,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "行政相談",
+              "meaning": "国や自治体の仕事についての苦情や要望を、住民から受け付ける仕組み"
+            },
+            {
+              "word": "調達",
+              "meaning": "国や自治体が、物やサービスを買ったり作ってもらったりすること"
+            }
+          ]
+        },
+        {
+          "title": "エヌビディア、決算書類の遅れは経営陣の姿勢に問題",
+          "summary": [
+            "エヌビディアが米SECへの新たな届け出で、決算書類が遅れている理由を説明した",
+            "社内の内部統制に重大な不備があり、経営トップの姿勢に問題があったと認めた",
+            "フアンCEOをめぐる調査は続いている"
+          ],
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+          "region": "海外",
+          "publishedAt": "2026-12-05T01:29:08.000Z",
+          "image": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-03-at-8.48.32-AM.png?resize=1200,796",
+          "score": {
+            "total": 85,
+            "parts": {
+              "japan": 35,
+              "global": 20,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "SEC",
+              "meaning": "米国証券取引委員会。株式市場のルールを守らせ、企業の情報開示を監督する役所"
+            },
+            {
+              "word": "内部統制",
+              "meaning": "会社がルールを守り、正しい会計をするための社内の仕組み"
+            }
+          ]
+        },
+        {
+          "title": "Windows 11 24H2のHome・Pro、更新が終了",
+          "summary": [
+            "マイクロソフトのWindows 11 24H2のHomeとProは、更新が提供されなくなった",
+            "見た目は「まだ動く」パソコンでも、危険が高まると注意を呼びかけている",
+            "新しい版への切り替えが求められる"
+          ],
+          "source": "Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBnamhfdXJEb1FUTnRFYWowQzFSNTJWSnhxcFlaQllVU1ZfVWRvRkhkQnhTLWpoYVRJQjIzbWxwUGd0aUptTFI4ZFN0bDNubFlfWE1KRG91YmQwWFpmN0E2c0E3UzlOZWZONmlLVklhckh4bE13OHZlTGVhd0l6Zlk?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-04T23:10:09.000Z",
+          "score": {
+            "total": 78,
+            "parts": {
+              "japan": 35,
+              "global": 20,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "24H2",
+              "meaning": "Windows 11の版の名前。2024年後半に出たことを表す"
+            },
+            {
+              "word": "更新",
+              "meaning": "見つかった弱点をふさいだり機能を直したりするため、ソフトに配られる修正"
+            }
+          ]
+        },
+        {
+          "title": "YouTube、完全AI生成の楽曲を収益分配から除外",
+          "summary": [
+            "YouTubeが、完全にAIで作った楽曲を音楽サブスクリプションの収益分配の対象から外す",
+            "アーティストの歌声をAIでまねたコンテンツを見つける業界初のツールも出す",
+            "おすすめ表示でも、人が作った質の高い楽曲を優先する"
+          ],
+          "source": "ITmedia",
+          "url": "https://www.itmedia.co.jp/news/article/2612/05/2000003748/",
+          "region": "海外",
+          "publishedAt": "2026-12-05T00:29:59.000Z",
+          "image": "https://www.itmedia.co.jp/news/article/ogp/2612/05/2000003748/10013853/2048",
+          "score": {
+            "total": 65,
+            "parts": {
+              "japan": 20,
+              "global": 20,
+              "timing": 5,
+              "certainty": 10,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "サブスクリプション",
+              "meaning": "毎月決まった料金を払って、音楽や動画を好きなだけ使えるサービス"
+            },
+            {
+              "word": "収益分配",
+              "meaning": "サービスでもうけたお金を、作品を作った人に分けて支払うこと"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "name": "AI",
+      "items": [
+        {
+          "title": "NTTデータ、古い基幹システムを生成AIで再設計",
+          "summary": [
+            "NTTデータが、古い基幹システムを生成AIで作り直す新サービスを始める",
+            "開発にかかる期間を約4割短くできる見込み",
+            "保守のための開発の手間も約5割減らせるとしている"
+          ],
+          "source": "DXマガジン",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5kcE5wdHhSVTRxREI5aV9jaWZDWm1fNE9sMGRvWEJLMGJZZUNqelJrREt4ZDA1ZFAyXzNlS0tNNmVqakFjV05JY2ZHMjJQdUJL?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-05T11:04:04.000Z",
+          "score": {
+            "total": 48,
+            "parts": {
+              "people": 15,
+              "money": 15,
+              "certainty": 10,
+              "outlook": 5,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "基幹システム",
+              "meaning": "会計や在庫、受発注など、会社の仕事の中心を支えるコンピューターの仕組み"
+            },
+            {
+              "word": "保守",
+              "meaning": "システムが動き続けるように、点検や修正を続けること"
+            }
+          ]
+        },
+        {
+          "title": "派遣スタッフの生成AI活用、求めるのは実務の時短",
+          "summary": [
+            "派遣スタッフが生成AIをどう使っているかの実態が調べられた",
+            "求められているのは「Excelでのデータ集計の時短」など",
+            "すぐに仕事に役立つ実務的なスキルへの関心が高い"
+          ],
+          "source": "山陽新聞",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9LclBfQjBLeW9nWWtSRTAtQUZKb3lHUURxczVNeUJSdWJUX1BrZi1HSWpGTVF5Y1FiYU5nVWZBOE9kdWg2cGIxYUx3OFJyWWRlRVE?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-05T08:23:54.000Z",
+          "score": {
+            "total": 43,
+            "parts": {
+              "people": 30,
+              "money": 0,
+              "certainty": 10,
+              "outlook": 0,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "派遣スタッフ",
+              "meaning": "派遣会社に雇われ、別の会社に行って働く人"
+            },
+            {
+              "word": "生成AI",
+              "meaning": "文章や画像などを自動で作り出すAI。質問に答えたり資料を作ったりできる"
+            }
+          ]
+        },
+        {
+          "title": "JTBと松山市、生成AIのアバターで観光案内",
+          "summary": [
+            "JTBと愛媛県松山市が、生成AIを使ったアバターによる観光案内を試し始めた",
+            "画面の中の案内役が、観光客の質問に答える",
+            "実際に使えるかを確かめる実証として行う"
+          ],
+          "source": "山陽新聞",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPSTB1THlEM3dTUm4zSmZ5UndWS2lUUG5odDYxVkpzRkVsaGIteGNWYXRwSExnMHlQVGNuY1I0ak9GckNEZ0FCbDVlUGczWW9PRnpWWnZEZ3pwOGtDRFUzdmZUaGFQcEhWbFY0cmtPR2J3TTFBdHFDVzhlR0lpUmhVdjVxaktucUpZLUtrVmhR?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-05T19:18:20.000Z",
+          "score": {
+            "total": 33,
+            "parts": {
+              "people": 15,
+              "money": 0,
+              "certainty": 10,
+              "outlook": 5,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "アバター",
+              "meaning": "画面の中で人の代わりに動く、キャラクターなどの分身"
+            },
+            {
+              "word": "実証",
+              "meaning": "新しい仕組みを、実際の場所で試して効果を確かめること"
+            }
+          ]
+        },
+        {
+          "title": "OpenAIとAnthropic、ネットの暗号に弱点を発見",
+          "summary": [
+            "OpenAIとAnthropicが共同声明で、ネットの安全を支える暗号に弱点を見つけたと発表した",
+            "弱点は今の暗号の数学そのものにあり、両社は別々に見つけた",
+            "両社は「差し迫った脅威ではない」とし、すぐに関係先へ知らせたという"
+          ],
+          "source": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+          "region": "海外",
+          "publishedAt": "2026-12-05T19:49:32.000Z",
+          "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK453_PRIVACY_E_CVirginia.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+          "score": {
+            "total": 80,
+            "parts": {
+              "japan": 35,
+              "global": 20,
+              "timing": 5,
+              "certainty": 10,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "暗号",
+              "meaning": "データを他人に読まれないよう、決まった計算で変換する仕組み。ネットの安全の土台"
+            },
+            {
+              "word": "共同声明",
+              "meaning": "複数の組織が、同じ考えをまとめて一緒に発表する文書"
+            }
+          ]
+        },
+        {
+          "title": "TSMC、米アリゾナ工場に1000億ドルを追加投資",
+          "summary": [
+            "台湾の半導体大手TSMCが、米アリゾナの工場に1000億ドルを追加で投資する",
+            "半導体の需要が世界中で高まっていることが背景にある",
+            "一方でTSMCは投資を増やしていないとも説明し、情報が食い違っている"
+          ],
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+          "region": "海外",
+          "publishedAt": "2026-12-04T22:07:35.000Z",
+          "image": "https://techcrunch.com/wp-content/uploads/2026/12/TSMC-Wei-Getty.jpg?resize=1200,788",
+          "score": {
+            "total": 62,
+            "parts": {
+              "japan": 20,
+              "global": 20,
+              "timing": 2,
+              "certainty": 10,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "TSMC",
+              "meaning": "台湾の半導体メーカー。他社から注文を受けて半導体を作る分野で世界最大"
+            },
+            {
+              "word": "半導体",
+              "meaning": "スマホやパソコン、AIの計算を支える電子部品。「チップ」とも呼ばれる"
+            }
+          ]
+        },
+        {
+          "title": "AIを悪用したカンニング、韓国・中国・台湾で対策",
+          "summary": [
+            "韓国・中国・台湾で、スマートグラスなどAIを悪用したカンニングへの対策が進む",
+            "不正を手助けする業者が摘発された",
+            "口頭や対話で答える試験に変える議論も出ている"
+          ],
+          "source": "西日本新聞me",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5pQ0NPV2tuTlRZc3ZJaVJZdWpocFh0dGJTUWFSbEFSVDA1MzRhb1cwMVp4d3g2VGRlYUN5NEc4MUlBa1l5bWx5R3lBRFEtRXl6eVVnbEF3bw?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-05T13:49:42.000Z",
+          "score": {
+            "total": 53,
+            "parts": {
+              "japan": 20,
+              "global": 10,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "スマートグラス",
+              "meaning": "メガネの形をした電子機器。カメラや画面が付き、AIとやりとりできるものもある"
+            },
+            {
+              "word": "摘発",
+              "meaning": "警察などが、不正や犯罪を見つけて取り締まること"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "markets",
+      "name": "株価・マーケット",
+      "items": [
+        {
+          "title": "米株の夜間取引が日曜に開始、1日23時間に",
+          "summary": [
+            "ナスダックとNYSEアーカで、取引時間を延ばす仕組みが日曜から始まる",
+            "米国株を夜間取引も含め、ほぼ1日中売り買いできるようになる",
+            "投資家にとって何が変わるかが注目されている"
+          ],
+          "source": "WUSA9",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPajBGOW1fOEpFS3RJZngteEtZQWduTk13a2ZxQzlCZTAtd2o2UGlPeDBPQkkza1RwLW0xejJ0dHV3WE9mQkpUTmE4aHJaUi1Id2dGNkZGOU43RzdZOUZtclY0OTIwXzdTb0Z4ZGcwNndGZHhDODRkYjJHemhMVUVtYzJsVnhGN3E3MGRkM2xxMlBSSlM0REh6bXNSa1VNalc0TWJaaGROb3p3bWNmNHMtbFNKS0o3dE1mRW9PYkhrQkNQMkttcWZaaFc2TDI5RF9J?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-05T18:14:00.000Z",
+          "score": {
+            "total": 78,
+            "parts": {
+              "japan": 35,
+              "global": 20,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "ナスダック",
+              "meaning": "米国の株式市場の一つ。IT企業の株が多く上場している"
+            },
+            {
+              "word": "夜間取引",
+              "meaning": "通常の取引時間が終わったあとも、株を売り買いできる仕組み"
+            }
+          ]
+        },
+        {
+          "title": "米株、来週はFRBの金利見通しが試練に",
+          "summary": [
+            "来週の米国株は、FRBの金利の見通しが焦点になる",
+            "金利の行方が、もろい株価の反発を試すことになりそう",
+            "ロイターが週の見通しとして伝えた"
+          ],
+          "source": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOMHNFaXh0S0JlOFJXZkVGbnIxeDd4T2pJMmpocnhjLW9hcU5ELVBrWWtLMV93WlY5TjFITmxHSTh1THdCT0c4anFNUGsxMVBNOFkzaHh3MTdjWGdLcm1hcS11N3Jmb2U3QlBROUQtc2ZkaGtLMGVlWDBwdUsydF92ZTNGbldMeHFhYVdGVjVsSmxxcTNUTUFrSkUxQnRqUGplN3B2Y0xEN1VqaUw1c1ZxNUVhNUZkMDFvU2dwTGpubkkwSE9KaVhSMU5JNA?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-05T11:35:43.000Z",
+          "score": {
+            "total": 70,
+            "parts": {
+              "japan": 35,
+              "global": 20,
+              "timing": 10,
+              "certainty": 2,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "FRB",
+              "meaning": "米国の中央銀行。金利を上げ下げして、物価や景気を調整する"
+            },
+            {
+              "word": "反発",
+              "meaning": "下がっていた株価が、また上がり始めること"
+            }
+          ]
+        },
+        {
+          "title": "フリーダム・ホールディング株、SECの提訴で25％急落",
+          "summary": [
+            "金融会社フリーダム・ホールディングの株価が25％急落した",
+            "米SECに訴えられたことがきっかけになった",
+            "株主にとっての影響が注目されている"
+          ],
+          "source": "Nasdaq",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPMGRCVmZrMDJVT2ZoRHI0LXhiMW00RE94Y0hLaHZpMk1hbXlDR3YxcURCbmRlSE83a2FSLVNGNXFBOVNucEd2bzVKLW5CVDVrY0luRVhYbjlqb09INEl1T3BUV2FieGw2VUpOOWFUVDh4aGxYS2FvcEdLc0dkZFNvaGVNSmRCV21Lbm9DbS13UlNLMEhfTTlUTmVteXNwaFVJb3hIS2Q4THlMRXdZbmVVbHkxa21EbGpMbTBVbzVn?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-05T20:35:00.000Z",
+          "score": {
+            "total": 38,
+            "parts": {
+              "japan": 5,
+              "global": 10,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "SEC",
+              "meaning": "米国証券取引委員会。株式市場のルールを守らせ、企業の情報開示を監督する役所"
+            },
+            {
+              "word": "株主",
+              "meaning": "会社の株を持っている人。株価が下がると持っている株の価値も下がる"
+            }
+          ]
+        }
+      ],
+      "comment": "指数は前日と同じ値で日経平均5万9944円、ナスダック2.4％安が続く。来週は米国の金利見通しと夜間取引の開始が焦点"
+    },
+    {
+      "id": "crime",
+      "name": "犯罪・事件",
+      "items": [
+        {
+          "title": "マッチングアプリを悪用した詐欺、後を絶たず",
+          "summary": [
+            "マッチングアプリで知り合った相手による詐欺が後を絶たない",
+            "結婚をちらつかせて、投資に誘う手口が使われている",
+            "被害者は「気持ちを踏みにじられ悔しい」と話している"
+          ],
+          "source": "西日本新聞me",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9jWi0xTnNFMFhPd2xodExKNTY1NHZuTFpfZE9oU2lQOWdWSTBYSzFrTFF3aUctV2lGb3Q4UjZ2SXp1OHpvb2tpY09ybV9vYUlmTE1faTdR?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-05T21:00:00.000Z",
+          "score": {
+            "total": 58,
+            "parts": {
+              "people": 30,
+              "money": 15,
+              "certainty": 5,
+              "outlook": 5,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "マッチングアプリ",
+              "meaning": "スマホで恋人や結婚相手を探すためのサービス"
+            },
+            {
+              "word": "投資",
+              "meaning": "もうけを期待してお金を出すこと。詐欺では「必ずもうかる」と誘う手口が多い"
+            }
+          ]
+        },
+        {
+          "title": "SCOグループの代表を逮捕、日本サッカー協会は契約終了へ",
+          "summary": [
+            "SCOグループの代表が逮捕された",
+            "日本サッカー協会は、同グループとの契約の終了を申し入れた",
+            "時事通信が独自に伝えた"
+          ],
+          "source": "Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5aSEJjOXctZmZWOF9GbHJCWkhEVFMtX3dBV1I5bGp5MWJmeWUzTVJxRklaSW1MWDNONndkLWFaZkdIWDZHeDBGeE5hZWlqMml2MDFMYVlXYnpyNTRRbmIyYjhJdlBOeGtHTWhPYmVUN0p2UlprLUo5YU4zRi15UmM?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-05T12:30:34.000Z",
+          "score": {
+            "total": 38,
+            "parts": {
+              "people": 15,
+              "money": 0,
+              "certainty": 10,
+              "outlook": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "日本サッカー協会",
+              "meaning": "日本のサッカーをまとめる団体。日本代表の運営などを行う"
+            },
+            {
+              "word": "契約",
+              "meaning": "会社や団体どうしが、約束ごとを取り決めること"
+            }
+          ]
+        },
+        {
+          "title": "投資詐欺の疑いで福岡・宗像市の大学生を逮捕",
+          "summary": [
+            "福岡県宗像市の大学生が投資詐欺の疑いで逮捕された",
+            "現金700万円をだまし取った疑いがある",
+            "警察が詳しいいきさつを調べている"
+          ],
+          "source": "西日本新聞me",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9jQkdkSktlRTFPdEV0MWVhS3I1d3F0V2JJWnBjTjFVdTRHcFozX3NnaE9mbklJLTFFS2pPR3pLelB5ZmdzTm85NUVuLWtyUzBIbmpZM3Z3?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-05T12:20:00.000Z",
+          "score": {
+            "total": 38,
+            "parts": {
+              "people": 5,
+              "money": 15,
+              "certainty": 10,
+              "outlook": 5,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "投資詐欺",
+              "meaning": "「必ずもうかる」などとうそを言って、投資名目でお金をだまし取る犯罪"
+            },
+            {
+              "word": "逮捕",
+              "meaning": "罪を犯した疑いのある人の身柄を、警察が取り押さえること"
+            }
+          ]
+        },
+        {
+          "title": "インドで密造酒を飲み37人死亡、308人逮捕",
+          "summary": [
+            "インドで密造された酒を飲んだ37人が死亡した",
+            "密造酒に関わったとして308人が逮捕された",
+            "共同通信が伝えた"
+          ],
+          "source": "Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9xaEYwQ1F4dVhJSHJCWk1UY1paMHRidTVMLVI4ek9OeHNGOGtjS05TX3VBNEFoSTFXMlVBNWtWWm1UWFNkb2tMc3dMS0lkbWJnVFppOWZkMnJZVGlwcnFTQTE4SnVTZFlTZ0wxUU9sc3oyeTgwMHpoSUF1aHI3RVE?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-05T15:33:06.000Z",
+          "score": {
+            "total": 38,
+            "parts": {
+              "japan": 5,
+              "global": 10,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "密造酒",
+              "meaning": "許可を受けずに作られた酒。有害な成分が混じり、命に関わることがある"
+            },
+            {
+              "word": "逮捕",
+              "meaning": "罪を犯した疑いのある人の身柄を、警察が取り押さえること"
+            }
+          ]
+        },
+        {
+          "title": "NY地下鉄で中国人移民の料理人が暴行され死亡",
+          "summary": [
+            "米ニューヨークの地下鉄で、中国人移民の料理人が激しい暴行を受けて死亡した",
+            "12歳の少年を含む3人が逮捕された",
+            "CNNが伝えた"
+          ],
+          "source": "CNN.co.jp",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5hTnhHdGJWbmM5eE92VjRLcjRlY1hiMUFCMElwc3pfa2czNzdnUnJudm9Sb0lzaTZqQXlzUHBCMFNwU19iZU1tQ2lsak5ZRzl6?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-05T06:14:00.000Z",
+          "score": {
+            "total": 38,
+            "parts": {
+              "japan": 5,
+              "global": 10,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "移民",
+              "meaning": "生まれた国を離れて、ほかの国に移り住んだ人"
+            },
+            {
+              "word": "暴行",
+              "meaning": "人をなぐったりけったりして、体に危害を加えること"
+            }
+          ]
+        },
+        {
+          "title": "米フロリダの教師、AIで作った児童ポルノで逮捕",
+          "summary": [
+            "米フロリダ州ブラデントンの教師が逮捕された",
+            "AIを使った児童ポルノの事件に関わった疑い",
+            "地元紙が伝えた"
+          ],
+          "source": "Google News",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOQlo2WENrb1k0MDZHUHpVMDc5SHNyOTJHbXVucDJad25Oc213NzlFN01Lbjg2RE9wOEVMRVdqN3piT1ZGbEdFZXNWYlJGYXdYNGRfbk45ay0xN2pzR2c2aVlfaGx6bVE3UlNwekVZaUx4aURRQzZoRGdmSk10R2Yta1FBVTYtMkVKTUFTUWQzUWpjS1dacWJTN01ZbGtxMElYZzJkVkRBeUxybWY4VTFWWEZRVlhTZVplNUJtSlkySHF1M1Zx?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-05T18:40:00.000Z",
+          "score": {
+            "total": 31,
+            "parts": {
+              "japan": 5,
+              "global": 3,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "児童ポルノ",
+              "meaning": "子どもを性的に描いた画像や動画。作ったり持ったりすることは法律で禁じられている"
+            },
+            {
+              "word": "AI",
+              "meaning": "人工知能。画像や文章を自動で作ることができ、悪用が問題になっている"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
