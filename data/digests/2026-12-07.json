@@ -1,0 +1,1609 @@
+{
+  "date": "2026-12-07",
+  "generatedAt": "2026-12-06T22:04:17Z",
+  "headline": [
+    "日銀が今月の利上げで金利1.5％程度へ。円は4カ月ぶりの161円台まで下落",
+    "消費減税の採決へ国会が大詰め。米国は日本の防衛費の規模に不満を伝える",
+    "投資家バフェット氏が96歳で死去。米国株は平日23時間の取引が始まる"
+  ],
+  "markets": [
+    {
+      "symbol": "^N225",
+      "name": "日経平均",
+      "price": 59944.73,
+      "change": -1665.1684374999968,
+      "changePercent": -2.702761211640728
+    },
+    {
+      "symbol": "^GSPC",
+      "name": "S&P 500",
+      "price": 7297.07,
+      "change": -108.90998046875029,
+      "changePercent": -1.4705681186820734
+    },
+    {
+      "symbol": "^IXIC",
+      "name": "NASDAQ",
+      "price": 24186.78,
+      "change": -586.2395312500012,
+      "changePercent": -2.366443583958296
+    },
+    {
+      "symbol": "^DJI",
+      "name": "NYダウ",
+      "price": 50760.79,
+      "change": -396.0810937499991,
+      "changePercent": -0.7742480829684473
+    },
+    {
+      "symbol": "JPY=X",
+      "name": "ドル円",
+      "price": 160.706,
+      "change": 0.12799707031248886,
+      "changePercent": 0.0797102143364774
+    }
+  ],
+  "categories": [
+    {
+      "id": "economy",
+      "name": "経済",
+      "items": [
+        {
+          "title": "日銀、今月の利上げで金利1.5％程度へ",
+          "summary": [
+            "日銀が今月の会合で利上げし、政策金利を1.5％程度にする方針と伝えられた",
+            "利上げの方針はすでに政府にも伝えたと報じられている",
+            "実現すれば年3回の利上げとなり、37年ぶりの多さになるという"
+          ],
+          "source": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/pickup/6605253?source=rss",
+          "region": "国内",
+          "publishedAt": "2026-12-06T07:08:57.000Z",
+          "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/12/6/2bf25e918150b203e962c5ede911cad21681e66ec0ee9f2e072467b3fa283bc6.jpg",
+          "insight": {
+            "angle": "影響を受ける人",
+            "what": "日本銀行が今月の金融政策決定会合で利上げし、政策金利を1.5％程度に引き上げる方針を政府に伝えた。物価の上昇を抑えるのがねらいとされる。",
+            "why": "物価が上がり続けると、同じお金で買えるものが減り、暮らしが苦しくなる。日銀は金利を上げてお金を借りにくくし、物価の上昇を和らげようとしている。円安が進むと輸入品が値上がりするため、米国との金利の差を縮めて円安を抑える狙いもあるとみられる。年3回の利上げは37年ぶりの速いペースになる。",
+            "points": [
+              {
+                "label": "住宅ローンを借りている人",
+                "text": "変動金利型のローンでは、数カ月後から返済額が増える可能性がある",
+                "level": "大",
+                "when": "数カ月後"
+              },
+              {
+                "label": "預金をしている人",
+                "text": "普通預金や定期預金の金利が少しずつ上がりそう",
+                "level": "中",
+                "when": "数カ月後"
+              },
+              {
+                "label": "中小企業",
+                "text": "借入金の利息負担が増え、資金繰りが厳しくなる企業も出そう",
+                "level": "中",
+                "when": "数カ月後"
+              },
+              {
+                "label": "投資家",
+                "text": "目先は銀行株にプラス、不動産株にマイナスとの見方が出ている",
+                "level": "小",
+                "when": "すぐ"
+              }
+            ],
+            "watch": "今月の日銀の会合で利上げ幅と、植田総裁が次の利上げをどう語るかに注目。"
+          },
+          "score": {
+            "total": 95,
+            "parts": {
+              "people": 40,
+              "money": 30,
+              "certainty": 5,
+              "outlook": 10,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "政策金利",
+              "meaning": "中央銀行が決める基準となる金利。これが上がると、銀行の預金やローンの金利も上がりやすくなる。"
+            },
+            {
+              "word": "金融政策決定会合",
+              "meaning": "日銀の総裁らが集まり、金利などお金の量や流れの方針を決める会議。年に8回開かれる。"
+            },
+            {
+              "word": "変動金利",
+              "meaning": "借りている間に、世の中の金利に合わせて利率が変わる仕組み。利上げで返済額が増えることがある。"
+            }
+          ]
+        },
+        {
+          "title": "円が4カ月ぶり161円台、日米の金利差に注目",
+          "summary": [
+            "円相場が4カ月ぶりに1ドル＝161円台まで下がった",
+            "今年最後の日米の金融政策の会合を前に、日米の金利差が注目されている",
+            "片山財務相は、米財務長官との会談内容を高市首相に報告した"
+          ],
+          "source": "Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAyMXVRaVZBNDZRdk04bzV6bHhpQV80c0FsTnEzSWp4RU10LTVPMndEMEtQQ0lUTkNPd2MxQVFiSGloYk1nQWpKS0RwZXdFb0NKOUFveERENS1GbEpDQnhORlRCQnpaRFd6aEl4dzh1cG1OT1BNeUowaFdzMjVnblU?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-06T08:00:41.000Z",
+          "insight": {
+            "angle": "影響を受ける人",
+            "what": "円の値打ちが下がり、1ドル＝161円台と4カ月ぶりの円安水準になった。今月は日本と米国の中央銀行がそれぞれ金融政策を決める会合を開く。",
+            "why": "お金は金利の高い国の通貨に集まりやすい。米国の金利は5％台と高く、日本との金利差が大きいため、円を売ってドルを買う動きが続いている。今は日米がともに利上げに動く「利上げ比べ」になっており、どちらがどれだけ上げるかで金利差が縮むか広がるかが決まる。それが円相場の行方を左右する。",
+            "points": [
+              {
+                "label": "家計全体",
+                "text": "輸入する食品やガソリンの値上がりが続きやすい",
+                "level": "大",
+                "when": "数カ月後"
+              },
+              {
+                "label": "海外旅行をする人",
+                "text": "現地での買い物や宿泊が、円に直すと高くなる",
+                "level": "中",
+                "when": "すぐ"
+              },
+              {
+                "label": "輸出企業",
+                "text": "海外での売り上げが円に直すと増え、利益を押し上げる",
+                "level": "中",
+                "when": "すぐ"
+              }
+            ],
+            "watch": "今月の日銀と米FRBの会合の結果で、金利差がどう動くかに注目。"
+          },
+          "score": {
+            "total": 92,
+            "parts": {
+              "people": 40,
+              "money": 30,
+              "certainty": 2,
+              "outlook": 10,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "円安",
+              "meaning": "ドルなど外国のお金に比べて円の値打ちが下がること。輸入品が高くなり、輸出企業には追い風になる。"
+            },
+            {
+              "word": "金利差",
+              "meaning": "2つの国の金利の差。差が大きいと、金利の高い国のお金が買われやすくなる。"
+            },
+            {
+              "word": "利上げ比べ",
+              "meaning": "日本と米国の中央銀行が、どちらも金利を上げる方向に動いている状況を表した言葉。"
+            }
+          ]
+        },
+        {
+          "title": "楽天証券、情報流出後も会見なく顧客離れ",
+          "summary": [
+            "楽天証券は個人情報の大量流出の後も、記者会見を開いていない",
+            "顧客離れが進み、楽天グループ全体への不信感にも広がっている",
+            "ダークウェブ上に楽天の会員情報が流出した疑いも報じられた"
+          ],
+          "source": "産経ニュース",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9IOVZPeG11R1RGQUdTN3M5MFFiS0ZVUUJqMllFUmNFa0pESVVSRV9OdnBkT2ktMXl2LThnRzQzNk9FX1Y5bW1vWmdxRmNkZi1Gb044RFk3Njc4ajRDUHRHamRrWHVfM1NWMHRRUmtsUlJvTzVxc2c?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-06T08:00:00.000Z",
+          "insight": {
+            "angle": "影響を受ける人",
+            "what": "楽天証券から大量の個人情報が流出した問題で、会社は記者会見を開かないままでいる。利用者が離れはじめ、ネットの闇市場で楽天の会員情報が出回っている疑いも浮上した。",
+            "why": "楽天証券は不正アクセスの原因について、外部からの攻撃を防ぐ仕組みであるWAFの設定や、データ管理の不備だったと報告している。お金を預ける証券会社では信頼が何より大事で、説明が足りないと「自分の資産は大丈夫か」という不安が広がる。楽天は銀行やカード、通販など多くのサービスを持つため、不信感がグループ全体に及びやすい。",
+            "points": [
+              {
+                "label": "楽天証券の利用者",
+                "text": "金銭的な被害が出た場合の補償が検討されている。ログイン情報の見直しが大切",
+                "level": "中",
+                "when": "すぐ"
+              },
+              {
+                "label": "楽天の会員",
+                "text": "流出したメールアドレスや氏名が、詐欺に悪用されるおそれがある",
+                "level": "大",
+                "when": "すぐ"
+              },
+              {
+                "label": "ネット証券の利用者",
+                "text": "各社が安全対策を見直す動きが広がる可能性がある",
+                "level": "小",
+                "when": "数カ月後"
+              }
+            ],
+            "watch": "楽天が記者会見を開くかどうかと、補償の中身がいつ示されるかに注目。"
+          },
+          "score": {
+            "total": 75,
+            "parts": {
+              "people": 30,
+              "money": 15,
+              "certainty": 10,
+              "outlook": 10,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "ダークウェブ",
+              "meaning": "普通の方法では見られないネットの裏側の場所。盗まれた個人情報などが売り買いされることがある。"
+            },
+            {
+              "word": "WAF",
+              "meaning": "ウェブサイトへの不正な通信を見張って防ぐ仕組み。設定を誤ると攻撃を通してしまう。"
+            },
+            {
+              "word": "不正アクセス",
+              "meaning": "許可なく他人のシステムに入り込むこと。情報を盗んだり書き換えたりする目的で行われる。"
+            }
+          ]
+        },
+        {
+          "title": "トランプ氏、FRBに「巨大な」利下げを要求",
+          "summary": [
+            "トランプ大統領が、FRBに「巨大な」利下げを求めた",
+            "FRBは数日後の会合で、逆に利上げするとみられている",
+            "発言を受けてビットコインは8％上昇した"
+          ],
+          "source": "NBC News",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQaUtZM21TTHk5QWptNThLc0xoeTUtUmJ0dXpQZWdHWWZrdkxwTEFnNVdmenptdGVFTUdIQTVOc29aX1pRYVc2bWN3eG9PUFN3OUYxNy1UZnktd1JYR0sydF9Na1l4emZhMENacWVodWdFWDIySjYxNGhCX2ltdElnWmpKVXlsbkVTNV8xdkJQRDZjTldzNWN1eTU5V0xQRWFoR2hCOFZjRk5WNjA?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-06T18:09:29.000Z",
+          "insight": {
+            "angle": "日本への影響",
+            "what": "米国の大統領が、中央銀行にあたるFRBに対して大幅に金利を下げるよう公に求めた。ところがFRBは数日後の会合で金利を上げると予想されている。",
+            "why": "金利を下げるとお金が借りやすくなり、景気や株価を押し上げやすい。大統領は景気を重視して利下げを望むが、FRBは物価の上昇を抑えるため利上げに傾いているとみられる。FRBは政府から独立して判断する仕組みで、大統領の圧力にどこまで影響されるかが注目されている。",
+            "points": [
+              {
+                "label": "円相場",
+                "text": "米国が利上げすれば日米の金利差が広がり、円安が進む可能性がある",
+                "level": "大",
+                "when": "すぐ"
+              },
+              {
+                "label": "日本の株価",
+                "text": "米国の金利の行方しだいで、日本株も大きく揺れやすい",
+                "level": "中",
+                "when": "すぐ"
+              },
+              {
+                "label": "ガソリン・食品価格",
+                "text": "円安が続けば、輸入品の値上がりが家計に響く",
+                "level": "中",
+                "when": "数カ月後"
+              }
+            ],
+            "watch": "今週のFRBの会合で、利上げするかどうかと議長の説明に注目。"
+          },
+          "score": {
+            "total": 77,
+            "parts": {
+              "japan": 35,
+              "global": 20,
+              "timing": 10,
+              "certainty": 2,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "FRB",
+              "meaning": "米国の中央銀行にあたる組織。金利を上げ下げして、物価や景気を調整する。"
+            },
+            {
+              "word": "利下げ",
+              "meaning": "中央銀行が金利を下げること。お金が借りやすくなり、景気を支える効果がある。"
+            },
+            {
+              "word": "中央銀行",
+              "meaning": "国のお金の量や金利を管理する特別な銀行。日本では日本銀行、米国ではFRBがこれにあたる。"
+            }
+          ]
+        },
+        {
+          "title": "投資家バフェット氏が96歳で死去",
+          "summary": [
+            "著名投資家のウォーレン・バフェット氏が96歳で亡くなった",
+            "バークシャー・ハザウェイを率い「オマハの賢人」と呼ばれた",
+            "巨大企業となったバークシャーには、解体を求める圧力も忍び寄っている"
+          ],
+          "source": "Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdFdVWWhUSkZ5WVZjWHk5Vl92bkhPbTZlUFVIRXBoVVVyLU5Tc3NPc0tvTDRNcm8xX1ZQMXFPZmhiOTVnWGY0ajJ4dzJTeE5yQ09hYkJINmlEWUxTMGpxbFFTb3M3Z3duaDNYc2JMWnM2aVZLOGZQMWx5VURjQmZiSFBkMnduM1NYc1RsckRjdUExZHJZb2c?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-06T11:20:02.000Z",
+          "insight": {
+            "angle": "日本への影響",
+            "what": "長年バークシャー・ハザウェイを率い、世界で最も有名な投資家の一人とされたバフェット氏が亡くなった。巨大な企業グループの今後の経営のあり方に注目が集まっている。",
+            "why": "バフェット氏は「割安な株を長く持つ」という投資法で成功し、世界中の投資家の手本とされてきた。バークシャーは多くの事業を傘下に持つ巨大企業で、同氏の存在がまとまりを支えてきた面がある。そのため、亡くなった後は事業を分ける解体を求める声が強まるかが焦点になっている。",
+            "points": [
+              {
+                "label": "日本の株価",
+                "text": "バークシャーは日本の大手商社の株も持っており、方針が変われば日本株に影響する可能性",
+                "level": "中",
+                "when": "数カ月後"
+              },
+              {
+                "label": "個人投資家",
+                "text": "長期投資の手本とされた人物の死で、投資の考え方を見直す動きもありそう",
+                "level": "小",
+                "when": "数年後"
+              }
+            ],
+            "watch": "バークシャーの新しい経営陣が、事業の分割にどう向き合うかに注目。"
+          },
+          "score": {
+            "total": 65,
+            "parts": {
+              "japan": 20,
+              "global": 20,
+              "timing": 5,
+              "certainty": 10,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "バークシャー・ハザウェイ",
+              "meaning": "バフェット氏が率いた米国の巨大企業。保険や鉄道など多くの事業を持ち、多くの会社の株にも投資している。"
+            },
+            {
+              "word": "解体",
+              "meaning": "1つの大きな会社を、事業ごとに別々の会社に分けること。経営の効率を高める狙いで求められることがある。"
+            },
+            {
+              "word": "商社",
+              "meaning": "世界中で物の売り買いや投資を手がける会社。日本には三菱商事や伊藤忠商事などの大手がある。"
+            }
+          ]
+        },
+        {
+          "title": "英スタンダードチャータード銀、障害から一部復旧",
+          "summary": [
+            "英銀行大手スタンダードチャータードで、デジタル銀行サービスの大規模な障害が起きた",
+            "一部の国ではサービスが復旧した",
+            "シンガポールではスマホのサービスは再開したが、ネットバンキングは使えないまま"
+          ],
+          "source": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNckxCeTNvZXhHT295ejhicEZBdDZCb2FlVmJJZFFTQVZkNVU1UE5CdXZHUHhXdlB6ZFM1eFFHX1JNWkZybWJPQzBuUXIzTHhkRjYzWGMxb2hSX1VfMjg2MlBVUTd1V2JnLXJ4UWwtSi1MWDlfdmpBZEE2cFpZcGlLbG4xcnJUWmI0cmJ2X3lWUVVIYW9FVURCS2xlVDhUZmM0SGd3T21wRmljWnBFeDdnMmlpY0lza19pLVdaOE1aOGZkNi1zN2NidVZn?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-06T17:49:10.000Z",
+          "insight": {
+            "angle": "日本への影響",
+            "what": "世界各地で営業する英国の大手銀行で、スマホやネットで使う銀行サービスが広い範囲で止まった。一部の国では復旧したが、まだ使えない国もある。",
+            "why": "障害の原因は記事からは分からない。銀行は年々システムに頼る度合いが高まっており、障害が起きると振り込みや残高確認ができなくなる。窓口を減らしてネットに移す流れが進んでいるため、障害が起きたときの影響はかつてより大きくなりやすい。",
+            "points": [
+              {
+                "label": "日本の銀行",
+                "text": "システム障害への備えを改めて点検する動きが出る可能性がある",
+                "level": "小",
+                "when": "数カ月後"
+              },
+              {
+                "label": "海外で働く日本人",
+                "text": "この銀行を使う人は、送金や支払いに支障が出るおそれ",
+                "level": "小",
+                "when": "すぐ"
+              }
+            ],
+            "watch": "全面復旧の時期と、障害の原因の説明に注目。"
+          },
+          "score": {
+            "total": 45,
+            "parts": {
+              "japan": 5,
+              "global": 10,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "ネットバンキング",
+              "meaning": "パソコンやスマホから、振り込みや残高確認などができる銀行のサービス。"
+            },
+            {
+              "word": "システム障害",
+              "meaning": "コンピューターの仕組みが故障などで止まること。銀行では振り込みなどができなくなる。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "politics",
+      "name": "政治",
+      "items": [
+        {
+          "title": "消費減税の採決へ、国会で大詰めの攻防",
+          "summary": [
+            "消費税の減税をめぐり、国会で採決に向けた大詰めの攻防が続いている",
+            "野党は消費税減税の効果に疑問を示している",
+            "採決がどうなるかが当面の焦点になる"
+          ],
+          "source": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/pickup/6605237?source=rss",
+          "region": "国内",
+          "publishedAt": "2026-12-06T05:26:57.000Z",
+          "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/12/6/cbf7a1ada0572e2360fa2fa6dd2102421c9bfd28c4532c00c6b81e14412f9b77.jpg",
+          "insight": {
+            "angle": "影響を受ける人",
+            "what": "消費税を下げることをめぐる採決が近づき、与党と野党の駆け引きが山場を迎えている。野党は減税が本当に暮らしに効くのか疑問を投げかけている。",
+            "why": "物価の上昇が続き、家計の負担を軽くする手段として消費税の減税が議論されてきた。消費税は買い物のたびにかかるため、下がれば多くの人が効果を感じやすい。一方で税収が減ると社会保障の財源が足りなくなるおそれがあり、値下げ分がきちんと価格に反映されるかも分からないため、効果を疑う声もある。",
+            "points": [
+              {
+                "label": "すべての世帯",
+                "text": "減税が実現すれば、日々の買い物の負担が軽くなる",
+                "level": "大",
+                "when": "数カ月後"
+              },
+              {
+                "label": "年金生活者",
+                "text": "社会保障の財源をどう確保するかが、今後の不安材料になりそう",
+                "level": "中",
+                "when": "数年後"
+              },
+              {
+                "label": "小売・外食業",
+                "text": "値札やレジの設定を変えるなど、減税に向けた準備に追われる",
+                "level": "中",
+                "when": "数カ月後"
+              }
+            ],
+            "watch": "国会での採決の日程と、減税がいつから始まるかに注目。"
+          },
+          "score": {
+            "total": 95,
+            "parts": {
+              "people": 40,
+              "money": 30,
+              "certainty": 5,
+              "outlook": 10,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "消費税",
+              "meaning": "買い物やサービスの代金にかかる税金。ほぼすべての人が負担し、社会保障の大事な財源になっている。"
+            },
+            {
+              "word": "採決",
+              "meaning": "国会で法案などに賛成か反対かを決めること。賛成が多ければ可決される。"
+            },
+            {
+              "word": "社会保障",
+              "meaning": "年金・医療・介護・子育て支援など、国が暮らしを支える仕組みのこと。"
+            }
+          ]
+        },
+        {
+          "title": "高市内閣の支持率、55.5％に下落",
+          "summary": [
+            "JNNの世論調査で、高市内閣の支持率は55.5％だった",
+            "前回の調査から支持率は下がった",
+            "下がったとはいえ、支持は半数を超えている"
+          ],
+          "source": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/pickup/6605300?source=rss",
+          "region": "国内",
+          "publishedAt": "2026-12-06T14:09:41.000Z",
+          "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/12/6/48bedc0bd4ef1df55e53af6622aa6899d356e1f2606d77a3be29599f55446674.jpg",
+          "insight": {
+            "angle": "影響を受ける人",
+            "what": "テレビ局系のJNNの世論調査で、高市内閣を支持する人の割合が55.5％となり、前回より下がった。",
+            "why": "内閣支持率は、国民が政権をどう評価しているかを測る目安になる。支持が高いと政権は政策を進めやすく、下がると与党内からも注文が出やすくなる。今回下がった理由は記事からは分からないが、物価対策や消費税の減税をめぐる議論が続くなかでの調査となった。",
+            "points": [
+              {
+                "label": "有権者",
+                "text": "支持率の動きが、政権が優先する政策に影響しそう",
+                "level": "小",
+                "when": "数カ月後"
+              },
+              {
+                "label": "消費減税を待つ人",
+                "text": "政権の勢いが、減税法案の審議の行方を左右する可能性",
+                "level": "中",
+                "when": "数カ月後"
+              }
+            ],
+            "watch": "次の世論調査でも支持率の下落が続くかに注目。"
+          },
+          "score": {
+            "total": 58,
+            "parts": {
+              "people": 40,
+              "money": 0,
+              "certainty": 10,
+              "outlook": 5,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "内閣支持率",
+              "meaning": "今の内閣を支持する人の割合。世論調査で調べ、政権の勢いを測る目安になる。"
+            },
+            {
+              "word": "世論調査",
+              "meaning": "多くの人に同じ質問をして、世の中の考えを調べること。新聞社やテレビ局が行う。"
+            },
+            {
+              "word": "JNN",
+              "meaning": "TBSテレビを中心とする民放のニュースネットワーク。毎月、世論調査を行っている。"
+            }
+          ]
+        },
+        {
+          "title": "西日本で大雨が長引く、土砂災害に警戒",
+          "summary": [
+            "西日本で大雨が長引いている",
+            "土砂災害への警戒が呼びかけられている",
+            "雨が続く地域では、引き続き注意が必要になる"
+          ],
+          "source": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/pickup/6605282?source=rss",
+          "region": "国内",
+          "publishedAt": "2026-12-06T11:20:17.000Z",
+          "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/12/6/ead46d53029bbf70bd5801ecdf7d252c8d2e41bf2da19c91b92970291531a777.jpg",
+          "insight": {
+            "angle": "影響を受ける人",
+            "what": "西日本で雨が降り続き、がけ崩れなどの土砂災害が起きやすい状態になっている。",
+            "why": "雨が何日も続くと地面に水がたまって緩み、少しの雨でも斜面が崩れやすくなる。雨がやんだ後もしばらく危険が残るのが土砂災害の特徴だ。冬でも前線や低気圧の動きによっては雨が長引くことがある。",
+            "points": [
+              {
+                "label": "西日本の住民",
+                "text": "山や崖の近くに住む人は、避難情報をこまめに確認する必要がある",
+                "level": "大",
+                "when": "すぐ"
+              },
+              {
+                "label": "鉄道・道路の利用者",
+                "text": "運転見合わせや通行止めで、移動に影響が出るおそれ",
+                "level": "中",
+                "when": "すぐ"
+              }
+            ],
+            "watch": "気象庁の警戒情報と、雨がいつやむかに注目。"
+          },
+          "score": {
+            "total": 48,
+            "parts": {
+              "people": 30,
+              "money": 0,
+              "certainty": 10,
+              "outlook": 5,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "土砂災害",
+              "meaning": "大雨などで、がけ崩れや土石流が起きて家や道路が被害を受けること。"
+            },
+            {
+              "word": "避難情報",
+              "meaning": "市町村が出す、避難の準備や避難を呼びかける知らせ。危険の高さで段階がある。"
+            },
+            {
+              "word": "前線",
+              "meaning": "暖かい空気と冷たい空気がぶつかる境目。雨雲ができやすく、長雨の原因になる。"
+            }
+          ]
+        },
+        {
+          "title": "米国、日本の防衛費の規模に不満を伝える",
+          "summary": [
+            "米国が日本に対し、防衛費の規模に不満があると伝えた",
+            "日本の防衛費の水準をめぐる日米のやり取りが明らかになった",
+            "日本政府の今後の対応が注目される"
+          ],
+          "source": "Yahoo!ニュース 国際",
+          "url": "https://news.yahoo.co.jp/pickup/6605294?source=rss",
+          "region": "海外",
+          "publishedAt": "2026-12-06T12:59:25.000Z",
+          "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/12/6/79bbcd8f52b2f2b018d72fbd96b78f18cfe030e1a25a5030af92e5bfdd4b0ad8.jpg",
+          "insight": {
+            "angle": "日本への影響",
+            "what": "米国が、日本の防衛費の大きさに満足していないと日本側に伝えた。日本では防衛費の総額をめぐる議論が続いている。",
+            "why": "米国は同盟国に対し、自国の防衛にもっとお金をかけるよう求めてきた。米国だけが安全保障の負担を背負うのは不公平だという考えが背景にある。日本は防衛力の強化を進めているが、米国が期待する水準とは差があるとみられる。",
+            "points": [
+              {
+                "label": "日本の財政",
+                "text": "防衛費を増やせば、増税や国債の発行で賄う必要が出る可能性",
+                "level": "大",
+                "when": "数年後"
+              },
+              {
+                "label": "安全保障",
+                "text": "日米同盟の役割分担の見直しにつながるかもしれない",
+                "level": "中",
+                "when": "数カ月後"
+              },
+              {
+                "label": "家計",
+                "text": "防衛費の財源として、税の負担が重くなるおそれ",
+                "level": "中",
+                "when": "数年後"
+              }
+            ],
+            "watch": "首相が示す防衛費の総額と、それへの米国の反応に注目。"
+          },
+          "score": {
+            "total": 83,
+            "parts": {
+              "japan": 50,
+              "global": 20,
+              "timing": 5,
+              "certainty": 5,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "防衛費",
+              "meaning": "国を守るための予算。自衛隊の装備や人件費、基地の整備などに使われる。"
+            },
+            {
+              "word": "日米同盟",
+              "meaning": "日本と米国が安全保障で協力する関係。米軍が日本を守り、日本は基地を提供する。"
+            },
+            {
+              "word": "国債",
+              "meaning": "国が借金をするために発行する証券。将来の税金で返す必要がある。"
+            }
+          ]
+        },
+        {
+          "title": "ハマスの軍事部門トップ、ガザへの攻撃で死亡",
+          "summary": [
+            "ガザで夜間に行われた攻撃で、ハマスの軍事部門トップが死亡した",
+            "イスラエル軍は、ナフェズ・サビーフ氏を殺害したと発表した",
+            "「同氏による脅威を取り除くため」と説明している"
+          ],
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
+          "region": "海外",
+          "publishedAt": "2026-12-06T12:17:02.000Z",
+          "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/e72f/live/8546bc80-f171-11f1-99a1-253766e7ad8b.jpg",
+          "insight": {
+            "angle": "日本への影響",
+            "what": "イスラエル軍がガザを攻撃し、イスラム組織ハマスの軍事部門を率いる人物を殺害したと発表した。",
+            "why": "イスラエルとハマスは長く対立し、戦闘が続いてきた。イスラエルはハマスの指導者をねらった攻撃で、組織の力をそぐ作戦をとっている。指導者の殺害は相手の報復を招き、緊張が再び高まるきっかけになりやすい。",
+            "points": [
+              {
+                "label": "ガソリン・電気代",
+                "text": "中東の緊張が高まると原油価格が上がり、日本の燃料費に響く可能性",
+                "level": "中",
+                "when": "数カ月後"
+              },
+              {
+                "label": "日本の外交",
+                "text": "中東の和平への働きかけや、現地の日本人の安全確保が課題になる",
+                "level": "小",
+                "when": "すぐ"
+              }
+            ],
+            "watch": "ハマス側の報復があるかどうかと、停戦の行方に注目。"
+          },
+          "score": {
+            "total": 63,
+            "parts": {
+              "japan": 20,
+              "global": 20,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "ハマス",
+              "meaning": "パレスチナのガザ地区を拠点とするイスラム組織。イスラエルと長く武力で対立している。"
+            },
+            {
+              "word": "ガザ",
+              "meaning": "イスラエルとエジプトに挟まれたパレスチナの地域。戦闘で大きな被害が続いている。"
+            },
+            {
+              "word": "イスラエル軍",
+              "meaning": "イスラエルの軍隊。ハマスなど敵対する組織への攻撃を続けている。"
+            }
+          ]
+        },
+        {
+          "title": "イスラエル、新しい政権の樹立で合意",
+          "summary": [
+            "イスラエルで、新しい政権を立ち上げることで合意した",
+            "政権づくりをめぐる協議に区切りがついた",
+            "新政権の顔ぶれや政策が今後の焦点になる"
+          ],
+          "source": "Yahoo!ニュース 国際",
+          "url": "https://news.yahoo.co.jp/pickup/6605306?source=rss",
+          "region": "海外",
+          "publishedAt": "2026-12-06T21:14:17.000Z",
+          "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/12/7/00d2d41b4185aa1708ac21ea3cac4492e148302d539bbe02baefe9987063eaf1.jpg",
+          "insight": {
+            "angle": "日本への影響",
+            "what": "イスラエルで、新しい政権をつくることについて合意が成立した。",
+            "why": "イスラエルは多くの政党が議席を分け合っており、1つの党だけで過半数を取るのは難しい。そのため複数の党が手を組む連立政権が一般的で、政策や役職の配分をめぐる交渉に時間がかかる。新しい組み合わせの政権になれば、ガザやイランへの姿勢が変わる可能性もある。",
+            "points": [
+              {
+                "label": "原油価格",
+                "text": "中東政策が変われば、日本の燃料費に影響する可能性",
+                "level": "小",
+                "when": "数カ月後"
+              },
+              {
+                "label": "日本の外交",
+                "text": "新政権の顔ぶれに合わせて、中東外交の関係づくりが必要になる",
+                "level": "小",
+                "when": "数カ月後"
+              }
+            ],
+            "watch": "新政権の首相や閣僚の顔ぶれと、ガザへの方針に注目。"
+          },
+          "score": {
+            "total": 58,
+            "parts": {
+              "japan": 20,
+              "global": 20,
+              "timing": 5,
+              "certainty": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "連立政権",
+              "meaning": "複数の政党が手を組んでつくる政権。1つの党だけでは過半数に届かないときに組まれる。"
+            },
+            {
+              "word": "過半数",
+              "meaning": "全体の半分より多い数。議会で法律などを通すのに必要になる。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "name": "テクノロジー",
+      "items": [
+        {
+          "title": "109シネマズ、会員情報約170万件が漏えいか",
+          "summary": [
+            "映画館の109シネマズで、会員情報約170万件が漏えいした可能性がある",
+            "漏えいした情報にはパスワードも含まれるという",
+            "8、9日も全劇場を休館する。暗号化やハッシュ化の有無は明らかにしていない"
+          ],
+          "source": "ITmedia",
+          "url": "https://www.itmedia.co.jp/news/article/2612/07/2000003753/",
+          "region": "国内",
+          "publishedAt": "2026-12-06T20:00:00.000Z",
+          "image": "https://www.itmedia.co.jp/news/article/ogp/2612/07/2000003753/10013870/2048",
+          "score": {
+            "total": 48,
+            "parts": {
+              "people": 30,
+              "money": 0,
+              "certainty": 5,
+              "outlook": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "暗号化",
+              "meaning": "データを決まった方法で読めない形に変えること。鍵がないと元の内容が分からない。"
+            },
+            {
+              "word": "ハッシュ化",
+              "meaning": "パスワードなどを元に戻せない別の文字列に変えて保存すること。流出しても悪用されにくい。"
+            }
+          ]
+        },
+        {
+          "title": "ダイソー、別注申込の顧客情報26万件超が漏えい",
+          "summary": [
+            "ダイソーで、商品の別注を申し込んだ客の情報26万6080件が漏えいした",
+            "2021年2月から26年11月までの約6年分で、氏名や電話番号などが含まれる",
+            "システムの管理者権限を不正に取得されたという"
+          ],
+          "source": "ITmedia",
+          "url": "https://www.itmedia.co.jp/news/article/2612/07/2000003752/",
+          "region": "国内",
+          "publishedAt": "2026-12-06T20:00:00.000Z",
+          "image": "https://www.itmedia.co.jp/news/article/ogp/2612/07/2000003752/10013867/2048",
+          "score": {
+            "total": 33,
+            "parts": {
+              "people": 15,
+              "money": 0,
+              "certainty": 10,
+              "outlook": 5,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "別注",
+              "meaning": "店にない商品を、店を通して取り寄せてもらう注文のこと。"
+            },
+            {
+              "word": "管理者権限",
+              "meaning": "システムの設定変更やすべてのデータの閲覧ができる、最も強い操作の権利。"
+            }
+          ]
+        },
+        {
+          "title": "SaaS管理「ジョーシス」に不正アクセス",
+          "summary": [
+            "企業のクラウドサービスを一元管理する「ジョーシス」が不正アクセスを受けた",
+            "利用企業のアクセスキーが盗まれたおそれがある",
+            "発覚まで2日半かかった。1000以上の組織が利用している"
+          ],
+          "source": "ITmedia",
+          "url": "https://www.itmedia.co.jp/news/article/2612/07/2000003751/",
+          "region": "国内",
+          "publishedAt": "2026-12-06T20:00:00.000Z",
+          "image": "https://www.itmedia.co.jp/news/article/ogp/2612/07/2000003751/10013864/2048",
+          "score": {
+            "total": 33,
+            "parts": {
+              "people": 15,
+              "money": 0,
+              "certainty": 10,
+              "outlook": 5,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "クラウドサービス",
+              "meaning": "ネット経由で使うソフトや保存場所のこと。自分のパソコンに入れなくても使える。"
+            },
+            {
+              "word": "アクセスキー",
+              "meaning": "システムに接続するための鍵となる文字列。盗まれると他人になりすまして操作される。"
+            },
+            {
+              "word": "不正アクセス",
+              "meaning": "許可なく他人のシステムに入り込むこと。情報を盗んだり書き換えたりする目的で行われる。"
+            }
+          ]
+        },
+        {
+          "title": "Chrome、P-256鍵の認証局への信頼を27年3月に停止",
+          "summary": [
+            "グーグルのブラウザ「Chrome」が、P-256鍵を使う認証局（CA）への信頼を止める",
+            "開始は2027年3月15日の予定",
+            "対象のサイトを開くと、画面全体に警告が表示される"
+          ],
+          "source": "Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE85Skl3ZUZ3czJ2QXVrNWdyRzFkVWxDWWEzWUs1ZkJuSkFVN3VrMDE0NFNLY29ITUVfc3FsblBKMkd4UkhzTm9jT0VvRkN2QTFDNFRaUVl6S2JJbGloZWN2dXFZUDBkUVZLODM2emVYcmxpV25jZzJ5NG45dnQ1WnM?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-06T07:45:06.000Z",
+          "score": {
+            "total": 55,
+            "parts": {
+              "japan": 20,
+              "global": 20,
+              "timing": 2,
+              "certainty": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "ブラウザ",
+              "meaning": "ウェブサイトを見るためのソフト。Chrome、Safari、Edgeなどがある。"
+            },
+            {
+              "word": "認証局",
+              "meaning": "ウェブサイトが本物であることを証明する証明書を発行する組織。"
+            },
+            {
+              "word": "CA",
+              "meaning": "認証局の英語の略。ブラウザはCAを信頼することで、安全なサイトかを判断している。"
+            }
+          ]
+        },
+        {
+          "title": "アップル、AIエージェント向けストアを作る可能性",
+          "summary": [
+            "アップルは、Siriを自ら作業をこなすAIチャットボットに変えようとしている",
+            "外部のサービスとの連携も進めている",
+            "外部の拡張機能向けに専用のApp Storeを作る可能性が報じられている"
+          ],
+          "source": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+          "region": "海外",
+          "publishedAt": "2026-12-06T19:11:59.000Z",
+          "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/Siri-AI-Being-invoked-3.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+          "score": {
+            "total": 50,
+            "parts": {
+              "japan": 20,
+              "global": 20,
+              "timing": 5,
+              "certainty": 2,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "Siri",
+              "meaning": "iPhoneなどに入っているアップルの音声アシスタント。話しかけると操作や検索をしてくれる。"
+            },
+            {
+              "word": "AIチャットボット",
+              "meaning": "人と会話するように質問に答えたり作業したりするAIのプログラム。"
+            },
+            {
+              "word": "App Store",
+              "meaning": "iPhone向けのアプリを探して入手できる、アップルの公式のお店。"
+            }
+          ]
+        },
+        {
+          "title": "米司法長官、エヌビディアに犯罪はないとの見方",
+          "summary": [
+            "米国のブランチ司法長官が、エヌビディアは罪を犯していないとの考えを示した",
+            "日曜のニュース番組に相次いで出演し、同社を擁護した",
+            "安全保障上の懸念を示す上院議員らとは立場が分かれた"
+          ],
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+          "region": "海外",
+          "publishedAt": "2026-12-06T20:29:22.000Z",
+          "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2286225221.jpg?w=1024",
+          "score": {
+            "total": 35,
+            "parts": {
+              "japan": 20,
+              "global": 20,
+              "timing": 10,
+              "certainty": 5,
+              "coverage": 10
+            },
+            "penalty": -30
+          },
+          "terms": [
+            {
+              "word": "司法長官",
+              "meaning": "米国で法律や裁判に関わる仕事をまとめる大臣。日本の法務大臣にあたる。"
+            },
+            {
+              "word": "エヌビディア",
+              "meaning": "AI向けの半導体で世界トップの米企業。CEOはジェンスン・フアン氏。"
+            },
+            {
+              "word": "上院議員",
+              "meaning": "米国議会の上院の議員。各州から2人ずつ選ばれ、重要な決定に関わる。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "name": "AI",
+      "items": [
+        {
+          "title": "写真館の倒産が減少、生成AI時代に本物の価値",
+          "summary": [
+            "写真館の倒産が減っている",
+            "生成AIの時代に「本物の写真」の価値が見直されている",
+            "写真館の市場規模は6年ぶりに2000億円台を回復した"
+          ],
+          "source": "Google ニュース",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1uR25xY1VqekZSM1FWTkI0OXJGdjVwZjhPTGllZl80OHMtRjdhVTItek1zelYwX0ZibXNGbHRtSTE0MVI2ajZNUW1ZSEFnQnpkLVRhbQ?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-06T02:00:00.000Z",
+          "score": {
+            "total": 43,
+            "parts": {
+              "people": 15,
+              "money": 15,
+              "certainty": 10,
+              "outlook": 0,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "生成AI",
+              "meaning": "文章や画像、音声などを新しく作り出せるAI。本物そっくりの写真も作れる。"
+            },
+            {
+              "word": "市場規模",
+              "meaning": "ある商品やサービスが1年間にどれだけ売れたかを金額で表したもの。"
+            }
+          ]
+        },
+        {
+          "title": "AIコーディングの認証情報が流出、公開リポジトリ1122件",
+          "summary": [
+            "AIコーディングエージェントの設定ファイルや作業履歴から、認証情報の漏えいが相次いだ",
+            "公開リポジトリ1122件で、認証情報の漏えいが見つかった",
+            "Claude Codeの「今後確認しない」設定に思わぬ落とし穴があるという"
+          ],
+          "source": "ITmedia AI+",
+          "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/07/news009.html",
+          "region": "国内",
+          "publishedAt": "2026-12-06T20:00:00.000Z",
+          "image": "https://image.itmedia.co.jp/ait/articles/2612/07/cover_news009.jpg",
+          "score": {
+            "total": 33,
+            "parts": {
+              "people": 15,
+              "money": 0,
+              "certainty": 10,
+              "outlook": 5,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "AIコーディングエージェント",
+              "meaning": "指示を出すと、AIが自分でプログラムを書いたり直したりしてくれる道具。"
+            },
+            {
+              "word": "認証情報",
+              "meaning": "サービスにログインするためのパスワードや鍵のこと。漏れると他人に使われてしまう。"
+            },
+            {
+              "word": "リポジトリ",
+              "meaning": "プログラムなどのファイルを保管・管理する場所。公開されていると誰でも中を見られる。"
+            }
+          ]
+        },
+        {
+          "title": "国立大15校がAIで就活支援、検討中含め2割",
+          "summary": [
+            "国立大学のうち15校が、AIを使った就職活動の支援をしている",
+            "検討中も含めると全体の約2割にのぼる",
+            "AIの活用法を学ぶ講座を開く大学もある"
+          ],
+          "source": "山陽新聞",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNckx2ZGc3Y3JXMkhXX3Znc21RTElIc29ob3pBd2o1NVBHX1Racmh0LWF4UkVYM2ZIcUhnX28xVEJLWXpXeHY1WVcwaHVmWFJtYWJfNU5aRTl5NWdDQnNoWlFnZGpZSFdHMU1Zek9ER2tSbE1IcFI1UnpjZmdQWEJCWHJld0MwNlFi?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-06T06:43:50.000Z",
+          "score": {
+            "total": 33,
+            "parts": {
+              "people": 15,
+              "money": 0,
+              "certainty": 10,
+              "outlook": 5,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "就職活動",
+              "meaning": "学生が卒業後に働く会社を探し、応募や面接を受ける活動。「就活」と略される。"
+            },
+            {
+              "word": "国立大学",
+              "meaning": "国が設立した大学。全国に80校ほどある。"
+            }
+          ]
+        },
+        {
+          "title": "英MI6長官、AIの「自己改善」が目前と警告",
+          "summary": [
+            "英MI6のメトレウェリ長官が、カタールのドーハ・フォーラムで演説した",
+            "AIの「再帰的自己改善」が目前に迫り、広いサイバー混乱が起きる恐れがあると警告した",
+            "開発企業に公開前の第三者評価など3つの対応を求めた"
+          ],
+          "source": "ITmedia AI+",
+          "url": "https://www.itmedia.co.jp/news/article/2612/06/2000003754/",
+          "region": "海外",
+          "publishedAt": "2026-12-06T06:38:32.000Z",
+          "image": "https://www.itmedia.co.jp/news/article/ogp/2612/06/2000003754/10013873/2048",
+          "score": {
+            "total": 60,
+            "parts": {
+              "japan": 20,
+              "global": 20,
+              "timing": 5,
+              "certainty": 5,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "MI6",
+              "meaning": "英国の秘密情報部。海外の情報を集めて国の安全を守る組織。"
+            },
+            {
+              "word": "再帰的自己改善",
+              "meaning": "AIが自分自身をより賢く作り変え、それをくり返して急速に能力を高めること。"
+            },
+            {
+              "word": "第三者評価",
+              "meaning": "開発した会社とは別の組織が、AIの安全性などを公開前に調べること。"
+            }
+          ]
+        },
+        {
+          "title": "AIアプリ作成のAnything、サービス終了",
+          "summary": [
+            "AIでアプリを作れるサービスのAnythingが、アプリ作成事業を終えた",
+            "企業価値が1億ドルに達してから約1年での撤退となる",
+            "利用者には競合のReplitへの移行を勧めている"
+          ],
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+          "region": "海外",
+          "publishedAt": "2026-12-06T21:42:49.000Z",
+          "image": "https://techcrunch.com/wp-content/uploads/2026/12/anything-ai.jpg?resize=1200,866",
+          "score": {
+            "total": 38,
+            "parts": {
+              "japan": 5,
+              "global": 10,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "企業価値",
+              "meaning": "会社がどれだけの値打ちがあるかを金額で表したもの。投資家の評価で決まる。"
+            },
+            {
+              "word": "Replit",
+              "meaning": "ブラウザ上でプログラムを書いて動かせる米国のサービス。AIでアプリも作れる。"
+            }
+          ]
+        },
+        {
+          "title": "グーグル、生成AIで質問を分ける技術を特許に",
+          "summary": [
+            "グーグルが、生成AIで質問を分割する技術の特許を得た",
+            "質問を分けることで、無駄な検索を省けるという",
+            "日本経済新聞が特許の内容を紹介した"
+          ],
+          "source": "日本経済新聞",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQMTlNaG12MjJ0cEs2OHpvZ0gxdWRicUdEUDg1RlVyNnRuTm1OMTMxTnRBVjZkWHo1TUExbmY1YWtnaUt4a3JuYURIeExBX3drc0o3Tm9ucXYxLUxia0h6RzR6dU5xcFhwNEU5akVLaWlIYnFwUm5PaVhJRlhYTkRSc2lRVXRTV1U?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-06T20:00:00.000Z",
+          "score": {
+            "total": 30,
+            "parts": {
+              "japan": 5,
+              "global": 10,
+              "timing": 2,
+              "certainty": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "特許",
+              "meaning": "新しい発明を、一定期間その人や会社だけが使えるよう国が認める権利。"
+            },
+            {
+              "word": "生成AI",
+              "meaning": "文章や画像、音声などを新しく作り出せるAI。本物そっくりの写真も作れる。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "markets",
+      "name": "株価",
+      "items": [
+        {
+          "title": "日経平均、27年末に7万3000円の見通し",
+          "summary": [
+            "日経平均が2027年末に7万3000円になるとの見通しが示された",
+            "日銀の利上げが加速するとの見方が背景にある",
+            "利上げを追い風に、銀行株に注目が集まっている"
+          ],
+          "source": "日本経済新聞",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE84LXBLTmxmWDRoalBFbnF2RnFaVWFjck5BZUJMSGhrLWxhVVhNX0lQZjk3ZmExYkJHY2JQTnQtQ1RQRmFwNms5X2hmZVFMSE9HSXhjUV9ZV3I4X1ZubWgtblczajJpZXRmNGhoSzAzZzN1dHBudXpEZmc5YXh2UQ?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-06T20:00:00.000Z",
+          "score": {
+            "total": 60,
+            "parts": {
+              "people": 30,
+              "money": 15,
+              "certainty": 2,
+              "outlook": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "日経平均",
+              "meaning": "日本を代表する225社の株価から計算する指数。日本の株式市場全体の調子を表す。"
+            },
+            {
+              "word": "銀行株",
+              "meaning": "銀行の株。金利が上がると、貸し出しでもうけやすくなるため買われやすい。"
+            }
+          ]
+        },
+        {
+          "title": "キオクシア、目標株価の引き下げ相次ぐ",
+          "summary": [
+            "キオクシアの目標株価を引き下げる動きが相次いでいる",
+            "一方で、大規模な自社株買いに注目する声もある",
+            "株価の先行きをめぐって見方が分かれている"
+          ],
+          "source": "日本経済新聞",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4wRThGLWJnNHlnWGI1dFhHOENUb0xRQTQ5QTN1TlRZaVhXR0dadlZPTlZiVXBFZ0luOWZxcUxqdldTTVJaNkgxOTRSdjRnUzYzN2VnMmswVkx6MmtrbDBaX0dnZXVybmg1V01JUg?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-06T20:00:00.000Z",
+          "score": {
+            "total": 40,
+            "parts": {
+              "people": 15,
+              "money": 15,
+              "certainty": 2,
+              "outlook": 5,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "目標株価",
+              "meaning": "証券会社のアナリストが予想する、その会社の株価の妥当な水準。"
+            },
+            {
+              "word": "自社株買い",
+              "meaning": "会社が自分の会社の株を買い戻すこと。株の数が減り、株価を支える効果がある。"
+            }
+          ]
+        },
+        {
+          "title": "米株の23時間取引が始まる",
+          "summary": [
+            "米国の証券取引所で、平日1日23時間の取引が始まった",
+            "いつでも取引できる市場に一歩近づいた",
+            "日本の投資家も日中に米国株を売買できるようになり、資金流出も懸念されている"
+          ],
+          "source": "CNBC",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE52TDdqamQ1ZEhSSW82NVdwVmZXZE9QdzBhY09rNUtqdWNMUnZzQkt1OVB5SXptSGVTcW9Zb2JETUZTTXJQNjlWOWpqTTlvaVVFdUtueXl5UjdDTTB3UUlOWWRzNkpQRUlTY2EwenMxLUJBcW5y0gF6QVVfeXFMTWtiLWVYcWY3ZHZlQ292WGZLX05abkZwbUlSY1ZLRE11TXNRSm9xZWlyLUhPcEpYSS1wc281aXU5X1otSHNBcXp0cER1UFF5YURWOXRZTmd2bHhXTTBiQU1MTm1WSjl6YVdGTV8yZHpQTVVrb3F4SzU2NFE?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-06T14:05:22.000Z",
+          "score": {
+            "total": 55,
+            "parts": {
+              "japan": 35,
+              "global": 20,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 10
+            },
+            "penalty": -30
+          },
+          "terms": [
+            {
+              "word": "証券取引所",
+              "meaning": "株などを売り買いする市場を運営する場所。米国ではニューヨーク証券取引所などがある。"
+            },
+            {
+              "word": "資金流出",
+              "meaning": "お金が国内から海外などに出ていくこと。円安の一因になることがある。"
+            }
+          ]
+        },
+        {
+          "title": "モルガン・スタンレーのストラテジスト、米株買いを推奨",
+          "summary": [
+            "モルガン・スタンレーの著名ストラテジストが、今こそ米国株を買うべきだと述べた",
+            "米国の主要な株価指数は直近で下がっていた",
+            "強気になってよいのかが問われている"
+          ],
+          "source": "Nasdaq",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPbWtBVTJaNVVndEhlVnNYOGFLZnZYdE1fTjduQmhLa2NXZUlZMk5DblVsRWxBVnROMjR6U0hPVUNLdTlsSVhLTEotWG5NMDFBY2J1a3I3VzNCdGFLRnpvMHhBdUZtZThST3R1VllHRWdCUk1uRGFkUjJvNms5SmZuSXhaaW5LNVNNUnJoY2psY0ZPSDB2Tkt4OVFpMDZhc00tSXZ5bTZteVlvQQ?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-06T15:15:00.000Z",
+          "score": {
+            "total": 45,
+            "parts": {
+              "japan": 20,
+              "global": 10,
+              "timing": 10,
+              "certainty": 2,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "ストラテジスト",
+              "meaning": "株や債券の市場全体の動きを分析し、投資の方針を考える専門家。"
+            },
+            {
+              "word": "強気",
+              "meaning": "相場がこれから上がると考えること。逆に下がると考えることを弱気という。"
+            }
+          ]
+        },
+        {
+          "title": "英誌「株式市場の価値は測れなくなった」",
+          "summary": [
+            "英エコノミスト誌が「株式市場は評価できなくなった」と論じた",
+            "株の価値を測る従来の物差しが通じにくいとの見方を示した",
+            "投資家にとって、株価が妥当かを判断しにくい状況だという"
+          ],
+          "source": "The Economist",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdjBiYmhOSElMS2tsVjhCekt5UHh2NExtWmpPR1V2N3VkNTBRaVI4LUY3OTdVejY2WTRiZG1va2QtazNrcklHQUhDOF9JcmRreWQyUjM5aUJwQzZ6cTZPc3diZXNxOTRuUGU2dGJxSm4tejRmUm9zZlliUG9lYVNhcHJnNGpzY3NrN1pJa3FtOWdCLUwxc2xWTlN2TWNzOUFBS2FENzZPcEFqdw?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-06T18:19:02.000Z",
+          "score": {
+            "total": 40,
+            "parts": {
+              "japan": 20,
+              "global": 10,
+              "timing": 5,
+              "certainty": 2,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "エコノミスト誌",
+              "meaning": "英国の有名な週刊誌。経済や政治の分析記事で世界的に読まれている。"
+            },
+            {
+              "word": "株式市場",
+              "meaning": "株を売り買いする市場のこと。企業の価値や景気の見通しが株価に表れる。"
+            }
+          ]
+        }
+      ],
+      "comment": "週末で指数は前週末と同じ。日経平均5万9944円、ドル円160円台後半。今週のFRB、今月の日銀の金利判断と米株23時間取引が焦点"
+    },
+    {
+      "id": "crime",
+      "name": "犯罪",
+      "items": [
+        {
+          "title": "父を湯に沈めたか、38歳の息子を逮捕",
+          "summary": [
+            "2人暮らしの自宅で父親が死亡し、38歳の息子が殺人未遂の疑いで逮捕された",
+            "父親は湯に沈められた可能性がある",
+            "出頭した息子は「介護や入院でお金がかかり、生活が苦しくなる」と話した"
+          ],
+          "source": "Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5zQnZVckVMWGpOemRjdFJlZ0IzbFN2NGE1UnhIVmpfbmsyZzUzS3owcWVUQWpFTFN0RlM2RXhBR2hBUTA0ZGt4RW5oWFhEVm9qYS1IQUE4Z3Y1anM2OFZ1ck8zRzB2MTdwOGpBVjlSQjhCZ1RZaGdYbEdoa3dVRUU?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-06T21:25:54.000Z",
+          "score": {
+            "total": 48,
+            "parts": {
+              "people": 15,
+              "money": 15,
+              "certainty": 10,
+              "outlook": 5,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "殺人未遂",
+              "meaning": "人を殺そうとしたが、その時点では死亡に至らなかった疑いのこと。後で容疑が変わることもある。"
+            },
+            {
+              "word": "出頭",
+              "meaning": "容疑者が自分から警察に行くこと。"
+            },
+            {
+              "word": "介護",
+              "meaning": "高齢や病気で自分のことができない人の、食事や入浴などの世話をすること。"
+            }
+          ]
+        },
+        {
+          "title": "福岡の駐輪場刺殺事件、強盗殺人容疑で再逮捕へ",
+          "summary": [
+            "福岡の駐輪場で男性が刺殺された事件で、警察は49歳の男を強盗殺人の疑いで再逮捕する方針",
+            "男は別の暴行の疑いで逮捕されていた",
+            "管理棟にあった現金を奪った疑いがあり、凶器は事務所内のハサミとみられる"
+          ],
+          "source": "読売新聞",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5uRG9XT3ZObklkWmR4T1V4MUdaano1bHBVbmFMRl8zZjFtSlFqaWhGWlRZQ2FUWk1ONndKUDFsSFMwUFY5TUlnd1lMU3FTTFdGalYzWnIzajJSSy1XLWxKT0Q4VEl6NnZMLWNyN1pFSkJzdw?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-06T20:00:00.000Z",
+          "score": {
+            "total": 30,
+            "parts": {
+              "people": 5,
+              "money": 0,
+              "certainty": 5,
+              "outlook": 10,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "強盗殺人",
+              "meaning": "お金などを奪う目的で人を殺すこと。最も重い罪の一つで、死刑か無期懲役になる。"
+            },
+            {
+              "word": "再逮捕",
+              "meaning": "すでに逮捕されている人を、別の疑いで改めて逮捕すること。"
+            }
+          ]
+        },
+        {
+          "title": "神戸・須磨区の死亡ひき逃げ、会社役員を逮捕",
+          "summary": [
+            "神戸市須磨区で53歳の男性が死亡したひき逃げ事件で、40歳の会社役員が逮捕された",
+            "男は衝突後に車を降りて確認したが、救護しなかった疑いがある",
+            "「事故を起こした認識はない」と容疑を否認している"
+          ],
+          "source": "NHKニュース",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBrRHZlRkxwT2pKVS1KM2dyeDVlT3VrelNSRThDeUpqMmV1c0ZDbm8zWkYxTGlTV2RfX3V3Nno2X0NwM1JvSTRVSDZhWUUtLVFpSm1zWnl4eWltbTgybldV?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-06T20:30:59.000Z",
+          "score": {
+            "total": 30,
+            "parts": {
+              "people": 5,
+              "money": 0,
+              "certainty": 10,
+              "outlook": 5,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "ひき逃げ",
+              "meaning": "車で人をはねたのに、けが人を助けずに立ち去ること。重い罪になる。"
+            },
+            {
+              "word": "救護",
+              "meaning": "けが人の手当てをしたり、救急車を呼んだりして助けること。"
+            },
+            {
+              "word": "否認",
+              "meaning": "疑われている内容を、自分はやっていないと認めないこと。"
+            }
+          ]
+        },
+        {
+          "title": "米国の保安官代理、殺人未遂罪で訴追",
+          "summary": [
+            "米国ボシエ郡の保安官代理が、殺人未遂の疑いで逮捕された",
+            "シュリーブポートで起きた発砲事件に関わったとされる",
+            "殺人未遂の罪で訴追された"
+          ],
+          "source": "KSLA",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQcDlpeVJWTVhoQzBYNGpzT2FqdVl0S29MMF92bmZhdmtsLVlkcWNiTk1BdVVvaFZOSjlFbWEydGljRkxDWENEeWlVV2dEUkxGdkc1RUJic0JKLU9teVZiQUdBSEZIM3o0ak01SERDUWtEcVNCTk1VRUNBYUhzTWU4T3NZUDUwVk1BQl9CT2REVXMtWXhsdndqSXZ6RWZJQUNZV0pyck5zZw?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-06T19:43:00.000Z",
+          "score": {
+            "total": 38,
+            "parts": {
+              "japan": 5,
+              "global": 3,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "保安官代理",
+              "meaning": "米国の郡で警察の仕事をする保安官の部下。地域の治安を守る。"
+            },
+            {
+              "word": "訴追",
+              "meaning": "罪を犯した疑いのある人を裁判にかけるための手続き。"
+            }
+          ]
+        },
+        {
+          "title": "イスラエル兵ら6人、イランのスパイ容疑で逮捕",
+          "summary": [
+            "イスラエル軍の兵士を含むイスラエル人6人が逮捕された",
+            "イランのためにスパイ活動をした疑いが持たれている",
+            "エルサレム・ポストが伝えた"
+          ],
+          "source": "The Jerusalem Post",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1jUkVjNXpFalU2LUVUQlhXcjk4NmlWa2VFajhIWmZ4aEE3R29BT3BSRUw3U2E5dFAtRjlxX1lQTUh5cG0zWEh0YUx0aHE2eFRjU09GYmlINldnS3pNVHNENmJzWTFQaVRPUEt1SkRXMDF1QQ?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-06T19:04:37.000Z",
+          "score": {
+            "total": 33,
+            "parts": {
+              "japan": 5,
+              "global": 10,
+              "timing": 10,
+              "certainty": 5,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "スパイ活動",
+              "meaning": "ほかの国のために、秘密の情報をこっそり集めて渡すこと。"
+            },
+            {
+              "word": "イスラエル軍",
+              "meaning": "イスラエルの軍隊。ハマスなど敵対する組織への攻撃を続けている。"
+            }
+          ]
+        },
+        {
+          "title": "15歳を乗せたまま盗難車で走り去った女を逮捕",
+          "summary": [
+            "米ランカスターで、盗難車に乗って走り去った女が逮捕された",
+            "車内には15歳の子どもが乗っていた",
+            "警察が明らかにした"
+          ],
+          "source": "WBTV",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQM2dSRDRQeGE5RXozSDJqSEE1ZFZndGFjenpQZHVCNWtDVWFDUnNfcndBcFZtLTRjT3FSZU8yS3NTZnNWOU9GRS11QlpLZ2xuYXZxT19DM1h6YmZxeWJlNnRLR2ZZbnpiUnB1WHhaQ0k3MWlGR1RiUWpCNDZIZUF6TmZ4cmZjbHFnMUJsQ3FVVmxSRDhXRGpacFEyeTc5NjRCcDcwb05pUTdnaERvU2dTQzQyc0Y2XzJzUWJVcGR30gHSAUFVX3lxTE9KWWd3dy01R2NmR3lLTGpPeEFqaTMxNm5meXF3WXNEbjlXRzlEaDdUenF6VlZ6LXVGQmlzdE5QTm1vQjhYdGVGbHRTZ0VTUk5DSlR5Uy16Vl82T1h3OHRXZkc0WDFUTWU2YlpfeU01cTBwelhOa3N5RmlfdnUzTlAwemJHMG8xX2NoTFdjREZ1bGk0aWVJTEN6bFIzR1RWNjBNWGlBT3R0OTZDTkRIeUg1ajYzbXhXSzVOeHEtMXRYc2VrM2tJT3hQSzFqbmx0akpJZw?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-06T18:29:00.000Z",
+          "score": {
+            "total": 31,
+            "parts": {
+              "japan": 5,
+              "global": 3,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "盗難車",
+              "meaning": "持ち主から盗まれた車のこと。盗んだ車に乗って逃げると重い罪になる。"
+            },
+            {
+              "word": "ランカスター",
+              "meaning": "今回の事件が起きた米国の町の名前。同じ名前の町は米国の各地にある。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
