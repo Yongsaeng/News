@@ -1,0 +1,1548 @@
+{
+  "date": "2026-12-08",
+  "generatedAt": "2026-12-07T22:02:48Z",
+  "headline": [
+    "支援金は1人最大10万円・年収480万円程度まで。消費減税は公明が参院でも反対へ",
+    "2027年度の防衛費は10兆円超で調整。中国が小池都知事の発言に反論",
+    "エヌビディアが続落しテスラとスペースXの統合は破談。米国株は全面安"
+  ],
+  "markets": [
+    {
+      "symbol": "^N225",
+      "name": "日経平均",
+      "price": 59623.36,
+      "change": -1986.5384374999994,
+      "changePercent": -3.2243819384238037
+    },
+    {
+      "symbol": "^GSPC",
+      "name": "S&P 500",
+      "price": 7222.54,
+      "change": -74.52982421875004,
+      "changePercent": -1.0213664664601103
+    },
+    {
+      "symbol": "^IXIC",
+      "name": "NASDAQ",
+      "price": 23826.035,
+      "change": -360.74429687500015,
+      "changePercent": -1.4914937307159755
+    },
+    {
+      "symbol": "^DJI",
+      "name": "NYダウ",
+      "price": 50420.61,
+      "change": -340.1790624999994,
+      "changePercent": -0.6701611002956411
+    },
+    {
+      "symbol": "JPY=X",
+      "name": "ドル円",
+      "price": 160.346,
+      "change": -0.5889975585937464,
+      "changePercent": -0.36598475628602917
+    }
+  ],
+  "categories": [
+    {
+      "id": "economy",
+      "name": "経済",
+      "items": [
+        {
+          "title": "支援金は1人最大10万円、年収上限480万円程度",
+          "summary": [
+            "高市首相が、中低所得者への支援金を1人最大10万円とする方針を示した",
+            "対象の年収上限は480万円程度で、現役で働く人の6割にあたる",
+            "子ども2人の共働き世帯は最大28万円。消費税減税にあわせて始める"
+          ],
+          "source": "読売新聞",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5GRml1bFc4czdXNmNaZTZuZUE1bWVVSGl3UklZUHlsV2tQZkpGemtzV051ZG9VVjJzdU5LeFJfRWp1SmFPcGlkdUFRY1NoOVFmcThGQzRWcGprVHRVMFlaRHp5WEd0UQ?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-07T12:20:00.000Z",
+          "insight": {
+            "angle": "影響を受ける人",
+            "what": "国会で高市首相が、働く人向けの新しい支援金「就業者負担軽減支援金」の金額の方針を示した。1人最大10万円で、年収480万円程度までの人が対象になる。",
+            "why": "消費税減税は買い物の額に比例して得をするため、たくさん買う高所得の人ほど恩恵が大きくなりやすい。そこで収入が少なめの働く世帯に手厚く配る支援金を組み合わせ、減税の効果が偏らないようにする狙いとみられる。所得連動の仕組みで、子どもを扶養していると年収の上限が引き上げられる（子ども2人なら560万円）。",
+            "points": [
+              {
+                "label": "年収480万円以下の会社員",
+                "text": "1人最大10万円を受け取れる見込み。家計の足しになる",
+                "level": "大",
+                "when": "数カ月後"
+              },
+              {
+                "label": "子育て中の共働き世帯",
+                "text": "子ども2人なら世帯で最大28万円になり、上限年収も上がる",
+                "level": "大",
+                "when": "数カ月後"
+              },
+              {
+                "label": "年収が上限を超える人",
+                "text": "支援金の対象外で、恩恵は消費税減税だけになる",
+                "level": "中",
+                "when": "数カ月後"
+              }
+            ],
+            "watch": "支給の開始時期と申請の方法、消費税減税法案の成立の行方に注目。"
+          },
+          "score": {
+            "total": 85,
+            "parts": {
+              "people": 30,
+              "money": 30,
+              "certainty": 5,
+              "outlook": 10,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "就業者負担軽減支援金",
+              "meaning": "働く人の税や保険料の負担を軽くするため、国が配る支援金の名前。所得に応じて金額が決まる。"
+            },
+            {
+              "word": "消費税減税",
+              "meaning": "買い物のときに払う消費税の税率を下げること。今は食品などの税率引き下げが国会で議論されている。"
+            },
+            {
+              "word": "所得連動",
+              "meaning": "収入の多さに合わせて金額が変わる仕組み。収入が少ない人ほど多く受け取れるようにする。"
+            }
+          ]
+        },
+        {
+          "title": "麻生コンクリートの不正生コン、学校校舎などに使用",
+          "summary": [
+            "麻生コンクリート工業がJISの基準に合わない生コンを出荷していた",
+            "6年半にわたり、計画と違う割合で材料を配合していたと福岡県が発表",
+            "福岡市発注の学校校舎の基礎など、公共工事で使われたことが分かった"
+          ],
+          "source": "NHKニュース",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9Uc1UwUTNrcHpIdThqYjdiSjl6Z280X2xnMXFhU0ZTRXhXS2p0akJpdk5YR0duT3R5V2F6S0hNcDlxaDRSUkdtSy1tRnk1akl5UW5BX3JvRHEyT0ZnTHJV?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-07T11:02:58.000Z",
+          "insight": {
+            "angle": "影響を受ける人",
+            "what": "福岡県の麻生コンクリート工業が、決められた配合と違う生コンを長年出荷していた。JISの認証は取り消され、学校校舎の基礎など公共工事で使われていたことも分かった。",
+            "why": "コンクリートはセメント・砂・水などの割合で強さが変わるため、配合は品質の要になる。JISの認証を受けた工場の製品は検査を簡単にして使われることが多く、配合がずれていても現場で気づきにくい。6年半もの間見逃されていたことで、検査の仕組みそのものも問われそうだ。",
+            "points": [
+              {
+                "label": "対象の学校の児童・保護者",
+                "text": "校舎の強度に問題がないか、調査の結果を待つことになる",
+                "level": "中",
+                "when": "数カ月後"
+              },
+              {
+                "label": "福岡市など発注した自治体",
+                "text": "建物の調査や補修に費用と手間がかかる可能性がある",
+                "level": "中",
+                "when": "数カ月後"
+              },
+              {
+                "label": "建設業界",
+                "text": "生コンの品質チェックを厳しくする動きが広がりそう",
+                "level": "小",
+                "when": "数年後"
+              }
+            ],
+            "watch": "使われた建物の強度調査の結果と、補修が必要かどうかの判断に注目。"
+          },
+          "score": {
+            "total": 60,
+            "parts": {
+              "people": 15,
+              "money": 15,
+              "certainty": 10,
+              "outlook": 10,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "JIS",
+              "meaning": "日本の工業製品の品質を国が定めた規格。合格した工場はJISマークを付けて出荷できる。"
+            },
+            {
+              "word": "生コン",
+              "meaning": "固まる前のやわらかいコンクリート。工場で混ぜてミキサー車で工事現場に運ぶ。"
+            },
+            {
+              "word": "公共工事",
+              "meaning": "国や自治体が税金で発注する工事。学校や道路、橋などが含まれる。"
+            }
+          ]
+        },
+        {
+          "title": "万博バスを販売したEVMJ社が破産へ",
+          "summary": [
+            "万博のEVバスを販売したEVモーターズ・ジャパンが破産手続きに入る",
+            "部品メーカーの買収が撤回され、民事再生をあきらめた",
+            "大阪メトロが190台を購入していたが、損害金の回収は難しくなった"
+          ],
+          "source": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/pickup/6605422?source=rss",
+          "region": "国内",
+          "publishedAt": "2026-12-07T14:21:36.000Z",
+          "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/12/7/35c0069a31592cabf2dbdc0eb80517a019ae8f0b185beb4ffdea98985ee16fc2.jpg",
+          "insight": {
+            "angle": "影響を受ける人",
+            "what": "大阪・関西万博で使われたEVバスの販売元、EVモーターズ・ジャパンが立て直しをあきらめ、破産の手続きに入る。大阪メトロが190台を買っていた。",
+            "why": "万博の期間中、このバスはハンドルが利かなくなるなどの不具合が相次いだ。会社は民事再生で立て直しを目指していたが、支えになるはずだった部品メーカーの買収が撤回され、資金のめどが立たなくなったとみられる。破産すると会社の財産が少ないため、損害の賠償を求めてもお金が戻りにくい。",
+            "points": [
+              {
+                "label": "大阪市民・大阪メトロの利用者",
+                "text": "回収できない損害を大阪メトロが負うと、経営に響く可能性がある",
+                "level": "小",
+                "when": "数カ月後"
+              },
+              {
+                "label": "EVバスを導入した自治体",
+                "text": "部品の供給や修理を受けられなくなるおそれがある",
+                "level": "中",
+                "when": "すぐ"
+              },
+              {
+                "label": "取引先の中小企業",
+                "text": "代金が払われないまま取引が終わる可能性がある",
+                "level": "中",
+                "when": "すぐ"
+              }
+            ],
+            "watch": "残されたバスの扱いと、大阪メトロが損害をどこまで回収できるかに注目。"
+          },
+          "score": {
+            "total": 55,
+            "parts": {
+              "people": 15,
+              "money": 15,
+              "certainty": 10,
+              "outlook": 5,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "EV",
+              "meaning": "電気で走る自動車。ガソリンを使わず、バッテリーにためた電気でモーターを動かす。"
+            },
+            {
+              "word": "民事再生",
+              "meaning": "会社をつぶさずに、借金を減らすなどして立て直すための法律上の手続き。"
+            },
+            {
+              "word": "破産",
+              "meaning": "借金を返せなくなった会社が事業をやめ、残った財産を債権者に分ける手続き。"
+            }
+          ]
+        },
+        {
+          "title": "エヌビディア株が続落、内部管理に「重大な欠陥」",
+          "summary": [
+            "エヌビディアが、財務報告の内部管理に「重大な欠陥」があったと明らかにした",
+            "欠陥はフアンCEOの不倫関係に関わるもので、決算書類の提出が遅れた",
+            "株価はさらに下がり、1日で7％超下落した"
+          ],
+          "source": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss",
+          "region": "海外",
+          "publishedAt": "2026-12-07T21:16:30.000Z",
+          "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/cc9e/live/fcdb04b0-f255-11f1-a7b6-7f8dac36caa4.jpg",
+          "insight": {
+            "angle": "日本への影響",
+            "what": "世界最大の半導体企業エヌビディアが、お金の記録や報告をチェックする内部管理に「重大な欠陥」があったと認めた。決算書類の提出も遅れ、株価は1日で7％超下がった。",
+            "why": "上場企業は正確な決算を期限内に出すことが信用の土台になる。欠陥がフアンCEOの私的な関係に関わるとされたことで、経営トップへの監視が働いていたのかという疑いが投資家に広がった。エヌビディアは株式市場で非常に大きな比重を占めるため、1社の株安が市場全体を押し下げやすい。",
+            "points": [
+              {
+                "label": "日本の株価",
+                "text": "半導体関連株が売られやすく、日経平均の重しになる",
+                "level": "大",
+                "when": "すぐ"
+              },
+              {
+                "label": "新NISAの投資家",
+                "text": "米国株の投資信託を持つ人は、基準価額の下落に直面しやすい",
+                "level": "中",
+                "when": "すぐ"
+              },
+              {
+                "label": "日本の半導体企業",
+                "text": "AI投資が鈍れば、製造装置や材料の受注に影響する可能性がある",
+                "level": "中",
+                "when": "数カ月後"
+              }
+            ],
+            "watch": "延期された決算書類の提出日と、経営体制の見直しがあるかに注目。"
+          },
+          "score": {
+            "total": 85,
+            "parts": {
+              "japan": 35,
+              "global": 20,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "エヌビディア",
+              "meaning": "AIの計算に使う半導体で世界最大手の米国企業。株価の動きが世界の株式市場を左右する。"
+            },
+            {
+              "word": "内部管理",
+              "meaning": "会社のお金の記録や報告にまちがいや不正が起きないようにする、社内の仕組み。"
+            },
+            {
+              "word": "CEO",
+              "meaning": "最高経営責任者。会社の経営の方針を決める、いちばん上の責任者。"
+            }
+          ]
+        },
+        {
+          "title": "テスラとスペースX、経営統合の協議を打ち切り",
+          "summary": [
+            "マスク氏が率いるテスラとスペースXが、経営統合の協議を打ち切った",
+            "テスラの企業価値をどう評価するかなどの条件で合意できなかった",
+            "マスク氏が10月に協議開始を表明し、史上最大級の合併になるはずだった"
+          ],
+          "source": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/pickup/6605409?source=rss",
+          "region": "海外",
+          "publishedAt": "2026-12-07T12:27:50.000Z",
+          "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/12/7/f7a1950378c12a35336f57b1d5475277a1c2a8226fbc287b02865e4d783a50e1.jpg",
+          "insight": {
+            "angle": "日本への影響",
+            "what": "電気自動車のテスラと宇宙企業のスペースXが進めていた経営統合の話し合いが、条件が合わずに終わった。どちらもイーロン・マスク氏が率いる会社だ。",
+            "why": "合併では、それぞれの会社の値打ちを比べて株を交換する割合を決める。テスラの企業価値をどう評価するかで双方の溝が埋まらなかったとされる。株式を公開しているテスラには一般の株主が多く、不利な条件での統合には反発が出やすいことも背景にあるとみられる。",
+            "points": [
+              {
+                "label": "日本の株価",
+                "text": "テスラ株の急落は米国株全体を冷やし、日本株にも波及しやすい",
+                "level": "中",
+                "when": "すぐ"
+              },
+              {
+                "label": "日本の部品メーカー",
+                "text": "テスラ向けに電池や部品を納める企業の株価が揺れやすい",
+                "level": "小",
+                "when": "すぐ"
+              },
+              {
+                "label": "宇宙ビジネス",
+                "text": "スペースXの資金集めの方法が変わり、日本の衛星打ち上げ計画にも影響する可能性がある",
+                "level": "小",
+                "when": "数年後"
+              }
+            ],
+            "watch": "テスラとスペースXがそれぞれ次にどんな資金集めや提携に動くかに注目。"
+          },
+          "score": {
+            "total": 70,
+            "parts": {
+              "japan": 20,
+              "global": 20,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "経営統合",
+              "meaning": "複数の会社が一つのグループにまとまること。合併や共同の持ち株会社をつくる方法がある。"
+            },
+            {
+              "word": "企業価値",
+              "meaning": "その会社がどれだけの値打ちを持つかを金額で表したもの。株価などをもとに計算する。"
+            },
+            {
+              "word": "マスク氏",
+              "meaning": "米国の起業家イーロン・マスク氏。電気自動車のテスラや宇宙企業スペースXを率いる。"
+            }
+          ]
+        },
+        {
+          "title": "イーライリリーの新しい肥満症薬、ゼップバウンド超え",
+          "summary": [
+            "米製薬大手イーライリリーが、次世代のGLP-1薬の試験結果を発表した",
+            "直接比べた最終段階の試験で、ゼップバウンドより体重が減った",
+            "ゼップバウンドを上回る結果を出した初めての薬になる"
+          ],
+          "source": "The Washington Post",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOaU81NGg2bXdsb2pmOGJSVEdjbHZNWlVvNzV0a0JJMnRRMDhlRWtZbndFdDNuZkJ1MkJpNDBCQzJ5LWM2TGlUaUFEbG9wa0UwclphdHdBZVYwV19BS003a1p0dEpUV29DQV90bjQwSlliaGJ0QkxUbkQyTFZBS2VZY2VtbzhrSXNiUnM0c0tnYmFUNGgwQ0VVWkdiemMwRFZxTWVUN3JkSWZWY093YktxZTZVVlVTd3pzMi1B?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-07T20:59:01.000Z",
+          "insight": {
+            "angle": "日本への影響",
+            "what": "米国の製薬大手イーライリリーが、開発中の肥満症の薬が、今ある自社のヒット薬ゼップバウンドより体重を減らしたと発表した。両方を直接比べた最終段階の臨床試験の結果だ。",
+            "why": "GLP-1を使った肥満症の薬は世界で需要が急増し、製薬会社の間で開発競争が激しい。今ある薬より効く薬が出れば市場の勢力図が変わる。リリーは自社の主力薬を上回る後継薬を用意することで、競合に対する優位を保とうとしているとみられる。",
+            "points": [
+              {
+                "label": "肥満症の治療を受ける人",
+                "text": "日本でも承認されれば、より効く選択肢が増える可能性がある",
+                "level": "小",
+                "when": "数年後"
+              },
+              {
+                "label": "日本の製薬会社",
+                "text": "肥満症薬の開発競争がさらに厳しくなり、研究費の負担が増えそう",
+                "level": "小",
+                "when": "数年後"
+              },
+              {
+                "label": "医療費",
+                "text": "高価な新薬の利用が広がると、健康保険の支出が増えるおそれがある",
+                "level": "小",
+                "when": "数年後"
+              }
+            ],
+            "watch": "承認申請の時期と、価格や供給量がどうなるかに注目。"
+          },
+          "score": {
+            "total": 50,
+            "parts": {
+              "japan": 20,
+              "global": 10,
+              "timing": 5,
+              "certainty": 5,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "GLP-1",
+              "meaning": "食欲を抑えたり血糖値を下げたりするホルモンの一種。これを利用した薬が肥満症の治療に広く使われている。"
+            },
+            {
+              "word": "ゼップバウンド",
+              "meaning": "イーライリリーが販売する肥満症の治療薬。週1回の注射で使う。"
+            },
+            {
+              "word": "臨床試験",
+              "meaning": "新しい薬が安全で効くかを、人に使って確かめる試験。最終段階で良い結果が出ると承認申請に進む。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "politics",
+      "name": "政治",
+      "items": [
+        {
+          "title": "消費減税、公明党が参院でも反対へ",
+          "summary": [
+            "公明党が、消費税の減税に参議院でも反対する方針だと伝えられた",
+            "減税の財源として、外為特会の剰余金を使う案も出ている",
+            "国会での採決に向け、与野党の駆け引きが続く"
+          ],
+          "source": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/pickup/6605399?source=rss",
+          "region": "国内",
+          "publishedAt": "2026-12-07T11:09:58.000Z",
+          "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/12/7/aeda43363c7fa628c75640d2b8b123fbd161e15e052d131aa1fcf396cbb2053d.jpg",
+          "insight": {
+            "angle": "影響を受ける人",
+            "what": "消費税を下げる法案について、公明党が参議院でも反対する方向だと報じられた。減税に必要なお金を、外為特会という国の特別な財布の余りでまかなう案も浮上している。",
+            "why": "法律は衆議院と参議院の両方で賛成多数にならないと成立しない。参議院で賛成が足りないと法案は通りにくくなるため、各党の態度が結果を左右する。消費税は社会保障の大事な財源で、減税すると毎年の税収が数兆円単位で減るとされ、穴をどう埋めるかが大きな争点になっている。",
+            "points": [
+              {
+                "label": "全国の消費者",
+                "text": "減税が実現すれば、毎日の買い物の負担が軽くなる",
+                "level": "大",
+                "when": "数カ月後"
+              },
+              {
+                "label": "年金生活者",
+                "text": "物価高の中で減税の恩恵は大きいが、成立の見通しはまだ不透明",
+                "level": "中",
+                "when": "数カ月後"
+              },
+              {
+                "label": "将来の納税者",
+                "text": "財源の手当てが一時的だと、将来の負担につながる可能性がある",
+                "level": "中",
+                "when": "数年後"
+              }
+            ],
+            "watch": "参議院での採決の日程と、各党の賛否がどう固まるかに注目。"
+          },
+          "score": {
+            "total": 85,
+            "parts": {
+              "people": 40,
+              "money": 30,
+              "certainty": 2,
+              "outlook": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "公明党",
+              "meaning": "日本の政党の一つ。2025年まで長く自民党と連立政権を組んでいた。"
+            },
+            {
+              "word": "参議院",
+              "meaning": "国会の二つの議院のうちの一つ。法律は衆議院と参議院の両方で可決されて成立する。"
+            },
+            {
+              "word": "外為特会",
+              "meaning": "外国為替資金特別会計の略。円高や円安を抑える介入のためのお金を管理する国の財布。"
+            },
+            {
+              "word": "剰余金",
+              "meaning": "決算で出た余りのお金。外為特会では、持っている外貨の利息などで毎年生まれている。"
+            }
+          ]
+        },
+        {
+          "title": "2027年度の防衛費、10兆円超で調整",
+          "summary": [
+            "政府が、2027年度の防衛費を10兆円超とする方向で調整している",
+            "防衛費の規模は国会や日米の間で注目されている",
+            "正式な金額は来年度予算案の中で決まる"
+          ],
+          "source": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/pickup/6605423?source=rss",
+          "region": "国内",
+          "publishedAt": "2026-12-07T14:05:33.000Z",
+          "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/eternal/2023/9/28/2fd1d2e94623326b5bb4aace171d5d80c8c869de98f7e837d2185426a8c18c12.jpg",
+          "insight": {
+            "angle": "影響を受ける人",
+            "what": "政府は、2027年度の防衛費を10兆円を超える規模にする方向で調整に入った。",
+            "why": "日本は周りの安全保障の環境が厳しくなったとして、数年かけて防衛費を大きく増やす計画を進めている。防衛費が増えるほど、ほかの予算を削るか、税金や借金で手当てする必要が出てくる。米国からはさらに多くの負担を求める声もあり、規模をどこまで増やすかは政治の大きな論点になっている。",
+            "points": [
+              {
+                "label": "全国の納税者",
+                "text": "財源の確保のため、増税や国の借金の増加につながる可能性がある",
+                "level": "中",
+                "when": "数年後"
+              },
+              {
+                "label": "防衛関連の企業",
+                "text": "戦闘機やミサイルなど装備品の発注が増え、仕事が増える見込み",
+                "level": "中",
+                "when": "数カ月後"
+              },
+              {
+                "label": "社会保障を受ける人",
+                "text": "限られた予算の配分で、ほかの分野にしわ寄せが出るおそれがある",
+                "level": "小",
+                "when": "数年後"
+              }
+            ],
+            "watch": "年末にまとまる来年度予算案での正式な金額と、財源の説明に注目。"
+          },
+          "score": {
+            "total": 73,
+            "parts": {
+              "people": 40,
+              "money": 15,
+              "certainty": 5,
+              "outlook": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "防衛費",
+              "meaning": "国を守るために使う予算。自衛隊の装備や隊員の人件費、基地の費用などが含まれる。"
+            },
+            {
+              "word": "予算案",
+              "meaning": "国が次の年度に何にいくら使うかをまとめた計画。国会で認められて正式に決まる。"
+            }
+          ]
+        },
+        {
+          "title": "日本の在留資格、厳格化の流れか",
+          "summary": [
+            "日本で外国人が暮らすための在留資格が、厳しくなる流れにあると伝えられた",
+            "在留資格は、日本でできる仕事や滞在できる期間を決めるものだ",
+            "外国人を雇う企業や、日本で暮らす外国人に関わる"
+          ],
+          "source": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/pickup/6605402?source=rss",
+          "region": "国内",
+          "publishedAt": "2026-12-07T11:01:23.000Z",
+          "image": "https://newsatcl-pctr.c.yimg.jp/t/iwiz-yn/rpr/nakajimakei/02782739/title-1796615352018.jpeg?exp=10800",
+          "insight": {
+            "angle": "影響を受ける人",
+            "what": "外国人が日本に住むための在留資格を、より厳しくする方向の動きがあると報じられた。",
+            "why": "日本は人手不足を補うため、外国人の受け入れを広げてきた。一方で、制度の不正利用や地域の暮らしへの影響を心配する声もあり、受け入れを管理する仕組みを強める議論が出ている。具体的にどの資格がどう変わるかは、今後の議論しだいとみられる。",
+            "points": [
+              {
+                "label": "外国人を雇う企業",
+                "text": "採用の手続きが厳しくなれば、人手不足がさらに深刻になる可能性がある",
+                "level": "中",
+                "when": "数カ月後"
+              },
+              {
+                "label": "日本で暮らす外国人",
+                "text": "更新や変更の審査が厳しくなり、生活の見通しが立てにくくなるおそれがある",
+                "level": "中",
+                "when": "数カ月後"
+              }
+            ],
+            "watch": "どの在留資格が見直しの対象になるのか、政府の具体的な方針に注目。"
+          },
+          "score": {
+            "total": 45,
+            "parts": {
+              "people": 15,
+              "money": 15,
+              "certainty": 2,
+              "outlook": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "在留資格",
+              "meaning": "外国人が日本に住むために必要な資格。働ける仕事の種類や滞在できる期間が決まっている。"
+            },
+            {
+              "word": "人手不足",
+              "meaning": "働く人が足りず、仕事が回らなくなる状態。介護や建設、外食などで深刻になっている。"
+            }
+          ]
+        },
+        {
+          "title": "中国、「反日教育はない」と小池都知事に反論",
+          "summary": [
+            "中国外務省が、JR馬喰町駅の突き落とし事件をめぐる小池都知事の発言を批判した",
+            "「いわゆる反日教育は存在しない」との見解を示した",
+            "事件そのものについては「悲劇であり遺憾」と述べた"
+          ],
+          "source": "Yahoo!ニュース 国際",
+          "url": "https://news.yahoo.co.jp/pickup/6605411?source=rss",
+          "region": "海外",
+          "publishedAt": "2026-12-07T12:49:22.000Z",
+          "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/12/7/ea5296ad3e7f47bd2e959161d4056fca5096bc543f5bcb4e371f3ec635d7b4a1.jpg",
+          "insight": {
+            "angle": "日本への影響",
+            "what": "東京のJR馬喰町駅で女性が突き落とされた事件をめぐり、小池都知事が中国の教育に触れた発言をした。これに対し中国外務省が「反日教育は存在しない」と反論した。",
+            "why": "事件の容疑者が中国人とされたことから、小池氏の発言は背景に教育の問題があるという趣旨と受け止められた。中国政府は自国のイメージにかかわる発言に敏感で、公式な場で反論することが多い。事件への遺憾の意を示しつつ反論した形で、日中関係の感情的な対立に発展しないかが焦点になりそうだ。",
+            "points": [
+              {
+                "label": "日本の外交",
+                "text": "日中の政府の間で、発言をめぐる応酬が続く可能性がある",
+                "level": "中",
+                "when": "すぐ"
+              },
+              {
+                "label": "日本で暮らす中国人",
+                "text": "事件をきっかけに偏見や対立が広がるおそれがある",
+                "level": "中",
+                "when": "すぐ"
+              },
+              {
+                "label": "観光・ビジネス",
+                "text": "両国の感情が悪化すれば、旅行客や企業の交流に響く可能性がある",
+                "level": "小",
+                "when": "数カ月後"
+              }
+            ],
+            "watch": "小池氏や日本政府が中国側の反論にどう応じるかに注目。"
+          },
+          "score": {
+            "total": 90,
+            "parts": {
+              "japan": 50,
+              "global": 10,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "中国外務省",
+              "meaning": "中国政府で外交を担当する役所。記者会見で他国についての公式な見解を示す。"
+            },
+            {
+              "word": "反日教育",
+              "meaning": "日本に反感を持つように教える教育のこと。中国の歴史教育をめぐって日本でたびたび議論になる。"
+            },
+            {
+              "word": "小池都知事",
+              "meaning": "東京都の知事である小池百合子氏。都の行政のトップを務める。"
+            }
+          ]
+        },
+        {
+          "title": "ホルムズ海峡近くの戦闘機撃墜は味方の誤射、米軍",
+          "summary": [
+            "ホルムズ海峡の近くで撃ち落とされた米国の戦闘機について、米軍が説明した",
+            "別の米軍機が誤ってF-16を狙った「味方の誤射」だったという",
+            "パイロットは脱出し、無人ボートに救助された"
+          ],
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cje39dnq1lplo?at_medium=RSS&at_campaign=rss",
+          "region": "海外",
+          "publishedAt": "2026-12-07T10:49:32.000Z",
+          "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/e679/live/351d9be0-f1ba-11f1-99a1-253766e7ad8b.jpg",
+          "insight": {
+            "angle": "日本への影響",
+            "what": "ホルムズ海峡の近くで米軍のF-16戦闘機が撃墜された件で、米軍は別の米軍機が誤って撃った「味方の誤射」だったと発表した。",
+            "why": "この海域はイランと米国がにらみ合う緊張の高い場所で、撃墜の原因によっては軍事衝突に発展するおそれもあった。米軍が自らの誤射だと認めたことで、直接の対立は避けられる方向とみられる。ただ、緊張の続く海で事故が起きたこと自体が、偶発的な衝突の危うさを示している。",
+            "points": [
+              {
+                "label": "ガソリン・電気代",
+                "text": "ホルムズ海峡が不安定になると原油価格が上がり、日本の燃料代に響く",
+                "level": "中",
+                "when": "すぐ"
+              },
+              {
+                "label": "日本のエネルギー",
+                "text": "日本の原油の多くはこの海峡を通っており、安全な航行が欠かせない",
+                "level": "中",
+                "when": "数カ月後"
+              },
+              {
+                "label": "安全保障",
+                "text": "米軍の活動の行方が、中東での日本の船の安全にもかかわる",
+                "level": "小",
+                "when": "数カ月後"
+              }
+            ],
+            "watch": "誤射の詳しい原因の調査と、イラン側の反応に注目。"
+          },
+          "score": {
+            "total": 78,
+            "parts": {
+              "japan": 35,
+              "global": 20,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "ホルムズ海峡",
+              "meaning": "ペルシャ湾の出入り口にある狭い海。中東の原油を運ぶタンカーの多くがここを通る。"
+            },
+            {
+              "word": "F-16",
+              "meaning": "米国の戦闘機の一つ。米軍のほか、多くの国の空軍で使われている。"
+            },
+            {
+              "word": "誤射",
+              "meaning": "ねらう相手をまちがえて撃つこと。今回は味方の機体を敵と見誤って撃ったとされる。"
+            }
+          ]
+        },
+        {
+          "title": "就職難の韓国、日本企業への就職が増加",
+          "summary": [
+            "韓国で若者の就職難が続いている",
+            "その中で、日本企業に就職する韓国人が増えていると伝えられた",
+            "日本企業にとっても人材確保の機会になっている"
+          ],
+          "source": "Yahoo!ニュース 国際",
+          "url": "https://news.yahoo.co.jp/pickup/6605393?source=rss",
+          "region": "海外",
+          "publishedAt": "2026-12-07T09:51:23.000Z",
+          "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/12/7/4047f9230536366ed36e028b3e86b1e237c15c36ce9ac1f0f8ad6e83dff169ea.jpg",
+          "insight": {
+            "angle": "日本への影響",
+            "what": "若者の就職が難しい状況が続く韓国で、日本の企業に就職する人が増えていると報じられた。",
+            "why": "韓国では大企業と中小企業の待遇の差が大きく、人気の企業に応募が集中して就職難が起きやすいとされる。一方の日本は少子化で若い働き手が足りず、外国の人材を採用する企業が増えている。両国の事情がかみ合い、韓国の若者が日本で働く流れが強まっているとみられる。",
+            "points": [
+              {
+                "label": "人手不足の日本企業",
+                "text": "優秀な若手人材を確保しやすくなる可能性がある",
+                "level": "中",
+                "when": "数カ月後"
+              },
+              {
+                "label": "日韓関係",
+                "text": "働く人の行き来が増え、両国の交流が深まるきっかけになる",
+                "level": "小",
+                "when": "数年後"
+              }
+            ],
+            "watch": "日本企業の外国人採用の数と、在留資格の見直しの議論がどう影響するかに注目。"
+          },
+          "score": {
+            "total": 58,
+            "parts": {
+              "japan": 35,
+              "global": 10,
+              "timing": 5,
+              "certainty": 5,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "就職難",
+              "meaning": "仕事を探している人に対して、採用の数が足りず、なかなか就職できない状態。"
+            },
+            {
+              "word": "人材確保",
+              "meaning": "会社が必要な働き手を集めること。人手不足の日本では多くの企業の課題になっている。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "name": "テクノロジー",
+      "items": [
+        {
+          "title": "子どものSNS利用、一律の年齢制限は見送り",
+          "summary": [
+            "子どものSNS利用について、一律の年齢制限は見送られることになった",
+            "年齢で区切って利用を制限するルールは導入しない方向になった",
+            "子どもの安全をどう守るかは、別の方法で検討が続きそうだ"
+          ],
+          "source": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/pickup/6605365?source=rss",
+          "region": "国内",
+          "publishedAt": "2026-12-07T07:16:53.000Z",
+          "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/12/7/c5d315d130fd13e21b15e9bfeeb3e583dd5c066df3767c3df839077dfd6de36c.jpg",
+          "score": {
+            "total": 48,
+            "parts": {
+              "people": 30,
+              "money": 0,
+              "certainty": 5,
+              "outlook": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "SNS",
+              "meaning": "インターネット上で人とつながり、写真や文章を投稿・共有できるサービス。インスタグラムやXなど。"
+            },
+            {
+              "word": "年齢制限",
+              "meaning": "一定の年齢に達していない人の利用を禁止したり制限したりするルール。"
+            }
+          ]
+        },
+        {
+          "title": "子どもの犯罪被害、入口はインスタグラムが最多",
+          "summary": [
+            "SNSがきっかけで犯罪被害に遭った18歳未満の子どもは2025年に1566人だった",
+            "インスタグラムが2年連続でXを上回り、最も多かった",
+            "性犯罪の被害の低年齢化が深刻になっている"
+          ],
+          "source": "ITmedia",
+          "url": "https://www.itmedia.co.jp/news/article/2612/07/2000003794/",
+          "region": "国内",
+          "publishedAt": "2026-12-07T09:21:20.000Z",
+          "image": "https://www.itmedia.co.jp/news/article/ogp/2612/07/2000003794/10013947/2048",
+          "score": {
+            "total": 48,
+            "parts": {
+              "people": 30,
+              "money": 0,
+              "certainty": 10,
+              "outlook": 5,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "インスタグラム",
+              "meaning": "写真や動画を投稿して共有するSNS。若い世代の利用者が多い。"
+            },
+            {
+              "word": "X",
+              "meaning": "短い文章を投稿するSNS。以前はツイッターという名前だった。"
+            },
+            {
+              "word": "性犯罪",
+              "meaning": "相手の意思に反して性的な行為をしたり、性的な画像を送らせたりする犯罪。"
+            }
+          ]
+        },
+        {
+          "title": "SaaS管理「applog」に不正アクセス、APIキーなど漏えい",
+          "summary": [
+            "オロのSaaS・IT資産管理サービス「applog」が不正アクセスを受けた",
+            "連携するサービスのIDやパスワード、APIキーなどが漏えいした",
+            "applogの提供は停止しており、再開は未定となっている"
+          ],
+          "source": "ITmedia",
+          "url": "https://www.itmedia.co.jp/news/article/2612/07/2000003798/",
+          "region": "国内",
+          "publishedAt": "2026-12-07T10:06:06.000Z",
+          "image": "https://www.itmedia.co.jp/news/article/ogp/2612/07/2000003798/10013962/2048",
+          "score": {
+            "total": 48,
+            "parts": {
+              "people": 15,
+              "money": 15,
+              "certainty": 10,
+              "outlook": 5,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "SaaS",
+              "meaning": "インターネット経由で使う業務ソフトのこと。会社のパソコンに入れずにブラウザなどで使える。"
+            },
+            {
+              "word": "不正アクセス",
+              "meaning": "許可なく他人のシステムに入り込むこと。情報を盗んだり書き換えたりする目的が多い。"
+            },
+            {
+              "word": "APIキー",
+              "meaning": "サービス同士をつなぐときに使う合言葉のような文字列。漏れると他人にサービスを使われるおそれがある。"
+            }
+          ]
+        },
+        {
+          "title": "Xbox、グーグルやアップルのアカウントで登録可能に",
+          "summary": [
+            "Xboxで、グーグルやアップルのアカウントを使って登録できるようになる",
+            "マイクロソフトのアカウントを作らなくてもプロフィールを作れる",
+            "今週から新しい選択肢として順次使えるようになる"
+          ],
+          "source": "The Verge",
+          "url": "https://www.theverge.com/news/1051349/xbox-account-google-apple-support-sign-in",
+          "region": "海外",
+          "publishedAt": "2026-12-07T17:57:56.000Z",
+          "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/STK048_XBOX_3_D.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+          "score": {
+            "total": 46,
+            "parts": {
+              "japan": 20,
+              "global": 3,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "Xbox",
+              "meaning": "マイクロソフトの家庭用ゲーム機とそのゲームサービスの名前。"
+            },
+            {
+              "word": "アカウント",
+              "meaning": "サービスを使うために登録する、利用者ごとの権利や情報のまとまり。"
+            }
+          ]
+        },
+        {
+          "title": "ビットコイン急落、トランプ・メディアが窮地に",
+          "summary": [
+            "トランプ・メディアは今年、ビットコインを担保に4億5000万ドルを借りていた",
+            "ビットコインの値下がりで、追加の担保を求められる状態になった",
+            "事実上、会社が返済などの支払いを迫られている"
+          ],
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/07/the-plummeting-price-of-bitcoin-has-put-trump-media-in-a-difficult-spot/",
+          "region": "海外",
+          "publishedAt": "2026-12-07T17:00:03.000Z",
+          "image": "https://techcrunch.com/wp-content/uploads/2023/10/ransomware-red-Samuil_Levich-getty.jpeg?resize=1200,798",
+          "score": {
+            "total": 38,
+            "parts": {
+              "japan": 5,
+              "global": 10,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "ビットコイン",
+              "meaning": "インターネット上でやり取りされる暗号資産（仮想通貨）の代表。値動きがとても大きい。"
+            },
+            {
+              "word": "担保",
+              "meaning": "お金を借りるときに、返せなかった場合の代わりとして差し出す財産。"
+            },
+            {
+              "word": "トランプ・メディア",
+              "meaning": "トランプ大統領が関わるメディア企業。SNS「トゥルース・ソーシャル」を運営する。"
+            }
+          ]
+        },
+        {
+          "title": "ベゾス氏のブルーオリジン、100億ドルを調達",
+          "summary": [
+            "ベゾス氏の宇宙企業ブルーオリジンが、100億ドルの資金を集めた",
+            "外部から資金を集めたのは今回が初めて",
+            "エヌビディアやOpenAI、大手投資銀行なども出資に加わった"
+          ],
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/07/bezos-blue-origin-raises-10b-from-a-whos-who-of-silicon-valley-and-wall-street/",
+          "region": "海外",
+          "publishedAt": "2026-12-07T18:37:57.000Z",
+          "image": "https://techcrunch.com/wp-content/uploads/2026/01/blue-origin-new-glenn.jpg?resize=1200,941",
+          "score": {
+            "total": 33,
+            "parts": {
+              "japan": 5,
+              "global": 10,
+              "timing": 5,
+              "certainty": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "ブルーオリジン",
+              "meaning": "アマゾン創業者ジェフ・ベゾス氏がつくった米国の宇宙企業。ロケットを開発している。"
+            },
+            {
+              "word": "OpenAI",
+              "meaning": "ChatGPTを開発した米国のAI企業。"
+            },
+            {
+              "word": "投資銀行",
+              "meaning": "企業の資金集めや合併の手伝いを専門にする金融機関。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "name": "AI",
+      "items": [
+        {
+          "title": "生成AIで効率化の実感は7割超、売上増は1割未満",
+          "summary": [
+            "メンバーズが、企業の生成AIの使い方についての調査結果を発表した",
+            "工数が減ったと感じる企業は7割を超えた",
+            "一方で売上が増えたのは4.9％にとどまった"
+          ],
+          "source": "ITmedia",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9qckNFNGppM0w2SktlQUZLRDZPX2VFTmFRbGhqWXRnNV9ZRzZDRmxrYlBTaG4wWXcwMzVyZU9EYjJqQ3RvZlQtdi1LVUtJaF9RLWNPZnM1NWstZFZ5dFlkVWJaaEZkaEhuVEE?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-07T09:46:33.000Z",
+          "score": {
+            "total": 48,
+            "parts": {
+              "people": 15,
+              "money": 15,
+              "certainty": 10,
+              "outlook": 5,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "生成AI",
+              "meaning": "文章や画像などを自動でつくるAI。ChatGPTなどが代表例。"
+            },
+            {
+              "word": "工数",
+              "meaning": "仕事にかかる手間や時間を、人数と時間をかけ合わせて表したもの。"
+            }
+          ]
+        },
+        {
+          "title": "ZOZOTOWN、生成AIで買い物を手助け",
+          "summary": [
+            "ZOZOがファッション通販「ZOZOTOWN」で生成AIの機能を始めた",
+            "商品選びについて質問できる",
+            "似た商品を探す機能も用意した"
+          ],
+          "source": "AIsmiley",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0tdnVpUzBDTzRTbUt6TEdPNDlDWmZocmZmamVvQXQwaWNMOG9FakpEcDc4RXJMeGM5Wnk3NmtuamFrR3E5RzFJYkdUMm1RUnMycXVJWWEtQW9hOFpGRElhQ3FZcGpPOHNGX1VjOA?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-07T08:40:24.000Z",
+          "score": {
+            "total": 48,
+            "parts": {
+              "people": 30,
+              "money": 0,
+              "certainty": 10,
+              "outlook": 5,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "生成AI",
+              "meaning": "文章や画像などを自動でつくるAI。ChatGPTなどが代表例。"
+            },
+            {
+              "word": "ZOZOTOWN",
+              "meaning": "ZOZOが運営する国内最大級のファッション通販サイト。"
+            }
+          ]
+        },
+        {
+          "title": "ウィブル証券、AIとの会話から株の注文が可能に",
+          "summary": [
+            "ウィブル証券が、生成AIとの対話から株などの注文を出せるようにした",
+            "同社は日本で初めての取り組みだとしている",
+            "会話の流れのまま注文執行まで進められる"
+          ],
+          "source": "Infoseek",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1TV3NJcm5PRm5JWWZLVWNHVU93d0tpQ3Z1UGlNU2k3bFN3SURycHEyZDFKMTNTTHE1QUduZXZXLWdSRXdfQlNXTUtGT29mMnRhUUlSV0N2cEFaUXNfbmtmcmlHQ3dpNmg0YkVtRV9UQkxYUQ?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-07T14:10:02.000Z",
+          "score": {
+            "total": 48,
+            "parts": {
+              "people": 15,
+              "money": 15,
+              "certainty": 10,
+              "outlook": 5,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "生成AI",
+              "meaning": "文章や画像などを自動でつくるAI。ChatGPTなどが代表例。"
+            },
+            {
+              "word": "注文執行",
+              "meaning": "投資家の売買の注文を、証券会社が実際に市場で成立させること。"
+            }
+          ]
+        },
+        {
+          "title": "エヌビディア・MS・OpenAI、AIエージェント連携で協力",
+          "summary": [
+            "OpenAI、エヌビディア、マイクロソフト、Notionが新しい取り組みを支持した",
+            "異なるサービスのAIエージェント同士をつなぐのが目的",
+            "共通の規格を採用し、スキルなどを共有できるようにする"
+          ],
+          "source": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+          "region": "海外",
+          "publishedAt": "2026-12-07T18:26:12.000Z",
+          "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/11/STK414_AI_CVIRGINIA_2_C.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+          "score": {
+            "total": 65,
+            "parts": {
+              "japan": 20,
+              "global": 20,
+              "timing": 5,
+              "certainty": 10,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "AIエージェント",
+              "meaning": "人の指示を受けて、調べ物や予約などの作業を自分で順番にこなすAI。"
+            },
+            {
+              "word": "規格",
+              "meaning": "製品やサービスをつなぐために決めた共通のルール。規格がそろうと別の会社の製品同士でも使える。"
+            },
+            {
+              "word": "Notion",
+              "meaning": "メモや資料、作業の管理を一つにまとめられる米国のソフト。"
+            }
+          ]
+        },
+        {
+          "title": "エヌビディアと中国当局の秘密合意、中国AIの追い上げを助ける",
+          "summary": [
+            "エヌビディアと中国の規制当局の間に秘密の合意があったと報じられた",
+            "DeepSeekは、この合意の対象となった技術を使ったと明らかにした",
+            "2024年に最先端の大規模言語モデルの学習に使ったという"
+          ],
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+          "region": "海外",
+          "publishedAt": "2026-12-07T21:23:35.000Z",
+          "image": "https://techcrunch.com/wp-content/uploads/2025/01/GettyImages-2192215566.jpg?resize=1200,800",
+          "score": {
+            "total": 53,
+            "parts": {
+              "japan": 20,
+              "global": 20,
+              "timing": 5,
+              "certainty": 5,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "DeepSeek",
+              "meaning": "中国のAI企業。少ない費用で高性能なAIを開発したとして注目された。"
+            },
+            {
+              "word": "大規模言語モデル",
+              "meaning": "大量の文章を学習し、人のように文章を理解したり作ったりするAIの仕組み。"
+            },
+            {
+              "word": "規制当局",
+              "meaning": "業界のルールを決め、守られているかを監督する政府の機関。"
+            }
+          ]
+        },
+        {
+          "title": "Suno、AI音楽の新しい表示ラベルを導入",
+          "summary": [
+            "AIで音楽をつくるSunoが、新しい表示ラベルを打ち出した",
+            "AI生成の音楽とは何かを定義し直す狙いがある",
+            "ラベルはAIをほとんど使っていないことを示すものではない"
+          ],
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
+          "region": "海外",
+          "publishedAt": "2026-12-07T20:00:00.000Z",
+          "image": "https://techcrunch.com/wp-content/uploads/2026/09/Suno_Logo1.jpeg?resize=1200,600",
+          "score": {
+            "total": 38,
+            "parts": {
+              "japan": 5,
+              "global": 10,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "Suno",
+              "meaning": "文章で指示するだけで歌や曲をつくれる、米国のAI音楽サービス。"
+            },
+            {
+              "word": "AI生成",
+              "meaning": "人ではなくAIがつくったこと。音楽や画像、文章などで使われる言葉。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "markets",
+      "name": "株価・マーケット",
+      "items": [
+        {
+          "title": "ナスダック下落、エヌビディア問題とテスラ10％安",
+          "summary": [
+            "米国株はナスダックが下落した",
+            "エヌビディアの問題が深まり、ハイテク株が売られた",
+            "テスラはスペースXとの合併破談で10％急落した"
+          ],
+          "source": "Nasdaq",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNTUZrNGFnUUpKYlAwM2NnSVhFWkFyc25yX0NCcFNrdlRkTE9hb3hCTnVXTWhBUHVKelppYUVseWlHSjRWSlVRbXlRYkdCTThpb0hjWFBXSldaX0wtYV9PdDZxbldDdWxRODI0Qzh1cjhNenY5Q0ROWW4wWnNBakFzUzA3UXBkNk5DSFIwNG1JXzhxV0hNZmYxbHpLSTRfbDFFZHpyREtIOFQ2SnV4SE5ENVlTNWJJVkRpTXdTX1ZwRQ?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-07T17:44:00.000Z",
+          "score": {
+            "total": 85,
+            "parts": {
+              "japan": 35,
+              "global": 20,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "ナスダック",
+              "meaning": "米国のIT企業が多く上場する株式市場。その株価指数も同じ名前で呼ばれる。"
+            },
+            {
+              "word": "ハイテク株",
+              "meaning": "半導体やソフトウェアなど、先端技術を扱う企業の株。"
+            }
+          ]
+        },
+        {
+          "title": "米株は24時間取引へ、個人投資家のリスクは",
+          "summary": [
+            "米国株の取引時間が、24時間・週7日に近づいている",
+            "CNBCが、個人投資家にとってのリスクをまとめた",
+            "取引時間が延びると、注意すべき点も増える"
+          ],
+          "source": "CNBC",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOeDl0Y2ZuYldYWDllZFVuTV9EcW9QRTBuYkc3QTBUSm94VXRRY3NVamlrTlZ3Slc0WEZ2VWxkSFdWSG5MSWl4cjluUTluZjhjMEVpT0tqWU5LejFFVUh4ck1CUk14UEwzTklNR0hhckRFbGh2R2JYSGxpZjlydHVlUzE0SFPSAYoBQVVfeXFMT0Z4cDRzSTd0YmMwUjQ3YzZ0eElLS1c0WnBEdGxlQ1MzaXRLbzdGWjFrbURZbkpNc2VOTXdHWmk3QVh2WlNvU2JzNXdaeVZkTHpyeWw3UDZ2NWFsMjZBU21PeXJHSE9RREYybGJBOGU3SU1xZmNaOGhPNEFkbmlDTGhsNFJHemxhRklB?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-07T12:19:31.000Z",
+          "score": {
+            "total": 55,
+            "parts": {
+              "japan": 35,
+              "global": 20,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 10
+            },
+            "penalty": -30
+          },
+          "terms": [
+            {
+              "word": "個人投資家",
+              "meaning": "会社や金融機関ではなく、自分のお金で株などに投資する一般の人。"
+            }
+          ]
+        },
+        {
+          "title": "2027年の株式相場は「AIしだい」、モーニングスター",
+          "summary": [
+            "モーニングスターが2027年の株式市場の見通しを示した",
+            "来年はAIが成功するか失敗するかを決める年になるとした",
+            "AI関連の動向が相場を左右するという見方だ"
+          ],
+          "source": "Morningstar",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQRmUyaHdMRTFyY2hKNXBRU1J1T1FiWjZzQVVEbWQ2RUp6ZC05eDNDajJqbkc4T1VIRmZ4Wk9WeXkxbk5tUEVmLWxncWd4UXZmQUVlSnN0UWlJUWV3YU53SEFIWHZGcDZFN2ZySll2NlpYVS1LWVVxSG1saHlmZHJ5VnJleFpTOHl0djFEMm42Y1Y2MkxMb3BCWHRkSV85a0xzRlc3WW9rVF9TRGNmMmh6cnl3cGZKbkdBX2dZ?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-07T14:27:59.000Z",
+          "score": {
+            "total": 47,
+            "parts": {
+              "japan": 20,
+              "global": 20,
+              "timing": 2,
+              "certainty": 2,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "モーニングスター",
+              "meaning": "投資信託や株式の評価・分析を行う米国の調査会社。"
+            },
+            {
+              "word": "AI関連",
+              "meaning": "AIの開発や、それに使う半導体・データセンターなどにかかわる企業や分野。"
+            }
+          ]
+        }
+      ],
+      "comment": "日経平均は5万9623円で前日比約320円安。米国株はエヌビディア安とテスラ急落でナスダック1.5％安、ドル円は160円台前半"
+    },
+    {
+      "id": "crime",
+      "name": "犯罪・事件",
+      "items": [
+        {
+          "title": "「リンゴが安く」ニセ農家の詐欺、郵便局が防ぐ",
+          "summary": [
+            "山形で、SNSでニセ農家を名乗る詐欺の手口が明らかになった",
+            "「リンゴが安く買えるよ」という誘いで男性がだまされかけた",
+            "郵便局のとっさの判断で被害を防いだ"
+          ],
+          "source": "TBS NEWS DIG",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4xTE0xNmdPZk9ubGo2cndmUDlFbll3LVh5Q1VnVHlqeTlRbk1yNzNiX0xaTmxjRDJyRW1waGttVmNrRk5NR2NVLXAxSnVSWjJ1LWxaeXpXR2hSYmtVaXc1SEZYOEVHMEE?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-07T21:00:00.000Z",
+          "score": {
+            "total": 43,
+            "parts": {
+              "people": 15,
+              "money": 15,
+              "certainty": 10,
+              "outlook": 0,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "SNS",
+              "meaning": "インターネット上で人とつながり、写真や文章を投稿・共有できるサービス。インスタグラムやXなど。"
+            },
+            {
+              "word": "詐欺",
+              "meaning": "うそをついて人をだまし、お金や物をだまし取る犯罪。"
+            }
+          ]
+        },
+        {
+          "title": "馬喰町駅の突き落とし事件から1週間、容疑者に反省なし",
+          "summary": [
+            "JR馬喰町駅で女性が突き落とされた事件から1週間がたった",
+            "容疑者は謝罪や反省の言葉を口にしていない",
+            "過去に両親に暴力をふるっていたことも分かった"
+          ],
+          "source": "Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9XdUFnU1NjbGtsZUU5MEtWd1p5ZlhpZXRXMC1UWTNQLVJNYklQRjBNSm5XY0l0NGZNdFQ3SWllUjNDaEtSOVdEQUpDUy1ldU5hZXdLY3pVM2dYNDlleWVFWTNTLUFPZTdqb1FMWkhvOWFiZk5QYk40b0dQcXJhaDQ?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-07T11:32:54.000Z",
+          "score": {
+            "total": 40,
+            "parts": {
+              "people": 15,
+              "money": 0,
+              "certainty": 10,
+              "outlook": 5,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "容疑者",
+              "meaning": "罪を犯した疑いがあるとして、警察などに調べられている人。"
+            },
+            {
+              "word": "馬喰町駅",
+              "meaning": "東京都中央区にあるJR総武快速線の駅。"
+            }
+          ]
+        },
+        {
+          "title": "中学生ら少年4人を強盗致傷の疑いで逮捕、三重",
+          "summary": [
+            "三重県四日市市で、中学生ら少年4人が逮捕された",
+            "会社員の男性に大けがをさせ現金を奪った強盗致傷の疑い",
+            "男性に暴行を加え、財布を奪ったとみられている"
+          ],
+          "source": "Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9SbEZnVmg3ZG5xSmg0eWNKb0JGU0pmNnl2MXBGRnl5Z1pjbGt3bWhBYUhXQkhOSG1hZ1F1MUxUUm9UZ1hlSm9BbXk5T2RPYm9aX0U0UGVXYmFBQjVUcERZRjlKVzJfX0N1SmNZenp1N2VMSlpKSGNweEtoaEtEeVk?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-07T10:07:00.000Z",
+          "score": {
+            "total": 25,
+            "parts": {
+              "people": 5,
+              "money": 0,
+              "certainty": 10,
+              "outlook": 0,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "強盗致傷",
+              "meaning": "暴力などで人の物を奪い、その際に相手にけがをさせる罪。とても重い罪とされる。"
+            }
+          ]
+        },
+        {
+          "title": "ニューオーリンズの殺人10件、15人を組織犯罪で起訴",
+          "summary": [
+            "米国で、ニューオーリンズ周辺の殺人10件に関わるとして15人が起訴された",
+            "連邦政府が、組織犯罪を取り締まる法律を使った",
+            "地域の暴力事件をまとめて立件した形だ"
+          ],
+          "source": "WWLTV.com",
+          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQaUN1OElzT2ctZTR3b19WMDJQWVhJZmpXMjhsTDdXQ1JOX0dLY19SVmhsdENiSEo4Y25KdFdCMHhGSnB0YUQwRWM0ZUdpcjV5cDFhTTNnVHlvSnYxRGNMZFp3V2RiYk10bEhZdWZsVXNmU2VTSFFoLXExSVBKY3k5SmRIejI5YkhuampIanBoMFY4MDBhQkY3Qjg4VUFOdVEwazlzZERiUHNLT3JwTmNFZndKM194UHdiVTVQRC1aaEVtaXBWVUhqYkRPMGlvMkRpb1VKb2IzbjZkemFRbHZ5dg?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-07T19:06:34.000Z",
+          "score": {
+            "total": 31,
+            "parts": {
+              "japan": 5,
+              "global": 3,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "起訴",
+              "meaning": "検察が、罪を犯した疑いのある人を裁判にかけるよう求めること。"
+            },
+            {
+              "word": "連邦政府",
+              "meaning": "米国全体を治める政府。州政府とは別に、国全体にかかわる犯罪を捜査する。"
+            }
+          ]
+        },
+        {
+          "title": "米ミネソタ州の町長、家庭内暴力の疑いで逮捕",
+          "summary": [
+            "米ミネソタ州ラネスボロの町長が逮捕された",
+            "家庭内暴力にあたる暴行の疑いが持たれている",
+            "町長はすでに起訴された"
+          ],
+          "source": "MPR News",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOQXd2SzFWeXQteFNIMDQyWTY2M2VXcmlNQUdxWFgxbzMya2JRWjJjZElmcGVIUURhWjBKcU1nMG05WGpNQXBvaTk2eWlJY2ZwaUFZS0p4NzJacW10WHo5S1U0dWZ5SHhMYjdzZk00N1hkU2UyMFg1OU5UYkNqbjZlLWYxM2hSUDdBWWw5Unk4dW1RMlFoZVZLdWRlekNvT2NjY19kNVphRXBIdWpFMF9mR1ljZw?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-07T21:10:00.000Z",
+          "score": {
+            "total": 31,
+            "parts": {
+              "japan": 5,
+              "global": 3,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "家庭内暴力",
+              "meaning": "家族やパートナーの間でふるわれる暴力。DVとも呼ばれる。"
+            },
+            {
+              "word": "起訴",
+              "meaning": "検察が、罪を犯した疑いのある人を裁判にかけるよう求めること。"
+            }
+          ]
+        },
+        {
+          "title": "1歳の誕生日会で発砲、父と息子を逮捕",
+          "summary": [
+            "米フロリダ州ナッソー郡で、子どもの1歳の誕生日会で発砲があった",
+            "父親と息子が逮捕された",
+            "子どもを祝う場で起きた事件だった"
+          ],
+          "source": "firstcoastnews.com",
+          "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNRmpjTGxiYkxXSzVZeWk3V1FkaWVaZG5sdGVuaFJQRVJTTnFiU2lNeTVDNVpWUnZnb1FKakR1YlprTTNIYi1LR2FMcEEzcnVoTmNLeG0zbDhyeDNLYzZhT2lrZm5NcURtVk9lT256WmcxV29WbVhUTmEwcW9MQzdWSTh3clFfYkFVaEE2LUVhY0swcFltTTBoT1IxZXdsZWd4cW1lQ2pJbTJVZzNLSUZvZDEwWGZPOXpnVjEwQUF1UmJKRU9nMm1qbExIeHdFODdjRlQ0YUExVE14R3lTWGd5OEhGTGFkd2JyVjRHLWk5aVh4cElPd0pRSV9fRmxXVVVoaXJj?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-07T21:26:00.000Z",
+          "score": {
+            "total": 31,
+            "parts": {
+              "japan": 5,
+              "global": 3,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "発砲",
+              "meaning": "銃を撃つこと。米国では一般の人も銃を持てるため、こうした事件が起きやすい。"
+            },
+            {
+              "word": "ナッソー郡",
+              "meaning": "米フロリダ州の北東部にある郡。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
