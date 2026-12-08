@@ -1,0 +1,1583 @@
+{
+  "date": "2026-12-09",
+  "generatedAt": "2026-12-08T22:03:57Z",
+  "headline": [
+    "米FRBは利上げの見通し。日経平均は6万円台に戻し、米国株も3指数そろって上昇",
+    "消費減税に合わせ外食クーポンを国が支援。扶養家族数に応じた医療保険料増も検討",
+    "西武で286万人分の情報漏えい。国内の漏えい件数は1年で13倍超の約6.7億件に"
+  ],
+  "markets": [
+    {
+      "symbol": "^N225",
+      "name": "日経平均",
+      "price": 60012.33,
+      "change": 67.59953125000175,
+      "changePercent": 0.11276976428352163
+    },
+    {
+      "symbol": "^GSPC",
+      "name": "S&P 500",
+      "price": 7257.08,
+      "change": 34.53996093749993,
+      "changePercent": 0.4782245685132025
+    },
+    {
+      "symbol": "^IXIC",
+      "name": "NASDAQ",
+      "price": 24026.105,
+      "change": 200.06593749999956,
+      "changePercent": 0.8396944912882519
+    },
+    {
+      "symbol": "^DJI",
+      "name": "NYダウ",
+      "price": 50738.8,
+      "change": 318.1906250000029,
+      "changePercent": 0.6310725493884473
+    },
+    {
+      "symbol": "JPY=X",
+      "name": "ドル円",
+      "price": 160.744,
+      "change": 0.003994506835937273,
+      "changePercent": 0.002485073223483964
+    }
+  ],
+  "categories": [
+    {
+      "id": "economy",
+      "name": "経済",
+      "items": [
+        {
+          "title": "消費減税に合わせ外食クーポン、1店舗30万円補助",
+          "summary": [
+            "消費税減税に合わせ、外食のクーポン券の発行を国が支援する方針。",
+            "クーポンは7％分で、1店舗あたり30万円を補助する。",
+            "食料品の減税を前に、ドンキが飲食店と組む動きも報じられている。"
+          ],
+          "source": "日本経済新聞",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5HVWd0U25NSTQ1dE5IT0x0TnUzeUIwdTZFQmpTNTluNXNleFVYeDUyZ1gzTXhSRmM3Ym04Nmo5NTUxdzdNQ0RnYWlVTHEtYmJNMkpMTHhCQ25PWDBaWE54cTc1YjlDaGNxUy05ZA?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-08T11:30:05.000Z",
+          "insight": {
+            "angle": "影響を受ける人",
+            "what": "消費税の減税に合わせて、飲食店が出す7％分の外食クーポン券の発行を国が支援することになりました。補助は1店舗あたり30万円です。",
+            "why": "今回の消費減税は食料品が中心です。スーパーで買う食品だけが安くなると、店で食べる外食との差が広がり、客が外食から離れるおそれがあるとみられます。その分をクーポンで補い、飲食店の客足を保つ狙いがありそうです。食品だけの減税では効果が薄いという専門家の指摘も出ています。",
+            "points": [
+              {
+                "label": "外食をよく使う人",
+                "text": "クーポンを使えば、外食の支払いが7％分軽くなる可能性があります。",
+                "level": "中",
+                "when": "数カ月後"
+              },
+              {
+                "label": "飲食店",
+                "text": "1店舗30万円の補助でクーポンを出しやすくなり、客離れを防ぐ手段になりそうです。",
+                "level": "中",
+                "when": "数カ月後"
+              },
+              {
+                "label": "納税者全体",
+                "text": "減税と補助の財源をどうまかなうかが課題で、将来の負担につながる可能性があります。",
+                "level": "小",
+                "when": "数年後"
+              }
+            ],
+            "watch": "補助の申請方法や、クーポンが使える時期・対象店の発表に注目。"
+          },
+          "score": {
+            "total": 85,
+            "parts": {
+              "people": 30,
+              "money": 30,
+              "certainty": 5,
+              "outlook": 10,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "消費税減税",
+              "meaning": "買い物にかかる消費税の税率を下げること。今回は食料品が中心とされ、外食との差が話題になっている。"
+            },
+            {
+              "word": "クーポン券",
+              "meaning": "代金の一部を割り引く券。今回は7％分の割引券を飲食店が出し、その費用を国が支援する。"
+            },
+            {
+              "word": "財源",
+              "meaning": "国が政策に使うお金の出どころ。税収や国の借金（国債）などでまかなう。"
+            }
+          ]
+        },
+        {
+          "title": "東京都の税収、約5千億円を地方へ配る案",
+          "summary": [
+            "東京都に税収が集まりすぎる「偏在」の是正を、政府・与党が検討している。",
+            "都の税収のうち5千億円程度を地方に配る案が出ている。",
+            "隣接3県の知事が是正を訴え、小池知事との議論は平行線が続く。"
+          ],
+          "source": "毎日新聞",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4wVGZTNWJ4UmZjRWRpR05oZFlrQnVaMHg1SjhpRHVjNmpDTVJyNF9NZ3pGemgzWmpJd05MSmxfck56MThka3VldDM3VUZRSVBfLXdJNEhzMWJTTTNmWmVSMmU4SXE2bDZK?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-08T11:05:37.000Z",
+          "insight": {
+            "angle": "影響を受ける人",
+            "what": "東京都に集中している税収の一部、5千億円程度を地方に配り直す案を、政府・与党が検討しています。",
+            "why": "企業の本社が多い東京には法人が払う税金などが集まりやすく、地方との税収の差が大きくなっています。埼玉など隣接する県の知事は差が大きすぎると訴え、小池知事の主張を「すり替え」と批判するなど、議論はかみ合っていません。予算や税制を決める年末にかけて、配分の規模が焦点になりそうです。",
+            "points": [
+              {
+                "label": "地方に住む人",
+                "text": "配り直されたお金で、住民サービスや災害対策などに回せる予算が増える可能性があります。",
+                "level": "中",
+                "when": "数年後"
+              },
+              {
+                "label": "東京都民",
+                "text": "都の使えるお金が減ると、子育て支援など都独自のサービスが見直される可能性があります。",
+                "level": "中",
+                "when": "数年後"
+              },
+              {
+                "label": "自治体の職員",
+                "text": "予算の前提が変わるため、来年度以降の事業計画の組み直しが必要になりそうです。",
+                "level": "小",
+                "when": "数カ月後"
+              }
+            ],
+            "watch": "年末の税制改正の議論で、配分額がいくらに決まるかに注目。"
+          },
+          "score": {
+            "total": 80,
+            "parts": {
+              "people": 40,
+              "money": 15,
+              "certainty": 5,
+              "outlook": 10,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "偏在",
+              "meaning": "かたよって存在すること。ここでは税収が東京など一部の地域に集中していること。"
+            },
+            {
+              "word": "与党",
+              "meaning": "政権を担っている政党のこと。政府と一緒に、税金や予算などの政策の中身を決める。"
+            },
+            {
+              "word": "法人",
+              "meaning": "会社など、法律上ひとりの人のように扱われる組織。法人が払う税金は本社のある地域に多く入る。"
+            }
+          ]
+        },
+        {
+          "title": "西武の会員286万人分が漏えい、PASMO移行も停止",
+          "summary": [
+            "西武HDの会員サイトが不正アクセスを受け、約286万人分の個人情報が漏えいした。",
+            "氏名や住所などに加え、PASMOの番号も対象になった。",
+            "影響でPASMOカードのAndroidスマホへの移行機能が停止した。"
+          ],
+          "source": "Impress Watch",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8zaElxNUZybGxZNjBJbkh3VVFWTDFHQWFiZ2lVcTZ2czQxOEJQWTdtaDBTYTctTWNIWXMxTEdLdXdGZzd4YjNSbFg0OTNGcDNDSlhIT0RUYUlmX2FzTkVwZHZ5c00?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-08T10:29:45.000Z",
+          "insight": {
+            "angle": "影響を受ける人",
+            "what": "西武ホールディングスの会員サービス「SEIBU PRINCE CLUB」で、アプリ向けの照会機能に第三者が直接アクセスし、約286万人分の氏名や住所などが漏れました。PASMOの番号も含まれます。",
+            "why": "アプリから会員情報を確かめるための仕組みに、本来の利用者ではない第三者が直接アクセスできてしまったとみられます。PASMOの番号も漏れた影響で、カードのPASMOをAndroidスマホに移す機能が止められました。会員数の多いサービスは、一度の侵入で被害が大きくなりやすいのが特徴です。",
+            "points": [
+              {
+                "label": "西武の会員",
+                "text": "なりすましメールや詐欺の電話に使われるおそれがあり、不審な連絡への注意が必要です。",
+                "level": "中",
+                "when": "すぐ"
+              },
+              {
+                "label": "PASMO利用者",
+                "text": "カードからAndroidスマホへの移行ができず、スマホに移す予定の人は再開を待つ必要があります。",
+                "level": "小",
+                "when": "すぐ"
+              },
+              {
+                "label": "会員制サービスの企業",
+                "text": "アプリの仕組みの安全対策を見直す動きが広がる可能性があります。",
+                "level": "小",
+                "when": "数カ月後"
+              }
+            ],
+            "watch": "移行機能の再開時期と、西武側の再発防止策の発表に注目。"
+          },
+          "score": {
+            "total": 70,
+            "parts": {
+              "people": 30,
+              "money": 15,
+              "certainty": 10,
+              "outlook": 5,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "不正アクセス",
+              "meaning": "許可なく他人のコンピューターやサービスに入り込むこと。法律で禁止されている。"
+            },
+            {
+              "word": "PASMO",
+              "meaning": "首都圏の鉄道やバスで使える交通系ICカード。買い物の支払いにも使える。"
+            },
+            {
+              "word": "Android",
+              "meaning": "グーグルが開発したスマホ向けの基本ソフト。iPhone以外の多くのスマホで使われている。"
+            }
+          ]
+        },
+        {
+          "title": "原油価格、2週間ぶり安値圏 景気不安が重荷",
+          "summary": [
+            "原油価格が約2週間ぶりの安値近くで推移している。",
+            "景気の先行きへの不安が、価格の重荷になっている。",
+            "ホルムズ海峡が封鎖されたままでも、原油は20％下がったとの報道もある。"
+          ],
+          "source": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOMmNEeHY1a2F2X2d6SWcwYVp3N1lBZk0xdDFabHBPYzI5Y1JNdlFFUEpXQXVoTmdFT3h1N1lua0hhVmNRdm5wLWhSRHdDSDRxUFdnbzlDUUM1bWM2SUVmUDVaalRzVUxxalltRlBHVmRLNWd6VG5QQ0JxREVTRFMtdUFxRllfeDhKejJaMmpPVnNmc0IwY3FMWjNPdmxGNGo3Z2tqdHo2TnZIMXkzTVFtVFdzb05Gam9GR1E?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-08T18:00:38.000Z",
+          "insight": {
+            "angle": "日本への影響",
+            "what": "原油の価格が約2週間ぶりの低い水準にとどまっています。指標の一つの北海ブレントは、1バレル90ドルを割り込んだと報じられました。",
+            "why": "世界の景気が弱まると、工場の稼働や物の輸送が減って石油の需要が落ちると考えられるため、価格が下がりやすくなります。2027年の需要の見通しが暗くなっていることも重荷です。一方で中東からの供給への不安も残っており、ホルムズ海峡が封鎖されたままなのに価格が大きく下がっている点が注目されています。",
+            "points": [
+              {
+                "label": "ガソリン・灯油価格",
+                "text": "原油安が続けば、ガソリンや冬の灯油の値段が下がる方向に働きそうです。",
+                "level": "中",
+                "when": "数カ月後"
+              },
+              {
+                "label": "電気・ガス料金",
+                "text": "燃料費が下がると、数カ月遅れで電気やガスの料金に反映される可能性があります。",
+                "level": "小",
+                "when": "数カ月後"
+              },
+              {
+                "label": "円相場",
+                "text": "一方で円安が進むと、原油安の効果が打ち消される可能性があります。",
+                "level": "小",
+                "when": "すぐ"
+              }
+            ],
+            "watch": "中東の供給不安と、来年の世界の需要見通しの変化に注目。"
+          },
+          "score": {
+            "total": 85,
+            "parts": {
+              "japan": 35,
+              "global": 20,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "ホルムズ海峡",
+              "meaning": "ペルシャ湾の出口にある海峡。中東の原油を運ぶタンカーの多くが通る重要な航路。"
+            },
+            {
+              "word": "北海ブレント",
+              "meaning": "イギリス北海でとれる原油の価格。世界の原油取引の目安として使われる。"
+            },
+            {
+              "word": "バレル",
+              "meaning": "原油の量を表す単位。1バレルは約159リットル。"
+            }
+          ]
+        },
+        {
+          "title": "米FRB、今年最後の会合で利上げの見通し",
+          "summary": [
+            "米連邦準備制度理事会（FRB）が、2026年最後の金利を決める会合を開いた。",
+            "インフレが根強く続いていることから、利上げが予想されている。",
+            "どこまで金利を上げるべきかを巡り、議論が激しくなっている。"
+          ],
+          "source": "AP News",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRXR2YUp5QlBSUElXcVZGb3hTM3lHUlFuSXdfUFhOMlg5LTNpVkFQTEhCMHJ2MFBvYTM0Q2VLUmxfNVlMY2hUQ0hFclpiSXNHejFqTU04YmU5cXBEMXFDY2tHV0RqX3hXc0NHQ19rMThUUXFmUUZiUmlGMVZfN2xGaUdId0ZXZ3JZeEVhYmhyR05UZ0xfMGc?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-08T17:44:00.000Z",
+          "insight": {
+            "angle": "日本への影響",
+            "what": "アメリカの中央銀行にあたるFRBが今年最後の会合を開き、物価の上昇が収まらないことから、政策金利を引き上げるとの見方が強まっています。",
+            "why": "物価の上がり方が長引いているため、金利を上げてお金を借りにくくし、景気の過熱を抑えて物価を落ち着かせようとしています。どこまで上げるべきかで意見が分かれており、参加者の金利予想を示すドットプロットにも注目が集まっています。",
+            "points": [
+              {
+                "label": "円相場",
+                "text": "米国の金利が上がると日米の金利差が広がり、円安がさらに進む可能性があります。",
+                "level": "大",
+                "when": "すぐ"
+              },
+              {
+                "label": "ガソリン・食品価格",
+                "text": "円安が進めば輸入品が高くなり、日本の物価を押し上げる要因になりそうです。",
+                "level": "中",
+                "when": "数カ月後"
+              },
+              {
+                "label": "日本の株価",
+                "text": "米国株が利上げを嫌って下がると、日本株にも売りが広がるおそれがあります。",
+                "level": "中",
+                "when": "すぐ"
+              }
+            ],
+            "watch": "FRBの決定内容と、来年の金利見通しの示し方に注目。"
+          },
+          "score": {
+            "total": 77,
+            "parts": {
+              "japan": 35,
+              "global": 20,
+              "timing": 10,
+              "certainty": 2,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "FRB",
+              "meaning": "アメリカの中央銀行にあたる組織。金利を上げ下げして景気や物価を調整する。"
+            },
+            {
+              "word": "インフレ",
+              "meaning": "物の値段が全体的に上がり続けること。お金の価値が下がることでもある。"
+            },
+            {
+              "word": "利上げ",
+              "meaning": "中央銀行が政策金利を引き上げること。お金を借りにくくして物価の上昇を抑える。"
+            },
+            {
+              "word": "ドットプロット",
+              "meaning": "FRBの参加者一人ひとりが予想する将来の金利を点で示した図。今後の金利の目安になる。"
+            }
+          ]
+        },
+        {
+          "title": "エヌビディアの半導体を中国へ横流しか、関係者を訴追",
+          "summary": [
+            "エヌビディアのAI半導体を中国に流した疑いで、米当局が関係者を訴追した。",
+            "シンガポールの企業メガスピードに関わる幹部で、規模は数十億ドルにのぼる。",
+            "メガスピードは、エヌビディアを巡る一連の不祥事の中心にある企業だ。"
+          ],
+          "source": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss",
+          "region": "海外",
+          "publishedAt": "2026-12-08T18:58:15.000Z",
+          "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/b394/live/785bc720-f32b-11f1-be71-e7f20e05de79.png",
+          "insight": {
+            "angle": "日本への影響",
+            "what": "アメリカ政府は、シンガポールの企業メガスピードと関わる中国人の経営者が、数十億ドル相当のエヌビディアの半導体を中国へ不正に流したとして訴追しました。",
+            "why": "アメリカは、高性能なAI半導体が中国の軍事や先端技術に使われるのを防ぐため、中国への輸出を厳しく制限しています。そのため第三国の企業を経由して持ち込む「迂回」が問題になってきました。メガスピードはエヌビディアの顧客で、中国の情報機関と何度も接触していたとも報じられています。",
+            "points": [
+              {
+                "label": "日本の半導体関連企業",
+                "text": "米国が輸出管理をさらに厳しくすると、日本の装置や部材のメーカーにも確認の手間が増える可能性があります。",
+                "level": "小",
+                "when": "数カ月後"
+              },
+              {
+                "label": "日本の株価",
+                "text": "エヌビディアの不祥事が長引くと、AI関連株を通じて日本の株価も揺れやすくなります。",
+                "level": "中",
+                "when": "すぐ"
+              },
+              {
+                "label": "日本の外交",
+                "text": "米中の技術対立が深まれば、日本も同盟国として対中規制への協力を求められそうです。",
+                "level": "小",
+                "when": "数年後"
+              }
+            ],
+            "watch": "裁判の行方と、米政府が輸出規制をさらに強めるかに注目。"
+          },
+          "score": {
+            "total": 65,
+            "parts": {
+              "japan": 20,
+              "global": 20,
+              "timing": 5,
+              "certainty": 10,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "エヌビディア",
+              "meaning": "アメリカの半導体メーカー。AIの計算に使う高性能な半導体で大きなシェアを持つ。"
+            },
+            {
+              "word": "訴追",
+              "meaning": "罪を犯した疑いがある人を裁判にかけるよう求め、正式に責任を追及する手続き。"
+            },
+            {
+              "word": "輸出管理",
+              "meaning": "軍事に使われるおそれのある技術や製品を国外に出すとき、国が許可制にして制限すること。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "politics",
+      "name": "政治",
+      "items": [
+        {
+          "title": "扶養家族の数に応じて医療保険料を増やす案を検討",
+          "summary": [
+            "扶養する家族の数に応じて、医療保険料を増やす案が検討されている。",
+            "扶養家族が多い人ほど、払う保険料が増える方向の見直しになる。",
+            "現時点では検討の段階で、決まったものではない。"
+          ],
+          "source": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/pickup/6605514?source=rss",
+          "region": "国内",
+          "publishedAt": "2026-12-08T12:39:00.000Z",
+          "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/12/8/e6bf80df1a741e4225334d43659c7d0e9cd7ab7de396e5f2468bb83483a08eb9.jpg",
+          "insight": {
+            "angle": "影響を受ける人",
+            "what": "健康保険の保険料を、扶養している家族の数に応じて増やす案が検討されていることがわかりました。",
+            "why": "会社員などの健康保険では、扶養されている家族は自分で保険料を払わなくても保険に入れる仕組みが一般的です。そのため本人の給料が同じなら、家族が多くても少なくても保険料はほぼ同じでした。高齢化で医療費が増え続けるなか、負担をより公平にするため、扶養家族の数も保険料に反映させる考え方が出ているとみられます。",
+            "points": [
+              {
+                "label": "扶養家族が多い会社員",
+                "text": "家族の人数に応じて保険料が上がると、毎月の手取りが減る可能性があります。",
+                "level": "大",
+                "when": "数年後"
+              },
+              {
+                "label": "子育て世帯",
+                "text": "子どもも扶養家族に含まれれば負担が増え、子育て支援の方針との整合性が議論になりそうです。",
+                "level": "中",
+                "when": "数年後"
+              },
+              {
+                "label": "単身の会社員",
+                "text": "負担の配分が変わることで、保険料の上がり方が抑えられる可能性があります。",
+                "level": "小",
+                "when": "数年後"
+              }
+            ],
+            "watch": "対象となる家族の範囲と、子どもを含めるかどうかの議論に注目。"
+          },
+          "score": {
+            "total": 88,
+            "parts": {
+              "people": 40,
+              "money": 30,
+              "certainty": 5,
+              "outlook": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "扶養",
+              "meaning": "働いている人が、収入の少ない家族の生活を支えること。健康保険では家族を自分の保険に入れられる。"
+            },
+            {
+              "word": "医療保険料",
+              "meaning": "病院にかかる医療費をみんなで支え合うために払うお金。会社員は給料から天引きされる。"
+            },
+            {
+              "word": "高齢化",
+              "meaning": "社会の中でお年寄りの割合が増えること。医療や年金にかかるお金が増える原因になる。"
+            }
+          ]
+        },
+        {
+          "title": "防衛費を巡る攻防、高市首相は「板挟み」に",
+          "summary": [
+            "防衛費を巡る攻防が続き、高市首相が「板挟み」になっている。",
+            "防衛費の額や中身をどうするかで、立場の違う意見がぶつかっている。",
+            "首相がどう決着をつけるかが焦点になっている。"
+          ],
+          "source": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/pickup/6605486?source=rss",
+          "region": "国内",
+          "publishedAt": "2026-12-08T07:24:33.000Z",
+          "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/12/8/a6e8842a209fc0a1757ccc1b5b7a1f60a2c37a8f2adde89b82026e3f24c75790.jpg",
+          "insight": {
+            "angle": "影響を受ける人",
+            "what": "防衛費をどうするかを巡って攻防が続き、高市首相が異なる意見の間で「板挟み」になっていると伝えられました。",
+            "why": "日本は防衛力の強化を進めており、防衛費は年々増えています。一方で、増やすお金をどこから持ってくるかや、ほかの予算とのバランスについては意見が分かれやすい分野です。増額を求める声と負担増を心配する声の両方があり、首相は難しい判断を迫られている可能性があります。",
+            "points": [
+              {
+                "label": "納税者",
+                "text": "防衛費の財源として増税が選ばれれば、税の負担が増える可能性があります。",
+                "level": "中",
+                "when": "数年後"
+              },
+              {
+                "label": "防衛関連の企業",
+                "text": "予算が増えれば、装備品をつくる企業の受注が増えそうです。",
+                "level": "小",
+                "when": "数カ月後"
+              },
+              {
+                "label": "ほかの政策の受益者",
+                "text": "防衛費が膨らむと、ほかの政策に回せるお金が限られる可能性があります。",
+                "level": "小",
+                "when": "数年後"
+              }
+            ],
+            "watch": "年末にまとまる来年度予算案で、防衛費がいくらになるかに注目。"
+          },
+          "score": {
+            "total": 40,
+            "parts": {
+              "people": 40,
+              "money": 15,
+              "certainty": 2,
+              "outlook": 10,
+              "coverage": 3
+            },
+            "penalty": -30
+          },
+          "terms": [
+            {
+              "word": "防衛費",
+              "meaning": "国を守るための自衛隊の装備や人件費などに使う国の予算。"
+            },
+            {
+              "word": "財源",
+              "meaning": "国が政策に使うお金の出どころ。税収や国の借金（国債）などでまかなう。"
+            },
+            {
+              "word": "予算案",
+              "meaning": "国が1年間に使うお金の計画の案。国会で認められると正式な予算になる。"
+            }
+          ]
+        },
+        {
+          "title": "フランスでの同性婚、家庭裁判所が有効と判断",
+          "summary": [
+            "フランスで結婚した同性カップルについて、家庭裁判所が婚姻を有効と判断した。",
+            "判断を受けて、当事者は喜びを表した。",
+            "海外で成立した同性婚の扱いを巡る判断として注目される。"
+          ],
+          "source": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/pickup/6605510?source=rss",
+          "region": "国内",
+          "publishedAt": "2026-12-08T11:46:13.000Z",
+          "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/12/8/7d0fda8dbd71423b0a9a9cabbeaff9678b69e5a8c7f06c1232bdd39ee7d3bc10.jpg",
+          "insight": {
+            "angle": "影響を受ける人",
+            "what": "フランスで結婚した同性カップルの婚姻について、家庭裁判所が有効と判断し、当事者が喜びを表しました。",
+            "why": "日本では今の法律で同性どうしの結婚が認められておらず、海外で結婚しても日本では夫婦として扱われないことが課題になってきました。各地では、同性婚を認めないことが憲法に反するかを問う裁判も続いています。今回は外国で成立した婚姻を日本でどう扱うかについての判断で、同じ立場の人に影響する可能性があります。",
+            "points": [
+              {
+                "label": "海外で結婚した同性カップル",
+                "text": "同じように婚姻の有効性を求める手続きが広がる可能性があります。",
+                "level": "中",
+                "when": "数カ月後"
+              },
+              {
+                "label": "性的少数者",
+                "text": "法律で同性婚を認めるべきだとする議論が後押しされる可能性があります。",
+                "level": "小",
+                "when": "数年後"
+              },
+              {
+                "label": "国会議員",
+                "text": "司法の判断が積み重なると、法整備に向けた議論を求められそうです。",
+                "level": "小",
+                "when": "数年後"
+              }
+            ],
+            "watch": "判断が確定するかどうかと、国会での法整備の議論に注目。"
+          },
+          "score": {
+            "total": 38,
+            "parts": {
+              "people": 15,
+              "money": 0,
+              "certainty": 10,
+              "outlook": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "家庭裁判所",
+              "meaning": "家族や夫婦の問題、少年事件などを専門に扱う裁判所。"
+            },
+            {
+              "word": "同性婚",
+              "meaning": "男性どうし、女性どうしの結婚のこと。日本の法律ではまだ認められていない。"
+            },
+            {
+              "word": "憲法",
+              "meaning": "国の決まりの中でいちばん上にある法律。国民の権利や国の仕組みを定めている。"
+            }
+          ]
+        },
+        {
+          "title": "米政府閉鎖なら欧州の米軍撤収・ウクライナ支援停止へ",
+          "summary": [
+            "米国防総省が、政府機関が閉鎖された場合に欧州から部隊を引き揚げる準備を進めている。",
+            "ウクライナへの支援も止める構えだ。",
+            "12月11日の期限までに予算で合意するよう、与野党に圧力をかける狙い。"
+          ],
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cmn503dlkgezo?at_medium=RSS&at_campaign=rss",
+          "region": "海外",
+          "publishedAt": "2026-12-08T12:18:11.000Z",
+          "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/cd74/live/645c62c0-f2b3-11f1-b322-8b3f15e5dce3.jpg",
+          "insight": {
+            "angle": "日本への影響",
+            "what": "アメリカの国防総省は、予算が成立せず政府機関が閉鎖された場合、ヨーロッパにいる部隊を引き揚げ、ウクライナへの支援も止める準備に入りました。",
+            "why": "アメリカでは議会が予算を決めないと、政府の一部の仕事が止まる「政府閉鎖」が起きます。今回の予算の期限は12月11日です。国防総省はこうした厳しい対応を示すことで、民主党と共和党の双方に早く予算で合意するよう圧力をかける狙いがあるとされます。",
+            "points": [
+              {
+                "label": "安全保障",
+                "text": "米軍が同盟国から手を引く構えを見せたことで、在日米軍の役割を巡る不安が出る可能性があります。",
+                "level": "小",
+                "when": "数カ月後"
+              },
+              {
+                "label": "日本の外交",
+                "text": "ウクライナ支援が止まれば、日本など他の支援国に負担の肩代わりを求める声が強まりそうです。",
+                "level": "中",
+                "when": "数カ月後"
+              },
+              {
+                "label": "円相場",
+                "text": "政府閉鎖は米国経済の不安材料となり、為替や株価が揺れる可能性があります。",
+                "level": "小",
+                "when": "すぐ"
+              }
+            ],
+            "watch": "12月11日の期限までに米議会が予算で合意できるかに注目。"
+          },
+          "score": {
+            "total": 58,
+            "parts": {
+              "japan": 20,
+              "global": 20,
+              "timing": 10,
+              "certainty": 5,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "国防総省",
+              "meaning": "アメリカの軍を指揮・管理する役所。日本の防衛省にあたる。"
+            },
+            {
+              "word": "政府閉鎖",
+              "meaning": "予算が決まらないため、アメリカ政府の一部の仕事が止まること。職員の給料支払いが遅れることもある。"
+            },
+            {
+              "word": "共和党",
+              "meaning": "アメリカの二大政党の一つ。もう一つは民主党で、議会で予算などを争う。"
+            }
+          ]
+        },
+        {
+          "title": "ドイツの州で極右政党が政権、戦後初",
+          "summary": [
+            "ドイツのザクセン・アンハルト州で、極右政党AfDの州首相が誕生した。",
+            "極右が州の政権を握るのは、第2次世界大戦後で初めて。",
+            "ドイツの首相は「深刻な転換点」だと警告した。"
+          ],
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
+          "region": "海外",
+          "publishedAt": "2026-12-08T16:56:50.000Z",
+          "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/23b4/live/267ecbb0-f316-11f1-88b9-059a8c8889e3.jpg",
+          "insight": {
+            "angle": "日本への影響",
+            "what": "ドイツ東部のザクセン・アンハルト州で、極右政党AfDのウルリッヒ・ジークムント氏が州首相になりました。極右が州の政権を握るのは戦後初めてです。",
+            "why": "AfDは移民の受け入れに反対する主張などで支持を広げてきた政党で、特に旧東ドイツの地域で強いとされます。ナチスの歴史を持つドイツでは、極右を政権から遠ざけることが長く続いてきました。その流れが州のレベルで崩れたため、首相も「深刻な転換点」と強い危機感を示しています。",
+            "points": [
+              {
+                "label": "日本の外交",
+                "text": "欧州で自国優先の政党が力を持つと、日欧の協力やウクライナ支援の足並みに影響する可能性があります。",
+                "level": "小",
+                "when": "数年後"
+              },
+              {
+                "label": "輸出企業",
+                "text": "ドイツの政治が不安定になれば欧州の景気に響き、欧州向けの輸出に影響する可能性があります。",
+                "level": "小",
+                "when": "数年後"
+              }
+            ],
+            "watch": "AfDの州政権が打ち出す政策と、ほかの州への広がりに注目。"
+          },
+          "score": {
+            "total": 55,
+            "parts": {
+              "japan": 5,
+              "global": 20,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "極右",
+              "meaning": "国や民族を強く重んじ、移民の受け入れなどに強く反対する、右寄りの中でも特に過激な立場。"
+            },
+            {
+              "word": "AfD",
+              "meaning": "「ドイツのための選択肢」というドイツの政党。移民政策への反発などで支持を伸ばしてきた。"
+            },
+            {
+              "word": "州首相",
+              "meaning": "ドイツの各州の政府のトップ。州は教育や警察など多くの仕事を独自に担う。"
+            }
+          ]
+        },
+        {
+          "title": "英国、16歳未満のSNS利用を5月から制限",
+          "summary": [
+            "英政府は、16歳未満のSNS利用を制限する措置を5月から始める。",
+            "インスタグラムやTikTok、YouTubeなど人気のサービスが対象になる。",
+            "政府は、ネット上の害から子どもを守る「緊急ブレーキ」だとしている。"
+          ],
+          "source": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/c620521px5xzo?at_medium=RSS&at_campaign=rss",
+          "region": "海外",
+          "publishedAt": "2026-12-08T17:14:28.000Z",
+          "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/4c42/live/2f310430-f32f-11f1-bdf3-0bcad70d3196.jpg",
+          "insight": {
+            "angle": "日本への影響",
+            "what": "イギリス政府は、16歳未満の子どもがSNSを使うことを制限する措置を5月から始めると説明しました。インスタグラム、TikTok、YouTubeなどが対象です。",
+            "why": "SNSでは、子どもがいじめや有害な情報、知らない大人からの接触にさらされる危険が指摘されてきました。年齢で利用を区切る規制はオーストラリアなどでも導入が進んでおり、イギリス政府はネット上の害を止めるための「緊急ブレーキ」と位置づけています。",
+            "points": [
+              {
+                "label": "日本の制度づくり",
+                "text": "日本でも子どものSNS利用の規制が議論されており、海外の規制の効果が議論の材料になりそうです。",
+                "level": "小",
+                "when": "数年後"
+              },
+              {
+                "label": "SNS企業",
+                "text": "年齢確認の仕組みを強める動きが広がれば、日本の利用者にも確認の手続きが求められる可能性があります。",
+                "level": "小",
+                "when": "数カ月後"
+              }
+            ],
+            "watch": "5月の開始後、年齢確認がどう運用されるかに注目。"
+          },
+          "score": {
+            "total": 48,
+            "parts": {
+              "japan": 20,
+              "global": 10,
+              "timing": 5,
+              "certainty": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "SNS",
+              "meaning": "インターネット上で人とつながり、写真や文章を投稿・共有できるサービス。"
+            },
+            {
+              "word": "年齢確認",
+              "meaning": "サービスを使う人が決められた年齢以上かどうかを、身分証などで確かめること。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "name": "テクノロジー",
+      "items": [
+        {
+          "title": "国内の情報漏えい、1年で13倍超の約6.7億件",
+          "summary": [
+            "ＭＭ総研によると、2026年に国内で漏えいした恐れのある情報は約6.7億件。",
+            "25年の約4953万件から13.4倍近くに増え、約96％は下半期に集中した。",
+            "22年は890万件で、漏えい件数は年々増え続けている。"
+          ],
+          "source": "ITmedia",
+          "url": "https://www.itmedia.co.jp/news/article/2612/08/2000003822/",
+          "region": "国内",
+          "publishedAt": "2026-12-08T09:07:26.000Z",
+          "image": "https://www.itmedia.co.jp/news/article/ogp/2612/08/2000003822/10014031/2048",
+          "score": {
+            "total": 65,
+            "parts": {
+              "people": 40,
+              "money": 0,
+              "certainty": 10,
+              "outlook": 5,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "ＭＭ総研",
+              "meaning": "日本の調査会社。IT分野の市場やサービスの使われ方などを調べて発表している。"
+            },
+            {
+              "word": "下半期",
+              "meaning": "1年を半分に分けた後ろの半分。ここでは7月以降（今回は11月末まで）を指す。"
+            }
+          ]
+        },
+        {
+          "title": "JR東、ご当地Suicaを3県で導入へ",
+          "summary": [
+            "JR東日本が、地域版の「ご当地Suica」を3つの県で導入する。",
+            "Suicaは電車やバスの運賃支払いなどに使われる交通系ICカード。",
+            "地域ごとのカードで、利用を広げる取り組みとみられる。"
+          ],
+          "source": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/pickup/6605504?source=rss",
+          "region": "国内",
+          "publishedAt": "2026-12-08T10:36:46.000Z",
+          "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/12/8/e86ac309cca0452824c836f59b44592c2f28024bd73d730ba9a4b9928f645a5d.jpg",
+          "score": {
+            "total": 33,
+            "parts": {
+              "people": 15,
+              "money": 0,
+              "certainty": 10,
+              "outlook": 5,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "Suica",
+              "meaning": "JR東日本の交通系ICカード。電車やバスの運賃の支払いや買い物に使える。"
+            },
+            {
+              "word": "交通系ICカード",
+              "meaning": "かざすだけで電車やバスに乗れるカード。お金をチャージして使う。"
+            }
+          ]
+        },
+        {
+          "title": "新潟県の婚活システムで情報漏えい",
+          "summary": [
+            "新潟県の婚活支援システムで、情報漏えいが起きた。",
+            "利用者の情報が外部に漏れた可能性がある。",
+            "国内では組織からの情報漏えいが急増している。"
+          ],
+          "source": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/pickup/6605517?source=rss",
+          "region": "国内",
+          "publishedAt": "2026-12-08T12:52:03.000Z",
+          "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/12/8/f97cb6783f37a6c1952503c931bab5f40600e990e82a617c72f451b2160a4ec5.jpg",
+          "score": {
+            "total": 28,
+            "parts": {
+              "people": 15,
+              "money": 0,
+              "certainty": 10,
+              "outlook": 0,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "婚活",
+              "meaning": "結婚相手を探すための活動。自治体が出会いの場や紹介の仕組みを用意することもある。"
+            },
+            {
+              "word": "情報漏えい",
+              "meaning": "個人情報などが、本来知られてはいけない外部に漏れてしまうこと。"
+            }
+          ]
+        },
+        {
+          "title": "第12〜14世代Intel Coreに不具合、修正予定なし",
+          "summary": [
+            "インテルの第12〜14世代Coreプロセッサーで、ハイパースレッディングに不具合が見つかった。",
+            "現時点で修正の予定はないという。",
+            "対象の世代のCPUを積んだパソコンは多く、利用者への影響が注目される。"
+          ],
+          "source": "PC Watch",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBUSm5fZlRrc2M4ZzB5TEFQS1l2Rms4U0tjb3lEUmVEdVBQSXRpamNHU0NFZDJBemZtazl1MU12NENnLUZReWl3c05PZmYwZXBEeFVmVlREd3JlQldabXZveGt6UQ?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-08T07:57:00.000Z",
+          "score": {
+            "total": 78,
+            "parts": {
+              "japan": 35,
+              "global": 20,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "ハイパースレッディング",
+              "meaning": "1つのCPUの芯（コア）を2つあるように見せて、同時に多くの処理をこなす技術。"
+            },
+            {
+              "word": "CPU",
+              "meaning": "パソコンの頭脳にあたる部品。計算や命令の処理を担う。"
+            }
+          ]
+        },
+        {
+          "title": "PS5新作のディスク、27年12月までの注文なら28年も出荷可",
+          "summary": [
+            "ソニーは7月、新作ゲーム用のディスク生産を2028年1月から止めると発表していた。",
+            "ゲーム会社には、新作ディスクの注文を2027年12月1日までに出すよう伝えた。",
+            "期限までに注文すれば、2028年発売の新作もディスクで出せる見通し。"
+          ],
+          "source": "The Verge",
+          "url": "https://www.theverge.com/games/1052315/sony-playstation-disc-games-order-deadline",
+          "region": "海外",
+          "publishedAt": "2026-12-08T20:34:50.000Z",
+          "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25214654/DSCF6066_3.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+          "score": {
+            "total": 75,
+            "parts": {
+              "japan": 50,
+              "global": 10,
+              "timing": 2,
+              "certainty": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "ディスク",
+              "meaning": "ゲームなどのデータを記録した円盤。店で買うパッケージ版のソフトに使われる。"
+            },
+            {
+              "word": "ソニー",
+              "meaning": "日本の電機・エンタメ企業。ゲーム機プレイステーションを手がける。"
+            }
+          ]
+        },
+        {
+          "title": "米NYタイムズ、SpaceXのAI部門を著作権侵害で提訴",
+          "summary": [
+            "米ニューヨーク・タイムズが、SpaceXのAI部門を著作権侵害で連邦地裁に提訴した。",
+            "AI「Grok」の学習に、数百万件の記事が無断で使われたと主張している。",
+            "有料記事の全文を出力する例もあったとし、損害賠償やモデルの破棄を求めた。"
+          ],
+          "source": "ITmedia",
+          "url": "https://www.itmedia.co.jp/news/article/2612/08/2000003846/",
+          "region": "海外",
+          "publishedAt": "2026-12-08T13:34:50.000Z",
+          "image": "https://www.itmedia.co.jp/news/article/ogp/2612/08/2000003846/10014104/2048",
+          "score": {
+            "total": 43,
+            "parts": {
+              "japan": 5,
+              "global": 20,
+              "timing": 5,
+              "certainty": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "著作権",
+              "meaning": "文章や絵、音楽などを作った人が持つ権利。無断で使うことは原則できない。"
+            },
+            {
+              "word": "Grok",
+              "meaning": "SpaceXのAI部門が開発したAIアシスタント。質問に答えたり文章を作ったりする。"
+            },
+            {
+              "word": "連邦地裁",
+              "meaning": "アメリカの国が設けた裁判所のうち、最初に裁判を行う裁判所。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "name": "AI",
+      "items": [
+        {
+          "title": "政府の成長戦略原案、半導体15兆円・AI拠点も拡大",
+          "summary": [
+            "政府は12月8日、日本成長戦略会議で「日本成長戦略実行計画」の原案を示した。",
+            "高市政権の「戦略17分野」について、今後5年間の政策や投資計画を盛り込んだ。",
+            "半導体に15兆円、AI拠点の電力1000万キロワット追加の方針も示した。"
+          ],
+          "source": "ITmedia AI+",
+          "url": "https://www.itmedia.co.jp/business/articles/2612/09/news043.html",
+          "region": "国内",
+          "publishedAt": "2026-12-08T21:00:00.000Z",
+          "image": "https://image.itmedia.co.jp/business/articles/2612/09/cover_news043.jpg",
+          "score": {
+            "total": 73,
+            "parts": {
+              "people": 40,
+              "money": 15,
+              "certainty": 5,
+              "outlook": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "成長戦略",
+              "meaning": "国の経済を伸ばすために、どの分野にお金や政策を集中させるかを定めた計画。"
+            },
+            {
+              "word": "半導体",
+              "meaning": "電気を通したり止めたりできる材料でつくる部品。スマホやAIの計算に欠かせない。"
+            },
+            {
+              "word": "キロワット",
+              "meaning": "電力の大きさを表す単位。1000万キロワットは大型の発電所10基分ほどにあたる。"
+            }
+          ]
+        },
+        {
+          "title": "精神科向けAI電子カルテ、退院サマリー作成を最大94％短縮",
+          "summary": [
+            "レスコとispecが、精神科病院向けのクラウド電子カルテの新版を出した。",
+            "新版には生成AIが搭載されている。",
+            "退院サマリーの作成にかかる時間を、最大94％減らせるという。"
+          ],
+          "source": "医療テックニュース",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5BU2JjTTV0ZVZ2Rndnb09icGtKdTlWbFNBMWFGTnR2VVpEMmpMNEhZTGRjY3pkZGNXSjRzdG1qNkZiMHlISHpJdnEtN0JNdU42TkVxTDhWZjIxR1dhRkNFRE1uZ1BjdjF5cHc1VlFNSQ?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-08T13:18:11.000Z",
+          "score": {
+            "total": 33,
+            "parts": {
+              "people": 15,
+              "money": 0,
+              "certainty": 10,
+              "outlook": 5,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "電子カルテ",
+              "meaning": "患者の診察や治療の記録を、紙ではなくコンピューターで管理する仕組み。"
+            },
+            {
+              "word": "退院サマリー",
+              "meaning": "入院中の治療の経過や結果をまとめた書類。退院後の病院や医師に引き継ぐ。"
+            },
+            {
+              "word": "クラウド",
+              "meaning": "データやソフトを自分の機器ではなく、インターネット上のサーバーで使う仕組み。"
+            }
+          ]
+        },
+        {
+          "title": "妙高市、市立学校で生成AIを使った一斉授業",
+          "summary": [
+            "新潟県妙高市が、学校の教育に生成AIを導入する。",
+            "市立学校で、今後の活用に向けた「一斉授業」が行われた。",
+            "学校の現場でAIをどう使うかを学ぶ取り組みとなる。"
+          ],
+          "source": "上越タイムス社",
+          "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1ONDZsUjdSY3NHWnh1VVhlSW40UTIyRVl6Z3l5S3ltSEk0WWJGM1hqU3dHeXduZzlkU3Vfano1c2I2UQ?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-08T18:31:26.000Z",
+          "score": {
+            "total": 33,
+            "parts": {
+              "people": 15,
+              "money": 0,
+              "certainty": 10,
+              "outlook": 5,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "生成AI",
+              "meaning": "文章や画像などを自動で作り出すAI。質問に答えたり、文章を要約したりできる。"
+            },
+            {
+              "word": "一斉授業",
+              "meaning": "先生がクラス全員に向けて、同じ内容を同時に教える授業の形。"
+            }
+          ]
+        },
+        {
+          "title": "Anthropic、Claudeでの暗号解読の研究を禁止",
+          "summary": [
+            "Anthropicは、AI「Claude」で暗号を破る新しい方法を開発することを禁止した。",
+            "自社のAIが暗号の弱点を見つけた最近の進展を受け、利用規約を改めた。",
+            "暗号はネットの安全を支える土台で、悪用を防ぐための安全策となる。"
+          ],
+          "source": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
+          "region": "海外",
+          "publishedAt": "2026-12-08T21:31:00.000Z",
+          "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/01/STK269_ANTHROPIC_2_D.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+          "score": {
+            "total": 70,
+            "parts": {
+              "japan": 20,
+              "global": 20,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "暗号",
+              "meaning": "情報を他人に読まれないよう、決まった方法で変換すること。ネットの通信や決済を守っている。"
+            },
+            {
+              "word": "利用規約",
+              "meaning": "サービスを使うときに守るべきルールを定めた決まり。"
+            }
+          ]
+        },
+        {
+          "title": "グーグル、画像生成AI「Nano Banana 3」を発表",
+          "summary": [
+            "グーグルが新しい画像生成AI「Nano Banana 3」を発表した。",
+            "写真の中の物を見分ける力が上がり、画像をレイヤーに分けて編集できる。",
+            "Geminiアプリでは、自分好みの「カスタムスタイル」も作れるようになる。"
+          ],
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
+          "region": "海外",
+          "publishedAt": "2026-12-08T17:00:00.000Z",
+          "image": "https://techcrunch.com/wp-content/uploads/2026/12/pdf-page-002-image-01.jpeg?resize=1200,680",
+          "score": {
+            "total": 60,
+            "parts": {
+              "japan": 20,
+              "global": 10,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "レイヤー",
+              "meaning": "画像を透明なシートのように何枚かに分けたもの。一部だけを動かしたり直したりできる。"
+            },
+            {
+              "word": "Gemini",
+              "meaning": "グーグルのAIアシスタント。質問への回答や画像の生成などができる。"
+            }
+          ]
+        },
+        {
+          "title": "マイクロソフト社長「人類はAIの制御を失った」",
+          "summary": [
+            "マイクロソフトのブラッド・スミス社長が、ワシントンで講演した。",
+            "「人類は自ら作ったAIの制御を、全体として失った」と警告した。",
+            "議会の勢力が変わる中、早急に法律で対応すべきだと訴えた。"
+          ],
+          "source": "The Verge",
+          "url": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
+          "region": "海外",
+          "publishedAt": "2026-12-08T18:21:20.000Z",
+          "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308307333.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+          "score": {
+            "total": 57,
+            "parts": {
+              "japan": 20,
+              "global": 20,
+              "timing": 5,
+              "certainty": 2,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "ブラッド・スミス",
+              "meaning": "アメリカのマイクロソフトの社長。法律や政策の分野を担当している。"
+            },
+            {
+              "word": "議会",
+              "meaning": "国の法律や予算を決める機関。アメリカでは上院と下院からなる。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "markets",
+      "name": "株価・マーケット",
+      "items": [
+        {
+          "title": "日経平均、27年末に2割高の予想 アバディーンの荒川氏",
+          "summary": [
+            "アバディーン・ジャパンの荒川氏は、日経平均株価が2027年末に2割高くなると予想した。",
+            "来年にかけて日本株の上昇を見込む見方の一つだ。",
+            "日経平均は足元で6万円前後で推移している。"
+          ],
+          "source": "日本経済新聞",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA0aW5lb0ZlQ3RrbWxsN0hLUUdRREpkQzh2ay1rdV9maEp0Z0R4U0pxWkRHUVVjQVRSNk5LQWN1QkR4OVhYRUNNRnJLWVdMMzIxNGVtZy10aTRydTRGdkNKWDZwUUVmdmhoNUVuXw?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-08T19:00:00.000Z",
+          "score": {
+            "total": 40,
+            "parts": {
+              "people": 15,
+              "money": 15,
+              "certainty": 2,
+              "outlook": 5,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "日経平均株価",
+              "meaning": "日本を代表する225社の株価をもとに計算する指数。日本の株式市場の動きを表す。"
+            },
+            {
+              "word": "アバディーン・ジャパン",
+              "meaning": "イギリスの資産運用会社アバディーンの日本法人。投資家のお金を運用している。"
+            }
+          ]
+        },
+        {
+          "title": "米国株、荒い値動きの中で小幅高 FRB決定前にドル高",
+          "summary": [
+            "米国株は値動きの荒い取引の中で、小幅に上昇した。",
+            "FRBの金融政策の決定を前に、ドル高が進んだ。",
+            "NYダウは318ドル高、ナスダックは0.8％高となった。"
+          ],
+          "source": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNM2hRWHhYbU0zWTZPeGxSVjZjR1hUeER5UGhjV1FzNjAxYkxCTWMydk1HVFhkRnctUzJJbUpMZVFjUEp0N2tEMjFFb1NjVHdtdmFfLVFNbjFsR1ZBWV90X1RuOWJvVld0OTJCWUtMUEpYdHVyNnJuYU9ScUFpeWRVOWkzQQ?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-08T17:31:12.000Z",
+          "score": {
+            "total": 78,
+            "parts": {
+              "japan": 35,
+              "global": 20,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "FRB",
+              "meaning": "アメリカの中央銀行にあたる組織。金利を上げ下げして景気や物価を調整する。"
+            },
+            {
+              "word": "ドル高",
+              "meaning": "ほかの通貨に比べてドルの価値が上がること。円に対しては円安になる。"
+            }
+          ]
+        },
+        {
+          "title": "エヌビディア株、4日続落後に一進一退 トランプ氏は擁護",
+          "summary": [
+            "エヌビディア株は4日続落の後、上下に揺れる展開となった。",
+            "トランプ大統領がエヌビディアを擁護した。",
+            "半導体株全体には、反発を試みる動きが出ている。"
+          ],
+          "source": "Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNZW1BZWFpbjl3SXFSMU9LcDRRbU5GbUdtc1I4X2MxZU5XNlBuZ25vOE1PUFJ6b0tZQW0tX2RNaGpONW9TLUh1bFQxV3JmX2JXaGQ1NWlHd2N6QzdoR0x2c1JxOTlpSGpyWEstbzY5M05GdXp3UzB1TG9wUU5UX2w1OFpuUkFkTDhJWWZ6NVR6dTgxbHJJQTQxelFiVUZqZU1MVlRWOTgydGZkWlRHOG1wTTBsaVQ5a0JyY0hJbzFQY19NaERaWFlwaWYycjJVLUFObktJbmcyRFlXaXJkUFFGMw?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-08T19:45:34.000Z",
+          "score": {
+            "total": 78,
+            "parts": {
+              "japan": 35,
+              "global": 20,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "エヌビディア",
+              "meaning": "アメリカの半導体メーカー。AIの計算に使う高性能な半導体で大きなシェアを持つ。"
+            },
+            {
+              "word": "続落",
+              "meaning": "株価などが前の日に続いて下がること。4日続落は4日連続で下がったという意味。"
+            }
+          ]
+        },
+        {
+          "title": "FRB決定前の株式市場、2018年12月に似ていると警告",
+          "summary": [
+            "米マーケットウォッチは、FRBの決定を前にした今の株式市場が2018年12月に似ていると指摘した。",
+            "投資家は警戒すべきだとしている。",
+            "2018年12月は、米国株が大きく下げた時期として知られる。"
+          ],
+          "source": "MarketWatch",
+          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPUHJIN3hLcHkyNjF2RzB0WlBMa3JjUldlUS10cmdYaUl4aUh3akthX3BBb1NzeVFQY1lFeHp6ZzZRd2JhV2dVN2dPRmNOTXdsVllUWUdLX01hVFBSWEZONG5zY0dXdUUzRjR2WGtPT3NvYk1xTVBDZkxEMXoyTl9Sam9uLWxzUmNlZFotcGhNdE1wVXFnX3BwV3E3SGdjMmI1a1NiSHg2aEVSTnU3ZnRKcGFRVTZJN0JZNWJtMm40WlVsMnRTZGVmVDV0dm5ndkh0eUVPS1JEUGs3LUlwZGNrbzJn?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-08T15:18:00.000Z",
+          "score": {
+            "total": 55,
+            "parts": {
+              "japan": 20,
+              "global": 20,
+              "timing": 10,
+              "certainty": 2,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "株式市場",
+              "meaning": "株を売り買いする市場。企業の株価が日々ここで決まる。"
+            },
+            {
+              "word": "FRB",
+              "meaning": "アメリカの中央銀行にあたる組織。金利を上げ下げして景気や物価を調整する。"
+            }
+          ]
+        }
+      ],
+      "comment": "日経平均は前日比389円高の6万12円と6万円台に戻した。米国株もFRBの決定を前に3指数そろって上昇。ドル円は160円台後半で横ばい。"
+    },
+    {
+      "id": "crime",
+      "name": "犯罪・事件",
+      "items": [
+        {
+          "title": "JR東社長、馬喰町駅事件に「強い憤り」 ホームドア前倒しへ",
+          "summary": [
+            "JR東日本の社長が、馬喰町駅の突き落とし事件に「強い憤り」を示した。",
+            "事件があった馬喰町駅のホームドア設置を、できる限り前倒しすると表明した。",
+            "駅の安全対策を急ぐ姿勢を示した形だ。"
+          ],
+          "source": "NHKニュース",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5BemllcXQ2ZE1DbWVlRE1FOE5wVHdmZWhzcUpXLVZ0Zk9RZl9oX1NuV09uTldvVF9aWjNEcC1wZGlKblRSRFJEZXBzYy1fZ2pZTG9iRTVPLWFRU3VVRTRF?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-08T08:10:00.000Z",
+          "score": {
+            "total": 60,
+            "parts": {
+              "people": 30,
+              "money": 0,
+              "certainty": 10,
+              "outlook": 10,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "ホームドア",
+              "meaning": "駅のホームの端に設ける扉。電車が止まったときだけ開き、転落や接触を防ぐ。"
+            },
+            {
+              "word": "馬喰町駅",
+              "meaning": "東京都中央区にあるJR総武快速線の地下駅。"
+            }
+          ]
+        },
+        {
+          "title": "高1遺棄の疑いで誘拐容疑者を再逮捕 宮城の山中で2遺体",
+          "summary": [
+            "宮城県の山中で2人の遺体が見つかった事件で、誘拐の容疑者が再逮捕された。",
+            "高校1年生を遺棄した疑いが持たれている。",
+            "誘拐事件から、遺体の遺棄の疑いへと捜査が進んだ形だ。"
+          ],
+          "source": "朝日新聞",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE85SkRiRkhFeEwxeVRYbW1LZjZKaWFrbzhob0J1Sy1qRnhHM2V3ckpsMlFzRVphX2puZ24wNFpGcWMyaTdLSXV3WFJUS3VqODMta0hkNWFLLVVSSmQ0?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-08T20:00:00.000Z",
+          "score": {
+            "total": 23,
+            "parts": {
+              "people": 5,
+              "money": 0,
+              "certainty": 10,
+              "outlook": 5,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "再逮捕",
+              "meaning": "すでに逮捕されている人を、別の疑いで改めて逮捕すること。"
+            },
+            {
+              "word": "遺棄",
+              "meaning": "遺体などを捨てたり隠したりすること。死体遺棄は法律で罪になる。"
+            }
+          ]
+        },
+        {
+          "title": "世田谷一家殺害事件に新情報、「公園に変なお兄ちゃん」",
+          "summary": [
+            "未解決の世田谷一家殺害事件で、新たな情報が明らかになった。",
+            "「公園に変なお兄ちゃん」がいたという内容だ。",
+            "犯人の靴の写真を載せた新しいポスターでも、情報が募られている。"
+          ],
+          "source": "テレ朝NEWS",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9MUmUzaFhUSU43VVdGTGhGZmI2S1lPWXlXb2MwN1ZHa2UtWGV3RkpYQTVuYXM5eWNWUE1lUS1WdFlzR2JVYTJwcjFMU1Z1ckZDb29ZR21KUHUtYnc4ZjZmeEVBWlZyMXp5dTJoOXBrNnlhQQ?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-08T08:45:54.000Z",
+          "score": {
+            "total": 22,
+            "parts": {
+              "people": 5,
+              "money": 0,
+              "certainty": 2,
+              "outlook": 5,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "未解決",
+              "meaning": "犯人が捕まっておらず、事件が解決していないこと。"
+            },
+            {
+              "word": "世田谷一家殺害事件",
+              "meaning": "2000年の大みそかに東京・世田谷区で一家4人が殺害された事件。犯人は今も見つかっていない。"
+            }
+          ]
+        },
+        {
+          "title": "米クリーブランド、15歳の母親殺害で男を逮捕",
+          "summary": [
+            "米オハイオ州クリーブランドで、15歳の母親が殺害された事件で男が逮捕された。",
+            "米連邦保安官局が、銃撃事件で手配されていた18歳の男を逮捕した。",
+            "地元では「無意味な犯罪」と受け止められている。"
+          ],
+          "source": "Cleveland.com",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPUnFXVHd0dGhkOVNBQkMwSjNpVThnNzBaRmIwVXNzcEl6SnZJTTNiQWQtRHdiRW1HTkFfVFIwY1g4MElYZnlSUjBwbm4yLTJOSFJnX29qbVRSRGUzcEs2a1ZSa0RLdWtGQUJiLTVGeVRZU25WTGY1VFNqdFNudG55LUZWLUZnRlBIcjlQT0tkMFAyLUVlTlNaODZMMXllM3pYZzc3ZGdUVEZlYlFCNFZINjd1WUxXU1g2NGs5UlpLak41Z3dn?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-08T18:36:00.000Z",
+          "score": {
+            "total": 38,
+            "parts": {
+              "japan": 5,
+              "global": 3,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "連邦保安官局",
+              "meaning": "アメリカ司法省の機関。逃げている容疑者の追跡や逮捕などを担当する。"
+            },
+            {
+              "word": "手配",
+              "meaning": "警察などが容疑者を捕まえるため、行方を探すよう広く知らせること。"
+            }
+          ]
+        },
+        {
+          "title": "米ミネソタの警察署長殺害、ICEが容疑者の身柄を要求",
+          "summary": [
+            "米ミネソタ州で警察署長が殺害された事件で、ICEが容疑者の身柄の引き渡しを求めている。",
+            "ICEは移民の取り締まりを担う米国の機関。",
+            "容疑者の移民としての立場が焦点になる可能性がある。"
+          ],
+          "source": "Courthouse News Service",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNQzFYU0QxRDVLYVFzTzM5U1JYRG1xaTRPNDBTM2FFaHYtNDh5cGNyZkUwVXFCWG9ST0ZmXzEwSk9HaXRvNnJMRkIwRFBLRjM4S3g0X3oyaFpkYlRqdGdadlI0UzJfMklKNGVSQl9TcnpzZlhtdkNRQ1B0RnFDcER3bHRBcC1EcGE3Sk1RZ2NUWDFIRzJ2RThRMmJB?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-08T18:27:57.000Z",
+          "score": {
+            "total": 33,
+            "parts": {
+              "japan": 5,
+              "global": 10,
+              "timing": 10,
+              "certainty": 5,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "ICE",
+              "meaning": "アメリカ移民・関税執行局。不法滞在の外国人の取り締まりや国外退去を担う。"
+            },
+            {
+              "word": "身柄",
+              "meaning": "その人の体そのもの。身柄の引き渡しは、容疑者を別の機関に移すこと。"
+            }
+          ]
+        },
+        {
+          "title": "米メリーランド州の地下鉄駅で銃撃、容疑者を逮捕",
+          "summary": [
+            "米メリーランド州ロックビルの地下鉄（メトロ）の駅で起きた銃撃事件で、逮捕者が出た。",
+            "ロックビルは首都ワシントンの近郊にある街。",
+            "駅という公共の場での発砲事件となった。"
+          ],
+          "source": "WUSA9",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZUtSTUhodDlmekZVT0RZTGRXUW1Nd3lDdk01ZVVyQWNjUTc0bFMtQ21jeU9CMVJvVDJnbjhhaEpicjNrVjYxTk5WSHdLb1BxWXZEYmt1cUFnV29uTVltMTZuSHIxM0hyOTdDek5PSDV3Xzd4VXRocmYwY1pab28zb1dObDdRM3RWQU1oN3FQU3lWQkRLOTF4WVhmMk1FVUMtdEVQMWdHOHdUbGtQNU9lYzNR?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-08T19:01:00.000Z",
+          "score": {
+            "total": 31,
+            "parts": {
+              "japan": 5,
+              "global": 3,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "メトロ",
+              "meaning": "ワシントン首都圏を走る地下鉄などの鉄道網の呼び名。"
+            },
+            {
+              "word": "銃撃",
+              "meaning": "銃で人をねらって撃つこと。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
