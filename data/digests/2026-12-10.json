@@ -1,0 +1,1584 @@
+{
+  "date": "2026-12-10",
+  "generatedAt": "2026-12-09T22:04:26.000Z",
+  "headline": [
+    "米FRBが0.25％利上げし27年も追加を示唆。日経平均は約657円安、ドル円は161円台",
+    "非核三原則で緊急時の核持ち込み容認へ。「65歳から高齢者」の区切り見直しも提起へ",
+    "出産無償化の基本価格55万円案に産科医が反発。新支援金は配偶者の所得で対象外に"
+  ],
+  "markets": [
+    {
+      "symbol": "^N225",
+      "name": "日経平均",
+      "price": 59354.99,
+      "change": -268.36937500000204,
+      "changePercent": -0.45010777288159476
+    },
+    {
+      "symbol": "^GSPC",
+      "name": "S&P 500",
+      "price": 7258.07,
+      "change": 0.989921874999709,
+      "changePercent": 0.013640773759457723
+    },
+    {
+      "symbol": "^IXIC",
+      "name": "NASDAQ",
+      "price": 24063.383,
+      "change": 37.27362500000163,
+      "changePercent": 0.15513799766010442
+    },
+    {
+      "symbol": "^DJI",
+      "name": "NYダウ",
+      "price": 50735.17,
+      "change": -3.6307812500017462,
+      "changePercent": -0.007155827875505217
+    },
+    {
+      "symbol": "JPY=X",
+      "name": "ドル円",
+      "price": 161.012,
+      "change": 0.6799992675781255,
+      "changePercent": 0.42411949234824087
+    }
+  ],
+  "categories": [
+    {
+      "id": "economy",
+      "name": "経済",
+      "items": [
+        {
+          "title": "新しい支援金、配偶者の所得2000万円超は対象外",
+          "summary": [
+            "働く中低所得者向けの新しい支援金で、政府が対象外となる条件を示した。",
+            "配偶者の所得が2000万円を超える人は、給付の対象から外す。",
+            "2029年度以降に適用する方針。国民民主は消費税法案に反対する構えだ。"
+          ],
+          "source": "Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1qbGh1WGNqXzBmbHhZbzdOclJRUThqdW1ZaDBoTEhiUnAzUHVrUDdnczRYenZJWGZ5Tk9peVZ2ekRqaXNrLUJjbGQwRDFMblNYZ0xudEFjRDNWMTNhQVpjZzJtUG0xSE1tdDdaVDFuYi1CRU5jam5tZjl4aFZpS3c?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-09T20:04:59.000Z",
+          "insight": {
+            "angle": "影響を受ける人",
+            "what": "働きながら収入が少なめの人に配る新しい支援金について、政府は配偶者の所得が2000万円を超える場合は対象外にする方針を決めました。2029年度以降に適用します。",
+            "why": "支援金を本人の収入だけで判断すると、配偶者が高い所得を得ていて家計に余裕がある世帯にも届いてしまいます。そうした世帯を外し、本当に苦しい世帯にお金を集める狙いがあるとみられます。一方で、支援金の規模は2年後の増税時の負担の半分にとどまるとの批判も出ており、制度の中身をめぐる議論が続いています。",
+            "points": [
+              {
+                "label": "収入が少なめの会社員",
+                "text": "条件に当てはまれば支援金を受け取れる見込みで、家計の助けになりそうです。",
+                "level": "中",
+                "when": "数年後"
+              },
+              {
+                "label": "高所得の配偶者がいる人",
+                "text": "本人の収入が少なくても、配偶者の所得が2000万円を超えると受け取れなくなります。",
+                "level": "小",
+                "when": "数年後"
+              },
+              {
+                "label": "納税者全体",
+                "text": "給付の財源や増税との組み合わせが、今後の負担に関わる可能性があります。",
+                "level": "小",
+                "when": "数年後"
+              }
+            ],
+            "watch": "国会での消費税法案の採決と、支援金の細かい条件の決定に注目。"
+          },
+          "score": {
+            "total": 85,
+            "parts": {
+              "people": 30,
+              "money": 30,
+              "certainty": 5,
+              "outlook": 10,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "中低所得者",
+              "meaning": "収入が平均より少なめの人たち。今回の支援金は、働いている人のうちこの層を対象にしている。"
+            },
+            {
+              "word": "配偶者",
+              "meaning": "結婚している相手のこと。夫から見た妻、妻から見た夫を指す。"
+            },
+            {
+              "word": "国民民主",
+              "meaning": "国民民主党の略。国会に議席を持つ政党の一つで、今回は消費税の法案に反対する方針を示した。"
+            }
+          ]
+        },
+        {
+          "title": "出産無償化、基本価格55万円案に産科医が反発",
+          "summary": [
+            "出産無償化の新制度で、分娩の基本価格を55万円程度とする案が示された。",
+            "産科の団体は「60万円を割れば全滅」と反発し、75万円以上を求める声も。",
+            "28年初めの開始を目指し、正常分娩の妊婦に2万円を配る案もある。"
+          ],
+          "source": "産経ニュース",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAtQmlpa3RGNEU0a05naU5CRVVnbXRkZ2JPSEN6X3VFdzhYOXBUQklKcllwNlh3RThCOWFBc2RCdGl0QkhodW8yeEh2RUdtdjY5RGNKM3ZMLVExdEU0bndKY0tiZG1SdWhPV050TmFOeS1NTmZxbHc?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-09T11:21:55.000Z",
+          "insight": {
+            "angle": "影響を受ける人",
+            "what": "出産にかかる費用を自己負担なしにする新しい制度で、国が医療機関に払う分娩1回の基本価格を55万円程度とする案が示されました。産科の医師たちの団体は、安すぎると反発しています。",
+            "why": "これまで出産費用は一時金で補われてきましたが、地域や病院によって費用に差があり、自己負担が出ることもありました。そこで国が価格を決めて費用をゼロにする仕組みを作ろうとしています。ただ、価格が低いと病院の収入が減り、お産を扱う施設を続けられなくなるおそれがあると医師側は訴えています。妊婦に2万円を配る案もあわせて検討されています。",
+            "points": [
+              {
+                "label": "出産を予定している人",
+                "text": "2028年初めに始まれば出産費用の自己負担がなくなり、2万円の給付も受け取れる可能性があります。",
+                "level": "大",
+                "when": "数年後"
+              },
+              {
+                "label": "産科のある病院",
+                "text": "基本価格が55万円で決まると収入が減り、お産の受け入れをやめる施設が出るおそれがあります。",
+                "level": "中",
+                "when": "数年後"
+              },
+              {
+                "label": "健康保険の加入者",
+                "text": "費用を保険でまかなう場合、社会保険料の負担が増える可能性があります。",
+                "level": "小",
+                "when": "数年後"
+              }
+            ],
+            "watch": "基本価格が最終的にいくらで決まるか、制度の詳しい設計に注目。"
+          },
+          "score": {
+            "total": 85,
+            "parts": {
+              "people": 30,
+              "money": 30,
+              "certainty": 5,
+              "outlook": 10,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "出産無償化",
+              "meaning": "赤ちゃんを産むときにかかる費用を、本人が払わなくてよいようにする制度。"
+            },
+            {
+              "word": "分娩",
+              "meaning": "赤ちゃんを産むこと。ここでは病院などで出産する1回分を指す。"
+            },
+            {
+              "word": "正常分娩",
+              "meaning": "帝王切開などの特別な処置がいらない、ふつうのお産のこと。"
+            },
+            {
+              "word": "社会保険料",
+              "meaning": "健康保険や年金などのために、給料などから毎月払うお金。"
+            }
+          ]
+        },
+        {
+          "title": "介護の負担額、金融所得も反映へ 厚労省",
+          "summary": [
+            "厚生労働省は、介護保険の負担を決める計算に金融所得を反映させる方針。",
+            "速報として伝えられたもので、詳しい内容はまだ明らかになっていない。",
+            "高齢者の負担の公平さをめぐり、議論が進みそうだ。"
+          ],
+          "source": "47NEWS",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9oOTZKMWVmMHZVZVdZODRHZUFxSHpicmI3dDFoZ2Q0STZvMk1BbFd5Uzd6cTN5TEI1dzltOXVPd0ZrMVdJSVlJM2pDQQ?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-09T11:10:25.000Z",
+          "insight": {
+            "angle": "影響を受ける人",
+            "what": "介護サービスを使うときの自己負担などを決める計算に、株や投資信託などから得る金融所得を反映させる方針を厚生労働省が示しました。",
+            "why": "介護保険では、所得が多い人ほど負担が重くなる仕組みがあります。ただ、確定申告をしないで済む金融所得は計算に入らないことが多く、給料や年金で暮らす人との間で不公平だという指摘がありました。高齢化で介護の費用が増え続けるなか、負担できる人に応分の負担を求める狙いがあるとみられます。",
+            "points": [
+              {
+                "label": "投資をしている高齢者",
+                "text": "配当などの利益が多い人は、介護の自己負担や保険料が上がる可能性があります。",
+                "level": "中",
+                "when": "数年後"
+              },
+              {
+                "label": "年金だけで暮らす人",
+                "text": "負担の公平さが増すことで、保険料の伸びが抑えられる可能性があります。",
+                "level": "小",
+                "when": "数年後"
+              },
+              {
+                "label": "親の介護をする家族",
+                "text": "親の負担額が変わると、家族の支出にも影響しそうです。",
+                "level": "小",
+                "when": "数年後"
+              }
+            ],
+            "watch": "金融所得をどう把握するのか、具体的な方法と開始時期に注目。"
+          },
+          "score": {
+            "total": 78,
+            "parts": {
+              "people": 30,
+              "money": 30,
+              "certainty": 5,
+              "outlook": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "厚生労働省",
+              "meaning": "医療・介護・年金・働き方などを担当する国の役所。略して厚労省。"
+            },
+            {
+              "word": "金融所得",
+              "meaning": "株の配当や売却益、預金の利子など、お金を運用して得た収入のこと。"
+            },
+            {
+              "word": "介護保険",
+              "meaning": "40歳以上が保険料を払い、介護が必要になったときに少ない自己負担でサービスを使える制度。"
+            }
+          ]
+        },
+        {
+          "title": "米FRBが0.25％利上げ、27年もさらに上げる見通し",
+          "summary": [
+            "米FRBは政策金利を0.25％引き上げた。今年2回目の利上げで全員が賛成した。",
+            "「インフレ率は依然として高い」とし、2027年にあと2回の利上げを示唆した。",
+            "利下げを求めるトランプ大統領は、利上げを「とても不公平」と批判していた。"
+          ],
+          "source": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss",
+          "region": "海外",
+          "publishedAt": "2026-12-09T21:02:37.000Z",
+          "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/b64e/live/7f99d1f0-f40f-11f1-8c97-f113ce053b92.jpg",
+          "insight": {
+            "angle": "日本への影響",
+            "what": "アメリカの中央銀行にあたるFRBが、政策金利を0.25％引き上げました。物価の上昇がまだ強いとして、2027年もさらに2回の利上げを見込んでいます。",
+            "why": "物価が上がり続けるとき、中央銀行は金利を上げてお金を借りにくくし、景気の過熱を冷まそうとします。FRBはインフレ率が高いままだと判断し、利下げを求めるトランプ大統領の反対を押し切って利上げを決めました。中央銀行が政治から独立して判断できるかも注目されています。",
+            "points": [
+              {
+                "label": "円相場",
+                "text": "日米の金利差が広がると、円を売ってドルを買う動きが強まり、円安が進む可能性があります。",
+                "level": "大",
+                "when": "すぐ"
+              },
+              {
+                "label": "ガソリン・食品価格",
+                "text": "円安が進むと輸入品が高くなり、ガソリンや食品の値上がりにつながりやすくなります。",
+                "level": "中",
+                "when": "数カ月後"
+              },
+              {
+                "label": "日本の株価",
+                "text": "米国の景気が冷えると、輸出企業を中心に日本株の重荷になる可能性があります。",
+                "level": "中",
+                "when": "すぐ"
+              }
+            ],
+            "watch": "円相場が161円台からさらに円安に進むか、日銀会合の判断に注目。"
+          },
+          "score": {
+            "total": 85,
+            "parts": {
+              "japan": 35,
+              "global": 20,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "FRB",
+              "meaning": "米国の中央銀行にあたる組織。お金の量や金利を調整して、物価や雇用を安定させる役目を持つ。"
+            },
+            {
+              "word": "政策金利",
+              "meaning": "中央銀行が決める基準の金利。これが上がると、住宅ローンや企業の借り入れの金利も上がりやすい。"
+            },
+            {
+              "word": "インフレ率",
+              "meaning": "物価が1年前と比べてどれだけ上がったかを示す割合。高いほど物価上昇が速い。"
+            },
+            {
+              "word": "日米の金利差",
+              "meaning": "日本と米国の金利の開き。差が大きいと、金利の高いドルが買われて円安になりやすい。"
+            }
+          ]
+        },
+        {
+          "title": "米ブロードコム決算、見通しが予想を上回る",
+          "summary": [
+            "米ブロードコムが2026年度の第4四半期と通期の決算、配当を発表した。",
+            "今後の見通しは市場予想を上回り、AI分野への広がりを示すとされる。",
+            "発表前は、ウォール街でAIへの投資拡大を疑う見方が強まっていた。"
+          ],
+          "source": "Broadcom",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNR0M0YzkzTGVJNzFkMC0zQzVLOEsxWGk1SXk0eElOelFsN3ZWSExtZ2RReG1qZUthRk5iMVotTzM5b3kxTE5ZaHBBYmFyR0k1djFha1h0LU9YMENLTTdqRUs3ZnJNRDVRWXhaOV8wT1Fob3V6cjZCb29tekNYbXF6dVVnQmtwUmhnMEJPcFBXS0pUcDJaT2NsUUl2OE0xa1BWQzRXNFNabE1mY0dHNFhYUEl0dG8tZTFCNUVxTVFYZGJTUQ?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-09T21:15:34.000Z",
+          "insight": {
+            "angle": "日本への影響",
+            "what": "半導体などを手がける米ブロードコムが決算を発表し、今後の見通しが市場の予想を上回りました。AI向けの需要がさらに広がっている表れと受け止められています。",
+            "why": "ここ最近、AIのためのデータセンターへの巨額投資が本当に利益につながるのか、疑う声がウォール街で強まっていました。ブロードコムはAI向けの半導体を大手IT企業に供給しており、その見通しはAI投資の勢いを測るものさしとして注目されていました。",
+            "points": [
+              {
+                "label": "日本の株価",
+                "text": "AI投資への不安が和らげば、半導体関連の日本株が買われやすくなる可能性があります。",
+                "level": "中",
+                "when": "すぐ"
+              },
+              {
+                "label": "半導体関連企業",
+                "text": "製造装置や材料を作る日本企業にとって、AI向けの注文が続く追い風になりそうです。",
+                "level": "中",
+                "when": "数カ月後"
+              }
+            ],
+            "watch": "AI投資の勢いが続くか、ほかの半導体企業の決算と見通しに注目。"
+          },
+          "score": {
+            "total": 60,
+            "parts": {
+              "japan": 20,
+              "global": 10,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "決算",
+              "meaning": "会社が一定期間の売上や利益をまとめて発表すること。"
+            },
+            {
+              "word": "ウォール街",
+              "meaning": "米ニューヨークの金融街。転じて、米国の投資家や金融業界全体を指す。"
+            },
+            {
+              "word": "データセンター",
+              "meaning": "大量のコンピューターを集めて動かす施設。AIの開発や運用に欠かせない。"
+            }
+          ]
+        },
+        {
+          "title": "米中古住宅販売、約16年半ぶりの低水準",
+          "summary": [
+            "11月の米国の中古住宅販売件数は349万戸で、前月より6.2％減った。",
+            "約16年半ぶりの低い水準で、金利の上昇が重荷になっている。",
+            "住宅ローン金利は7.2％前後と高く、住宅価格も3年ぶりに下がった。"
+          ],
+          "source": "ザイFX！",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9idk9WT0laRm1KOVIyTUp1dHEtT0s4MDYyc3RlVEllZHJwX2FJNTFBcGZqV2dGVmhEcDNhRVVqSXVaWF9wVXN0NnNFX3ZuSFprRGc?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-09T15:01:00.000Z",
+          "insight": {
+            "angle": "日本への影響",
+            "what": "アメリカで11月に売れた中古住宅は349万戸と、約16年半ぶりの少なさになりました。住宅価格も3年ぶりに下がっています。",
+            "why": "アメリカでは住宅ローン金利が7.2％前後と高く、毎月の返済が重くなるため、家を買う人が減っています。物価の上昇を抑えるためにFRBが利上げを続けていることが背景にあります。住宅は家具や家電の購入にもつながるため、米国の景気全体を映す指標として注目されます。",
+            "points": [
+              {
+                "label": "輸出企業",
+                "text": "米国の景気が冷えると、日本からの車や家電などの輸出が伸びにくくなる可能性があります。",
+                "level": "小",
+                "when": "数カ月後"
+              },
+              {
+                "label": "住宅関連企業",
+                "text": "米国で住宅事業を広げる日本の住宅メーカーには、販売の減速が逆風になりそうです。",
+                "level": "中",
+                "when": "数カ月後"
+              }
+            ],
+            "watch": "利上げが続く米国で、住宅市場の冷え込みがどこまで広がるかに注目。"
+          },
+          "score": {
+            "total": 60,
+            "parts": {
+              "japan": 20,
+              "global": 10,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "中古住宅販売件数",
+              "meaning": "すでに人が住んだことのある家が、1カ月に何軒売れたかを示す数字。米国の景気を見る材料になる。"
+            },
+            {
+              "word": "住宅ローン金利",
+              "meaning": "家を買うために借りるお金にかかる利息の割合。高いと毎月の返済が重くなる。"
+            },
+            {
+              "word": "FRB",
+              "meaning": "米国の中央銀行にあたる組織。お金の量や金利を調整して、物価や雇用を安定させる役目を持つ。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "politics",
+      "name": "政治",
+      "items": [
+        {
+          "title": "「65歳から高齢者」の区切り、見直しを提起へ",
+          "summary": [
+            "「65歳から高齢者」とする今の区切りについて、見直しが提起される見通し。",
+            "高齢者を何歳からとするかは、年金や医療などの制度の考え方とも関わる。",
+            "今後、政府内で議論が進むかが焦点になりそうだ。"
+          ],
+          "source": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/pickup/6605539?source=rss",
+          "region": "国内",
+          "publishedAt": "2026-12-08T22:52:26.000Z",
+          "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/12/9/2730e3003a4f92efad650b0befcfe020ef6a72f15176b178d70ec96593848249.jpg",
+          "insight": {
+            "angle": "影響を受ける人",
+            "what": "いまは一般に65歳以上を「高齢者」と呼んでいますが、この区切りを見直すよう提起される見通しになりました。",
+            "why": "65歳という区切りは長く使われてきましたが、平均寿命がのび、65歳を過ぎても元気に働く人が増えています。年齢の区切りは年金や医療・介護の制度の考え方にもつながるため、高齢化と支え手の減少が進むなかで見直しの議論が出てきたとみられます。",
+            "points": [
+              {
+                "label": "60代の働く人",
+                "text": "高齢者の区切りが上がると、長く働くことを前提にした制度づくりが進む可能性があります。",
+                "level": "中",
+                "when": "数年後"
+              },
+              {
+                "label": "年金を受け取る前の世代",
+                "text": "将来、年金を受け取り始める年齢の議論につながるのでは、との不安が出る可能性があります。",
+                "level": "中",
+                "when": "数年後"
+              },
+              {
+                "label": "現役世代",
+                "text": "支え手が増えれば、社会保険料の負担の伸びが抑えられる可能性があります。",
+                "level": "小",
+                "when": "数年後"
+              }
+            ],
+            "watch": "誰がどの場で見直しを提起し、政府がどう受け止めるかに注目。"
+          },
+          "score": {
+            "total": 70,
+            "parts": {
+              "people": 40,
+              "money": 15,
+              "certainty": 2,
+              "outlook": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "平均寿命",
+              "meaning": "生まれた赤ちゃんが平均で何歳まで生きるかを示した数字。"
+            },
+            {
+              "word": "年金",
+              "meaning": "老後などに国から定期的に受け取るお金。働いている間に保険料を払って備える。"
+            },
+            {
+              "word": "支え手",
+              "meaning": "税や保険料を払って社会の制度を支える、主に働く世代の人たち。"
+            },
+            {
+              "word": "社会保険料",
+              "meaning": "健康保険や年金などのために、給料などから毎月払うお金。"
+            }
+          ]
+        },
+        {
+          "title": "13日を超える連続勤務、規制する方針",
+          "summary": [
+            "13日を超えて休みなく働かせる連続勤務を、規制する方針が示された。",
+            "休日の取り方によっては、長い連続勤務が起こり得ることが問題とされる。",
+            "働く人の健康を守るための、働き方の見直しの一つとなる。"
+          ],
+          "source": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/pickup/6605603?source=rss",
+          "region": "国内",
+          "publishedAt": "2026-12-09T08:04:40.000Z",
+          "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/12/9/b3b54c1c94ec10a5cf5f1ab028d3c623b7357713fc4599efb03031afff24eba6.jpg",
+          "insight": {
+            "angle": "影響を受ける人",
+            "what": "休みを取らずに13日を超えて働き続ける連続勤務を、規制する方針が示されました。",
+            "why": "労働基準法では週1日の休日が原則ですが、4週間で4日の休日を与えればよいという例外もあります。この例外を使い、休みを期間の初めと終わりに寄せると、長い期間休みなく働かせることができてしまいます。長い連続勤務は過労や健康被害につながるため、上限を設けて歯止めをかける狙いがあるとみられます。",
+            "points": [
+              {
+                "label": "シフト制で働く人",
+                "text": "連続して働ける日数に上限ができ、まとまった休みを確保しやすくなりそうです。",
+                "level": "中",
+                "when": "数年後"
+              },
+              {
+                "label": "人手不足の業界",
+                "text": "小売りや介護などでは、シフトの組み直しや人手の確保が必要になる可能性があります。",
+                "level": "中",
+                "when": "数年後"
+              },
+              {
+                "label": "中小企業",
+                "text": "勤務表の管理を見直す手間が増える可能性があります。",
+                "level": "小",
+                "when": "数年後"
+              }
+            ],
+            "watch": "いつから適用されるのか、労働基準法の改正の時期に注目。"
+          },
+          "score": {
+            "total": 63,
+            "parts": {
+              "people": 30,
+              "money": 15,
+              "certainty": 5,
+              "outlook": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "連続勤務",
+              "meaning": "休みの日をはさまずに、何日も続けて働くこと。"
+            },
+            {
+              "word": "労働基準法",
+              "meaning": "働く時間や休日、賃金など、働く人を守るための最低限のルールを決めた法律。"
+            },
+            {
+              "word": "過労",
+              "meaning": "働きすぎて心や体の疲れがたまった状態。病気や事故の原因になる。"
+            }
+          ]
+        },
+        {
+          "title": "非核三原則、緊急時の核持ち込みを容認へ",
+          "summary": [
+            "非核三原則のうち「持ち込ませず」について、緊急時は容認する方向となった。",
+            "非核三原則は、核兵器を持たず、作らず、持ち込ませずとする日本の方針。",
+            "日本の安全保障政策の大きな転換となり、議論を呼びそうだ。"
+          ],
+          "source": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/pickup/6605644?source=rss",
+          "region": "国内",
+          "publishedAt": "2026-12-09T13:16:12.000Z",
+          "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/12/9/ba4b81a10ace9ca8a7268774313339f09720144e77bb018e69260dea4df3fcc7.jpg",
+          "insight": {
+            "angle": "影響を受ける人",
+            "what": "日本が長く守ってきた「核兵器を持たず、作らず、持ち込ませず」の非核三原則について、緊急時には核兵器の持ち込みを認める方向になりました。",
+            "why": "非核三原則は長く日本の基本方針として続いてきました。近年は北朝鮮のミサイル発射などで、日本の周りの安全保障の環境が厳しくなっています。いざというときに米国の核兵器による守り、いわゆる核の傘を確実にするため、持ち込みを認める余地を残す考えが出てきたとみられます。唯一の戦争被爆国として反対する声も根強くあります。",
+            "points": [
+              {
+                "label": "国民全体",
+                "text": "戦後の平和国家としての方針の転換となり、国の守り方の考え方が変わります。",
+                "level": "大",
+                "when": "数年後"
+              },
+              {
+                "label": "被爆地の住民",
+                "text": "広島・長崎などから強い反発が出て、議論が続く可能性があります。",
+                "level": "中",
+                "when": "すぐ"
+              },
+              {
+                "label": "近隣国との関係",
+                "text": "中国などが反発し、近隣国との関係に影響する可能性があります。",
+                "level": "中",
+                "when": "数カ月後"
+              }
+            ],
+            "watch": "政府がどのような形で正式に決めるのか、国会での議論に注目。"
+          },
+          "score": {
+            "total": 58,
+            "parts": {
+              "people": 40,
+              "money": 0,
+              "certainty": 5,
+              "outlook": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "非核三原則",
+              "meaning": "核兵器を「持たず、作らず、持ち込ませず」とする日本の基本方針。"
+            },
+            {
+              "word": "安全保障",
+              "meaning": "外国からの攻撃などから、国と国民を守ること。"
+            },
+            {
+              "word": "核の傘",
+              "meaning": "核兵器を持つ同盟国が、いざというときは核で守ると約束し、相手の攻撃を思いとどまらせる仕組み。"
+            }
+          ]
+        },
+        {
+          "title": "フーシ派の飛翔体、リヤドの高層ビルに命中",
+          "summary": [
+            "イランが支援するイエメンのフーシ派の飛翔体が、リヤドの高層ビルに当たった。",
+            "サウジアラビア当局によると、少なくとも13人がけがをした。",
+            "フーシ派は事前に、キングダム・タワーを攻撃する準備をしていると警告していた。"
+          ],
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss",
+          "region": "海外",
+          "publishedAt": "2026-12-09T10:33:42.000Z",
+          "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/de4a/live/d97abd90-f3c6-11f1-8195-9b194497d3ab.jpg",
+          "insight": {
+            "angle": "日本への影響",
+            "what": "イランが支援するイエメンの武装組織フーシ派が放った飛翔体が、サウジアラビアの首都リヤドの高層ビルに当たり、少なくとも13人がけがをしました。",
+            "why": "フーシ派はイエメンの内戦でサウジアラビアと敵対し、イランの支援を受けてきたとされます。中東ではイランと米国などの対立が続いており、その周辺で攻撃の応酬が起きています。今回は事前に標的を予告したうえで、サウジの中心部を狙ったことになります。",
+            "points": [
+              {
+                "label": "ガソリン・電気代",
+                "text": "サウジは大きな産油国で、緊張が高まると原油価格が上がり、ガソリン代などに響く可能性があります。",
+                "level": "中",
+                "when": "すぐ"
+              },
+              {
+                "label": "エネルギーの調達",
+                "text": "日本は原油の多くを中東から輸入しており、安定して手に入るかが課題になります。",
+                "level": "中",
+                "when": "数カ月後"
+              }
+            ],
+            "watch": "サウジアラビアの対応と、原油価格の動きに注目。"
+          },
+          "score": {
+            "total": 63,
+            "parts": {
+              "japan": 20,
+              "global": 20,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "フーシ派",
+              "meaning": "イエメンの武装組織。イランの支援を受け、サウジアラビアなどと対立している。"
+            },
+            {
+              "word": "飛翔体",
+              "meaning": "ミサイルやドローンなど、空を飛んでくる物体をまとめた呼び方。種類がはっきりしないときに使う。"
+            },
+            {
+              "word": "原油価格",
+              "meaning": "石油のもとになる原油の値段。上がるとガソリンや電気代、物の値段に広く響く。"
+            }
+          ]
+        },
+        {
+          "title": "北朝鮮のミサイル、2発目は変則軌道か",
+          "summary": [
+            "北朝鮮が発射したミサイルのうち、2発目は変則軌道だった可能性がある。",
+            "変則軌道のミサイルは、飛ぶ途中で動きを変えるため迎え撃つのが難しい。",
+            "日本の安全保障への影響が改めて問われそうだ。"
+          ],
+          "source": "Yahoo!ニュース 国際",
+          "url": "https://news.yahoo.co.jp/pickup/6605631?source=rss",
+          "region": "海外",
+          "publishedAt": "2026-12-09T10:43:37.000Z",
+          "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/12/9/76452088a3a408a9b62f5230ba305670aa0be51e2a3bc8fe604f9f9c2cea31c8.jpg",
+          "insight": {
+            "angle": "日本への影響",
+            "what": "北朝鮮が発射したミサイルのうち、2発目はふつうとは違う動きをする「変則軌道」だった可能性が出ています。",
+            "why": "ふつうのミサイルは放物線を描いて飛ぶため、落ちる場所を予測して迎え撃つことができます。変則軌道のミサイルは途中で高さや向きを変えるため予測が難しく、日本のミサイル防衛をすり抜けるおそれがあります。北朝鮮はこうした新しい型の開発を進めてきたとみられます。",
+            "points": [
+              {
+                "label": "安全保障",
+                "text": "迎撃が難しいミサイルが増えると、日本のミサイル防衛の見直しが必要になる可能性があります。",
+                "level": "大",
+                "when": "数年後"
+              },
+              {
+                "label": "防衛費",
+                "text": "防衛装備の強化が求められ、防衛費の議論に影響しそうです。",
+                "level": "中",
+                "when": "数カ月後"
+              },
+              {
+                "label": "日本の外交",
+                "text": "日米韓の連携や国連での対応が焦点になりそうです。",
+                "level": "小",
+                "when": "数カ月後"
+              }
+            ],
+            "watch": "日本や韓国の防衛当局による分析結果の発表に注目。"
+          },
+          "score": {
+            "total": 60,
+            "parts": {
+              "japan": 35,
+              "global": 10,
+              "timing": 10,
+              "certainty": 2,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "変則軌道",
+              "meaning": "放物線ではなく、飛ぶ途中で高さや向きを変える飛び方。落ちる場所を予測しにくい。"
+            },
+            {
+              "word": "ミサイル防衛",
+              "meaning": "飛んでくるミサイルをレーダーで見つけ、迎撃ミサイルで撃ち落とす仕組み。"
+            },
+            {
+              "word": "防衛費",
+              "meaning": "国を守るための予算。自衛隊の装備や人件費などに使われる。"
+            }
+          ]
+        },
+        {
+          "title": "米ルビオ氏、ゼレンスキー氏を「恩知らず」と批判",
+          "summary": [
+            "米国のルビオ氏が、ウクライナのゼレンスキー大統領を「恩知らず」と批判した。",
+            "ゼレンスキー氏がトランプ政権の支援に疑問を示したことへの反応。",
+            "同氏はインタビューで、米政権はウクライナの勝利を望んでいないと述べていた。"
+          ],
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c68943jnvq82o?at_medium=RSS&at_campaign=rss",
+          "region": "海外",
+          "publishedAt": "2026-12-09T19:25:51.000Z",
+          "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/0fa5/live/65011040-f3fd-11f1-a443-271e54337b63.jpg",
+          "insight": {
+            "angle": "日本への影響",
+            "what": "米国のルビオ氏が、ウクライナのゼレンスキー大統領を「恩知らず」と批判しました。ゼレンスキー氏がトランプ政権の支援に疑問を投げかけたことへの反論です。",
+            "why": "ロシアとの戦争が続くウクライナにとって、米国の支援は欠かせません。ゼレンスキー大統領はインタビューで、トランプ政権はウクライナが勝つことを望んでいないと不満を示しました。戦争の終わらせ方をめぐって米国とウクライナの考えに溝があり、それが表に出た形です。",
+            "points": [
+              {
+                "label": "日本の外交",
+                "text": "米国が同盟国や友好国に厳しい姿勢を強めれば、日本も防衛や支援で負担を求められる可能性があります。",
+                "level": "中",
+                "when": "数カ月後"
+              },
+              {
+                "label": "穀物・エネルギー価格",
+                "text": "戦争の行方が見えないと、穀物やエネルギーの価格が不安定になりやすくなります。",
+                "level": "小",
+                "when": "数カ月後"
+              }
+            ],
+            "watch": "米国とウクライナの関係修復と、停戦に向けた動きに注目。"
+          },
+          "score": {
+            "total": 58,
+            "parts": {
+              "japan": 20,
+              "global": 20,
+              "timing": 5,
+              "certainty": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "ゼレンスキー大統領",
+              "meaning": "ロシアと戦争を続けるウクライナの大統領。"
+            },
+            {
+              "word": "トランプ政権",
+              "meaning": "トランプ大統領が率いる米国の政府。"
+            },
+            {
+              "word": "停戦",
+              "meaning": "戦っている国どうしが、戦闘をいったんやめること。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "name": "テクノロジー",
+      "items": [
+        {
+          "title": "「.NET Framework」に緊急の脆弱性、Windows更新を",
+          "summary": [
+            "Windowsで使われる「.NET Framework」に、深刻度「緊急」の脆弱性が見つかった。",
+            "脆弱性はOpenAIのAIで発見され、対策にもAIが活用されたという。",
+            "利用者には、Windowsの更新を早めに適用することが求められる。"
+          ],
+          "source": "ITmedia",
+          "url": "https://www.itmedia.co.jp/news/article/2612/09/2000003868/",
+          "region": "国内",
+          "publishedAt": "2026-12-09T06:27:09.000Z",
+          "image": "https://www.itmedia.co.jp/news/article/ogp/2612/09/2000003868/10014160/2048",
+          "score": {
+            "total": 48,
+            "parts": {
+              "people": 30,
+              "money": 0,
+              "certainty": 10,
+              "outlook": 5,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "脆弱性",
+              "meaning": "ソフトの欠陥やすき間のこと。悪用されると、パソコンを乗っ取られるおそれがある。"
+            },
+            {
+              "word": ".NET Framework",
+              "meaning": "マイクロソフトが作った、Windowsでアプリを動かすための土台となる仕組み。"
+            },
+            {
+              "word": "OpenAI",
+              "meaning": "ChatGPTを開発した米国のAI企業。"
+            }
+          ]
+        },
+        {
+          "title": "原発の廃棄物埋設地、国内初の廃止を認可",
+          "summary": [
+            "原発から出た廃棄物を埋めた埋設地について、廃止が認可された。",
+            "これにより、この廃棄物は監視の対象から外れることになる。",
+            "こうした認可は国内で初めてとなる。"
+          ],
+          "source": "Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1BekYwbjhQUEVCLW4ydU5YZDZBQlVpQ3pMdXloYkRNZnkwN3hfWk5kSy1RamNCX3VveTZVY09aV3NiMjFnR1dEd0RnQ01Hd2p6QmIyWEVJUjRBQjZ5UkVGMWstZmd4Szl0VnZiRDRSMVAyMXNQMlhBWldjYVJxakE?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-09T07:13:53.000Z",
+          "score": {
+            "total": 38,
+            "parts": {
+              "people": 15,
+              "money": 0,
+              "certainty": 10,
+              "outlook": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "原発",
+              "meaning": "原子力発電所の略。核燃料を使って電気をつくる施設。"
+            },
+            {
+              "word": "廃棄物",
+              "meaning": "使い終わって捨てるもの。ここでは原発から出た、放射能をわずかに含むごみを指す。"
+            },
+            {
+              "word": "埋設地",
+              "meaning": "廃棄物を地中に埋めて管理する場所。"
+            }
+          ]
+        },
+        {
+          "title": "ANAのシステム障害、国内線31便が遅れ2便欠航",
+          "summary": [
+            "ANAの旅客システムに不具合が起き、空港の手荷物の受け付けや搭乗口の改札機が遅くなった。",
+            "この影響で国内線31便が遅れ、2便が欠航した。",
+            "障害はその後、復旧したと伝えられている。"
+          ],
+          "source": "ITmedia",
+          "url": "https://www.itmedia.co.jp/news/article/2612/09/2000003876/",
+          "region": "国内",
+          "publishedAt": "2026-12-09T10:22:16.000Z",
+          "image": "https://www.itmedia.co.jp/news/article/ogp/2612/09/2000003876/10014188/2048",
+          "score": {
+            "total": 35,
+            "parts": {
+              "people": 15,
+              "money": 0,
+              "certainty": 10,
+              "outlook": 0,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "旅客システム",
+              "meaning": "航空会社が予約や搭乗手続き、手荷物の受け付けなどを管理するコンピューターの仕組み。"
+            },
+            {
+              "word": "欠航",
+              "meaning": "予定していた飛行機や船の運航を取りやめること。"
+            }
+          ]
+        },
+        {
+          "title": "エヌビディア、フアンCEOの給与を1ドルに",
+          "summary": [
+            "米エヌビディアは、ジェンスン・フアンCEOの給与を1ドルに減らすと発表した。",
+            "期間は今の会計年度の終わりまでとしている。",
+            "水曜日の取引終了後に、8-Kと呼ばれる届け出で公表した。"
+          ],
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/",
+          "region": "海外",
+          "publishedAt": "2026-12-09T21:48:56.000Z",
+          "image": "https://techcrunch.com/wp-content/uploads/2026/01/GettyImages-2256813240.jpg?resize=1200,800",
+          "score": {
+            "total": 63,
+            "parts": {
+              "japan": 20,
+              "global": 20,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "CEO",
+              "meaning": "最高経営責任者。会社の経営で一番大きな権限と責任を持つ人。"
+            },
+            {
+              "word": "会計年度",
+              "meaning": "会社が決算をまとめる1年間の区切り。暦の1年とずれることも多い。"
+            },
+            {
+              "word": "8-K",
+              "meaning": "米国の上場企業が、重要な出来事があったときに当局へ出す臨時の報告書。"
+            }
+          ]
+        },
+        {
+          "title": "YouTube、見る人ごとに違うサムネイルを表示",
+          "summary": [
+            "YouTubeで、人によって違うサムネイルを表示する機能が始まった。",
+            "投稿者は、1本の動画に最大3枚のサムネイルを登録できる。",
+            "YouTubeが、見る人に響きそうなものを選んで表示する。"
+          ],
+          "source": "The Verge",
+          "url": "https://www.theverge.com/streaming/1053263/youtube-dynamic-different-thumbnails",
+          "region": "海外",
+          "publishedAt": "2026-12-09T19:47:51.000Z",
+          "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/23986639/acastro_STK092_03.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+          "score": {
+            "total": 53,
+            "parts": {
+              "japan": 20,
+              "global": 10,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "サムネイル",
+              "meaning": "動画や記事の内容を小さく示す見出し画像。一覧に表示され、見るかどうかの決め手になる。"
+            },
+            {
+              "word": "投稿者",
+              "meaning": "動画をYouTubeにのせる人。クリエイターとも呼ばれる。"
+            }
+          ]
+        },
+        {
+          "title": "CIAが米AI企業に中国の情報提供か、中国が懸念",
+          "summary": [
+            "米国のCIAが、米国のAI企業に中国のAI関連の情報を提供した疑いが出ている。",
+            "これに対し、中国は「深刻な懸念」を表明した。",
+            "AIをめぐる米中の対立が、さらに深まる可能性がある。"
+          ],
+          "source": "Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBqWkZHYWQ0QndidHRfRjNvbTR0NkYyOXdBZ0g3TTVSMjZHR3Zfazg2UHNtTGMzT3M5eEtZeFBXSTZwNE5XMnZWYkdnd0NWVThMRm9TT2VNSzBDTWZEcTNIZHRUa0s4ZXlNb0t4ZzRMMTRIZjNXallqRWEtZXJxelE?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-09T09:31:43.000Z",
+          "score": {
+            "total": 50,
+            "parts": {
+              "japan": 20,
+              "global": 20,
+              "timing": 5,
+              "certainty": 2,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "CIA",
+              "meaning": "米国の中央情報局。外国の情報を集めて分析する政府の機関。"
+            },
+            {
+              "word": "米中",
+              "meaning": "米国と中国のこと。AIや半導体の分野で技術の主導権を争っている。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "name": "AI",
+      "items": [
+        {
+          "title": "LINEヤフー、生成AIの「答えを疑う」教材を公開",
+          "summary": [
+            "LINEヤフーは、生成AIの答えをうのみにせず疑う力を育てる教材を無償で公開した。",
+            "対象は小学5年生から高校生までとしている。",
+            "子どもがAIと上手につき合うための学びに使える。"
+          ],
+          "source": "BigGo ファイナンス",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1hemVuemxmYXIwLTc2NXkzd2c4a3g5YU41X3BxOGpUUGY3c1JaYjVHTTFXcUxFajlEZUhRZEZobU9aQXRSZ1VObDV1ZzdSckRNdnd6UDB5dFYyQjNHbDVsNGoxWFZINXZxcVVaNkd6eFcyc1Vv?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-09T10:55:00.000Z",
+          "score": {
+            "total": 48,
+            "parts": {
+              "people": 30,
+              "money": 0,
+              "certainty": 10,
+              "outlook": 5,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "生成AI",
+              "meaning": "文章や画像などを自動でつくり出すAI。ChatGPTなどが代表例。"
+            },
+            {
+              "word": "LINEヤフー",
+              "meaning": "対話アプリのLINEや検索サイトのヤフーを運営する日本の会社。"
+            },
+            {
+              "word": "無償",
+              "meaning": "お金を取らないこと。無料。"
+            }
+          ]
+        },
+        {
+          "title": "生成AIでSEO記事の依頼が激減、Webライター語る",
+          "summary": [
+            "月収100万円を経験したWebライターが、生成AIの影響を語った。",
+            "検索で上位に出すためのSEO記事の依頼は「ほとんど無くなった」という。",
+            "「ただ書くだけ」では生き残れない理由を説明している。"
+          ],
+          "source": "Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE95clA4UGhpSUU2OU1tb3hsR2trWEcwa21GUDM2bnRfRXNlYXF0Tk9hd3Z0TVhHVFdBMlVzZ1hUd01XcXU3cXFSOGJWcjUxZ2ZQSGNBd20xWjNndUtBb1hmdlRqUkxBVDY2MnFpeG9kZ09xak5abEJkbTM3dkQ4Umc?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-09T10:10:08.000Z",
+          "score": {
+            "total": 40,
+            "parts": {
+              "people": 15,
+              "money": 15,
+              "certainty": 2,
+              "outlook": 5,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "SEO",
+              "meaning": "検索エンジン最適化。グーグルなどの検索で上位に表示されるよう工夫すること。"
+            },
+            {
+              "word": "Webライター",
+              "meaning": "インターネットにのせる記事を書く仕事をする人。"
+            },
+            {
+              "word": "生成AI",
+              "meaning": "文章や画像などを自動でつくり出すAI。ChatGPTなどが代表例。"
+            }
+          ]
+        },
+        {
+          "title": "東大、教育×生成AIのリーダー講座で3期生募集",
+          "summary": [
+            "東京大学は、教育に生成AIを活用するリーダーを育てる講座の第3期生を募集している。",
+            "教育の現場で生成AIを生かせる人材を育てるねらいがある。",
+            "講座は今回で3期目となる。"
+          ],
+          "source": "こどもとIT",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1HVXhGY2l6cElLcVM3NDgxN2t0RFZ1SkZ5aHVRaElPdTh1VEs4dmVuYldtam5xcE9Zblk5eWdQbnFZSWxiS2R6czNpLWtkeXhEdURXdnl4UnV1Q25CczJDUm9jQ1c?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-09T21:30:00.000Z",
+          "score": {
+            "total": 35,
+            "parts": {
+              "people": 15,
+              "money": 0,
+              "certainty": 10,
+              "outlook": 0,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "生成AI",
+              "meaning": "文章や画像などを自動でつくり出すAI。ChatGPTなどが代表例。"
+            },
+            {
+              "word": "人材",
+              "meaning": "仕事や役目を担える能力を持った人のこと。"
+            }
+          ]
+        },
+        {
+          "title": "グーグル、仕事向けAIエージェントを世界で提供",
+          "summary": [
+            "グーグルは、仕事向けのAIエージェント「Gemini agent」を世界で提供し始めた。",
+            "Google WorkspaceのほかSlackなど、つないだサービスの中で作業をこなせる。",
+            "特定の作業に特化したAIエージェント「Minis」も作れるようになる。"
+          ],
+          "source": "The Verge",
+          "url": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis",
+          "region": "海外",
+          "publishedAt": "2026-12-09T14:30:00.000Z",
+          "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STK255_Google_Gemini_B_474198.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+          "score": {
+            "total": 70,
+            "parts": {
+              "japan": 20,
+              "global": 20,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "AIエージェント",
+              "meaning": "指示を受けて、調べものや操作などの作業を自分で進めてくれるAI。"
+            },
+            {
+              "word": "Google Workspace",
+              "meaning": "グーグルのメールや文書作成、表計算などをまとめた仕事用サービス。"
+            },
+            {
+              "word": "Slack",
+              "meaning": "社内などでメッセージをやりとりするためのチャットサービス。"
+            }
+          ]
+        },
+        {
+          "title": "メタのAIアシスタント「Muse」、Messengerに登場",
+          "summary": [
+            "米メタは、AIアシスタント「Muse」をメッセージアプリのMessengerで使えるようにした。",
+            "別のアプリを入れなくても、使い慣れたメッセージアプリでAIを使える。",
+            "グーグルがAIエージェントの「minis」を出したのと同じ時期の動きとなる。"
+          ],
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
+          "region": "海外",
+          "publishedAt": "2026-12-09T17:50:19.000Z",
+          "image": "https://techcrunch.com/wp-content/uploads/2026/02/GettyImages-2233007024.jpg?resize=1200,800",
+          "score": {
+            "total": 53,
+            "parts": {
+              "japan": 20,
+              "global": 10,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "AIアシスタント",
+              "meaning": "質問に答えたり作業を手伝ったりする、対話型のAI。"
+            },
+            {
+              "word": "Messenger",
+              "meaning": "米メタが運営する、メッセージをやりとりするアプリ。"
+            }
+          ]
+        },
+        {
+          "title": "AI投資を支えた「ジェボンズのパラドックス」に陰りか",
+          "summary": [
+            "AIへの巨額のインフラ投資を正当化してきた「ジェボンズのパラドックス」に陰りが出ている。",
+            "米シタデル・セキュリティーズと法人向け支出管理のRampの新しい調査で示された。",
+            "AI投資ブームの前提が揺らぎ始めている可能性がある。"
+          ],
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/",
+          "region": "海外",
+          "publishedAt": "2026-12-09T20:04:30.000Z",
+          "image": "https://techcrunch.com/wp-content/uploads/2023/03/GettyImages-1365407901.jpg?resize=1200,816",
+          "score": {
+            "total": 50,
+            "parts": {
+              "japan": 20,
+              "global": 20,
+              "timing": 5,
+              "certainty": 2,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "ジェボンズのパラドックス",
+              "meaning": "技術で効率が上がって安くなると、かえって使う量が増え、全体の需要が伸びるという考え方。"
+            },
+            {
+              "word": "インフラ投資",
+              "meaning": "データセンターなど、AIを動かすための設備にお金をかけること。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "markets",
+      "name": "株価・マーケット",
+      "items": [
+        {
+          "title": "米S&P500は横ばい、FRBが利上げし追加も示唆",
+          "summary": [
+            "米国株のS&P500は、FRBの利上げ後にほぼ横ばいで取引を終えた。",
+            "FRBは金利を4.00〜4.25％に引き上げ、今後もさらに上げる考えを示した。",
+            "ウォーシュ氏の発言中には、株価が下がる場面もあった。"
+          ],
+          "source": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSTRFRWFSYVBlV1VoQndJRlUyZ3dQc1o0SzdXNWN2VDZpeUZzR3BTd3otODN3MkVzMV9pNk16b1RrSlJhQi1WdWxza29RRngzWUQ4SHlzMWxkcWhxc1E2NktETjQ0RTVqM1d4VUF1eDVmYVU5NFlnR2dZalEyQ0k5RWh5eDFjcWJ0eTVWaEZBNVQtdW1rSlpnWWxUNGc?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-09T21:02:59.000Z",
+          "score": {
+            "total": 85,
+            "parts": {
+              "japan": 35,
+              "global": 20,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "S&P500",
+              "meaning": "米国の代表的な企業500社の株価をもとにした指数。米国株全体の動きを表す。"
+            },
+            {
+              "word": "利上げ",
+              "meaning": "中央銀行が政策金利を引き上げること。お金を借りにくくして物価の上昇を抑える。"
+            },
+            {
+              "word": "FRB",
+              "meaning": "米国の中央銀行にあたる組織。お金の量や金利を調整して、物価や雇用を安定させる役目を持つ。"
+            }
+          ]
+        },
+        {
+          "title": "ビットコインが5万ドル台を回復、関連株が上昇",
+          "summary": [
+            "暗号資産のビットコインが、再び5万ドルを上回った。",
+            "ストラテジーやコインベース、ロビンフッドなどの関連株が相場をけん引した。",
+            "関連企業の株価は、ビットコインの値動きに左右されやすい。"
+          ],
+          "source": "Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPR2wyeG1CNGE2azUtUmhCbVF0Wm01Z2JhckVRbGZ3cmIzVDRqT0g1Wl9hTG0xbWl3R05OM0ZmLUFjM2dmMHh6NWVHdWVIZ3lFUnZ0S2V5Y0VKMlJkUTYtZDBPMFlsaUpMUjJ5bkRLQ1Q0X3hXSjNyMVVSVVd4ZjU5TVFYcTNsVlFCR1FPS0RNWm5feEtLRnRWR1FDNTktSWtwYWRBYm5DN1NPYmhEYlBDZkhrQWJSUlpHTHBVNW1jTVhPYTFHYko4V0d1R19QUzZTUml4bVZ3dGVUdWVlNVNUMzE1SQ?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-09T19:48:48.000Z",
+          "score": {
+            "total": 53,
+            "parts": {
+              "japan": 20,
+              "global": 10,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "暗号資産",
+              "meaning": "インターネット上でやりとりされるデジタルのお金。値動きが大きい。"
+            },
+            {
+              "word": "ビットコイン",
+              "meaning": "代表的な暗号資産。発行量に上限があり、投資の対象として売買されている。"
+            },
+            {
+              "word": "けん引",
+              "meaning": "先頭に立って全体を引っぱること。ここでは関連株が相場の上昇を引っぱったという意味。"
+            }
+          ]
+        },
+        {
+          "title": "リビアン、Uber向けロボタクシー発表も株価下落",
+          "summary": [
+            "米リビアンは、Uber向けに作ったロボタクシーを発表した。",
+            "それでも株価は下がり、1日で時価総額が約8億ドル減った。",
+            "新しい発表は、株価の支えにはならなかった。"
+          ],
+          "source": "Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNcW1KOTBVZWxlbmgtbEZNMl9mdkhFTFlqUzAta1ZiQmljS3pRV2ppMWRkZm9IaHVuOWwxaHh4QnE4aHNmNUVBNXFoUDdYZS1WeWNCZ3dDQm5tb0lGZ3ZlWDJGZVcwc1RXRVh5QTJTOFd2b2IyMExaWm1RaWxGMjRoUHNjRUwybUYzeF9FeFdyeHdOWFQySlFr?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-09T19:55:32.000Z",
+          "score": {
+            "total": 38,
+            "parts": {
+              "japan": 5,
+              "global": 10,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "ロボタクシー",
+              "meaning": "運転手がいなくても、自動運転で客を運ぶタクシー。"
+            },
+            {
+              "word": "時価総額",
+              "meaning": "株価に発行済みの株の数をかけた金額。会社の市場での価値を表す。"
+            },
+            {
+              "word": "Uber",
+              "meaning": "スマホで車を呼べる配車サービスを運営する米国の会社。"
+            }
+          ]
+        }
+      ],
+      "comment": "日経平均は前日比約657円安の5万9354円。米国株はFRBの利上げ後も3指数ほぼ横ばい。ドル円は161円台に円安が進んだ。"
+    },
+    {
+      "id": "crime",
+      "name": "犯罪・事件",
+      "items": [
+        {
+          "title": "広島の歯科医院で発砲、院長が死亡 容疑者も死亡か",
+          "summary": [
+            "広島市の歯科医院で発砲事件があり、院長の谷口雅昭さん（67）が死亡した。",
+            "崔正夫容疑者（85）が発砲した後、自分を撃って死亡したとみられる。",
+            "容疑者は過去に患者として、この歯科医院を訪れていた。"
+          ],
+          "source": "TBS NEWS DIG",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1tclFVanRvLTYyTmNnRC03Vmk5QjBzQjZyZUdwaDhrczlmTUdZU044OFdwZDFoRzlCY1pvckRUeDhuMmpwVlJyR3ZNLW4tWV9qQTBFbFBKUQ?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-09T14:39:22.000Z",
+          "score": {
+            "total": 40,
+            "parts": {
+              "people": 15,
+              "money": 0,
+              "certainty": 10,
+              "outlook": 5,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "発砲",
+              "meaning": "銃を撃つこと。弾が人に当たれば命に関わる重大な事件になる。"
+            },
+            {
+              "word": "容疑者",
+              "meaning": "罪を犯した疑いがあるとして、警察が調べている人。"
+            }
+          ]
+        },
+        {
+          "title": "横浜・青葉区の闇バイト強盗致死、実行役に懲役30年",
+          "summary": [
+            "横浜市青葉区で起きた「闇バイト」による強盗致死事件の裁判で、判決が出た。",
+            "横浜地裁は、実行役の男に懲役30年を言い渡した。",
+            "闇バイトによる重大な事件に、重い刑が言い渡された形だ。"
+          ],
+          "source": "テレ朝NEWS",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5qOG5DUklDOWVjbW8wYzdrRWJIdExkQzBOMlllZmpPVmE0M3F6bzBiSlZ2bElRSkplODFCcldLQVdRcndUMUY0WkRDbzRlZFlSTEwxWUVISEN3WjBZdTB0eWU3SHpwLWxxb3VhUjJzZFZtQQ?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-09T14:41:35.000Z",
+          "score": {
+            "total": 33,
+            "parts": {
+              "people": 15,
+              "money": 0,
+              "certainty": 10,
+              "outlook": 5,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "闇バイト",
+              "meaning": "SNSなどで「高収入」とうたって人を集め、強盗や詐欺などの犯罪をさせる募集。"
+            },
+            {
+              "word": "強盗致死",
+              "meaning": "強盗をした際に、相手を死なせてしまう罪。"
+            },
+            {
+              "word": "実行役",
+              "meaning": "犯罪グループの中で、実際に現場で犯行をする役目の人。"
+            },
+            {
+              "word": "横浜地裁",
+              "meaning": "横浜地方裁判所の略。神奈川県で起きた事件などの裁判をする。"
+            }
+          ]
+        },
+        {
+          "title": "金沢の特殊詐欺、週1000万円の「ノルマ」か",
+          "summary": [
+            "金沢の特殊詐欺グループには、週1000万円の「ノルマ」があったとみられる。",
+            "達成した人には、報酬が10万円以上上乗せされていたという。",
+            "グループで経費を管理していた人物が、窃盗の疑いで再逮捕された。"
+          ],
+          "source": "北國新聞",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBEQWF1eDBXd3NIYXF1T09LVzFlNExhWGE0bHBUbnhuRWZxNUlJZU8tTEhEdHZwRHM3aVJIel9ZcTFhMHpfUGtBOUJYX0hvcHJ2YlB2cG9CZw?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-09T21:20:00.000Z",
+          "score": {
+            "total": 33,
+            "parts": {
+              "people": 15,
+              "money": 0,
+              "certainty": 10,
+              "outlook": 5,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "特殊詐欺",
+              "meaning": "電話などで家族や役所を名乗り、お金をだまし取る犯罪。オレオレ詐欺など。"
+            },
+            {
+              "word": "ノルマ",
+              "meaning": "決められた期間にやりとげるよう割り当てられた量や目標。"
+            },
+            {
+              "word": "再逮捕",
+              "meaning": "すでに逮捕されている人を、別の疑いで改めて逮捕すること。"
+            }
+          ]
+        },
+        {
+          "title": "爆発物事件、大統領が追及を誓う ヒズボラ支持者が抗議",
+          "summary": [
+            "大統領が、爆発物事件の真相を追及すると誓った。",
+            "これに対し、ヒズボラの支持者が抗議活動を行った。",
+            "中東のニュースを伝えるアラブニュースが報じた。"
+          ],
+          "source": "アラブニュース",
+          "url": "https://news.google.com/rss/articles/CBMimwNBVV95cUxOeVctMUZEMWlxXzhjbDRLUUw3elIyVFZIWFhHUG9ReklSVUhTZU0wZFl3REM2eFRQb1ZkNnBzUHFya183LUJJM1I2Um0zZmJpOXhZM21uLWVkRUNlbzBQZFBqM2lRU0VvS01fWlVIZHdQQnN6QWxUZUxtNUtPZ2FtN1MtNDR0MjMzYl81Y04yekZNYmM2RlBjTHFobEdZRWtHUXFMejZiN3dmSm53ZFVzRG0tQnFXU1RteGlvNERNMGs5Y1hQTEdyT3FEX3ZLemZoOEkzV0F4WmZIckRYbk5fdmRKYUoxZFZlYXFhWVN6RWF4NEl6SENoSW5UWXNJdng2Q0hwbzJMa051aEo1UGx5RmVOeURiU0VONmtsRW56U0pFcWxpNzVVOVZzcm5BNXZnOWhsU1NLMmxqSlcwdWdIMHpaRERaZFNsZHI2WnA0dm5QMHBIeEhNVEpuS2Q0ZXo1XzBRSVloOVh4YWtGczdLalhnem1wdzBIaEFKSTZaTzFtS0FsVXBST2lRcnY3SE1mSlplUFk3YWhpc2c?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-09T15:09:35.000Z",
+          "score": {
+            "total": 38,
+            "parts": {
+              "japan": 5,
+              "global": 10,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "ヒズボラ",
+              "meaning": "レバノンを拠点とするイスラム教シーア派の組織。武装部門を持ち、イランの支援を受けている。"
+            },
+            {
+              "word": "抗議活動",
+              "meaning": "不満や反対の気持ちを示すために、集まったり声を上げたりすること。"
+            }
+          ]
+        },
+        {
+          "title": "米バージニア州の学区で3人目の教師逮捕",
+          "summary": [
+            "米バージニア州の同じ学区で、3人目となる教師が逮捕された。",
+            "子どもに対する性犯罪の疑いがかけられている。",
+            "同じ学区で、教師の逮捕が相次いでいる。"
+          ],
+          "source": "USA Today",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPdFVNN2ZKa3BpRnVFMW5JcktycFhvLVNJeVBneW01ZHJTWGx2ZThOVUxOZHhjaV9DaDdLZzFJMjhBZ3JsckNnLXh0SktTTFpwYy0zaW9oUTFYakJmRUxLLWtYZldEOVlvNlZiVHZfcEl2MTZXb3lvdHdDZmc4Uy1aUENQVVlfT3F0Y2Rydm1JZXlnZ2gxZVdkYUoyQ0s1bmJwbFV6ME5fclpIY25FbUE?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-09T20:42:00.000Z",
+          "score": {
+            "total": 31,
+            "parts": {
+              "japan": 5,
+              "global": 3,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "学区",
+              "meaning": "学校を管理する地域の単位。米国では学区ごとに学校が運営されている。"
+            },
+            {
+              "word": "性犯罪",
+              "meaning": "相手の同意なく性的な行為をするなどの犯罪。"
+            }
+          ]
+        },
+        {
+          "title": "米ポパイズのドライブスルーで店員射殺、2人逮捕",
+          "summary": [
+            "米ディカーブ郡のポパイズのドライブスルーで、59歳の従業員が撃たれて死亡した。",
+            "警察は、この事件で2人を逮捕した。",
+            "店の窓口という身近な場所で起きた事件となった。"
+          ],
+          "source": "11Alive.com",
+          "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOc3NPaEhvMThzWE1zWFFENVpZY0NCYWRJb2l5dk90bzF4cmdkekpwNzluMklaYXUteENWUm1zS1F2aHpKMC1ERVowRkVCVS1SMU5taHIyeUFKenNrLUczVVVtbzkyNE9PYmZuUHNGOHlyazl0Wi1LS0pYczdzcWxZaEpzNlVzNTZYemRqR3dRVmxIV2V3ckJtRk5aMHYyUVNZeEYyRWs0cEpfS05xdENMby12amVmeUg5QXV5dmxNN0p6MjhkQXNzVWdSLWh0akMxTnFaWEJDU2lMdjJyMXc4VFBIMzJUZFRVVEQ4ci1JZnRTZE9XWXFLOVk2OTZUMlk?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-09T20:30:00.000Z",
+          "score": {
+            "total": 31,
+            "parts": {
+              "japan": 5,
+              "global": 3,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "ドライブスルー",
+              "meaning": "車に乗ったまま注文し、商品を受け取れる店の窓口。"
+            },
+            {
+              "word": "ポパイズ",
+              "meaning": "フライドチキンを売る米国のファストフードチェーン。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
