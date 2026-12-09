@@ -1,0 +1,1596 @@
+{
+  "date": "2026-12-10",
+  "collectedAt": "2026-12-09T21:53:48.389Z",
+  "markets": [
+    {
+      "symbol": "^N225",
+      "name": "日経平均",
+      "price": 59354.99,
+      "change": -268.36937500000204,
+      "changePercent": -0.45010777288159476
+    },
+    {
+      "symbol": "^GSPC",
+      "name": "S&P 500",
+      "price": 7258.07,
+      "change": 0.989921874999709,
+      "changePercent": 0.013640773759457723
+    },
+    {
+      "symbol": "^IXIC",
+      "name": "NASDAQ",
+      "price": 24063.383,
+      "change": 37.27362500000163,
+      "changePercent": 0.15513799766010442
+    },
+    {
+      "symbol": "^DJI",
+      "name": "NYダウ",
+      "price": 50735.17,
+      "change": -3.6307812500017462,
+      "changePercent": -0.007155827875505217
+    },
+    {
+      "symbol": "JPY=X",
+      "name": "ドル円",
+      "price": 161.012,
+      "change": 0.6799992675781255,
+      "changePercent": 0.42411949234824087
+    }
+  ],
+  "categories": [
+    {
+      "id": "economy",
+      "name": "経済",
+      "candidates": [
+        {
+          "title": "米FRBが0.25%利上げ 今年2回目",
+          "snippet": "",
+          "source": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/pickup/6605653?source=rss",
+          "region": "国内",
+          "publishedAt": "2026-12-09T21:11:34.000Z",
+          "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/12/10/d8081229ebe67f5b1108f10fa76186d45ac5fea15130128d8f56b4c79234b934.jpg"
+        },
+        {
+          "title": "Interest rates live updates: Federal Reserve raises rates by 25 basis points, Warsh says he did not receive Trump's email",
+          "snippet": "Interest rates live updates: Federal Reserve raises rates by 25 basis points, Warsh says he did not receive Trump's email Yahoo Finance Fed raises rates, signals two more hikes coming in 2027 despite Trump’s protests CNBC What higher fed rates mean for your wallet NPR Fed raises rates, defying press",
+          "source": "Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOcWtHemVhaVpzM29JT201Sk53UVFsZl9jc29hdkRVNmZ0Wkx1N2RPNkxPbUNmZGNtZG9ocWdZZ3FZQk9nSE9vak16WllCdHYwTTlGTWdtZmNfYkJ4c2liMWVIcGhpU3F4bFcwaHJuV1ctc0N2akJVakVEQmF0VkdHb2F5VHZKZFIwQ2tCUVlBQTVBQXJRYVVXR0d1d2NCMkZDd21IQlFRcC1kalBXWTJBc25SWkN1YXJWbFJUVml3LUxUNTdIMU9JVnVsRVdNUUR4UDhMc2lBVFBFdWxL?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-09T21:38:54.000Z"
+        },
+        {
+          "title": "働く中低所得者への支援金、「配偶者が所得２０００万円超」なら給付対象外…２９年度以降・政府方針（読売新聞オンライン）",
+          "snippet": "働く中低所得者への支援金、「配偶者が所得２０００万円超」なら給付対象外…２９年度以降・政府方針（読売新聞オンライン） Yahoo!ニュース 国民民主、消費税法案に反対へ（時事通信） Yahoo!ニュース 働く中低所得者への支援金、「配偶者が所得２０００万円超」なら給付対象外…２９年度以降・政府方針 読売新聞 支援金の規模は２年後の増税時負担の半分/小池書記局長が首相批判 | しんぶん赤旗 日本共産党 新給付、配偶者の年収2000万円以上なら対象外 29年度から適用 日本経済新聞",
+          "source": "Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1qbGh1WGNqXzBmbHhZbzdOclJRUThqdW1ZaDBoTEhiUnAzUHVrUDdnczRYenZJWGZ5Tk9peVZ2ekRqaXNrLUJjbGQwRDFMblNYZ0xudEFjRDNWMTNhQVpjZzJtUG0xSE1tdDdaVDFuYi1CRU5jam5tZjl4aFZpS3c?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-09T20:04:59.000Z"
+        },
+        {
+          "title": "Broadcom Inc. Announces Fourth Quarter and Fiscal Year 2026 Financial Results and Quarterly Dividend",
+          "snippet": "Broadcom Inc. Announces Fourth Quarter and Fiscal Year 2026 Financial Results and Quarterly Dividend Broadcom Broadcom set to report earnings as Wall Street grows more skeptical of AI buildout CNBC Broadcom’s Forecast Tops Estimates in Sign of Further AI Inroads Bloomberg Broadcom Earnings Deliver M",
+          "source": "Broadcom",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNR0M0YzkzTGVJNzFkMC0zQzVLOEsxWGk1SXk0eElOelFsN3ZWSExtZ2RReG1qZUthRk5iMVotTzM5b3kxTE5ZaHBBYmFyR0k1djFha1h0LU9YMENLTTdqRUs3ZnJNRDVRWXhaOV8wT1Fob3V6cjZCb29tekNYbXF6dVVnQmtwUmhnMEJPcFBXS0pUcDJaT2NsUUl2OE0xa1BWQzRXNFNabE1mY0dHNFhYUEl0dG8tZTFCNUVxTVFYZGJTUQ?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-09T21:15:34.000Z"
+        },
+        {
+          "title": "米ＦＲＢが０・２５％の利上げ決定、ＦＯＭＣで全員賛成…「インフレ率は依然として高い水準にある」",
+          "snippet": "米ＦＲＢが０・２５％の利上げ決定、ＦＯＭＣで全員賛成…「インフレ率は依然として高い水準にある」 読売新聞 〔米株式〕ダウほぼ横ばい、3ドル安＝FRBの金融政策決定受け（9日）（時事通信） Yahoo!ニュース NYダウ、小幅反落し3ドル安 FRBの物価抑制姿勢が支え 日本経済新聞 米雇用統計低下でも続く利上げ期待。FOMCと日銀会合が左右する年末相場の行方 トウシル 【為替】株安はFOMCにどう影響するか？ マネクリ",
+          "source": "読売新聞",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8wMEpZam0zRlRVRnZxNEZ6dXhoMzl4a0N5Wl8yRFhzelF6MnJpM3J3cEFaVXB2WWN1Z25lemJOWjNYY1FCa21JT096bjltMmRad0c5NjRPZnJCR2NoZFJYZ3liNnk?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-09T19:11:00.000Z"
+        },
+        {
+          "title": "Fed raises interest rates as Trump demands a cut - here's what it means",
+          "snippet": "The Federal Reserve's interest rate decisions affect everything from mortgages to car loans",
+          "source": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cr15jxzv4w24o?at_medium=RSS&at_campaign=rss",
+          "region": "海外",
+          "publishedAt": "2026-12-09T21:05:59.000Z",
+          "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/603d/live/f10b6700-f3e6-11f1-bdba-ebb1423ae681.jpg"
+        },
+        {
+          "title": "更新＞ＴＵＦ経営統合へ ＴＢＳ系列東北放送、テレビユー山形と ４月持ち株会社設立 経営基盤強化、地域経済に貢献",
+          "snippet": "更新＞ＴＵＦ経営統合へ ＴＢＳ系列東北放送、テレビユー山形と ４月持ち株会社設立 経営基盤強化、地域経済に貢献 福島民報デジタル 南東北のTBS系列3社 経営統合へ Yahoo!ニュース 東北のＴＶ３社 経営統合 ＴＢＳ系列 宮城、福島、山形 読売新聞 南東北民放３社 経営統合に合意 ＴＢＳ系列 琉球新報デジタル コメント | にしたん社長、船越英一郎主演『赤ひげ』に感動 岩橋玄樹の演技も絶賛 オリコンニュース",
+          "source": "福島民報デジタル",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFA2SlRVUnQ3VXZNLVZESHVsS0lwdkRDeFdPc1p4OFhvQk9KTVhaRl96cXZ0YnM2OHIxOXZuWnNIWFAwYi1nRkdkTU9tWXV4bGs?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-09T15:04:47.000Z"
+        },
+        {
+          "title": "Exclusive | Elizabeth Warren’s Next Target: AI Companies",
+          "snippet": "Exclusive | Elizabeth Warren’s Next Target: AI Companies WSJ Elizabeth Warren suggests jail time for AI executives who ‘put people at risk’ The Guardian ‘Lying or he’s a fool’: Warren uses Nvidia to make case against AI self-policing Politico Elizabeth Warren Is Back and Ready to Take On Trump and C",
+          "source": "WSJ",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxORXBSTEFrbHFLai1fSlNmTGt5aU9IcWc5T01rSGZDNnNyVmtWZVU2MG5JTExObWxFS2dlUGdWUUp0ajJ6QloxYnQ5azJyelBFT2dXYnJKN0g1X191c19JSGYxTzJncmtjOV80eGc3VHRTWjliYWtkb25wMDRvZ1J3b1k0TjB0TW1XaUhCN0pXaHE?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-09T21:05:00.000Z"
+        },
+        {
+          "title": "【速報】米・11月中古住宅販売件数は349万戸、10月卸売在庫は前月比＋1.0％｜FX・為替ニュース",
+          "snippet": "【速報】米・11月中古住宅販売件数は349万戸、10月卸売在庫は前月比＋1.0％｜FX・為替ニュース ザイFX！ 11月の米中古住宅販売、約16年半ぶり低水準 金利上昇が重荷 日本経済新聞 米住宅価格が3年ぶりの下落、ローン金利7.2％の壁で市場は二極化 Yahoo!ニュース 米中古住宅販売、11月は6.2％減の349万戸 約16年半ぶり低水準 ニューズウィーク日本版 このあと１１月の米中古住宅販売件数 ２カ月連続の減少が見込まれる 株探",
+          "source": "ザイFX！",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9idk9WT0laRm1KOVIyTUp1dHEtT0s4MDYyc3RlVEllZHJwX2FJNTFBcGZqV2dGVmhEcDNhRVVqSXVaWF9wVXN0NnNFX3ZuSFprRGc?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-09T15:01:00.000Z"
+        },
+        {
+          "title": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
+          "snippet": "It comes after Trump called higher interest rates \"very unfair\" and said lower rates would help the government pay down its debt.",
+          "source": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss",
+          "region": "海外",
+          "publishedAt": "2026-12-09T21:02:37.000Z",
+          "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/b64e/live/7f99d1f0-f40f-11f1-8c97-f113ce053b92.jpg"
+        },
+        {
+          "title": "オーストラリア 16歳未満SNS禁止法めぐり事業者に初の制裁金",
+          "snippet": "オーストラリア 16歳未満SNS禁止法めぐり事業者に初の制裁金 NHKニュース SNS規制後いじめ減少か 豪16歳未満の保護者調査（共同通信） Yahoo!ニュース 500万件停止でもSNSやめぬ子どもたち 豪州「世界初」法の限界 [SNS] 朝日新聞 オーストラリア、TikTokに制裁金 子どものSNS禁止で資料提出に応じず 日本経済新聞 豪、未成年ＳＮＳ制限巡り初の制裁金 ＴｉｋＴｏｋに ｄメニューニュース",
+          "source": "NHKニュース",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1UWW5DdGs0akV5YmhJN2V3MW5BUUREb2s3YzlWZHROWHFiWURDLWpULUJRU1hRa2hPV0RNeXlYdmFHNGxSU180M2hCaFpVc3I1YkpIMjZtNjlqVDNZRjE4?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-09T13:40:06.000Z"
+        },
+        {
+          "title": "Home Sales Plunge to Lowest Point Since 2010 Amid Inflation and High Mortgage Rates",
+          "snippet": "Home Sales Plunge to Lowest Point Since 2010 Amid Inflation and High Mortgage Rates The New York TimesSee more headlines & perspectives on Google News",
+          "source": "The New York Times",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQSjdsWmIwQmc5MFRGaFlPX2U5RE1pU3EyWkJ3SkxtakoxR3FKV3ZyMUQ5c2dmTU5rcl9qMDh4UmhrMnJ5SXc4dnJzVmJRQjcwbUlLR2h2cGt6Rm15WUJwRkdOcGZYQVpyQWw2bjBNcjhCVHA4elJQaGxUSmJZZlN1RVZDaU56QXhscHc?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-09T20:37:20.000Z"
+        },
+        {
+          "title": "日刊スポーツに不正アクセス疑い 新聞制作システムに障害、調査継続 - お知らせ",
+          "snippet": "日刊スポーツに不正アクセス疑い 新聞制作システムに障害、調査継続 - お知らせ 日刊スポーツ 日刊スポーツにサイバー攻撃 複数の新聞でテレビ・ラジオ番組表に影響（アスキー） Yahoo!ニュース テレビ欄 ３０社に影響 日刊スポーツ システム障害 読売新聞 ［おことわり］ 沖縄タイムス社 日刊スポーツの新聞制作システムに障害、ランサムウェア被害の疑い 他紙のテレビ番組表にも影響、復旧の見通し立たず au Webポータル",
+          "source": "日刊スポーツ",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBCRUozVlRhOFVDNE9pM1FiZEo2d1pCX21mTS1YaXJqSlhYZTVqc2hoTkFhbVlGN0dCaFAxUkN4a3Rzak53SElDRmQ3bW5zSmVpY29qanRXTWR4Uk5GWHhJSElGbkc3M3NldlZ3?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-09T12:30:00.000Z"
+        },
+        {
+          "title": "UK government drops JCB from event after claims it sold diggers to Russia",
+          "snippet": "The company said it opposes Russia's war in Ukraine and has acted within 'the letter and the spirit of the law'.",
+          "source": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cq1j62w4drdgo?at_medium=RSS&at_campaign=rss",
+          "region": "海外",
+          "publishedAt": "2026-12-09T20:30:14.000Z",
+          "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/cef0/live/119dc520-f3f7-11f1-8195-9b194497d3ab.jpg"
+        },
+        {
+          "title": "三井物産 来年4月から山口賢一郎専務執行役員を新社長に 役員人事を発表（TBS NEWS DIG Powered by JNN）",
+          "snippet": "三井物産 来年4月から山口賢一郎専務執行役員を新社長に 役員人事を発表（TBS NEWS DIG Powered by JNN） Yahoo!ニュース 三井物産次期社長に山口氏 初のエネルギー出身、「供給網を強く」 日本経済新聞 三井物産社長 山口氏が昇格 読売新聞 三井物産社長に就任する山口賢一郎氏 - 三井物産社長に山口氏 堀氏は代表権ある会長 - 写真・画像(1/1) 西日本新聞me 三井物産社長、山口氏が昇格 朝日新聞",
+          "source": "Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB0RWVXTEgxM3BNTUNYM1FZd2JSWXZkZElFTU9oMllabDdVZGtmYkZRWWpwQTdkdXFFQUozNXhPWnMtMUVFZTY0Wnp1U290TUVKeW4zSENFd09rcXhVdUJPRDZ4SEQyNHJhdmRHb3N2aklwaHdjbE9fSXF3VkV5SDg?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-09T11:56:48.000Z"
+        },
+        {
+          "title": "SCOTUS adopts broad definition of \"consumer,\" making it easier to sue video firms",
+          "snippet": "SCOTUS adopts broad definition of \"consumer,\" making it easier to sue video firms Ars Technica VHS-Era Law May Protect Internet Privacy, Supreme Court Rules The New York Times Supreme Court unanimously rules against Paramount in dispute over scope of 1980s video privacy law The Hill Supreme Court ru",
+          "source": "Ars Technica",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOaXRMdXJORUVHWXFoc1BZVi04MDdjeUdqbzdtNXhMMjRJYUNuR3NGQnp2dUJBUllEemRxWTlKMzlIazN6Z0lBbk5ldWFwTkJyUnJ3LWVwYkE1MjBpRGhpUFpkQnkxVWxJSHB0VGtxcG1WTWFvT2JoOVhLNGl5b1FXS1EtaE5PN2RCN1FCM3lidWtkbWNLNUM0bzNZYnM2ZXFNOGoxWWlFUzVGTWxfT3V4UlF5QkMtUXhLdlZQU3dzbWs?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-09T20:25:04.000Z"
+        },
+        {
+          "title": "空港で障害 宅配便など遅れる恐れ",
+          "snippet": "",
+          "source": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/pickup/6605637?source=rss",
+          "region": "国内",
+          "publishedAt": "2026-12-09T11:41:12.000Z",
+          "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/12/9/6565b2ed73723a694e16be96371954fd9c3d429b07e2e7da830a727a67dbb482.jpg"
+        },
+        {
+          "title": "Nvidia faces a new filing deadline after requesting time to address scandal’s fallout",
+          "snippet": "Nvidia faces a new filing deadline after requesting time to address scandal’s fallout AP News What Happens If Nvidia Delays Its 10-Q Again WSJ Nvidia’s delayed 10-Q is due today. Here’s what’s at stake. MarketWatch 4 takeaways from Nvidia’s SEC filing CFO Dive Nvidia faces a new filing deadline afte",
+          "source": "AP News",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZVl6S0JaUjhiWUZaMXdTVTNPclQ1OUFKdnFPSUlVb1ZfbUdSNkVKSkRxenhqR2NCVGpCTV9XanZrYXJSRWtiNnRmRVg0N1lrU3hWekNHcDFfLVkzaUtFT1M2UWl5NldsMUM2aXdFRGkxQzBaSEFDYzVJTmxiT0VjV0NnYVBEYjRmVFhPNXNPdFVPRkFWY3RadVhXenQ?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-09T19:32:00.000Z"
+        },
+        {
+          "title": "NOTAが上場、江藤共同CEO「時価総額もう1桁増やす」",
+          "snippet": "NOTAが上場、江藤共同CEO「時価総額もう1桁増やす」 日本経済新聞 「ノットアホテル」は単なる“富裕層ビジネス”ではない 上場会見で語られた構想とは？（WWDJAPAN.com） Yahoo!ニュース NOTA---初値1337円、公開価格を6.5％下回る、別荘やホテルなど運営 株探 「ノットアホテル」のNOTAが上場 NIGO®が今年も東証の鐘を鳴らす WWDJAPAN 「シェア別荘」運営、ＮＯＴＡが上場 年３０泊１１億円台、物件も 朝日新聞",
+          "source": "日本経済新聞",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE52WUlnY3JhQ01OY1hDLTlMTWlZejBEX1NZMmFIZ2ZZQUxwVm45c3Rwc3dMbG5tRXJZdGNXUG9DU2xoc1lJNWlpWnczRlBJMUtNRGFaZzN5YndzNTJXNWhEZUVVMjJEWmh1WDFPMg?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-09T11:25:22.000Z"
+        },
+        {
+          "title": "NI numbers and account information stolen in Hargreaves Lansdown cyber-attack",
+          "snippet": "Other personal information including names and dates of birth was compromised in the incident.",
+          "source": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/c6vg2zw3z7wqo?at_medium=RSS&at_campaign=rss",
+          "region": "海外",
+          "publishedAt": "2026-12-09T19:19:54.000Z",
+          "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/9bba/live/ba06fef0-f3ef-11f1-b8ff-c92a45682c89.jpg"
+        },
+        {
+          "title": "分娩基本価格55万円に反対論 「産科医療機関全滅する」の声 出産無償化 制度設計に懸念",
+          "snippet": "分娩基本価格55万円に反対論 「産科医療機関全滅する」の声 出産無償化 制度設計に懸念 産経ニュース 出産の基本単価「60万円割れば全滅」 「55万円」案に日産婦反発（朝日新聞） Yahoo!ニュース 出産無償化新制度のイメージ - 出産無償化、28年初頭開始 基本料55万円程度、加算も 妊婦へ2万円給付、政府検討 - 写真・画像(1/1) 西日本新聞me 妊産婦に現金給付、正常分娩なら2万円 出産費用ゼロへ厚労省案 日本経済新聞 出産費用を無償化へ 基本単価55万円案に産婦人科医会は「75万円以上」求め反発 医療崩壊の懸念や社会保険料の負担増どうなる【Nスタ解説】 TBS NEWS DIG",
+          "source": "産経ニュース",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAtQmlpa3RGNEU0a05naU5CRVVnbXRkZ2JPSEN6X3VFdzhYOXBUQklKcllwNlh3RThCOWFBc2RCdGl0QkhodW8yeEh2RUdtdjY5RGNKM3ZMLVExdEU0bndKY0tiZG1SdWhPV050TmFOeS1NTmZxbHc?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-09T11:21:55.000Z"
+        },
+        {
+          "title": "CNBC’s Jim Cramer Just Issued a Blistering Rebuke of Nvidia CEO Jensen Huang",
+          "snippet": "CNBC’s Jim Cramer Just Issued a Blistering Rebuke of Nvidia CEO Jensen Huang The Motley Fool ‘It Is Such a Buy Here,’ Says Jim Cramer of AMD as He Tells Investors to Sell NVIDIA. Here’s What It Means for a 65-Year-Old With $100,000 in AMD Yahoo Finance CNBC host Jim Cramer, who named dog after Nvidi",
+          "source": "The Motley Fool",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxObjhxdzM4RkFoUXVPOWRNdFBvSmwzQ0lacHlHVXhCTWE5SFE4bEZ0bEVlV1l4cHd0Nk05QUV5cEpVb296am5TYS1GbWNLRktLNTlrOXgwX254aVh0cTdKVFFUVTVyTUdqaXZDYVFPOEdnQ3pyUTZaWW5HWm1xb2VSM19jemdXbUJyeDhtSTRIalktMGV4YktKRk9xcFZfbVJ3bGhjeG0zUDFaazRNMHBmc1MtaWNmbVR0MWR3?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-09T19:13:17.000Z"
+        },
+        {
+          "title": "麻生コンクリート工業 天神ビッグバンにも不適合生コン出荷 | NHKニュース | 福岡県",
+          "snippet": "麻生コンクリート工業 天神ビッグバンにも不適合生コン出荷 | NHKニュース | 福岡県 NHKニュース JIS不適合生コン、福岡空港や小中学校で使用 麻生コンクリート工業 日経クロステック 「天神ビッグバン」新ビルでも不正コンクリート 改ざん隠蔽でJIS認証取り消し問題、九州最大の商業地にも波及【麻生コンクリート工業】（RKB毎日放送） Yahoo!ニュース 規格外生コン、福岡の再開発ビルで使用か 「強度に問題なし」 毎日新聞 麻生系不正生コン 天神大樹は床・天井に使用 主要構造部に該当 西日本新聞me",
+          "source": "NHKニュース",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9mWFhvUVg2eEp3MjRyX25TZ1VDQ09LeXN0c3dsVFNVRXB2X3RaY0JtV2pKMm9vOURDbE5KeGJOM3B2UVV5ek9XZXhvRHpGYUlQcTlXSXNoYTdTRHR3SHZR?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-09T11:14:43.000Z"
+        },
+        {
+          "title": "S&P 500 Falls Before Fed Despite Nvidia’s Rebound: Markets Wrap",
+          "snippet": "S&P 500 Falls Before Fed Despite Nvidia’s Rebound: Markets Wrap Bloomberg S&P 500 ends flat Wednesday as Fed forecast for more rate hikes puts traders on edge: Live updates CNBC Stock market today: Dow slips, S&P 500 and Nasdaq eke out gains as Fed signals more rate hikes in 2027 Yahoo Finance S&P 5",
+          "source": "Bloomberg",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOcVg1NDdHUlE5TlFVZ3VmbFIySHQycGUwN2ZEdlRrNEVjZEpmNUhqbFRWeUlCQWZMU3RCNC1uM0IxdTVGNzF5X1dybGJNNWhiVURDODdSMzVDbHQtSHRjczF3WG5pdkVDUGV4cUJRa05ONllLZDB3RVNOdHpSLTdLelEtN3ZyMFQ2cV84Z1VIWHo5U0JT?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-09T19:08:43.000Z"
+        },
+        {
+          "title": "【速報】厚労省、介護負担算定に金融所得反映へ",
+          "snippet": "【速報】厚労省、介護負担算定に金融所得反映へ 47NEWSGoogle ニュースで見出しと意見をもっと見る",
+          "source": "47NEWS",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9oOTZKMWVmMHZVZVdZODRHZUFxSHpicmI3dDFoZ2Q0STZvMk1BbFd5Uzd6cTN5TEI1dzltOXVPd0ZrMVdJSVlJM2pDQQ?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-09T11:10:25.000Z"
+        },
+        {
+          "title": "Businesses told to patch systems over vulnerability in Microsoft software",
+          "snippet": "The NCSC says the weakness could allow malicious actors to remotely execute code on a computer.",
+          "source": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/c6j9mpxz8e7go?at_medium=RSS&at_campaign=rss",
+          "region": "海外",
+          "publishedAt": "2026-12-09T19:05:08.000Z",
+          "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/432f/live/05be2300-f3f5-11f1-b8ff-c92a45682c89.jpg"
+        },
+        {
+          "title": "クロマグロ漁獲枠拡大 安くなる?",
+          "snippet": "",
+          "source": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/pickup/6605634?source=rss",
+          "region": "国内",
+          "publishedAt": "2026-12-09T11:05:57.000Z",
+          "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/12/9/d77d33a0e3a113acfee3c936e94c91c74367c0b13fd0222619f56c113d4c2b5a.jpg"
+        },
+        {
+          "title": "Federal hemp ban puts THC drinks, brewers and farmers in limbo",
+          "snippet": "Federal hemp ban puts THC drinks, brewers and farmers in limbo CNBC House Lawmakers File Companion Legislation to Save Hemp Products From Ban Cannabis Business Times Hill Republicans are furious Trump wants to thwart a hemp ban. They could shut down the government over it. Politico Rand Paul on hemp",
+          "source": "CNBC",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPOHB1SGhBX3MtNlBqYTlnZXRvYzlMS0phX0dYa2FIWFpUaDhheTJ0Z25fWkxIS0FQckFNU1U2RjlXSmMtaXkxMTlCNHp6R3NOOTRLWktVYWNBRGFOM1FfbUVQdW5JR0RValJWemswT1MzVnpZRDM4cDBMbXhoX3pDdkcwenpUb0g5NEJ2OEYwZWxDanhiOUFoTndR0gGfAUFVX3lxTFBhNFdxeEFhN3F1OHlCdElseFJjeUJHcmJNaEVvQndhcDR4R2JmWmU5cGdaWGdyYzMwUW1kb21GMTZkdFVGWHhKOXJCd2VoSkRGWWtaeUFIT1lzNl9MWm5qUlE2b003bWY1MEU5R1o5QUo5Nl96VWhzWW1jUHRvcWtZYm5lUjNENi1PbGRCU2FsaFk5NTI1WjhLNmNwLWtDUQ?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-09T19:04:42.000Z"
+        },
+        {
+          "title": "健康保険料「扶養家族増えれば増額できる」案、厚労省が提示…導入や増額幅は健康保険組合がそれぞれ判断",
+          "snippet": "健康保険料「扶養家族増えれば増額できる」案、厚労省が提示…導入や増額幅は健康保険組合がそれぞれ判断 読売新聞 扶養家族に応じ保険料増 厚労省案 健保組合が判断 読売新聞 被用者保険 扶養家族数に応じて保険料上乗せする仕組みを検討 NHKニュース 健保料率に被扶養者数を反映、厚労省が案提示 保険者側は反発 毎日新聞 「扶養」で上乗せも…健康保険料の見直し検討 いまは独身や共働きの人に“不公平感” 子どもは？【 #みんなのギモン 】 日テレNEWS NNN",
+          "source": "読売新聞",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1Dd1RhR0lMRTNmX2lnaVRSbTUtVk5tMUZVNFg1dHFib3cyYUNwbVpsT1kwcF9qeVlNbWxVM1R2Zkx2TkNVbFJyblhKQjN2V3hvWC1SZGhSWnBPYmQ0b0pNTWMyU3ZDdw?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-09T11:00:00.000Z"
+        },
+        {
+          "title": "Post recalls nearly 2 dozen cereals after complaints of choking, dental damage",
+          "snippet": "Post recalls nearly 2 dozen cereals after complaints of choking, dental damage Bring Me The News Over a dozen cereals recalled nationwide. See affected products USA Today Cereal recall affecting popular breakfast items NBC 5 Dallas-Fort Worth These Post cereals could have clumps so hard they threate",
+          "source": "Bring Me The News",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPeGM4a2JVenRYQzlBU3Y5MmpWVWFzX1l0Sm1JaVlROW5OTzhFSFlDZ24wZFhDQXFsaWVSUjdZQkFGNE9rZUdXaEUwdEZOZ0pSUURmUE9tODh5R0wxRkVlVmFkaHg0WHU4UUFjcmVsenJ4bVBUa1R0bUxZOHBSVmZtRWJUZmg0eXdxa3h0MG5ubWpkYk9YWTRlZklTNkE4S05PdzczbE9fMUJ6MGI1b0pRWVljNGs1b0ZoZGN3cmR6ZmY4QQ?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-09T18:38:25.000Z"
+        }
+      ]
+    },
+    {
+      "id": "politics",
+      "name": "政治",
+      "candidates": [
+        {
+          "title": "アレフが資産隠しか 元幹部が証言",
+          "snippet": "",
+          "source": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/pickup/6605649?source=rss",
+          "region": "国内",
+          "publishedAt": "2026-12-09T14:51:50.000Z",
+          "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/12/9/67ff741589be48ab473557ad0047dea4400aaed2c095fad321acc7a720a36b3f.jpg"
+        },
+        {
+          "title": "Israel's Eisenkot expands coalition ahead of vote as deal agreed with ultra-Orthodox party",
+          "snippet": "The opposition leader needs a simple majority in a confidence vote currently scheduled for Thursday to succeed Prime Minister Benjamin Netanyahu.",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c54gn4yvp32jo?at_medium=RSS&at_campaign=rss",
+          "region": "海外",
+          "publishedAt": "2026-12-09T21:41:34.000Z",
+          "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/e598/live/d39fd210-f3db-11f1-a11e-7d1d67700488.jpg"
+        },
+        {
+          "title": "会期末迫る国会 関氏への追及続く",
+          "snippet": "",
+          "source": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/pickup/6605642?source=rss",
+          "region": "国内",
+          "publishedAt": "2026-12-09T13:24:14.000Z",
+          "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/12/9/c65b7bf102ae9b46eb59514d3def79ff3ef30544fb01caf7804150e79e61a644.jpg"
+        },
+        {
+          "title": "Federal Reserve hikes US interest rate and signals further rises likely in 2027",
+          "snippet": "It comes after Trump called higher interest rates \"very unfair\" and said lower rates would help the government pay down its debt.",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cxlylp5lg25vo?at_medium=RSS&at_campaign=rss",
+          "region": "海外",
+          "publishedAt": "2026-12-09T21:02:37.000Z",
+          "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/b64e/live/7f99d1f0-f40f-11f1-8c97-f113ce053b92.jpg"
+        },
+        {
+          "title": "三原則 緊急時の核持ち込み容認へ",
+          "snippet": "",
+          "source": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/pickup/6605644?source=rss",
+          "region": "国内",
+          "publishedAt": "2026-12-09T13:16:12.000Z",
+          "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/12/9/ba4b81a10ace9ca8a7268774313339f09720144e77bb018e69260dea4df3fcc7.jpg"
+        },
+        {
+          "title": "UK government drops JCB from event after claims it sold diggers to Russia",
+          "snippet": "The company said it opposes Russia's war in Ukraine and has acted within 'the letter and the spirit of the law'.",
+          "source": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cq1j62w4drdgo?at_medium=RSS&at_campaign=rss",
+          "region": "海外",
+          "publishedAt": "2026-12-09T20:30:14.000Z",
+          "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/cef0/live/119dc520-f3f7-11f1-8195-9b194497d3ab.jpg"
+        },
+        {
+          "title": "伊達政宗の白装束 逸話は本当?",
+          "snippet": "",
+          "source": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/pickup/6605623?source=rss",
+          "region": "国内",
+          "publishedAt": "2026-12-09T09:35:54.000Z",
+          "image": "https://newsatcl-pctr.c.yimg.jp/t/iwiz-yn/rpr/watanabedaimon/02782628/title-1796601238715.jpeg?exp=10800"
+        },
+        {
+          "title": "Labour Party investigating potential hack of members' details",
+          "snippet": "A party spokesperson said they had \"taken steps\" to contain the incident and reported it to authorities.",
+          "source": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/ckge3pl0q9yjo?at_medium=RSS&at_campaign=rss",
+          "region": "海外",
+          "publishedAt": "2026-12-09T20:25:34.000Z",
+          "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/0b70/live/e0db3700-f406-11f1-a443-271e54337b63.jpg"
+        },
+        {
+          "title": "出産無償化 妊婦に約2万円給付案",
+          "snippet": "",
+          "source": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/pickup/6605610?source=rss",
+          "region": "国内",
+          "publishedAt": "2026-12-09T08:38:12.000Z",
+          "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/12/9/554636414bd44ed0fb38ca0098fdc3df10d16fba8179ec7fa4f18edcb2bc52aa.jpg"
+        },
+        {
+          "title": "Authorities warn adding BBC levy to council tax could see non-payment rise",
+          "snippet": "Andy Burnham repeatedly refused to rule out various options to fund the BBC, including adding a charge to household bills.",
+          "source": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cwlympel47pjo?at_medium=RSS&at_campaign=rss",
+          "region": "海外",
+          "publishedAt": "2026-12-09T20:02:32.000Z",
+          "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/2ee9/live/20605a60-f3e2-11f1-8195-9b194497d3ab.jpg"
+        },
+        {
+          "title": "13日を超える連続勤務 規制方針",
+          "snippet": "",
+          "source": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/pickup/6605603?source=rss",
+          "region": "国内",
+          "publishedAt": "2026-12-09T08:04:40.000Z",
+          "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/12/9/b3b54c1c94ec10a5cf5f1ab028d3c623b7357713fc4599efb03031afff24eba6.jpg"
+        },
+        {
+          "title": "Diana's iconic 'revenge dress' sells for $5.8m at New York auction",
+          "snippet": "The late princess wore the evening dress to a dinner after then-Prince Charles publicly admitted to an affair during their marriage. Its auction just broke a record.",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cq8e083wdly0o?at_medium=RSS&at_campaign=rss",
+          "region": "海外",
+          "publishedAt": "2026-12-09T19:29:10.000Z",
+          "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/e06c/live/b8bc9810-f404-11f1-a443-271e54337b63.jpg"
+        },
+        {
+          "title": "都税収5千億円程度を地方に配分案",
+          "snippet": "",
+          "source": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/pickup/6605541?source=rss",
+          "region": "国内",
+          "publishedAt": "2026-12-08T23:04:50.000Z",
+          "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/12/9/25229b72c054e1ce957fbbc7410ec5158e5232cbfd051f1cd58fe9832b86a8e4.jpg"
+        },
+        {
+          "title": "Rubio calls Ukraine's Zelensky 'ungrateful' for questioning Trump's support",
+          "snippet": "In an interview, Zelensky had accused the Trump administration of not wanting Ukraine to win the war against Russia.",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c68943jnvq82o?at_medium=RSS&at_campaign=rss",
+          "region": "海外",
+          "publishedAt": "2026-12-09T19:25:51.000Z",
+          "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/0fa5/live/65011040-f3fd-11f1-a443-271e54337b63.jpg"
+        },
+        {
+          "title": "「65歳から高齢者」見直し提起へ",
+          "snippet": "",
+          "source": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/pickup/6605539?source=rss",
+          "region": "国内",
+          "publishedAt": "2026-12-08T22:52:26.000Z",
+          "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/12/9/2730e3003a4f92efad650b0befcfe020ef6a72f15176b178d70ec96593848249.jpg"
+        },
+        {
+          "title": "Burnham holds cross-party talks on social care ahead of review",
+          "snippet": "It comes ahead of the government-commissioned review into the adult care sector, the first part of which is expected next week.",
+          "source": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cm4gn8j4j1pvo?at_medium=RSS&at_campaign=rss",
+          "region": "海外",
+          "publishedAt": "2026-12-09T17:18:29.000Z",
+          "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/392a/live/9ae2d540-f37b-11f1-99b6-a35a62fa4264.jpg"
+        },
+        {
+          "title": "PM warns against hostile environment for migrants",
+          "snippet": "Andy Burnham responds in the Commons to calls from Rupert Lowe MP to back his illegal migrant plan.",
+          "source": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cmy4925v9qlvo?at_medium=RSS&at_campaign=rss",
+          "region": "海外",
+          "publishedAt": "2026-12-09T16:47:04.000Z",
+          "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/ead2/live/569c6fc0-f3e1-11f1-a5f1-83ee899864b6.png"
+        },
+        {
+          "title": "Elephant grave offers rare glimpse into life of early humans",
+          "snippet": "The remains of a giant elephant have provided a rare glimpse into the lives of some of the earliest humans.",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cr8943k4890lo?at_medium=RSS&at_campaign=rss",
+          "region": "海外",
+          "publishedAt": "2026-12-09T16:15:16.000Z",
+          "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/675b/live/80ed8370-f401-11f1-8195-9b194497d3ab.jpg"
+        },
+        {
+          "title": "Germany's Merz heavily criticised as far-right AfD takes charge in eastern state",
+          "snippet": "Opponents have accused Merz of a failure of leadership after the AfD won a vote to take control of Saxony-Anhalt.",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cw5y177rm3rlo?at_medium=RSS&at_campaign=rss",
+          "region": "海外",
+          "publishedAt": "2026-12-09T15:45:58.000Z",
+          "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/0aef/live/f6c7b3b0-f3e1-11f1-a5f1-83ee899864b6.jpg"
+        },
+        {
+          "title": "道新記者 3/13まで勾留延長決定",
+          "snippet": "",
+          "source": "Yahoo!ニュース 国際",
+          "url": "https://news.yahoo.co.jp/pickup/6605651?source=rss",
+          "region": "海外",
+          "publishedAt": "2026-12-09T15:41:51.000Z",
+          "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/12/10/578469dc52dfdd1a3c6be41136f2aba55ba285fece436b0a1f064a1df4ec4f06.jpg"
+        },
+        {
+          "title": "Minister rejects calls to ban new homes on flood-risk land",
+          "snippet": "Emma Hardy insists it is possible to build more homes in a way that protects them from flooding.",
+          "source": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cj20q2y6qze5o?at_medium=RSS&at_campaign=rss",
+          "region": "海外",
+          "publishedAt": "2026-12-09T14:19:12.000Z",
+          "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/a0b6/live/29569770-ee6e-11f1-b90e-97940d1d4fba.jpg"
+        },
+        {
+          "title": "Flights cancelled across Japan after outage hits travel software firm Amadeus",
+          "snippet": "Some 14,000 travellers in Japan's airports were affected by outages linked to the aviation services provider.",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cqkg5p9w8970o?at_medium=RSS&at_campaign=rss",
+          "region": "海外",
+          "publishedAt": "2026-12-09T14:14:29.000Z",
+          "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/4843/live/d2db9050-f3de-11f1-a11e-7d1d67700488.jpg"
+        },
+        {
+          "title": "Thousands of families to receive £10 a week in Welsh government trial",
+          "snippet": "The Welsh government wants to offer the money to the parents of 15,000 children aged under six.",
+          "source": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/c6n90pp09jx0o?at_medium=RSS&at_campaign=rss",
+          "region": "海外",
+          "publishedAt": "2026-12-09T13:53:07.000Z",
+          "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/7b5f/live/1216c580-f3d2-11f1-a177-cdd300155b36.jpg"
+        },
+        {
+          "title": "Anthropic tries to block Claude AI from being used to crack security systems",
+          "snippet": "Tech giants have urged organisations to beef up cyber-security measures over fears of AI attacks.",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
+          "region": "海外",
+          "publishedAt": "2026-12-09T13:08:04.000Z",
+          "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/2fa6/live/966c3810-f3b9-11f1-a094-5fdc692f3e33.jpg"
+        },
+        {
+          "title": "Iran in public shutdown over flu outbreak and gas shortages",
+          "snippet": "Iranian leaders have warned people that this winter will be worse because of US attacks on its gas infrastructure.",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cm04w2vdw7d0o?at_medium=RSS&at_campaign=rss",
+          "region": "海外",
+          "publishedAt": "2026-12-09T12:49:43.000Z",
+          "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/8529/live/ed973030-f3d8-11f1-a11e-7d1d67700488.jpg"
+        },
+        {
+          "title": "TikTok first company to be fined under Australia's social media ban",
+          "snippet": "The company is fined £184,000 after the government accuses it of breaching restrictions for under-16s.",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c64gn0jqnp09o?at_medium=RSS&at_campaign=rss",
+          "region": "海外",
+          "publishedAt": "2026-12-09T11:01:36.000Z",
+          "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/de64/live/a181b090-f3b4-11f1-a20d-45780e565f8f.jpg"
+        },
+        {
+          "title": "北ミサイル 2発目は変則軌道か",
+          "snippet": "",
+          "source": "Yahoo!ニュース 国際",
+          "url": "https://news.yahoo.co.jp/pickup/6605631?source=rss",
+          "region": "海外",
+          "publishedAt": "2026-12-09T10:43:37.000Z",
+          "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/12/9/76452088a3a408a9b62f5230ba305670aa0be51e2a3bc8fe604f9f9c2cea31c8.jpg"
+        },
+        {
+          "title": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
+          "snippet": "Yemen's Iran-backed Houthi rebels warned they were preparing to strike the Kingdom Tower before the attack on Tuesday night.",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss",
+          "region": "海外",
+          "publishedAt": "2026-12-09T10:33:42.000Z",
+          "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/de4a/live/d97abd90-f3c6-11f1-8195-9b194497d3ab.jpg"
+        },
+        {
+          "title": "Burnham's Man City disclosures held up by fears of missing meetings",
+          "snippet": "Concerns that some of the PM's dealings with the club were still missing has delayed publication.",
+          "source": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cxj05pm6yrgjo?at_medium=RSS&at_campaign=rss",
+          "region": "海外",
+          "publishedAt": "2026-12-09T08:59:27.000Z",
+          "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/379f/live/d6f72d80-f3a6-11f1-a094-5fdc692f3e33.jpg"
+        },
+        {
+          "title": "16歳未満と性交で終身刑も 英政府",
+          "snippet": "",
+          "source": "Yahoo!ニュース 国際",
+          "url": "https://news.yahoo.co.jp/pickup/6605611?source=rss",
+          "region": "海外",
+          "publishedAt": "2026-12-09T08:25:34.000Z",
+          "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/12/9/29cc6b013c91594d83f1954954d1f61f3142254fd18ed3f321fa4c58f8c45b48.jpg"
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "name": "テクノロジー",
+      "candidates": [
+        {
+          "title": "「パスワードが流出していなくても警戒は必要」 警視庁が紹介する“変更すべき設定”に「基本が大事」（オトナンサー）",
+          "snippet": "「パスワードが流出していなくても警戒は必要」 警視庁が紹介する“変更すべき設定”に「基本が大事」（オトナンサー） Yahoo!ニュース",
+          "source": "Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBYQllUeDdfbHhpdW5YaV9YbmJXZ19FS05sSWI3WDlBSC1YbVgtN09ZOE9mZlhheEZ4QWo1Z1BQaF9KdWhKUHFTZTNFaEd6Zmw3ZzN3WEFpeDNYM09SZVRETlI3cFI1clBvc3pjV1pkRDAzbDZXM1N4Z28zYzkzSEE?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-09T11:15:00.000Z"
+        },
+        {
+          "title": "Nvidia has reduced CEO Jensen Huang’s salary to $1",
+          "snippet": "n a 8-K notice filed after the closing bell on Wednesday, the company announced that CEO Jensen Huang's salary would be reduced to $1 through the end of the fiscal year.",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/",
+          "region": "海外",
+          "publishedAt": "2026-12-09T21:48:56.000Z",
+          "image": "https://techcrunch.com/wp-content/uploads/2026/01/GettyImages-2256813240.jpg?resize=1200,800"
+        },
+        {
+          "title": "車いすの足置き左右に小型カメラ装着、盗撮した疑い 「千回ぐらいやった」４３歳男性を書類送検（カナロコ by 神奈川新聞）",
+          "snippet": "車いすの足置き左右に小型カメラ装着、盗撮した疑い 「千回ぐらいやった」４３歳男性を書類送検（カナロコ by 神奈川新聞） Yahoo!ニュース",
+          "source": "Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9MUjRlV3dMX1FoRF9yVzFTSGFqamZZbDJhQVpsNkV5ZVpNWWdYSTRsY3VpbjhFU2hXeDBQTF9MRklrUXJIQ1A4MFZlYWtwX251MFV2blNxTXpFaEp1LUdGblhEMFNhOXoxS2lWNmU3OW5EYXlQY01LeUJsbHZmTnM?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-09T10:41:01.000Z"
+        },
+        {
+          "title": "Oura faces U.S. patent setback in smart ring battle with Ultrahuman",
+          "snippet": "A foundational U.S. patent office decision has gone against Oura, but it doesn't automatically cancel the U.S. import ban on Ultrahuman's Ring Air. Oura says it will appeal if necessary.",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/09/oura-faces-u-s-patent-setback-in-smart-ring-battle-with-ultrahuman/",
+          "region": "海外",
+          "publishedAt": "2026-12-09T21:43:58.000Z",
+          "image": "https://techcrunch.com/wp-content/uploads/2023/07/uh-ring-air-hand.jpg?resize=1200,924"
+        },
+        {
+          "title": "全国の空港で手荷物・搭乗ゲートに障害 ANAのシステムに不具合【復旧】",
+          "snippet": "全日本空輸（ANA）の旅客システムに不具合が発生した。空港の手荷物受託システムや搭乗口の改札機などで応答が遅くなり、国内線31便が遅延し、2便が欠航した。障害は収束傾向にあるが、具体的な復旧時期は未定という。",
+          "source": "ITmedia",
+          "url": "https://www.itmedia.co.jp/news/article/2612/09/2000003876/",
+          "region": "国内",
+          "publishedAt": "2026-12-09T10:22:16.000Z",
+          "image": "https://www.itmedia.co.jp/news/article/ogp/2612/09/2000003876/10014188/2048"
+        },
+        {
+          "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
+          "snippet": "A neolab says it will go deep inside neural networks to understand how generative AI understands the physical world.",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
+          "region": "海外",
+          "publishedAt": "2026-12-09T21:17:22.000Z",
+          "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2303423320.jpg?resize=1200,800"
+        },
+        {
+          "title": "CIAが米AI企業に中国のAI関連情報を提供か、中国が「深刻な懸念」（ＡＦＰ＝時事）",
+          "snippet": "CIAが米AI企業に中国のAI関連情報を提供か、中国が「深刻な懸念」（ＡＦＰ＝時事） Yahoo!ニュース",
+          "source": "Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBqWkZHYWQ0QndidHRfRjNvbTR0NkYyOXdBZ0g3TTVSMjZHR3Zfazg2UHNtTGMzT3M5eEtZeFBXSTZwNE5XMnZWYkdnd0NWVThMRm9TT2VNSzBDTWZEcTNIZHRUa0s4ZXlNb0t4ZzRMMTRIZjNXallqRWEtZXJxelE?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-09T09:31:43.000Z"
+        },
+        {
+          "title": "Just how shady is Trump’s Nvidia stock?",
+          "snippet": "In late November, the stock market rallied immediately after Jensen Huang was reappointed as CEO of Nvidia - and so, likely, did President Donald Trump's portfolio. Trump reportedly faced up to $104 million in losses from the volatility that followed Huang's departure. When he pushed the board into ",
+          "source": "The Verge",
+          "url": "https://www.theverge.com/report/1053267/trump-grift-huang-market-manipulation-nvidia",
+          "region": "海外",
+          "publishedAt": "2026-12-09T21:00:00.000Z",
+          "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STK466_ELECTION_2024_CVirginia_F.webp?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+        },
+        {
+          "title": "英国、16歳未満のSNS利用禁止へ 2027年5月から 違反企業には罰金最大37億円",
+          "snippet": "英政府が2027年5月26日から16歳未満のSNS利用を禁止し、違反したプラットフォームには最大1800万ポンド（約37億6000万円）または全世界の収益の10％相当の罰金が科せられる。",
+          "source": "ITmedia",
+          "url": "https://www.itmedia.co.jp/news/article/2612/09/2000003879/",
+          "region": "国内",
+          "publishedAt": "2026-12-09T09:06:39.000Z",
+          "image": "https://www.itmedia.co.jp/news/article/ogp/2612/09/2000003879/10014191/2048"
+        },
+        {
+          "title": "Senator Hawley introduces a data center moratorium bill, the first from a Republican",
+          "snippet": "Republican lawmakers may face more constituent pressure after the midterm elections proved how unpopular data centers are among voters.",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/",
+          "region": "海外",
+          "publishedAt": "2026-12-09T20:53:13.000Z",
+          "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2297953416.jpg?resize=1200,800"
+        },
+        {
+          "title": "Claudeで暗号解読手法開発 禁止",
+          "snippet": "",
+          "source": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/pickup/6605617?source=rss",
+          "region": "国内",
+          "publishedAt": "2026-12-09T08:44:47.000Z",
+          "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/12/9/1381aab46ac5d442e20f2e4bd4e1db77df0643d85506818d8de422d2c96a0809.jpg"
+        },
+        {
+          "title": "The Verge’s 2026 gift guide for dads",
+          "snippet": "Gone are the days when you could just buy your father a random tie or some leather-clad alcohol vessel or a shaving kit. Dads want - nay, deserve - something memorable. Luckily for you, it's not that hard to find something special that he'll approve of, and we're here to guide you. We've curated thi",
+          "source": "The Verge",
+          "url": "https://www.theverge.com/gadgets/1024777/best-gifts-for-dad-2026",
+          "region": "海外",
+          "publishedAt": "2026-12-09T20:30:00.000Z",
+          "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/268757_2026_gift_guides_CVirginia_DADS.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+        },
+        {
+          "title": "富士通CTO、国産CPU「モナカ」は「断トツでNo.1」と自信――NVIDIAやArmにも“強気な姿勢”のワケ",
+          "snippet": "富士通CTO、国産CPU「モナカ」は「断トツでNo.1」と自信――NVIDIAやArmにも“強気な姿勢”のワケ ITmedia",
+          "source": "ITmedia",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1KRFN6ZDY0N1gzelJjQ0Z0TVBDTjQyLS1qb2xYUkV4ZmdRWGRHSHhmVHdITEJ5aFFrWDVETkZMeGVZUzZZYkZtdUlWd0dKMnozeGF4akF4cjhJSFc3ZUNfRXl1MTIzSHUxNEZMSU8zbEhzdw?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-09T08:10:00.000Z"
+        },
+        {
+          "title": "You might be able to get an iPhone Duo for the holidays after all",
+          "snippet": "A leaked Apple sales training video and data from independent inventory trackers suggest the foldable iPhone is getting easier to find.",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/09/you-might-be-able-to-get-an-iphone-duo-for-the-holidays-after-all/",
+          "region": "海外",
+          "publishedAt": "2026-12-09T20:21:26.000Z",
+          "image": "https://techcrunch.com/wp-content/uploads/2026/09/Apple-iPhone-Duo-display-sizes-260909_big.jpg.large_2x.jpg?resize=1200,675"
+        },
+        {
+          "title": "Appleのサービスで障害 「アプリ落とせない」「課金できない」などの声多数【復旧】",
+          "snippet": "12月9日午前9時半ごろから米Appleの一部サービスで障害が発生している。",
+          "source": "ITmedia",
+          "url": "https://www.itmedia.co.jp/news/article/2612/09/2000003858/",
+          "region": "国内",
+          "publishedAt": "2026-12-09T07:30:43.000Z",
+          "image": "https://www.itmedia.co.jp/news/article/ogp/2612/09/2000003858/10014144/2048"
+        },
+        {
+          "title": "AI’s Jevons paradox may be losing steam",
+          "snippet": "New research from Citadel Securities and corporate spending platform Ramp suggests AI's Jevons paradox, which has justified the AI infrastructure spending boom, is starting to show cracks.",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/",
+          "region": "海外",
+          "publishedAt": "2026-12-09T20:04:30.000Z",
+          "image": "https://techcrunch.com/wp-content/uploads/2023/03/GettyImages-1365407901.jpg?resize=1200,816"
+        },
+        {
+          "title": "不正アクセスで休館の「109シネマズ」11日に全館再開 チケットは窓口と券売機で販売、オンラインは再開未定",
+          "snippet": "10日に事前購入した客には「お持ち帰りポップコーン」をプレゼントする。",
+          "source": "ITmedia",
+          "url": "https://www.itmedia.co.jp/news/article/2612/09/2000003871/",
+          "region": "国内",
+          "publishedAt": "2026-12-09T07:22:50.000Z",
+          "image": "https://www.itmedia.co.jp/news/article/ogp/2612/09/2000003871/10014173/2048"
+        },
+        {
+          "title": "Here are the shipping deadlines to send your holiday gifts on time",
+          "snippet": "Amazon Prime members may be eligible for free same-day delivery. | Photo: Justin Sullivan / Getty Images Let’s face it, the same thing happens year after year. Things get busy with work, school, and life in general until you’re suddenly up against the clock, racing your gifts to your local post offi",
+          "source": "The Verge",
+          "url": "https://www.theverge.com/gadgets/1053233/holiday-christmas-shipping-deadlines-2026-usps-ups-fedex",
+          "region": "海外",
+          "publishedAt": "2026-12-09T20:00:00.000Z",
+          "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2023/12/Amazon-Rivian.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+        },
+        {
+          "title": "原発廃棄物、監視対象から外れる 国内初、埋設地廃止を認可（共同通信）",
+          "snippet": "原発廃棄物、監視対象から外れる 国内初、埋設地廃止を認可（共同通信） Yahoo!ニュース",
+          "source": "Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1BekYwbjhQUEVCLW4ydU5YZDZBQlVpQ3pMdXloYkRNZnkwN3hfWk5kSy1RamNCX3VveTZVY09aV3NiMjFnR1dEd0RnQ01Hd2p6QmIyWEVJUjRBQjZ5UkVGMWstZmd4Szl0VnZiRDRSMVAyMXNQMlhBWldjYVJxakE?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-09T07:13:53.000Z"
+        },
+        {
+          "title": "YouTube now shows different thumbnails to different people",
+          "snippet": "The YouTube thumbnail you see might now be different than what the platform shows to somebody else thanks to dynamic thumbnails, which are rolling out now. Creators can upload up to three thumbnails for one video and \"YouTube will show the version that resonates best with different audiences,\" accor",
+          "source": "The Verge",
+          "url": "https://www.theverge.com/streaming/1053263/youtube-dynamic-different-thumbnails",
+          "region": "海外",
+          "publishedAt": "2026-12-09T19:47:51.000Z",
+          "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/23986639/acastro_STK092_03.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+        },
+        {
+          "title": "「3、4回の性的関係を持った」エヌビディアCEOと不倫の女性スパイが行っていた“日本工作”「彼女は何度も来日していた」",
+          "snippet": "「3、4回の性的関係を持った」エヌビディアCEOと不倫の女性スパイが行っていた“日本工作”「彼女は何度も来日していた」 Yahoo!ニュース",
+          "source": "Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1PMk1zMF9EdmF4cjZLRFhGTTZWaFdGUzZKQTRDTUFnWFk1aTlJc29zZVhlSWI3QV9hbGZJTjhLQ25oYk9OVWJoYmwtTjJpV21MeGhnTElwWk9KTjMwX0lDTnY1dlB2a0VVSGZ3ZTUyQUpkekREd2xjeDdwbnNVa0k?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-09T07:12:16.000Z"
+        },
+        {
+          "title": "Anker’s 140W charger can power four gadgets at once, and it’s down to $60",
+          "snippet": "Anker’s 140W charger can power two laptops simultaneously. | Image: Anker If you’re traveling for the holidays and want to pack light, Anker’s 140W four-port charger can save you from having to lug around multiple power adapters. And right now, you can pick it up at Amazon and directly from Anker (w",
+          "source": "The Verge",
+          "url": "https://www.theverge.com/gadgets/1053041/anker-charger-140w-4-port-pd-3-1-with-usb-c-cable-deal-sale",
+          "region": "海外",
+          "publishedAt": "2026-12-09T19:30:00.000Z",
+          "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/anker140wcharger.png?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+        },
+        {
+          "title": "国民民主党に数万回のサイバー攻撃、最大924人の個人情報が漏えいか 新システムへの移行直後に被害",
+          "snippet": "国民民主党は12月9日、党員・サポーター管理システムなどへの不正アクセスにより、最大924人の個人情報が漏えいした可能性があると発表した。新システムへの移行直後に数万回のサイバー攻撃を受けたという。",
+          "source": "ITmedia",
+          "url": "https://www.itmedia.co.jp/news/article/2612/09/2000003869/",
+          "region": "国内",
+          "publishedAt": "2026-12-09T06:56:01.000Z",
+          "image": "https://www.itmedia.co.jp/news/article/ogp/2612/09/2000003869/10014168/2048"
+        },
+        {
+          "title": "AI search startup Exa raises $500M at $7B valuation, a 3x bump in 7 months",
+          "snippet": "After raising $750 million in seven months, Exa, the search engine for AI agents, now says it's new mission is \"to organize all of the world’s information\" much like Google's mission in its early days.",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/",
+          "region": "海外",
+          "publishedAt": "2026-12-09T19:11:23.000Z",
+          "image": "https://techcrunch.com/wp-content/uploads/2024/07/Exa-founders.jpg?resize=1200,725"
+        },
+        {
+          "title": "「.NET Framework」に“緊急”の脆弱性、Windowsの更新を OpenAIのAIで発見、対策にもAI活用",
+          "snippet": "",
+          "source": "ITmedia",
+          "url": "https://www.itmedia.co.jp/news/article/2612/09/2000003868/",
+          "region": "国内",
+          "publishedAt": "2026-12-09T06:27:09.000Z",
+          "image": "https://www.itmedia.co.jp/news/article/ogp/2612/09/2000003868/10014160/2048"
+        },
+        {
+          "title": "Claude’s new explore page will let you find artifacts created by your colleagues",
+          "snippet": "Anthropic is also releasing a curated page of public artifacts.",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
+          "region": "海外",
+          "publishedAt": "2026-12-09T19:00:00.000Z",
+          "image": "https://techcrunch.com/wp-content/uploads/2026/12/Claude-Explore-floating.jpeg?resize=1200,675"
+        },
+        {
+          "title": "「premini」から「iPhone mini」まで 小型端末好きが振り返るモバイルの25年と“次世代の相棒”：私とモバイルの25年 - ITmedia Mobile",
+          "snippet": "「premini」から「iPhone mini」まで 小型端末好きが振り返るモバイルの25年と“次世代の相棒”：私とモバイルの25年 - ITmedia Mobile ITmedia",
+          "source": "ITmedia",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE05aTJ4NEFOQUt2aFZYemFTTVZ6b0R5LUppTDJjSEZhX1ZnaVZFaURMdFVQc0F2SnVULUtnSjdrNC1ldEFFenl2WVdINnp0SVF3SkE1TmR0cGd5OUVZNWZUXzRsLU9fOEN5M0tKRVl3VdIBaEFVX3lxTE5HYVdFa1NfTHg5djlHeEZ1bkZpTXk1U3FsSW1PNndqdTM5Q2lQRW1hWVQ0cG16cS0wVnpIYzBuTk1USk5lMkl1Z1BQMllKSjdnQjZJUDM1Vm0xZTBJbmF2VVg1UHIwS013?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-09T06:27:00.000Z"
+        },
+        {
+          "title": "SteelSeries’ lightweight gaming headset is on sale for under $70 for the first time",
+          "snippet": "The Arctis Nova 3 is a basic but impressive gaming headset. | Image: The Verge If heavy gaming headsets are giving you neck pain, the lightweight SteelSeries Arctis Nova 3 Wireless is on sale at Best Buy for an all-time low of $69.99 ($40 off) until 1AM ET tomorrow, December 10th. It’s an impressive",
+          "source": "The Verge",
+          "url": "https://www.theverge.com/gadgets/1052959/steelseries-arctis-nova-3-headset-macbook-neo-deal-sale",
+          "region": "海外",
+          "publishedAt": "2026-12-09T18:31:46.000Z",
+          "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/steelseries-arctis-nova-3-roundup.png?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+        },
+        {
+          "title": "PS Portalプレーヤーは実質“携帯型PS5”になっていた。充実のクラウドストリーミングがもたらす手軽で上質なゲーム体験を先行レビュー",
+          "snippet": "PS Portalプレーヤーは実質“携帯型PS5”になっていた。充実のクラウドストリーミングがもたらす手軽で上質なゲーム体験を先行レビュー ファミ通",
+          "source": "ファミ通",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5DcnpFMTVTenc1MDY4aEZTd2Zxd0ViVHBCeVFVS3pwU2p2azkzdTVuQXppc1hPTXdyNzRWNDhyU0ZocGtqNXRBTVZuTjBBbjhGNTU5eXk2NA?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-09T06:00:00.000Z"
+        },
+        {
+          "title": "Matthew Prince’s security warning has turned X into crypto vs. Cloudflare",
+          "snippet": "Cloudflare CEO Matthew Prince has ignited a firestorm on X, turning the crypto community against him after vaguely alluding to security flaws in Bitcoin. On Tuesday, Prince quote-posted X user Sami Ferahi. Ferahi lashed out at Bitcoin holders, accusing them of being naive and failing to take the thr",
+          "source": "The Verge",
+          "url": "https://www.theverge.com/tech/1052926/matthew-prince-x-crypto-vs-cloudflare",
+          "region": "海外",
+          "publishedAt": "2026-12-09T18:20:18.000Z",
+          "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK428_CRYPTO_D.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "name": "AI",
+      "candidates": [
+        {
+          "title": "東大の教育×生成AI活用リーダー育成講座、第3期生を募集",
+          "snippet": "東大の教育×生成AI活用リーダー育成講座、第3期生を募集 こどもとIT",
+          "source": "こどもとIT",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1HVXhGY2l6cElLcVM3NDgxN2t0RFZ1SkZ5aHVRaElPdTh1VEs4dmVuYldtam5xcE9Zblk5eWdQbnFZSWxiS2R6czNpLWtkeXhEdURXdnl4UnV1Q25CczJDUm9jQ1c?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-09T21:30:00.000Z"
+        },
+        {
+          "title": "Nvidia has reduced CEO Jensen Huang’s salary to $1",
+          "snippet": "n a 8-K notice filed after the closing bell on Wednesday, the company announced that CEO Jensen Huang's salary would be reduced to $1 through the end of the fiscal year.",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/",
+          "region": "海外",
+          "publishedAt": "2026-12-09T21:48:56.000Z",
+          "image": "https://techcrunch.com/wp-content/uploads/2026/01/GettyImages-2256813240.jpg?resize=1200,800"
+        },
+        {
+          "title": "人工知能、ＥＶ向けコンデンサーに重点 ニチコンの新中期経営計画",
+          "snippet": "人工知能、ＥＶ向けコンデンサーに重点 ニチコンの新中期経営計画 京都新聞デジタル",
+          "source": "京都新聞デジタル",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBwbEdjd0VKTVhLNnRDQjJtODh4YzdJbWFGUVpXSHNuWHFRVmVGNWJxcHRTOV9pWXRZelJrbVpZRVZhTlJYWW9HZWtISFJuaVZwbUlPRXloUVdYTk0?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-09T21:00:00.000Z"
+        },
+        {
+          "title": "World Mechanics launches with $30 million to peer inside the AI that powers robots",
+          "snippet": "A neolab says it will go deep inside neural networks to understand how generative AI understands the physical world.",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/",
+          "region": "海外",
+          "publishedAt": "2026-12-09T21:17:22.000Z",
+          "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2303423320.jpg?resize=1200,800"
+        },
+        {
+          "title": "AI生成UIだとバレる“臭い”8パターン 同じ見た目になる3つの原因と消し方",
+          "snippet": "AIに作らせた画面は、なぜひと目で「AI製」だと分かるのか。紫のグラデーション、点滅するバッジ、絵文字付きの見出し。Hacker Newsで注目された「LLM UI Smells」を基に、AI生成UIにありがちな8つのパターンを取り上げ、見た目が似る3つの原因と、AIっぽさを消す方法を解説する。",
+          "source": "ITmedia AI+",
+          "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/10/news016.html",
+          "region": "国内",
+          "publishedAt": "2026-12-09T20:00:00.000Z",
+          "image": "https://image.itmedia.co.jp/ait/articles/2612/10/cover_news016.jpg"
+        },
+        {
+          "title": "Senator Hawley introduces a data center moratorium bill, the first from a Republican",
+          "snippet": "Republican lawmakers may face more constituent pressure after the midterm elections proved how unpopular data centers are among voters.",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/",
+          "region": "海外",
+          "publishedAt": "2026-12-09T20:53:13.000Z",
+          "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2297953416.jpg?resize=1200,800"
+        },
+        {
+          "title": "【岡山大学】“話しかけるだけ”岡山大学病院 院内独自開発の生成AI対話型サイネージによる施設案内システムを開発",
+          "snippet": "【岡山大学】“話しかけるだけ”岡山大学病院 院内独自開発の生成AI対話型サイネージによる施設案内システムを開発 山陽新聞",
+          "source": "山陽新聞",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB3aDhsRENlaVg3RXUwdUxrN2tySEdOTHNqcGVleFUwQzZ6SWwyY2d3ai1WNVEtY3Y2c0JfSU1NTGxuX1BoYWszM2VWTDFJWjFETEE?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-09T19:09:28.000Z"
+        },
+        {
+          "title": "AI’s Jevons paradox may be losing steam",
+          "snippet": "New research from Citadel Securities and corporate spending platform Ramp suggests AI's Jevons paradox, which has justified the AI infrastructure spending boom, is starting to show cracks.",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/",
+          "region": "海外",
+          "publishedAt": "2026-12-09T20:04:30.000Z",
+          "image": "https://techcrunch.com/wp-content/uploads/2023/03/GettyImages-1365407901.jpg?resize=1200,816"
+        },
+        {
+          "title": "アリババが動画生成ＡＩ、45秒を一括作成",
+          "snippet": "アリババが動画生成ＡＩ、45秒を一括作成 NNAアジア",
+          "source": "NNAアジア",
+          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5jcnJyWXlRU2gydmc4em03MUhZQVJlQVc3WjdYX1NYakpKMnhWSFp1YjhvdFFtdGhxWDQweWNJNU1SeUpMMEE?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-09T15:00:00.000Z"
+        },
+        {
+          "title": "Claude’s new explore page will let you find artifacts created by your colleagues",
+          "snippet": "Anthropic is also releasing a curated page of public artifacts.",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
+          "region": "海外",
+          "publishedAt": "2026-12-09T19:00:00.000Z",
+          "image": "https://techcrunch.com/wp-content/uploads/2026/12/Claude-Explore-floating.jpeg?resize=1200,675"
+        },
+        {
+          "title": "生成ＡＩで医療機関の「領収書」偽造、病気休暇を不正取得した２０代職員を懲戒免職…福島・喜多方市",
+          "snippet": "生成ＡＩで医療機関の「領収書」偽造、病気休暇を不正取得した２０代職員を懲戒免職…福島・喜多方市 読売新聞",
+          "source": "読売新聞",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1tS1M2NHM4alZpNTBja29YZ0lIcDdwX0JLWk9BRXJiTVNIREJISVBHRndPZGZKMHV5dHBjd2dlSUtpSkpJbTU2X3ljYy01dzR4XzN1R0xpaGt2blh1THpGSmpxQWc5QQ?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-09T14:10:00.000Z"
+        },
+        {
+          "title": "Matthew Prince’s security warning has turned X into crypto vs. Cloudflare",
+          "snippet": "Cloudflare CEO Matthew Prince has ignited a firestorm on X, turning the crypto community against him after vaguely alluding to security flaws in Bitcoin. On Tuesday, Prince quote-posted X user Sami Ferahi. Ferahi lashed out at Bitcoin holders, accusing them of being naive and failing to take the thr",
+          "source": "The Verge",
+          "url": "https://www.theverge.com/tech/1052926/matthew-prince-x-crypto-vs-cloudflare",
+          "region": "海外",
+          "publishedAt": "2026-12-09T18:20:18.000Z",
+          "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK428_CRYPTO_D.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+        },
+        {
+          "title": "1年半後、職場のパソコン消える？ 「生成AI活用は道内一詳しい」米沢さんに聞く",
+          "snippet": "1年半後、職場のパソコン消える？ 「生成AI活用は道内一詳しい」米沢さんに聞く 北海道新聞デジタル",
+          "source": "北海道新聞デジタル",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5pWTJUN3dWMWIzMlFNT2lFaGlyQlp2ektTX0FQeXN4b0ZoSFpXLXkwNTBPNzAwVy1kNEFTUXduQ0ZuNUNsdk5LNE1vV3FVTjB1QklGcXNEMm5Ldw?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-09T12:41:35.000Z"
+        },
+        {
+          "title": "As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger",
+          "snippet": "The expansion will put Muse in front of more people in a format that already feels familiar to them — a messaging app — rather than requiring them to download a separate application just to run the AI assistant.",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/",
+          "region": "海外",
+          "publishedAt": "2026-12-09T17:50:19.000Z",
+          "image": "https://techcrunch.com/wp-content/uploads/2026/02/GettyImages-2233007024.jpg?resize=1200,800"
+        },
+        {
+          "title": "生成AIで書類偽造 病気休暇を不正取得の職員を免職 福島・喜多方 [福島県]",
+          "snippet": "生成AIで書類偽造 病気休暇を不正取得の職員を免職 福島・喜多方 [福島県] 朝日新聞",
+          "source": "朝日新聞",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1MUVZiNGU4YmVERXhoVXdveHp0SDZRNE45VVhhbTU0bGdPNWhRbTFlSmduYUZ0ZEFkZlJqMFV0UDdhcHJRSXp6TjMtRUs3U0t4WTJsbkl1ODVYaXFhcEdLTV9DYldTVjQ?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-09T11:03:37.000Z"
+        },
+        {
+          "title": "ChatGPT is once again Apple’s most downloaded free iPhone app in the US",
+          "snippet": "ChatGPT was followed by Google Gemini, TikTok, WhatsApp, Google, Threads, YouTube, Instagram, Gmail, and CapCut.",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/",
+          "region": "海外",
+          "publishedAt": "2026-12-09T17:47:47.000Z",
+          "image": "https://techcrunch.com/wp-content/uploads/2026/11/openai-chatgpt.jpg?resize=1200,800"
+        },
+        {
+          "title": "LINEヤフー、生成AIの「答えを疑う」教材を無償公開 小5から高校生まで対象",
+          "snippet": "LINEヤフー、生成AIの「答えを疑う」教材を無償公開 小5から高校生まで対象 BigGo ファイナンス",
+          "source": "BigGo ファイナンス",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1hemVuemxmYXIwLTc2NXkzd2c4a3g5YU41X3BxOGpUUGY3c1JaYjVHTTFXcUxFajlEZUhRZEZobU9aQXRSZ1VObDV1ZzdSckRNdnd6UDB5dFYyQjNHbDVsNGoxWFZINXZxcVVaNkd6eFcyc1Vv?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-09T10:55:00.000Z"
+        },
+        {
+          "title": "The transition to post-quantum cryptography is urgent but confusing",
+          "snippet": "The security of much of the internet rests on the assumption that some mathematical problems are just too hard to solve. But between the NSA releasing guidance about the need to \"immediately accelerate the transition to post-quantum cryptography\" and the world's tech giants sounding the alarm about ",
+          "source": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1052977/the-transition-to-post-quantum-cryptography-is-urgent-but-confusing",
+          "region": "海外",
+          "publishedAt": "2026-12-09T17:34:17.000Z",
+          "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25299198/STK453_Privacy_A_CVirginia.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+        },
+        {
+          "title": "生成AIを使った映像制作と著作権問題について徹底議論！現代版トキワ荘起業家育成プログラム「第9回アニメーター・漫画家起業セミナー」にDLE代表 小野亮が再度登壇決定！ - www.tv-tokyo.co.jp",
+          "snippet": "生成AIを使った映像制作と著作権問題について徹底議論！現代版トキワ荘起業家育成プログラム「第9回アニメーター・漫画家起業セミナー」にDLE代表 小野亮が再度登壇決定！ www.tv-tokyo.co.jp",
+          "source": "Google ニュース",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE14WEpNNWNYYXRZQk5EN0U0dDltbk4xTy1zYkZ6VG1xcFgzOXI1MFUwM1lXNXZpUmtrMnR1RnZnM2FhdTlLbHNpbEpZd3pIbF9HZGxHZ2toYnNwdnhjbTd2ZE8zaHBFMU9URjR5OExB?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-09T10:20:59.000Z"
+        },
+        {
+          "title": "Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses",
+          "snippet": "Hercules, backed by General Catalyst and a16z, aims to help businesses replace off-the-shelf software with AI-generated custom applications.",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/",
+          "region": "海外",
+          "publishedAt": "2026-12-09T17:00:00.000Z",
+          "image": "https://techcrunch.com/wp-content/uploads/2026/12/hercules-founders.jpg?resize=1200,800"
+        },
+        {
+          "title": "生成AIでSEO記事の依頼は「ほとんど無くなった」…月収100万円を経験したWebライターが語る“ただ書くだけ”では生き残れない理由（みんかぶマガジン）",
+          "snippet": "生成AIでSEO記事の依頼は「ほとんど無くなった」…月収100万円を経験したWebライターが語る“ただ書くだけ”では生き残れない理由（みんかぶマガジン） Yahoo!ニュース",
+          "source": "Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE95clA4UGhpSUU2OU1tb3hsR2trWEcwa21GUDM2bnRfRXNlYXF0Tk9hd3Z0TVhHVFdBMlVzZ1hUd01XcXU3cXFSOGJWcjUxZ2ZQSGNBd20xWjNndUtBb1hmdlRqUkxBVDY2MnFpeG9kZ09xak5abEJkbTM3dkQ4Umc?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-09T10:10:08.000Z"
+        },
+        {
+          "title": "Billionaire investor Chamath Palihapitiya is betting Arizona will be the next AI data center hotspot",
+          "snippet": "Chamath Palihapitiya and Anita Verma-Lallian are betting hundreds of millions on Arizona becoming the next AI infrastructure hub, as power constraints and community opposition threaten data center development across the country.",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/09/billionaire-investor-chamath-palihapitiya-is-betting-arizona-will-be-the-next-ai-data-center-hotspot/",
+          "region": "海外",
+          "publishedAt": "2026-12-09T16:30:00.000Z",
+          "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-1022316902.jpg?resize=1200,675"
+        },
+        {
+          "title": "特集「拡張する生成AI 映像制作イノベーションの現在」連動ウェビナーを開催！（12月17日〜1月中旬）",
+          "snippet": "特集「拡張する生成AI 映像制作イノベーションの現在」連動ウェビナーを開催！（12月17日〜1月中旬） VIDEO SALON",
+          "source": "VIDEO SALON",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9YQVBJbDV1RWtTTUxfY1JTMy16TmZWWG9lNnc4SGc4MFJpNWZGa1F5cDRFR3dha1dpd0ZXYW9zUzBJSFZPdEwzdGJxZE45UQ?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-09T09:17:01.000Z"
+        },
+        {
+          "title": "AgentPhone raises $4.5M to give AI agents their own phone numbers",
+          "snippet": "The YC-backed startup lets AI agents sign themselves up for phone numbers and communicate across multiple messaging platforms.",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/09/agentphone-raises-4-5m-to-give-ai-agents-their-own-phone-numbers/",
+          "region": "海外",
+          "publishedAt": "2026-12-09T15:25:26.000Z",
+          "image": "https://techcrunch.com/wp-content/uploads/2026/12/agentphone.png?resize=1200,630"
+        },
+        {
+          "title": "東大、生成AI教育のリーダー育成プログラム…第3期募集",
+          "snippet": "東大、生成AI教育のリーダー育成プログラム…第3期募集 リセマム",
+          "source": "リセマム",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE95cUttTXN1M241OUFuOEdtcFBITHlPWXJMWWEyYkZ2MUtWY2licjNoMkg0NW1wb0phWkI3Q0tWQXBDZmtRdENWYmtmSVNLR0lFazZEZ01zLWlIckZsRnBwQnotMGpYUQ?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-09T08:45:03.000Z"
+        },
+        {
+          "title": "Google launches Gemini minis, cute assistants like Dots and Muse meant to help you with work",
+          "snippet": "Google has launched its own breed of cute little AI helpers.",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/09/google-launches-gemini-minis-cute-assistants-like-dots-and-muse-meant-to-help-you-with-work/",
+          "region": "海外",
+          "publishedAt": "2026-12-09T14:30:00.000Z",
+          "image": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-08-at-4.09.26-PM.png?resize=1200,752"
+        },
+        {
+          "title": "東大、生成AI教育のリーダー育成プログラム…第3期募集 1枚目の写真・画像",
+          "snippet": "東大、生成AI教育のリーダー育成プログラム…第3期募集 1枚目の写真・画像 リセマム",
+          "source": "リセマム",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9DNF80TV9NVnBPLUR4U3B1RXVvYkdFNmRaRXpQTzFNekFiWEdDa2tKd2p6U1V6Q0ZMVnFyVG5OSmZ0eXpKalZsM2dRVElVS0p3U2R4OG90R3AzUVM0ZXRiYy1wYlFmZVhBMkpBN1k3Y0lsMEU?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-09T08:45:03.000Z"
+        },
+        {
+          "title": "Google is rolling out its Gemini AI agent for work",
+          "snippet": "Google is now globally rolling out the Gemini agent, a work-focused AI agent that can accomplish tasks inside Google Workspace products and other connected services like Slack, and it's also announcing that people will be able to make specialized \"Minis\" AI agents for individual or team use. The Gem",
+          "source": "The Verge",
+          "url": "https://www.theverge.com/tech/1052532/google-gemini-ai-agent-work-minis",
+          "region": "海外",
+          "publishedAt": "2026-12-09T14:30:00.000Z",
+          "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STK255_Google_Gemini_B_474198.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+        },
+        {
+          "title": "富士通CTO、国産CPU「モナカ」は「断トツでNo.1」と自信――NVIDIAやArmにも“強気な姿勢”のワケ",
+          "snippet": "富士通の国産CPU「モナカ」の性能について、同社CTOは「断トツでNo.1」と自信を見せた。NVIDIAなどの他社CPUに対しても強気だ。CPU事業にかける富士通の覚悟とは。",
+          "source": "ITmedia AI+",
+          "url": "https://www.itmedia.co.jp/business/articles/2612/09/news064.html",
+          "region": "国内",
+          "publishedAt": "2026-12-09T08:10:00.000Z",
+          "image": "https://image.itmedia.co.jp/business/articles/2612/09/cover_news064.jpg"
+        },
+        {
+          "title": "This tiny pink gadget from Amazon listened to my conversations for four days, and everyone else’s, too",
+          "snippet": "Amazon's Bee Eclipse is an always-on AI device that continues a troubling onslaught of gadgets that threaten privacy.",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/09/nobody-likes-my-pretty-pink-surveillance-device/",
+          "region": "海外",
+          "publishedAt": "2026-12-09T14:00:00.000Z",
+          "image": "https://techcrunch.com/wp-content/uploads/2026/12/amazon-bee.jpeg?resize=1200,675"
+        }
+      ]
+    },
+    {
+      "id": "markets",
+      "name": "株価・マーケット",
+      "candidates": [
+        {
+          "title": "(株)レイヤード【634A】：株価・株式情報（夜間PTS含む）",
+          "snippet": "(株)レイヤード【634A】：株価・株式情報（夜間PTS含む） Yahoo!ファイナンス",
+          "source": "Yahoo!ファイナンス",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5rQ3Y1SVo5dlQzX1lzV19TQzFxczhhNlhEUTdsTm81VnByV013UTRjS1p6SFdXSHpNWEFFOVRpeTl2VTVERVZ4UmF5OW5Zc0dvcnc?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-09T19:00:53.000Z"
+        },
+        {
+          "title": "Dell Technologies Inc. Cl C stock rises Wednesday, outperforms market",
+          "snippet": "Dell Technologies Inc. Cl C stock rises Wednesday, outperforms market MarketWatch",
+          "source": "MarketWatch",
+          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQZF82SjdtTmp2UWpLVnNTVmJuZ19XVldiTFJNa19MYjFpSmhFZXZmZkd5ODd6djRTZzRINGVicld6ZUdlOFhIRlFjUDUxbHYtMVc0b3RsbE1NMGdXU2RqWDh6R2VqSmVsWFliWE9iM2FJZV8tR3A3d3dFdHJkb2cwUlMtZjlQeERmTnJDUVdWd2prU0dfYnNjSXNDV3V3QkpFNmx4N0N2Q0EwNWI0V3JybDU0TVpkNVdoY3ppX2ZRQ05wTm5mSThCenlnN1hHQ09OeDNLRXhYc0E5YW9hckE?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-09T21:34:00.000Z"
+        },
+        {
+          "title": "森ヒルズリート投資法人【3234】：株価・株式情報（夜間PTS含む）",
+          "snippet": "森ヒルズリート投資法人【3234】：株価・株式情報（夜間PTS含む） Yahoo!ファイナンス",
+          "source": "Yahoo!ファイナンス",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1aMG5TRzBJSTNndzNBMldiTWJwMnhFREk1TFFDSEhhZlJTNUNOalUxRUwyMHRjWWVITGk0VmxLWERxOTBKa1FGby1xODNRZ0VzWFE?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-09T18:48:16.000Z"
+        },
+        {
+          "title": "S&P 500 finishes about flat after Fed raises rates, flags more hikes",
+          "snippet": "S&P 500 finishes about flat after Fed raises rates, flags more hikes Reuters",
+          "source": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSTRFRWFSYVBlV1VoQndJRlUyZ3dQc1o0SzdXNWN2VDZpeUZzR3BTd3otODN3MkVzMV9pNk16b1RrSlJhQi1WdWxza29RRngzWUQ4SHlzMWxkcWhxc1E2NktETjQ0RTVqM1d4VUF1eDVmYVU5NFlnR2dZalEyQ0k5RWh5eDFjcWJ0eTVWaEZBNVQtdW1rSlpnWWxUNGc?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-09T21:02:59.000Z"
+        },
+        {
+          "title": "産業ファンド投資法人【3249】：株価・株式情報（夜間PTS含む）",
+          "snippet": "産業ファンド投資法人【3249】：株価・株式情報（夜間PTS含む） Yahoo!ファイナンス",
+          "source": "Yahoo!ファイナンス",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE56YkRwMzdJVGpBX0xyTmFqNHhOWlh1UkpKeXZCQk92d3JEelR4MzVUeFlnM2N5bkJ3TkFaWVZVdGpfdXhGdnIyMC0xN0N5el95cHc?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-09T18:38:25.000Z"
+        },
+        {
+          "title": "S&P 500 Falls Before Fed Despite Nvidia’s Rebound: Markets Wrap",
+          "snippet": "S&P 500 Falls Before Fed Despite Nvidia’s Rebound: Markets Wrap Bloomberg",
+          "source": "Bloomberg",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOcVg1NDdHUlE5TlFVZ3VmbFIySHQycGUwN2ZEdlRrNEVjZEpmNUhqbFRWeUlCQWZMU3RCNC1uM0IxdTVGNzF5X1dybGJNNWhiVURDODdSMzVDbHQtSHRjczF3WG5pdkVDUGV4cUJRa05ONllLZDB3RVNOdHpSLTdLelEtN3ZyMFQ2cV84Z1VIWHo5U0JT?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-09T20:25:32.000Z"
+        },
+        {
+          "title": "アップル【AAPL】：株価・株式情報",
+          "snippet": "アップル【AAPL】：株価・株式情報 Yahoo!ファイナンス",
+          "source": "Yahoo!ファイナンス",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5zdy1BbWVMbngtc25KdnZTclVZbTFNZ1h4dVZCeTZ6c2pUM1k2SVFzZTdiaHZqTFFKZ1pvcUFrdjlhMUVjYXRLLWdjTmZ5Y28?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-09T18:34:05.000Z"
+        },
+        {
+          "title": "Rivian Just Lost Nearly $800 Million in Market Value in a Day Despite Unveiling a Robotaxi Built for Uber. Here’s What It Means for a 65-Year-Old With $100,000 in Rivian",
+          "snippet": "Rivian Just Lost Nearly $800 Million in Market Value in a Day Despite Unveiling a Robotaxi Built for Uber. Here’s What It Means for a 65-Year-Old With $100,000 in Rivian Yahoo Finance",
+          "source": "Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNcW1KOTBVZWxlbmgtbEZNMl9mdkhFTFlqUzAta1ZiQmljS3pRV2ppMWRkZm9IaHVuOWwxaHh4QnE4aHNmNUVBNXFoUDdYZS1WeWNCZ3dDQm5tb0lGZ3ZlWDJGZVcwc1RXRVh5QTJTOFd2b2IyMExaWm1RaWxGMjRoUHNjRUwybUYzeF9FeFdyeHdOWFQySlFr?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-09T19:55:32.000Z"
+        },
+        {
+          "title": "ＧＬＰ投資法人【3281】：株価・株式情報（夜間PTS含む）",
+          "snippet": "ＧＬＰ投資法人【3281】：株価・株式情報（夜間PTS含む） Yahoo!ファイナンス",
+          "source": "Yahoo!ファイナンス",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9PZnBfcWZGUGhaRkNuQVJJVGFGYVJRWUVUZTJ1dk9WOGp0eERlTEt4Tlc3MEJwb0w0Nzc2REpDMV8wTDlUZ0tpbHFfaFFRWkRQeFE?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-09T18:17:42.000Z"
+        },
+        {
+          "title": "Stock Market Today, December 9, 2026: Fed Raises Rates to 4.00%–4.25% and Stocks Slip as Warsh Speaks",
+          "snippet": "Stock Market Today, December 9, 2026: Fed Raises Rates to 4.00%–4.25% and Stocks Slip as Warsh Speaks Eurasia Business News",
+          "source": "Eurasia Business News",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQTVVseUhnX2J5WTNWa2dRTndBZHJhaVBrTEJqaTJkclF6cXBwUllNNTd5MlZhYmJJbEk5MnlDOUFnNERqRENPOW5kZXhQVExWS3gyRUdqVjIxMzhsTGhkZGw3T2R1TXlaUHRZeXVaOTJjSTkzdWJ5S3RvbUZHS1VPckZqempiUmRPS2FEZzZwMTNCUzhfbGhZZnR4Sk81ZFVhMnJETHU0cll6UVNZNVVSUTZVa2lDUk9pY0hwLVRhRHBieThHV1ozbndicU1hR2p3Q2QyOHJ3MA?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-09T19:54:17.000Z"
+        },
+        {
+          "title": "米アポロ、社長報酬の過半を株価連動に 株価8割高が条件",
+          "snippet": "米アポロ、社長報酬の過半を株価連動に 株価8割高が条件 日本経済新聞",
+          "source": "日本経済新聞",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5kQ0Z0ZWtTcEJXOWFnUG9kczdUY1VlMHFnNHplUkp1VmJOV2h6U0l2dmlZSUQ1ZkZqZUVQUkN1T2dFM1FLWXRZZkc1U3BLazNnYjE3eURVVk96elpaamFSV3Z4M0ZWQ2tQYWdOQQ?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-09T18:07:26.000Z"
+        },
+        {
+          "title": "Bitcoin races back above $50,000, with Strategy, Coinbase, and Robinhood leading the stock market",
+          "snippet": "Bitcoin races back above $50,000, with Strategy, Coinbase, and Robinhood leading the stock market Yahoo Finance",
+          "source": "Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPR2wyeG1CNGE2azUtUmhCbVF0Wm01Z2JhckVRbGZ3cmIzVDRqT0g1Wl9hTG0xbWl3R05OM0ZmLUFjM2dmMHh6NWVHdWVIZ3lFUnZ0S2V5Y0VKMlJkUTYtZDBPMFlsaUpMUjJ5bkRLQ1Q0X3hXSjNyMVVSVVd4ZjU5TVFYcTNsVlFCR1FPS0RNWm5feEtLRnRWR1FDNTktSWtwYWRBYm5DN1NPYmhEYlBDZkhrQWJSUlpHTHBVNW1jTVhPYTFHYko4V0d1R19QUzZTUml4bVZ3dGVUdWVlNVNUMzE1SQ?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-09T19:48:48.000Z"
+        },
+        {
+          "title": "(NEXT FUNDS)日経平均レバレッジ上場投信【1570】：株価・株式情報（夜間PTS含む）",
+          "snippet": "(NEXT FUNDS)日経平均レバレッジ上場投信【1570】：株価・株式情報（夜間PTS含む） Yahoo!ファイナンス",
+          "source": "Yahoo!ファイナンス",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBoSXJOa2dkbWprTUdFYWNqMS1TUks2aF82bXFUblhxcThHSmY3S1I0cWJWeWlqc3QyalZoM3pUMFRpZVhQa3FidUcweFVhUFplRFE?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-09T18:01:59.000Z"
+        },
+        {
+          "title": "Make Holiday Gifting Easy with Custom Baskets from The Stock Market",
+          "snippet": "Make Holiday Gifting Easy with Custom Baskets from The Stock Market WLUK",
+          "source": "WLUK",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOWG5hSlNwNUZQbElBUTNaQUhxQnVyRlAxRWNOM3Y2ZjdhR3AwWVZBX19LSzlWd2c2bFBsRElORFNBMWJXYjRvNDVWNXhXbUJaSUpFSkZUMnFHcFZlNkZFNjgtamVPT1JpWXNlS0ZzMlIydVNidmhFd3VXYWxIbTcxeXVVMVhveWZ4WDQ2M2dmNloxZUJnM0lVWnBPdHhwenp4VGx1Z2FONlZEdU54dXhzQ1JaclhMb28?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-09T18:54:59.000Z"
+        },
+        {
+          "title": "インヴィンシブル投資法人【8963】：株価・株式情報（夜間PTS含む）",
+          "snippet": "インヴィンシブル投資法人【8963】：株価・株式情報（夜間PTS含む） Yahoo!ファイナンス",
+          "source": "Yahoo!ファイナンス",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE40V0tpa0t5VDZKQ1h5U0xUMVo4OEdWV1BNVVBLRHBVek5jZkRPMGhTVXIzNkRRZk1NeVVGSThLdGhYNGQ5RVYzRVFEa0FhQ1dGWkE?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-09T17:34:05.000Z"
+        },
+        {
+          "title": "AVGO Stock Faces High Earnings Bar, Says Market Strategist Seeking Clarity On Google, Nvidia Impact",
+          "snippet": "AVGO Stock Faces High Earnings Bar, Says Market Strategist Seeking Clarity On Google, Nvidia Impact Yahoo Finance",
+          "source": "Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUXlzMW15bXJhTXhweVF5eXhHME5RaDNSaVBOT2JsMGotcGJzZXJKdkpCM2JaWjJBRk5OSUxMUldkM0tMMEtIbl9WRUFtTGNoaGVuTjJobFBXOEVWLXdYaGFTTEdORnpuOUdqS3JQNmQxNUttcVdUUFFnVGlnRGgwNjBRZjVmMnpnc25La2V5QXBVdTZ4RTlvaVZ2VQ?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-09T18:33:32.000Z"
+        },
+        {
+          "title": "(株)ＫＯＭＰＥＩＴＯ【618A】：株価・株式情報（夜間PTS含む）",
+          "snippet": "(株)ＫＯＭＰＥＩＴＯ【618A】：株価・株式情報（夜間PTS含む） Yahoo!ファイナンス",
+          "source": "Yahoo!ファイナンス",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBTLVI1T3BBTU9kb3oyODZOZ3RoVWNKR29qeXFlNWpuZHZETjhrdGt5SjJUSTF1SnVqTTJwMXJrUG5EX0JIalhGOXpLUnkzRkFNSnc?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-09T17:30:19.000Z"
+        },
+        {
+          "title": "Stock Market Midday, Dec. 9: Investors Await Fed Rate Decision and Chewy Soars Almost 30%",
+          "snippet": "Stock Market Midday, Dec. 9: Investors Await Fed Rate Decision and Chewy Soars Almost 30% Yahoo Finance",
+          "source": "Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQWEFsYmhNbXU3TmtmSGdFLUtWZjAyMjFwZWE0VmJ0amlfWUItRDRaUmNxNmJrX1VheU9QN052Sjdlcks4TjgyUE52bEZmX3pZbkp0eDE5RjRndkR3VjdKMkg1d2gyZURFTE5pNm1OcnhUT1BVWkZhLXBVeG1TYk11YVZuQlpuQ1gtdi1ZZzA2WU5wc0c4?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-09T17:36:49.000Z"
+        },
+        {
+          "title": "(株)ジョイフル【9942】：株価・株式情報",
+          "snippet": "(株)ジョイフル【9942】：株価・株式情報 Yahoo!ファイナンス",
+          "source": "Yahoo!ファイナンス",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBTNDQ2RmF6THdhVThfdWRNaV81NFFNRHZSdlZ1U2ZBRHRiZkxNZEhVRE9vazZpWExhVGlGYTR6OHd3LUY1cjM4S2tpWlRmNU4xWFE?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-09T17:29:56.000Z"
+        },
+        {
+          "title": "Is the ‘boring’ British stock market finally having the last laugh?",
+          "snippet": "Is the ‘boring’ British stock market finally having the last laugh? Yahoo Finance UK",
+          "source": "Yahoo Finance UK",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPa0tnV2VYY1VpOTZPdWhZeExKZEhzRWs0V2NONkdtU1dQUktmaEtBdzBuOGY4VGFUQ19sTmNPaEc3WDdTWks4Q3RKdjNoZ0VrY3pkSjdUdWtvSGRQZ2xmR0tEYUNrY3hzSkdRa1Jjb1NNVTJNcUJkTkE0NF80Q1k3U0lFRW1yQnlyOU9QYg?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-09T17:02:00.000Z"
+        },
+        {
+          "title": "日本ビルファンド投資法人【8951】：株価・株式情報（夜間PTS含む）",
+          "snippet": "日本ビルファンド投資法人【8951】：株価・株式情報（夜間PTS含む） Yahoo!ファイナンス",
+          "source": "Yahoo!ファイナンス",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1NSlBNYTNSb1FmLVNRRkkzTV96WElwcEV0NU8teklFQ2hTeVNKNW8tc0w5THdIT296TWQ5d2F4SlY0djVGcE9pRENPYS1XbGFRbXc?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-09T17:29:04.000Z"
+        },
+        {
+          "title": "Stock Market News for Dec 9, 2026",
+          "snippet": "Stock Market News for Dec 9, 2026 Yahoo Finance",
+          "source": "Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOX0ZGaHFkMmNnN3d1dHdWY1ZXZ2M5cDV1dVZLLWxQWmd5a1ZhNDlpX09aZk1CQW12UWtpOW9vb2lwaGYzMWl1VVo2MTZJZ0RCeUFuanBTb3E4dHVDS2NVUkVYMU1obmZHOUNyVGhFRGZ3TlJjRWM2STY2czdBRnVQbXZSZ0FzZzd4NlVQTUUtSi1Cdw?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-09T14:11:00.000Z"
+        },
+        {
+          "title": "カナディアン・ソーラー・インフラ投資法人【9284】：株価・株式情報（夜間PTS含む）",
+          "snippet": "カナディアン・ソーラー・インフラ投資法人【9284】：株価・株式情報（夜間PTS含む） Yahoo!ファイナンス",
+          "source": "Yahoo!ファイナンス",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE82VVZ2bkZYRmdKRVctOFZOQWl1dkIyaHJtRDBLWHNQdzNXTmFYLUVuRUtfNjVWdVVhS3BXQzRwYXkyT1RDeEpMSmRDRkdJU2d3NXc?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-09T16:57:26.000Z"
+        },
+        {
+          "title": "Jim Cramer's top 10 things to watch in the stock market Wednesday",
+          "snippet": "Jim Cramer's top 10 things to watch in the stock market Wednesday CNBC",
+          "source": "CNBC",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPYi11OHNYOEtnRGZoWi0wclA4SlAtT2pwX2c0cjdxQ2N3NlhTcU1VVWE5NTV6dUx2dzJnaVlMaTVMUVkzclMza1NOOS0wdFFJd3FEZVV4ZTlKMVhvTTJrMFR1V1k0YmtjWlF6aVZOdGUxYnIwbmI0NE5XdEFQMVk1SlEta0t4VkJoU3lzclMzcWFFaWxlVDJId2pKdnhSd3dFZ3RaVDJ5OXg4aXFVczJZam9JY2duUQ?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-09T13:49:41.000Z"
+        },
+        {
+          "title": "(NEXT FUNDS) 日経ダブルインバース上場投信【1357】：株価・株式情報（夜間PTS含む）",
+          "snippet": "(NEXT FUNDS) 日経ダブルインバース上場投信【1357】：株価・株式情報（夜間PTS含む） Yahoo!ファイナンス",
+          "source": "Yahoo!ファイナンス",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1rcjVpV2ZEM1VtNnlBVk9SN0ZSOGkyMTI2WFlKejY4RS1LUm5CUVpFaS1YNUNMd2JSYkVCbzdMRjRIZE8xcHQ0XzdyRE5TT0hIaWc?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-09T16:39:34.000Z"
+        },
+        {
+          "title": "Stock Market Today: Major Index Futures Tick Lower as Investors Await Fed’s Decision on Interest Rates; Nvidia Shares Rebound",
+          "snippet": "Stock Market Today: Major Index Futures Tick Lower as Investors Await Fed’s Decision on Interest Rates; Nvidia Shares Rebound Yahoo Finance",
+          "source": "Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOa0lDcVpjX0I4VkphSXFQSTJqOWgza0NDRXByQWpKSUNDOWFjMG5sa2hWbnBDTUU4QUd2QjZNS3B3SkNESnpYSkluUS1IOVZMV2Nnc1RVTXBCRmZGRzMxNGtpTVVsRnFNUXVnRVltcHlPc05jcHRDdllLSlpfUk00ZW5MOGJuSTRsUWJkRzJMcFA2bFBaQXFpVHlDRQ?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-09T13:20:57.000Z"
+        },
+        {
+          "title": "クラサスケミカル(株)【646A】：株価・株式情報（夜間PTS含む）",
+          "snippet": "クラサスケミカル(株)【646A】：株価・株式情報（夜間PTS含む） Yahoo!ファイナンス",
+          "source": "Yahoo!ファイナンス",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE44LUVXTWV3RVAxeTNQUzUzbWNjUVdocDRmVXAxWGJsck9pWE9VeEZsWHpEU2lLcnkxakVZWVJLRWw1am5zOWMyZnFmMFlWT3BzU2c?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-09T16:39:34.000Z"
+        },
+        {
+          "title": "US Stock Market Today: S&P 500 Futures Slip As Traders Brace For Fed Hike",
+          "snippet": "US Stock Market Today: S&P 500 Futures Slip As Traders Brace For Fed Hike Yahoo Finance",
+          "source": "Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNYm52RlJ0WWZIT3dBbHI3NTBHbHhzam5SMFhWT3dtTE9JY0h3WWRPclk0ZTEySjNFbXNlUUlEWkI0ZFJKTkQ1emJsVmt4M3lrVnNxX29oWDdHUWY2UW1VM2ZmcnVCUElZVnYzSmk5ejVZTVRTZUN6X08zZTA5SUxPM2dCUGVYaHJsRjdHVnd1dzJsUQ?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-09T13:13:35.000Z"
+        },
+        {
+          "title": "日本都市ファンド投資法人【8953】：株価・株式情報（夜間PTS含む）",
+          "snippet": "日本都市ファンド投資法人【8953】：株価・株式情報（夜間PTS含む） Yahoo!ファイナンス",
+          "source": "Yahoo!ファイナンス",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9SLXlIcGVaeWRvRTRnNGh1WVBnRkM5Zld1WFFzNXZjdWF5a1YyZWFITVBDT1BSZGJHWWFEMjc3TU14REZYcXN6M0UwRTctMFNXYWc?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-09T16:39:01.000Z"
+        },
+        {
+          "title": "Dow Jones Futures Fall; Trump Makes This Demand With Fed Rate Hike Ahead",
+          "snippet": "Dow Jones Futures Fall; Trump Makes This Demand With Fed Rate Hike Ahead Investor's Business Daily",
+          "source": "Investor's Business Daily",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNMms3S1FVUUp2ZUZGWUw1S2k3aE9WSnBsMjA2SmtNTndaYnFBWWdJaFo1amkxZGhEbDBha3JtazVDNmVBOXBDRVNRSG8xUS1pMGdLWW5HR1pHMHpxWHBCSU1CYjA5OGY3OURlVTQ5aXRpT3lKOWRQYWM2RUdxaHJMOWE0RmROcWZBOFRXNGFNdW9Pcnd4S2t2WVJKQTN3MEEyX2xUUzdaTndxemx5bnM1VUFabkxzYkk?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-09T13:10:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "crime",
+      "name": "犯罪・事件",
+      "candidates": [
+        {
+          "title": "岐阜の自衛隊射撃場3人死傷事件の裁判 起訴後に被告の精神鑑定を行った医師が出廷 高校3年から統合失調症の前兆が現れたと証言 「健常な精神機能は作用していない」（CBCテレビ）",
+          "snippet": "岐阜の自衛隊射撃場3人死傷事件の裁判 起訴後に被告の精神鑑定を行った医師が出廷 高校3年から統合失調症の前兆が現れたと証言 「健常な精神機能は作用していない」（CBCテレビ） Yahoo!ニュース",
+          "source": "Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5aaE01M2FiRTlJZHRlbkNHb0taZE1XVVROYzBic1BFZVl3Ry1raWszWkNlcjVMa3oxOVJ4U1c4QjZSeGhVQWE3d0pBbktWaE5GejRteUFDYV9YNkJYSTlqRnBRajNXZ25sakJaTWlwdmZ4RWJUNUFvcFVhR1otYkE?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-09T21:39:11.000Z"
+        },
+        {
+          "title": "Man arrested, charged with murder for fatal shooting of woman",
+          "snippet": "Man arrested, charged with murder for fatal shooting of woman KSDK",
+          "source": "KSDK",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPaUtwbk40dUxrQVNvZFFUNUdOTXppUl9oVldQNFowaTB2R3hMMG1iRXlCenA4M3E3Qnp0R1VqemtCcjhuMFZzaFZEak9uOTdNMjU3S3ZzZVV1Y3p2STgtdEp4eF9BeDRWRzd6RnVDMUItbUw4QTFidjNISTh3TkgxOEZhMDU2b19VbWFtclVvTlFnbHZTYW1zM29xSnNJVWFNd3NoYUpnSWlSdUZ4a19Da0FJQkRpRFhzQjJ5bjhiOUg2RWdpYzZLTUE1bzlUM1BlNWk2dnJnYw?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-09T21:36:12.000Z"
+        },
+        {
+          "title": "金沢の特殊詐欺、週1000万円「ノルマ」か 達成者は報酬10万円以上上乗せ グループ「経費管理役」再逮捕 窃盗容疑",
+          "snippet": "金沢の特殊詐欺、週1000万円「ノルマ」か 達成者は報酬10万円以上上乗せ グループ「経費管理役」再逮捕 窃盗容疑 北國新聞",
+          "source": "北國新聞",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBEQWF1eDBXd3NIYXF1T09LVzFlNExhWGE0bHBUbnhuRWZxNUlJZU8tTEhEdHZwRHM3aVJIel9ZcTFhMHpfUGtBOUJYX0hvcHJ2YlB2cG9CZw?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-09T21:20:00.000Z"
+        },
+        {
+          "title": "Court records identify teen arrested, charged with murder in Las Vegas shooting",
+          "snippet": "Court records identify teen arrested, charged with murder in Las Vegas shooting KLAS 8 News Now",
+          "source": "KLAS 8 News Now",
+          "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPU2IwajNsZ1RlSUlIY0tmYWdhaFE0RzNrSGMwQzFJcnVkdkVsZERiU1FIb1lhT0V3azZKMFJObUktMFdmbkxoWEI2cHB3czExZmdjd25yZmNRQWdvQ2tkdUVzanRsS2dFTTZEdjZsc0VvUXB4ZUVKWFhWeXY3ZnRBX3VBVk1jdVVmYlBpTjVvUExPN2FNXzFORV9JVzJLc0J6Y1RjT0Q3NmhXVXoxclQxdXpsNlVHWDhMX2ItT2s3M1pVSXVnSzk0aXlnc1NpdEhNb1BXdVVRYjBkejY4b3ZQZmJ1RVd1Y1k0TEdCd21BVjbSAbQBQVVfeXFMUFhCX1h4UF9NTGdIYV9FR1F4X3dienYtTGhJcnYzQjNlMm1ZYUl3dlZ2OHgxN0FBN05RRmZWQk9IQnFLN2dVR2FaODNjdWRmbzk3bTk2WXRsZDVqam5JcC1mMUVucU1JOTFjM3FkQWx0T2hBNHp6amxNNkpMNUxpaTBRUUpSZ1BHRExQVmZyZV8yc3FWTU5ma0Z6Mm9ldEc4RlQzRExNeDJBQldLMzRGV25lTXkz?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-09T21:04:23.000Z"
+        },
+        {
+          "title": "Ｍ―１出場芸人は特殊詐欺事件の〝実行犯〟だった！ 月収１０００円以下で金欠か（東スポWEB）",
+          "snippet": "Ｍ―１出場芸人は特殊詐欺事件の〝実行犯〟だった！ 月収１０００円以下で金欠か（東スポWEB） Yahoo!ニュース",
+          "source": "Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB1blhma21kZlFhT0Y4LUd0UkpCem9QSWtudnBsZ1pJaVhtU05wUFBKeHBxcG1lTjlheDdLUUE4MXlCQWdGZ3Znc29CYkl6VmhaTVdXZkF4eGJjTjJ3MkFzMDdscW9DajhYVzdneGFkUjFPNFRRVjVUeWMtWlhqckE?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-09T21:17:31.000Z"
+        },
+        {
+          "title": "Carpinteria man arrested in connection with Santa Ynez burglary",
+          "snippet": "Carpinteria man arrested in connection with Santa Ynez burglary Santa Maria Times",
+          "source": "Santa Maria Times",
+          "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQWDNiQ1NJUlpVTzVpdEdQZEZPYnBXZXcxaE5BbXh4Q0lBTTFIM0tyZ09PTlJ6WDdEcm43SVd0cXRBLUxJX0dXQ1lGaWhadE1jbk5VOXpUaXdycnpNQkNleloyR1FvNkRNQVY3MXBRSU9jbXZlYnFnZFB1dExCdTh1aTJJd184QlROTWlmZW9Ocy1BU3VGWW92UEQ1U3JvY1BJWnRqMFQtN0xUZ090SjIzQnRHcUdSNXF4SkVpa0VoRUV1WGU2LTR3amhCWXJtenBVaGxMWEw3N2RBblRQX2JGNV96VjduekVjWFJScGowOTVheGtBeGNlUmk0WkJyUdIBgwJBVV95cUxOZmUyNkc1MHMyVGNEOWQ5cFJsdE1abEpQWVpSTlIxLTdWMXA5S2FMcjhpY2x4THgybXY3SEtUdkhfbGVYbERDMlRreXVlYWV6U2hQa244ZHZPejJjV3NUdWdHU2htOGJSLTRCMzhKT05ZaXNadnJ4Tm9GSTJlTFhmYk83WllYYkRTcWViVGh5SldCMmM0Vy01d1ZvVy1Scm9OMnFULUlsMXc1N2JkVE5uTkxvSy0zdXRzR1pXUE9YNjloeHFYdllJVS14WWhYdDBGVEpmYWpfMXNZQ0NkNEpWaGFkLVpsYm9ySUNwVTI4UE1XS01VLVdtNldoYng2WF9PMzZn?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-09T21:00:00.000Z"
+        },
+        {
+          "title": "覚醒剤の密売疑い、暴力団組員を逮捕 佐賀県警 譲り受けた容疑などで男女9人も逮捕（佐賀新聞）",
+          "snippet": "覚醒剤の密売疑い、暴力団組員を逮捕 佐賀県警 譲り受けた容疑などで男女9人も逮捕（佐賀新聞） Yahoo!ニュース",
+          "source": "Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE15OC04WVhEclExc0V0SG1PZFlrZFhMVlUzalZjdDR5U1RxT3dwTTVpYVkta2NvUGhGNFAzS0FBamVSVkd1MTlJaDl3YlJWeTI5T21QOEdnT0tJZHhhdzVCRHZ1aG1xcHpXVDVYLTJhaDFMZEVqa1NjbjBhVWNmbkE?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-09T21:17:14.000Z"
+        },
+        {
+          "title": "Centre County Man Wanted on Sexual Assault Charges Arrested After Crashing ATV Near Philipsburg",
+          "snippet": "Centre County Man Wanted on Sexual Assault Charges Arrested After Crashing ATV Near Philipsburg StateCollege.com",
+          "source": "StateCollege.com",
+          "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQQWtHU0VKeF8tRHNvYmdBSTE0dklvb2IwRWZOQ0tUUE9GSVFkdHpKUWU2NnpHRnpXUmJ6S3pfbEQwSWljNGUwZlJsNjBVZU1veXpNeVIwaWNkZGpxRUxQODA0S2Y4RzlLWHJYeFV6NjVFMWllOFlGbFdObURucWlWV0xTSExScVFlZHBYcmxiS1pnODlBSTZuQW1paXd6MEg2cS1fcC1JTl9veHhGVXZXak5teU0yZEJjcXc2ckhQYnFiOHlpWEljdlRGRjlIczQyM3Y1bkFnT212QmNfdzJYYlJJZEVFWndaS1JtY05oQQ?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-09T20:59:50.000Z"
+        },
+        {
+          "title": "闇バイトに巻き込まれ逮捕される怖さを疑似体験 福井県立大の准教授がAIノベルゲーム開発、無料公開",
+          "snippet": "闇バイトに巻き込まれ逮捕される怖さを疑似体験 福井県立大の准教授がAIノベルゲーム開発、無料公開 福井新聞社",
+          "source": "福井新聞社",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBmOTM5b3ZtcXAyeTJtX0RIcmdla0pSZXMweU9aa1hlR3pPMktxNzQ5QjZtTWhXSlhsRnRsRWxHdjN1VG9YV0JWV2wyVGVOZ0I0Y0xGZEhIT2FjUzN1ZUE?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-09T21:00:00.000Z"
+        },
+        {
+          "title": "3rd teacher in Virginia school district arrested on child sex charges",
+          "snippet": "3rd teacher in Virginia school district arrested on child sex charges USA Today",
+          "source": "USA Today",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPdFVNN2ZKa3BpRnVFMW5JcktycFhvLVNJeVBneW01ZHJTWGx2ZThOVUxOZHhjaV9DaDdLZzFJMjhBZ3JsckNnLXh0SktTTFpwYy0zaW9oUTFYakJmRUxLLWtYZldEOVlvNlZiVHZfcEl2MTZXb3lvdHdDZmc4Uy1aUENQVVlfT3F0Y2Rydm1JZXlnZ2gxZVdkYUoyQ0s1bmJwbFV6ME5fclpIY25FbUE?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-09T20:42:00.000Z"
+        },
+        {
+          "title": "「ドラマ９ ボーダーズ 警視庁特殊事件対策班」オススメ(テレ東、2026/12/9 26:00 OA)の番組情報ページ",
+          "snippet": "「ドラマ９ ボーダーズ 警視庁特殊事件対策班」オススメ(テレ東、2026/12/9 26:00 OA)の番組情報ページ テレビ東京",
+          "source": "テレビ東京",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQdlNXUDM2UDR3Q0NsQTR5TjB0NkJ2OUlxdE54bDY4cVVJb2FVS3FlUHRBM3RYbHdQMi1xQWRvUzFsb3dYNDJTakU3Vl82dlh2ZXZ4RzhJb3JiUXdGS1RMRlQ5QUZwNm0wTjQ0ZkdaNjV1NjlWWlBUQzROYmM1cXV5UEJlVE9qN1dubHVYVk9FNA?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-09T16:03:23.000Z"
+        },
+        {
+          "title": "Confrontation over cheating led to gunshots and a woman’s arrest in Elk Grove",
+          "snippet": "Confrontation over cheating led to gunshots and a woman’s arrest in Elk Grove Sacramento Bee",
+          "source": "Sacramento Bee",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE02cEdyUG4wVXZ3YkpRcmpPTVlVYzVzSmpfMXQzam50WVI4U01PUksyemJaV25ZM2YzVzNUT0JhUTc5blU2b2ZsTnp4dTJ6dzBQdVYxZXRxT2NrTnBkSDZpa2pJZzBoLTBGbHV0WHNn0gFuQVVfeXFMUFpKRFhmSzVIYVY2ZUtScjVJYnY3b3FRVGlxZXpHSXVXOE1yZVBzX2x3ZEdwZ3I5NXk1YlhvZmdmd0RzV19CRUh2LTVoTGNfdWMwRlR2eDAzRFgzZG93SlduRG40NG9OTkltZlR6RWc?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-09T20:38:59.000Z"
+        },
+        {
+          "title": "大統領が爆発物事件の追及を誓う、ヒズボラ支持者が抗議活動",
+          "snippet": "大統領が爆発物事件の追及を誓う、ヒズボラ支持者が抗議活動 アラブニュース",
+          "source": "アラブニュース",
+          "url": "https://news.google.com/rss/articles/CBMimwNBVV95cUxOeVctMUZEMWlxXzhjbDRLUUw3elIyVFZIWFhHUG9ReklSVUhTZU0wZFl3REM2eFRQb1ZkNnBzUHFya183LUJJM1I2Um0zZmJpOXhZM21uLWVkRUNlbzBQZFBqM2lRU0VvS01fWlVIZHdQQnN6QWxUZUxtNUtPZ2FtN1MtNDR0MjMzYl81Y04yekZNYmM2RlBjTHFobEdZRWtHUXFMejZiN3dmSm53ZFVzRG0tQnFXU1RteGlvNERNMGs5Y1hQTEdyT3FEX3ZLemZoOEkzV0F4WmZIckRYbk5fdmRKYUoxZFZlYXFhWVN6RWF4NEl6SENoSW5UWXNJdng2Q0hwbzJMa051aEo1UGx5RmVOeURiU0VONmtsRW56U0pFcWxpNzVVOVZzcm5BNXZnOWhsU1NLMmxqSlcwdWdIMHpaRERaZFNsZHI2WnA0dm5QMHBIeEhNVEpuS2Q0ZXo1XzBRSVloOVh4YWtGczdLalhnem1wdzBIaEFKSTZaTzFtS0FsVXBST2lRcnY3SE1mSlplUFk3YWhpc2c?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-09T15:09:35.000Z"
+        },
+        {
+          "title": "Police arrest 2 in fatal drive-thru shooting of 59-year-old Popeyes employee in DeKalb County",
+          "snippet": "Police arrest 2 in fatal drive-thru shooting of 59-year-old Popeyes employee in DeKalb County 11Alive.com",
+          "source": "11Alive.com",
+          "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOc3NPaEhvMThzWE1zWFFENVpZY0NCYWRJb2l5dk90bzF4cmdkekpwNzluMklaYXUteENWUm1zS1F2aHpKMC1ERVowRkVCVS1SMU5taHIyeUFKenNrLUczVVVtbzkyNE9PYmZuUHNGOHlyazl0Wi1LS0pYczdzcWxZaEpzNlVzNTZYemRqR3dRVmxIV2V3ckJtRk5aMHYyUVNZeEYyRWs0cEpfS05xdENMby12amVmeUg5QXV5dmxNN0p6MjhkQXNzVWdSLWh0akMxTnFaWEJDU2lMdjJyMXc4VFBIMzJUZFRVVEQ4ci1JZnRTZE9XWXFLOVk2OTZUMlk?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-09T20:30:00.000Z"
+        },
+        {
+          "title": "横浜市青葉区「闇バイト」強盗致死事件 実行役の男に懲役30年の判決 横浜地裁",
+          "snippet": "横浜市青葉区「闇バイト」強盗致死事件 実行役の男に懲役30年の判決 横浜地裁 テレ朝NEWS",
+          "source": "テレ朝NEWS",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5qOG5DUklDOWVjbW8wYzdrRWJIdExkQzBOMlllZmpPVmE0M3F6bzBiSlZ2bElRSkplODFCcldLQVdRcndUMUY0WkRDbzRlZFlSTEwxWUVISEN3WjBZdTB0eWU3SHpwLWxxb3VhUjJzZFZtQQ?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-09T14:41:35.000Z"
+        },
+        {
+          "title": "Suspects arrested in San Jose strong-arm robbery of online seller",
+          "snippet": "Suspects arrested in San Jose strong-arm robbery of online seller CBS News",
+          "source": "CBS News",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOWUhHYmY4d1E2YkI5Nkp4djdncDcwYUhneHFOSGphclFmakRQZUVpSWIxaFVQVWwyZlRwTWV0UXYyU2dMMEhic1g1N0RjNDN3R1FJTGhLTkRMMHM2c3lFR0phYzRLQ0huR3RMTGtZUWFIX0hIM0ZlMkpOQmhUYXFyUzZzSVRhU1M0TXpWYjVFWUZsR2lPa2xlZ2dSdDNXRGJKVHFKaGFiZVNxbTJVYW1vMw?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-09T20:14:15.000Z"
+        },
+        {
+          "title": "広島の歯科医院で発砲事件 院長の谷口雅昭さん（67）が死亡 崔正夫容疑者（85）が発砲後に自ら撃って死亡か 過去に患者として歯科医院を訪問",
+          "snippet": "広島の歯科医院で発砲事件 院長の谷口雅昭さん（67）が死亡 崔正夫容疑者（85）が発砲後に自ら撃って死亡か 過去に患者として歯科医院を訪問 TBS NEWS DIG",
+          "source": "TBS NEWS DIG",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1tclFVanRvLTYyTmNnRC03Vmk5QjBzQjZyZUdwaDhrczlmTUdZU044OFdwZDFoRzlCY1pvckRUeDhuMmpwVlJyR3ZNLW4tWV9qQTBFbFBKUQ?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-09T14:39:22.000Z"
+        },
+        {
+          "title": "Houston crime: Man and woman charged with murder in shooting death of man on METRO bus, police say",
+          "snippet": "Houston crime: Man and woman charged with murder in shooting death of man on METRO bus, police say ABC13 Houston",
+          "source": "ABC13 Houston",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQU2NHWFV0dUx6QVYybVhBYndNYkdXN0psXzlYUkNwczItQmJVZ0UyWUZZYXczTzh3OUk5eEZGb0N2eUVORWtoQ2dDMmRHdlVsbU1uRTFhVUI4NFZucjNGS2dPOVQwVWdEU3pMTUJwNTFtcTNoamdaLUwtZXpmNkFQeWJTdUZjY1N1NHlPaUJucVg5eWhOMGtNc3hMMVlDZmNjTXVZZFkyTkRIZEJC?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-09T20:12:40.000Z"
+        },
+        {
+          "title": "今井記者拘束事件でシンポジウム 報道の自由と連帯を考える 東大で",
+          "snippet": "今井記者拘束事件でシンポジウム 報道の自由と連帯を考える 東大で 朝日新聞",
+          "source": "朝日新聞",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1oY0Njc0RSTHA1RUhHcGc2ek8zUWJHLWxON2dLZXNBLWhNdzBQSEZvOEh6RnMyTjkzZ0hHNXVEVDJIb3l6cXRkWEtLX0gtWEEtU1VaVjJOWXBCQXhVbl9WYzl0YWRlUEk?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-09T13:00:00.000Z"
+        },
+        {
+          "title": "Winston-Salem man arrested for allegedly stealing steaks from Walmart, then trying to hit deputy with his car",
+          "snippet": "Winston-Salem man arrested for allegedly stealing steaks from Walmart, then trying to hit deputy with his car wfmynews2.com",
+          "source": "wfmynews2.com",
+          "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxPLXNOSUc2Vjh2ckNwcXFQcGhYT2ozSm9zVHVLbV9xTlRJemkyaGhzdU1UQ0h2Skt0cnExWEMwM0hCSHRtM3JCYU5fZHRnbmpwd3pHSUowZjROcHZVRFZZbWg1dnRGS3kxODlKRFlWSFBHSlY5cGdEYWwwTFVvSXAyWXlPdlBRcVhiODk3ZmNsd0NSS3ZJamM0R1lYbzJVci1ITkplcW9NWTdHQkEzMUhPSV9hU0wzNk1xU0FLYTk2TjNOaW5XaDNrZUpPZVpPaEZBR2RYeGF6VlBPMTVPQ3h1a1RrRGwxWmdFaUhyZnpyRmw2NExHN1NPSFY0YTRjZGgwZXdxdFNDQk02UWt4NnFtT1ZlN3d4TklpTUdwcXdB?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-09T20:12:00.000Z"
+        },
+        {
+          "title": "広島の歯科医院での発砲事件、殺害されたのは男性院長…撃ったとみられる患者の男も死亡",
+          "snippet": "広島の歯科医院での発砲事件、殺害されたのは男性院長…撃ったとみられる患者の男も死亡 読売新聞",
+          "source": "読売新聞",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBKTmt6Vnd1V2pDeFZ0UzY0WVd5b2lEY0llcHRpV0p3NDNBLWpYSTQ5TzdKcW9tU1d5QjBKY1p2YWFnbGhuQUxPZFRTVDJTSmNPcHEtX2pDUmwzNTJ6dXRyVzNYdlJkQ3NpZXBzQldoeUxEUQ?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-09T11:55:00.000Z"
+        },
+        {
+          "title": "Frankfort man arrested for possessing and dealing meth after traffic stop",
+          "snippet": "Frankfort man arrested for possessing and dealing meth after traffic stop starcitytv.com",
+          "source": "starcitytv.com",
+          "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOVmhpYjRXVG9oNGFiQ1NxVUJJbHVHeVNkZmJtb0tDRkFkeENMdEoybUVEQzVUQmJXcjhmTzIwX1BxUTZ1a1ZocEZwUXpvUUNVUEFUOU5tZXNjcldxMW1fN0loWUktbDl0QlFqcDhZOGxFb1YycFpBdWg3WnZwSXRieXB0YUNsaEZSaV9ETzE2OU9BQ3BMWklHOV92bUZHTmlpZmhfcllBc18tT0xzTDBkX1p5cV9kbWZ5LWtzLTZ0bDZyS2dsYlBwUXFrWDEwQkhCS21tZFBORGFtSEsyQVRVdW1xR1VXQU1fdkVIWE5XWmRqbEk?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-09T20:07:00.000Z"
+        },
+        {
+          "title": "埼玉の“全裸男“1人死亡9人重軽傷の事件 「殺すつもりなかった」初公判で起訴内容の一部否認 殺人など10の罪",
+          "snippet": "埼玉の“全裸男“1人死亡9人重軽傷の事件 「殺すつもりなかった」初公判で起訴内容の一部否認 殺人など10の罪 Yahoo!ニュース",
+          "source": "Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9fS2dyS19GS0kzSy0zcy1TZVVhVDl2d21INFAxSmpJQXNoV0lwTG5rbVlWM0NYelVSejQtQXhiN1RYVXJqNlMybW1UMDFoa1JiazBmRGNxUFNXSkV2c0JHY05PN1A5NlJ3WjFqZENsQ052c09nMU5NNmRsOHFWcUk?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-09T10:27:24.000Z"
+        },
+        {
+          "title": "Huntsville woman arrested after nearly yearlong sex crime investigation",
+          "snippet": "Huntsville woman arrested after nearly yearlong sex crime investigation rocketcitynow.com",
+          "source": "rocketcitynow.com",
+          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPTlg3SzV1dTA5aUhhLW5VYUM2T0MtSW0wblFYVko1R1puTmZkd1dHM0RqRnJYYUdKZmViSXVndWN3OTRXeE1WNW1uNXBVODlEMDN6WmVxQUxxOU1ydXF4eEhKS3lYU3RYYnk1bWt3SWpaQmZIVVVia3RFQ24wclduNVZSdUZvdC1TYkRiNWR6c2lSUnFzeS0yMWo2dUUxRGtTTWVJQ2ZZakIwMkdTR1Bxblhjb2ljaDFhamlfS2RCUUR4Rk1JNVBvRzFwOW1ZLTNHby1iSGNZSlFfZ0RaOE1oaUtDOEsxTExWREFF?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-09T20:05:20.000Z"
+        },
+        {
+          "title": "宇都宮の会社社長ら再逮捕 マネロン疑いで静岡県警",
+          "snippet": "宇都宮の会社社長ら再逮捕 マネロン疑いで静岡県警 下野新聞社",
+          "source": "下野新聞社",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1lRVhWbmVhekEtdl85QXhIUlVsellKQXRMR0pGMnA3YmFLZW1EQUFFTnVuUEtjMmZ0WmlYUmszY281U040M2R3ZldPVVBmQUVobW9ZT1dxM2tDWGs?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-09T10:23:00.000Z"
+        },
+        {
+          "title": "Rutherford County Sheriff’s Office Conducts Warrant Roundup, Makes 10 Arrests The Rutherford County Sheriff’s Office conducted a countywide Warrant Roundup on Wednesday, December 2, as part of its ongoing efforts to hold wanted individuals accountable and help keep Rutherford County communities safe. In preparation for the operation, the RCSO Warrants division gathered information on individuals with outstanding warrants and developed plans to locate and take them into custody. Four teams were deployed throughout Rutherford County, working to locate individuals and serve outstanding warrants. During the operation, deputies made 41 attempts to serve warrants, resulting in 10 arrests and 19 warrants served. The Warrant Roundup is part of the Rutherford County Sheriff’s Office’s ongoing efforts to locate wanted individuals, serve outstanding warrants, and hold offenders accountable. The Rutherford County Sheriff’s Office will continue conducting proactive enforcement operations to a",
+          "snippet": "Rutherford County Sheriff’s Office Conducts Warrant Roundup, Makes 10 Arrests The Rutherford County Sheriff’s Office conducted a countywide Warrant Roundup on Wednesday, December 2, as part of its ongoing efforts to hold wanted individuals accountable and help keep Rutherford County communities safe",
+          "source": "Facebook",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQakVwU1JMRTdPa3NONmxOa2VDVEVyUlZNOWlrZ2JtSDVJcGVDcC1GaVIzcWo0MjRydkV2NjRpdFRnZ1pXYnhGMkpaZzBZWV9HcFo2elBvczczS3V4dkR0WFEzNGxpNk5DaUNuOEtJNWdOS01TOXNpX0ZJMWZTdlFVVmZfWG9nY1JxSUZQbDc4c1hzZ25QMVpjdnBLcWRoUlFlQ1I1UXV1ZnlMSkhVWGpNdjFscEZaUExQN2ZaZlJhdm5ma0hiMXFOSF8zdGdUOWZ6?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-09T19:48:15.000Z"
+        },
+        {
+          "title": "【社説】突き落とし事件での小池都知事の発言 排他意識、助長に懸念",
+          "snippet": "【社説】突き落とし事件での小池都知事の発言 排他意識、助長に懸念 朝日新聞",
+          "source": "朝日新聞",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE16QnZPMHBFS3ZFYWh2cWM3dkU3TkxRVEs1dGhoT0NHTjk4UURzZGhHQTQ5VVBfYWZiczR5MWR0am5kZnBfbG44czRGZHVsQ01WWExVMm5POVVEamJPUXd0ZjYydXRxaTg?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-09T10:01:00.000Z"
+        },
+        {
+          "title": "Huntsville woman arrested on child sex crime charges after nearly year long investigation",
+          "snippet": "Huntsville woman arrested on child sex crime charges after nearly year long investigation WHNT.com",
+          "source": "WHNT.com",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNeWplU29WTEZQUVJZR2M5TlBjNk9QSTVrckwtRU00LTZpNzRNajBfZmszMGpLQWtpME00WmpOYVEtUzJraFdtM3JPLURHdWFaSjQ5LWxPWmtuQ19yNmJRc3JJUTYwWElTT3ZrbjVyckRKclM2UzRsbUxyM1Y0Z1FZT2J0RFc2eGg4NU9aSnVLZlhKNVpyUnE1NG9VR1BKcURnMExZbENBRF9mX29QOFNyeHR6VmI1emxyRjNzZHlKc2XSAcYBQVVfeXFMT1M4SV9GY0g3cUg1VXliYWlkZUpkU2FVRjdfbWNJLUQyY3BfYUxFWHQ2V1RTZ205NTRUOHpua21jb3JuNmZmSTY5QW5VY3RwMUo5RzhtbW1nUzRxNWFMc0NMZ3drdjdVeFJIemt6UmhSY3VpbE9Ydkt0Qkl2RGdFVXJab3F5Q0JQOTNndTIwX1RQYWI5Q2ZicFBGMTdTRHF4UjlPcUpjWHNnZU1wVTBlMFhXOENrUTRQLTBOdUFkUWxmZUFCOUdR?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-09T19:22:22.000Z"
+        },
+        {
+          "title": "歯科医院で発砲事件 死亡したのは院長 もう1人は韓国籍の85歳容疑者、犯行後に自殺か 広島市",
+          "snippet": "歯科医院で発砲事件 死亡したのは院長 もう1人は韓国籍の85歳容疑者、犯行後に自殺か 広島市 Yahoo!ニュース",
+          "source": "Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1zNGVWT0dBU1dhUTM2OTBnZVpmUkhEbktCejBEeVU0VWJTNF9MMWZZRlZpNHNDbnR4SnQxUmdsckhKbTltLXdpQkJlbVFwUHo0ZWVNcmJORXVYSnRmaFBkQXVEQlozYXV2M0RKZjcwSnZxMGxkcllqc1g4UTQtTjQ?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-09T09:41:18.000Z"
+        },
+        {
+          "title": "Bank robbery suspect arrested after case went cold nearly 20 years later",
+          "snippet": "Bank robbery suspect arrested after case went cold nearly 20 years later WCNC",
+          "source": "WCNC",
+          "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPWjRjSUNjZjBHQnlWUC1WLUxrYlNtYzR0emI1ZnlGckZfS2JaallJYnBGT0pmOWFOWEQ1dzBRdTBQOE82aGxmN0xnMVQ4RC1RY0VuVXRnbHVFTExWU3czdjN3LVNEV1lVSXpxRk5mMHJCOFVyOXhSeHRXMUpaUzNEUDZlbmRUUk1GNUc2Wk5iVGZMb01XOWJ5SkhSZGVvS09aNmx6UHVTal9hd29JRGJPSDVlVF9xU2dmeGxvUWc2VklSRUZzQmdSUm9MajZNbEhnZGNiX25aZTZVWGJDeVUxZnpvTDhnT2Nw?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-09T19:02:00.000Z"
+        }
+      ]
+    }
+  ]
+}
