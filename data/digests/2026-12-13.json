@@ -1,0 +1,1597 @@
+{
+  "date": "2026-12-13",
+  "generatedAt": "2026-12-12T22:04:37.000Z",
+  "headline": [
+    "年明けに食品1339品目が値上げへ。4月の消費減税を前にした駆け込みとの見方。",
+    "米国ではFRBへの政治圧力や銀行株安で不安が続き、日経平均は12日に約2249円の急落。",
+    "ウクライナとロシアが年末年始の停戦案に前向き。米国は上院の予算可決で政府閉鎖を回避。"
+  ],
+  "markets": [
+    {
+      "symbol": "^N225",
+      "name": "日経平均",
+      "price": 57564.61,
+      "change": -2249.4290624999994,
+      "changePercent": -3.7607041720582677
+    },
+    {
+      "symbol": "^GSPC",
+      "name": "S&P 500",
+      "price": 7066.17,
+      "change": 19.600175781250073,
+      "changePercent": 0.27815201254211847
+    },
+    {
+      "symbol": "^IXIC",
+      "name": "NASDAQ",
+      "price": 23587.96,
+      "change": 253.62015624999913,
+      "changePercent": 1.0868966422374713
+    },
+    {
+      "symbol": "^DJI",
+      "name": "NYダウ",
+      "price": 48993.88,
+      "change": -154.70984375000262,
+      "changePercent": -0.3147798222529804
+    },
+    {
+      "symbol": "JPY=X",
+      "name": "ドル円",
+      "price": 161.37,
+      "change": 0.27600585937500455,
+      "changePercent": 0.17133218457174057
+    }
+  ],
+  "categories": [
+    {
+      "id": "economy",
+      "name": "経済",
+      "items": [
+        {
+          "title": "食品24社が年明けに1339品目値上げ、減税前の駆け込みか",
+          "summary": [
+            "食品メーカー24社が、年明け以降に計1339品目を値上げする。",
+            "4月の消費税率引き下げを前に、値上げを前倒しする動きとみられる。",
+            "経済学者の68％は「消費減税の分ほど食品価格は下がらない」とみている。"
+          ],
+          "source": "読売新聞",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9kNFQ2WFNlQlRuSW16bEEzbGx5Q2FNWWtSd2tiUVRkZjRpb0hNQnV6eUdqUEowWVo5Ml9IazZHWkJZYWNjZGF5aGd0dExvTXg4RTJBV2EzZE5pcC1zZVRnYzZ0MVc?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-12T12:00:00.000Z",
+          "insight": {
+            "angle": "影響を受ける人",
+            "what": "年明け以降、食品メーカー24社が計1339品目を値上げする予定だ。4月に消費税率が下がる前に値上げを前倒しする「駆け込み」とみられている。",
+            "why": "消費税率が下がれば、店頭の価格は本来その分だけ安くなるはずです。ところが減税の直後に値上げをすると「減税したのに安くならない」と反発を受けやすくなります。そこで、原材料費などのコスト増を減税前に価格へ転嫁しておこうとする動きが出ていると考えられます。経済学者の多くも、減税分ほどは価格が下がらないとみています。",
+            "points": [
+              {
+                "label": "毎日の食費を払う家庭",
+                "text": "年明けから4月までは、値上げで食費が先に膨らむ可能性がある。食費の変化を家計簿で確かめたい。",
+                "level": "大",
+                "when": "すぐ"
+              },
+              {
+                "label": "子育て・多人数の世帯",
+                "text": "食べる量が多い家庭ほど値上げの負担が重く、減税の恩恵も見込みほど出ない可能性がある。",
+                "level": "中",
+                "when": "数カ月後"
+              },
+              {
+                "label": "食品メーカー・小売店",
+                "text": "消費者の反発で売れ行きが落ちれば、値上げ幅の見直しや特売が増えることも考えられる。",
+                "level": "小",
+                "when": "数カ月後"
+              }
+            ],
+            "watch": "4月の消費税率引き下げの後、店頭価格が実際にどれだけ下がるか。"
+          },
+          "score": {
+            "total": 100,
+            "parts": {
+              "people": 40,
+              "money": 30,
+              "certainty": 10,
+              "outlook": 10,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "消費税率",
+              "meaning": "買い物の代金にかかる税の割合。4月に食品の税率を下げる方向で議論が進んでいる。"
+            },
+            {
+              "word": "駆け込み",
+              "meaning": "制度や価格が変わる前に、急いで動くこと。ここでは減税の前に値上げを済ませること。"
+            },
+            {
+              "word": "転嫁",
+              "meaning": "増えた費用を商品の値段に上乗せして、買う人に負担してもらうこと。"
+            }
+          ]
+        },
+        {
+          "title": "中小企業の軽減税率、特例を縮小へ 利益1億円が上限",
+          "summary": [
+            "中小企業向けの軽減税率の特例措置を、政府・与党が縮小する方向で調整している。",
+            "税率15％が適用される企業は、利益1億円までに限る案だ。",
+            "賃上げ促進税制では自民と維新に隔たりがあり、経団連会長は見直しを「慎重に」と求めた。"
+          ],
+          "source": "Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1GQ2tDcGM2N0k3MHNnZTE2d3JkbllMXzBuVHFuV3BHTnphVlVNbm5Qc2VpZDYxdWdWb0p5TU5BLU1kbVhmamE4RVRBX01fX2xCN25EVHJoczR2bDdPWERBdUJvYVVZOF91aU1JZUEyblBsa3hMS1BmQXlMckpMWlE?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-12T20:09:19.000Z",
+          "insight": {
+            "angle": "影響を受ける人",
+            "what": "中小企業の税金を軽くする特例のうち、税率15％で済む仕組みを使える会社を、利益1億円までに絞る方向で調整が進んでいる。",
+            "why": "中小企業の法人税には、もうけの一部に低い税率をかける特例があります。政府は税の優遇を見直して財源を確保したい一方で、賃上げの勢いを中小企業まで広げることも課題です。経団連の会長が慎重な見直しを求めるなど、負担増への警戒も出ています。",
+            "points": [
+              {
+                "label": "利益の大きい中小企業",
+                "text": "利益が1億円を超える会社は低い税率を使えなくなり、税の負担が増える可能性がある。",
+                "level": "中",
+                "when": "数カ月後"
+              },
+              {
+                "label": "中小企業で働く人",
+                "text": "税負担が増えた会社では、賃上げやボーナスに回せるお金が減ることも考えられる。",
+                "level": "中",
+                "when": "数年後"
+              },
+              {
+                "label": "小規模な会社",
+                "text": "利益1億円以下の会社は対象に残る見込みで、影響は限られそう。",
+                "level": "小",
+                "when": "数カ月後"
+              }
+            ],
+            "watch": "年末にまとまる税制改正の議論で、上限の金額や開始時期がどう決まるか。"
+          },
+          "score": {
+            "total": 85,
+            "parts": {
+              "people": 30,
+              "money": 30,
+              "certainty": 5,
+              "outlook": 10,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "軽減税率",
+              "meaning": "条件を満たす人や会社に、通常より低い税率をかける仕組み。ここでは中小企業の法人税が対象。"
+            },
+            {
+              "word": "賃上げ促進税制",
+              "meaning": "社員の給料を上げた会社の税金を軽くする制度。賃上げを後押しする狙いがある。"
+            },
+            {
+              "word": "経団連",
+              "meaning": "日本の大企業などが加わる経済団体。経済政策について政府に意見を伝える。"
+            }
+          ]
+        },
+        {
+          "title": "ディズニーの顧客情報流出か 委託先に不正アクセス",
+          "summary": [
+            "オリエンタルランドの会員向けサービスなどで、顧客情報が流出した可能性がある。",
+            "原因は外部の委託先「ブレイブソフト」への不正アクセスとみられる。",
+            "委託先では約198万件の情報が漏えいしたおそれがあるという。"
+          ],
+          "source": "Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9zODNfVFNnUXpYOFo0bGl1QlVNZ0duNUhNZGE0eVBqOEpwWlJTMG5oSHc2N0g2bHpGZHR3X3NSY08wLU96bTF4UVgzRGVPVWktQmlFbk5RUDNSQm9IdUlldERiRlhHalk2U2xsVUZOVV9VNUJkXzJRcnBmbmlEckk?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-12T07:50:33.000Z",
+          "insight": {
+            "angle": "影響を受ける人",
+            "what": "ディズニーの会員向けサービスなどの顧客情報が、外部の委託先へのサイバー攻撃で漏れた可能性がある。委託先全体では約198万件が対象になるおそれがある。",
+            "why": "多くの企業は、会員サイトやアプリの開発・運用を外部のIT会社に任せています。委託先のシステムが攻撃されると、そこに預けた複数の企業の顧客情報がまとめて危険にさらされます。自社の守りが固くても、取引先の弱い所から入り込む「サプライチェーン攻撃」が近年増えています。",
+            "points": [
+              {
+                "label": "ディズニーの会員",
+                "text": "名前やメールアドレスが漏れていれば、ディズニーをかたる偽メールが届くおそれがある。",
+                "level": "中",
+                "when": "すぐ"
+              },
+              {
+                "label": "ネットの会員サービスを使う人",
+                "text": "同じパスワードを使い回している場合は、ほかのサービスも含めて変えておくと安心。",
+                "level": "中",
+                "when": "すぐ"
+              },
+              {
+                "label": "業務を外部に任せる企業",
+                "text": "委託先の安全対策を確かめる動きが広がり、点検の費用や手間が増える可能性がある。",
+                "level": "小",
+                "when": "数カ月後"
+              }
+            ],
+            "watch": "流出した情報の種類と件数、対象者への連絡がいつ行われるか。"
+          },
+          "score": {
+            "total": 45,
+            "parts": {
+              "people": 20,
+              "money": 0,
+              "certainty": 10,
+              "outlook": 5,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "オリエンタルランド",
+              "meaning": "東京ディズニーランドと東京ディズニーシーを運営する千葉県の会社。"
+            },
+            {
+              "word": "不正アクセス",
+              "meaning": "許可なく他人のコンピューターやシステムに入り込むこと。法律で禁じられている。"
+            },
+            {
+              "word": "サプライチェーン攻撃",
+              "meaning": "狙った会社に直接ではなく、取引先や委託先の守りの弱い所から入り込むサイバー攻撃。"
+            }
+          ]
+        },
+        {
+          "title": "トランプ氏側近がFRBに圧力メール、理事は「削除した」",
+          "summary": [
+            "トランプ大統領の側近とされるナタリー・ハープ氏が、FRBの理事会にメールを送った。",
+            "メールは、FRBにトランプ氏の意向に従うよう求める内容だった。",
+            "理事の一人は「読んで削除した」と明かし、トランプ氏は株安をFRBのせいにしている。"
+          ],
+          "source": "The Independent",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMEdRYWoxS3h2eWlRSWtIWG5zOHlMS1huX091M1p1ckxTc0hMUmpScGkxQklsWHdYc0JuQ04xV0JrVVhKcFpQR01JdVdfbkJHQmhVVlR4cU1PZG5fTlgzWEpvZjVIalB6TzNEbXI5UDJUQUltbHYtdnNuQU9sUW1Eem80SzR4Ql9yRFVEZDlsSFIwRlZnaEMxYkJ5dG5KMVFwQ20zRUdWOHhtNVU3NER2eXVmSQ?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-12T17:28:00.000Z",
+          "insight": {
+            "angle": "日本への影響",
+            "what": "米大統領の側近が、中央銀行であるFRBの理事たちに「大統領に従え」と求めるメールを送った。理事の一人は読んで削除したと明かし、反発している。",
+            "why": "FRBは物価を抑えるために利上げを進めており、それが株価の重荷になっています。景気や株価を重視するトランプ氏は、FRBへの不満を強めています。本来、中央銀行は政治から離れて金利を決めるのが原則で、その独立性が揺らぐと、ドルや米国債への信頼が下がるおそれがあります。",
+            "points": [
+              {
+                "label": "円相場",
+                "text": "FRBの独立性が疑われるとドルが売られやすくなり、円高方向に動く可能性がある。",
+                "level": "中",
+                "when": "すぐ"
+              },
+              {
+                "label": "日本の株価",
+                "text": "米国の金利の先行きが読みにくくなると、日本株も値動きが荒くなりやすい。",
+                "level": "中",
+                "when": "すぐ"
+              },
+              {
+                "label": "日本の金融政策",
+                "text": "日銀は18日に金融政策の会合を控えており、米国の混乱が判断材料の一つになりそう。",
+                "level": "小",
+                "when": "すぐ"
+              }
+            ],
+            "watch": "FRBが次の会合でも利上げを続けるか、トランプ政権が圧力をさらに強めるか。"
+          },
+          "score": {
+            "total": 85,
+            "parts": {
+              "japan": 35,
+              "global": 20,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "FRB",
+              "meaning": "米国の中央銀行。金利を上げ下げして、物価や景気を調整する役割を持つ。"
+            },
+            {
+              "word": "独立性",
+              "meaning": "中央銀行が政府や政治家の言いなりにならず、自分たちで金利を決められること。"
+            },
+            {
+              "word": "利上げ",
+              "meaning": "中央銀行が金利を引き上げること。物価高を抑える効果があるが、景気や株価には重荷になる。"
+            }
+          ]
+        },
+        {
+          "title": "米下院が中国車の販売禁止法案を可決、中国はGMに警告",
+          "summary": [
+            "米下院は、中国車の米国での販売・生産を禁じる法案を可決した。",
+            "これに対し中国商務省は、GMなど米自動車メーカーを呼び出して話を聞いた。",
+            "法案をけん制し、対抗措置を取る可能性も示した。"
+          ],
+          "source": "Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1IWDdxT0hOZ2xXUW81cEZwRmQtcVpVNUlHV0wtSlc1NUdKZnFqNk1TNjZLVnp3VnRFUGVWY0hFU0dOSmRLdDJVVE0wNHFLV1MxNklla3VIN2xVSF9IR01QTDJ1ZVp1NGxsTHRlTC0xLWRIcDZseXR5d2dmOXZCSGM?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-12T12:01:09.000Z",
+          "insight": {
+            "angle": "日本への影響",
+            "what": "米国で中国の自動車を売ったり作ったりすることを禁じる法案が下院を通った。中国政府は米国の自動車大手を呼び出し、報復の可能性をちらつかせている。",
+            "why": "ネットにつながる最近の車は、走行データやカメラの映像を集められます。米国では、中国製の車を通じて情報が中国に渡ることへの警戒が強まっています。一方、GMなど米国の自動車大手は中国でも車を売っており、中国は米企業に圧力をかけて法案の成立を止めようとしているとみられます。",
+            "points": [
+              {
+                "label": "日本の自動車メーカー",
+                "text": "米国市場から中国車が締め出されれば、日本車が中国車との競争を避けられる面もある。",
+                "level": "小",
+                "when": "数年後"
+              },
+              {
+                "label": "輸出企業",
+                "text": "米中の報復合戦が広がると、部品の調達や輸出の手続きが混乱するおそれがある。",
+                "level": "中",
+                "when": "数カ月後"
+              },
+              {
+                "label": "日本の外交",
+                "text": "ネットにつながる中国製機器への対応で、日本も米国と足並みをそろえるよう求められる可能性がある。",
+                "level": "小",
+                "when": "数年後"
+              }
+            ],
+            "watch": "法案が上院を通るか、中国が具体的な対抗措置を打ち出すか。"
+          },
+          "score": {
+            "total": 60,
+            "parts": {
+              "japan": 20,
+              "global": 20,
+              "timing": 5,
+              "certainty": 5,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "下院",
+              "meaning": "米国の議会は上院と下院でできている。法律になるには両方の可決と大統領の署名が必要。"
+            },
+            {
+              "word": "商務省",
+              "meaning": "中国で貿易や企業の取引を担当する役所。"
+            },
+            {
+              "word": "対抗措置",
+              "meaning": "相手の行動に対し、こちらも相手に不利な措置で応じること。報復とも言う。"
+            }
+          ]
+        },
+        {
+          "title": "米銀行株が急落、市場と景気への「危険な兆候」",
+          "summary": [
+            "米国で銀行株が大きく値下がりしている。",
+            "ブルームバーグの記事は、これを株式市場にとって危険な兆候だとした。",
+            "景気全体にとっても悪いサインになりうると警告している。"
+          ],
+          "source": "Bloomberg",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNbmloZUx5QWJsbHN0LXBSOFpNRktDTVcwQ093UVVKSTB5WVRSaGtwaFJOR3QwbFl5bV9pMDhVSkJpdjVRZ0wtcnowdlFZWGJ0VEdqTnJFRFZjS1dVY0JOYm1LVWFleWo0OF9Pc215NkEwOHV4VWMya2g4UWtESmltSjRiOEhqSlhWcVV0SW5RMVowSzdMN1NwdkRMSWZYUGFLeGVXbkFCUWRTQldwbHJwS0hraE8xQQ?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-12T18:14:21.000Z",
+          "insight": {
+            "angle": "日本への影響",
+            "what": "米国の銀行の株価が大きく下がっており、株式市場や景気全体にとって危ない兆しだと米メディアが警告した。",
+            "why": "銀行は、企業や家計にお金を貸して経済を回す役目を担っています。銀行株が売られるのは、投資家が貸し倒れの増加やもうけの減少を心配しているためとみられます。米国では利上げが進み、株価も大きく下げており、景気の悪化を先取りする動きと受け止められやすくなっています。",
+            "points": [
+              {
+                "label": "日本の株価",
+                "text": "米国の金融株への不安が日本の銀行株などにも広がり、日本株の重荷になる可能性がある。",
+                "level": "中",
+                "when": "すぐ"
+              },
+              {
+                "label": "円相場",
+                "text": "米国の景気不安が強まると、比較的安全とされる円が買われ、円高に振れることがある。",
+                "level": "小",
+                "when": "すぐ"
+              },
+              {
+                "label": "輸出企業",
+                "text": "米国の景気が冷えれば、自動車など米国向けの輸出が伸び悩むおそれがある。",
+                "level": "中",
+                "when": "数カ月後"
+              }
+            ],
+            "watch": "米国の銀行株が下げ止まるか、次の景気指標で悪化が確かめられるか。"
+          },
+          "score": {
+            "total": 55,
+            "parts": {
+              "japan": 20,
+              "global": 20,
+              "timing": 10,
+              "certainty": 2,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "銀行株",
+              "meaning": "銀行の会社の株式。景気の見通しに敏感で、先行きが悪いと下がりやすい。"
+            },
+            {
+              "word": "ブルームバーグ",
+              "meaning": "米国の経済ニュースや金融情報を配信する大手メディア。"
+            },
+            {
+              "word": "貸し倒れ",
+              "meaning": "貸したお金が返ってこなくなること。増えると銀行のもうけが減る。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "politics",
+      "name": "政治",
+      "items": [
+        {
+          "title": "医療費の3割負担、段階的に広げる案",
+          "summary": [
+            "病院の窓口で払う医療費が3割になる人を、段階的に広げる案が出ている。",
+            "負担が一度に重くならないよう、時間をかけて対象を広げる考えだ。",
+            "まだ案の段階で、対象や開始時期はこれからの議論になる。"
+          ],
+          "source": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/pickup/6605961?source=rss",
+          "region": "国内",
+          "publishedAt": "2026-12-12T06:11:15.000Z",
+          "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/12/12/d96b9facc88578501d20604a6fd6163dcb5d49a096071f785ad99a39bed7cd00.jpg",
+          "insight": {
+            "angle": "影響を受ける人",
+            "what": "病院の窓口で払う医療費が3割になる人を、少しずつ増やしていく案が示された。",
+            "why": "医療費の窓口負担は、現役世代が3割、高齢者は所得に応じて1〜3割です。高齢化で医療費が膨らみ、支える側の保険料が重くなっていることから、払う力のある人にはより多く負担してもらう見直しが続いています。急な負担増を避けるため、「段階的」に進める形が検討されているとみられます。",
+            "points": [
+              {
+                "label": "1〜2割負担の高齢者",
+                "text": "対象になれば窓口での支払いが増え、通院が多い人ほど負担が重くなる可能性がある。",
+                "level": "大",
+                "when": "数年後"
+              },
+              {
+                "label": "持病で通院する人",
+                "text": "負担割合が上がると毎月の診察代や薬代がかさむ。高額療養費制度の上限も確かめておきたい。",
+                "level": "中",
+                "when": "数年後"
+              },
+              {
+                "label": "現役世代の会社員",
+                "text": "高齢者の負担が増えれば、現役世代の保険料の伸びが抑えられる可能性がある。",
+                "level": "小",
+                "when": "数年後"
+              }
+            ],
+            "watch": "対象となる年齢や所得の基準、いつから広げるかが年末の議論の焦点になりそう。"
+          },
+          "score": {
+            "total": 78,
+            "parts": {
+              "people": 30,
+              "money": 30,
+              "certainty": 5,
+              "outlook": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "窓口負担",
+              "meaning": "病院や薬局で、患者が自分で払う医療費の割合。残りは健康保険から支払われる。"
+            },
+            {
+              "word": "現役世代",
+              "meaning": "働いて社会保険料などを納めている、おもに20〜60代の人たち。"
+            },
+            {
+              "word": "高額療養費制度",
+              "meaning": "1カ月の医療費の自己負担が一定額を超えたとき、超えた分が払い戻される制度。"
+            }
+          ]
+        },
+        {
+          "title": "13〜14日、太平洋側で大雨のおそれ",
+          "summary": [
+            "13日から14日にかけて、太平洋側で大雨となるおそれがある。",
+            "日曜日から週明けの月曜日にかけての天気の崩れになる。",
+            "外出や通勤の前に、最新の気象情報を確かめておきたい。"
+          ],
+          "source": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/pickup/6605974?source=rss",
+          "region": "国内",
+          "publishedAt": "2026-12-12T07:41:19.000Z",
+          "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/12/12/d0d4d1c5f8e98166d84e01bd01a391c90af5ecf618e731e0186ab6c7202c8fb5.jpg",
+          "insight": {
+            "angle": "影響を受ける人",
+            "what": "13日から14日にかけて、太平洋側の地域で大雨になるおそれがあると伝えられた。",
+            "why": "冬の太平洋側は晴れて乾燥する日が多い時期です。ただ、低気圧が日本の南の海上を通ると、暖かく湿った空気が流れ込み、太平洋側でもまとまった雨になることがあります。冬の大雨は珍しいぶん備えが手薄になりやすく、早めの確認が大切です。",
+            "points": [
+              {
+                "label": "通勤・通学する人",
+                "text": "14日の月曜朝は電車の遅れや道路の渋滞が起きやすい。早めの出発を考えたい。",
+                "level": "中",
+                "when": "すぐ"
+              },
+              {
+                "label": "川や崖の近くに住む人",
+                "text": "雨の量が多くなれば浸水や土砂災害の危険が高まる。避難場所を確かめておきたい。",
+                "level": "中",
+                "when": "すぐ"
+              },
+              {
+                "label": "外出の予定がある人",
+                "text": "13日の日曜は、屋外のイベントや移動に影響が出る可能性がある。",
+                "level": "小",
+                "when": "すぐ"
+              }
+            ],
+            "watch": "気象庁が出す大雨警報や、予想される雨の量の最新情報。"
+          },
+          "score": {
+            "total": 38,
+            "parts": {
+              "people": 30,
+              "money": 0,
+              "certainty": 5,
+              "outlook": 0,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "低気圧",
+              "meaning": "周りより気圧が低い所。空気が上に昇って雲ができやすく、雨や風が強まる。"
+            },
+            {
+              "word": "土砂災害",
+              "meaning": "大雨で崖が崩れたり、土や石が流れ出したりする災害。"
+            },
+            {
+              "word": "大雨警報",
+              "meaning": "大雨で重大な災害が起きるおそれがあるときに気象庁が出す警報。注意報より危険度が高い。"
+            }
+          ]
+        },
+        {
+          "title": "高市内閣、若者の支持が急落 JNN調査",
+          "summary": [
+            "JNNの世論調査で、高市内閣を支持する若者の割合が大きく下がった。",
+            "若い世代での支持の落ち込みが目立つ結果となった。",
+            "今後の政権運営への影響が注目される。"
+          ],
+          "source": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/pickup/6605950?source=rss",
+          "region": "国内",
+          "publishedAt": "2026-12-12T04:42:09.000Z",
+          "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/12/12/6651fb6b326830eb743220b99cc4c642f7f5a148d3c1beb8f3d537111f5fe496.jpg",
+          "insight": {
+            "angle": "影響を受ける人",
+            "what": "TBS系のJNNが行った世論調査で、若い人たちの間で高市内閣を支持する割合が大きく下がった。",
+            "why": "内閣支持率は、政権の政策や出来事への反応を映す「通信簿」のようなものです。若い世代は物価高や手取りの伸び悩み、社会保険料の負担に敏感で、暮らしに響く政策への評価が支持に表れやすいとされます。何が影響したかは調査の詳しい中身を見る必要がありますが、支持の急落は政権にとって警戒すべき信号です。",
+            "points": [
+              {
+                "label": "若い世代",
+                "text": "支持の低下が続けば、政権が若者向けの負担軽減策を打ち出す可能性がある。",
+                "level": "小",
+                "when": "数カ月後"
+              },
+              {
+                "label": "有権者全体",
+                "text": "支持率が下がると政権は大きな改革を進めにくくなり、政策の行方が変わることもある。",
+                "level": "小",
+                "when": "数カ月後"
+              }
+            ],
+            "watch": "次の世論調査で、若者の支持がさらに下がるか、持ち直すか。"
+          },
+          "score": {
+            "total": 38,
+            "parts": {
+              "people": 15,
+              "money": 0,
+              "certainty": 10,
+              "outlook": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "JNN",
+              "meaning": "TBSテレビを中心とする民放のニュース系列。定期的に世論調査を行っている。"
+            },
+            {
+              "word": "世論調査",
+              "meaning": "多くの人に同じ質問をして、社会全体の考えを調べる調査。"
+            },
+            {
+              "word": "内閣支持率",
+              "meaning": "今の内閣を支持する人の割合。世論調査で調べ、政権の評価の目安になる。"
+            }
+          ]
+        },
+        {
+          "title": "ウクライナとロシア、年末年始の停戦案に前向き",
+          "summary": [
+            "ウクライナとロシアが、トランプ米大統領が後押しするクリスマスと年末年始の停戦に支持を示した。",
+            "プーチン大統領とゼレンスキー大統領は、それぞれトランプ氏と電話で協議した。",
+            "予定している捕虜交換や停戦案について話し合ったという。"
+          ],
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss",
+          "region": "海外",
+          "publishedAt": "2026-12-12T06:02:14.000Z",
+          "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/1695/live/1d56ed30-f59e-11f1-9963-4b3a7197140e.jpg",
+          "insight": {
+            "angle": "日本への影響",
+            "what": "ロシアとウクライナの両首脳が、トランプ氏の後押しでクリスマスと年末年始に戦闘を止める案に前向きな姿勢を示した。捕虜を交換する計画も話し合われた。",
+            "why": "ロシアのウクライナ侵攻は長引き、両国とも兵士や市民の犠牲、経済の負担が重くなっています。トランプ氏は戦争を終わらせると訴え、両国に個別に働きかけてきました。期間を区切った停戦は、本格的な和平交渉に向けて互いの信頼を積み上げる第一歩になる可能性があります。",
+            "points": [
+              {
+                "label": "エネルギー価格",
+                "text": "停戦が広がれば原油や天然ガスが値下がりし、電気・ガス代の負担が和らぐ可能性がある。",
+                "level": "中",
+                "when": "数カ月後"
+              },
+              {
+                "label": "日本の外交",
+                "text": "和平が進めば、ウクライナの復興支援で日本がどんな役割を担うかが問われる。",
+                "level": "小",
+                "when": "数年後"
+              },
+              {
+                "label": "安全保障",
+                "text": "停戦がロシアに有利な形で固まると、力で国境を変えることを許す前例になる懸念もある。",
+                "level": "小",
+                "when": "数年後"
+              }
+            ],
+            "watch": "年末年始の停戦が実際に守られるか、捕虜交換が実現するか。"
+          },
+          "score": {
+            "total": 65,
+            "parts": {
+              "japan": 20,
+              "global": 20,
+              "timing": 10,
+              "certainty": 5,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "停戦",
+              "meaning": "戦っている国どうしが、戦闘を一時的にやめること。"
+            },
+            {
+              "word": "捕虜交換",
+              "meaning": "戦争で相手側にとらえられた兵士を、お互いに返し合うこと。"
+            },
+            {
+              "word": "和平交渉",
+              "meaning": "戦争を正式に終わらせるための話し合い。"
+            }
+          ]
+        },
+        {
+          "title": "米上院が予算案を可決、政府閉鎖を回避",
+          "summary": [
+            "米上院が、政府閉鎖を避けるための予算案を可決した。",
+            "トランプ大統領は土曜日、政府の資金は続き「閉鎖はない」と確認した。",
+            "米政府機関の業務停止は、ひとまず避けられる見通しだ。"
+          ],
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss",
+          "region": "海外",
+          "publishedAt": "2026-12-12T18:35:31.000Z",
+          "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/a13f/live/45ee57e0-f59b-11f1-85d6-313907e4218c.jpg",
+          "insight": {
+            "angle": "日本への影響",
+            "what": "米国では予算が切れて役所の仕事が止まる「政府閉鎖」の危機があったが、上院が予算案を可決し、トランプ大統領も閉鎖はないと明言した。",
+            "why": "米国では、議会が予算を決めないと政府がお金を使えず、一部の役所が閉まってしまいます。与野党の対立で予算がまとまらず、期限ぎりぎりまでもつれることがたびたびあります。今回は、閉鎖になれば欧州からの米軍撤収やウクライナ支援の停止につながるとも伝えられていました。",
+            "points": [
+              {
+                "label": "日本の株価",
+                "text": "政府閉鎖の不安が消え、米国株や日本株の重荷が一つ取り除かれる。",
+                "level": "小",
+                "when": "すぐ"
+              },
+              {
+                "label": "安全保障",
+                "text": "米軍の運用や同盟国への支援が予定どおり続き、日米の防衛協力への影響も避けられる。",
+                "level": "小",
+                "when": "すぐ"
+              }
+            ],
+            "watch": "今回の予算がいつまでの分で、再び閉鎖の危機が来ないか。"
+          },
+          "score": {
+            "total": 63,
+            "parts": {
+              "japan": 20,
+              "global": 20,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "政府閉鎖",
+              "meaning": "予算が決まらず、米政府の一部の機関が業務を止めること。職員の給料も止まる。"
+            },
+            {
+              "word": "上院",
+              "meaning": "米国議会の2つの院の一つ。各州から2人ずつ選ばれた議員でつくる。"
+            },
+            {
+              "word": "予算案",
+              "meaning": "政府が一定の期間にどれだけお金を使うかをまとめた計画。議会の承認が必要。"
+            }
+          ]
+        },
+        {
+          "title": "セルビアの爆薬工場で爆発、11人死亡・1700人超負傷",
+          "summary": [
+            "セルビアの首都ベオグラード近郊バリッチの爆薬工場で、夜間に大きな爆発が起きた。",
+            "11人が死亡し、1700人以上がけがをした。",
+            "15分ほどの間に10回以上の爆発が観測され、3日間の国の喪が宣言された。"
+          ],
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c6vg2xje8mz2o?at_medium=RSS&at_campaign=rss",
+          "region": "海外",
+          "publishedAt": "2026-12-12T21:08:28.000Z",
+          "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/3991/live/2af04c00-f64a-11f1-a177-cdd300155b36.jpg",
+          "insight": {
+            "angle": "日本への影響",
+            "what": "セルビアの首都近くにある爆薬工場で爆発が相次ぎ、11人が亡くなり、1700人を超える人がけがをした。",
+            "why": "爆薬工場では火薬や爆発物を大量に扱うため、一度火が付くと次々に誘爆して被害が広がりやすくなります。セルビアの地震観測機関が15分ほどの間に10回以上の爆発を記録しており、連鎖的に爆発したとみられます。原因はまだ分かっておらず、調べが進むとみられます。",
+            "points": [
+              {
+                "label": "日本の外交",
+                "text": "日本政府がお見舞いの表明や支援を検討する可能性がある。",
+                "level": "小",
+                "when": "すぐ"
+              },
+              {
+                "label": "日本の企業",
+                "text": "日本でも、火薬や化学物質を扱う工場の安全管理を見直すきっかけになりうる。",
+                "level": "小",
+                "when": "数カ月後"
+              }
+            ],
+            "watch": "爆発の原因について、セルビア当局の調査結果。"
+          },
+          "score": {
+            "total": 45,
+            "parts": {
+              "japan": 5,
+              "global": 10,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "ベオグラード",
+              "meaning": "セルビアの首都。ヨーロッパ南東部のバルカン半島にある。"
+            },
+            {
+              "word": "誘爆",
+              "meaning": "一つの爆発の熱や衝撃で、近くの爆発物が次々に爆発すること。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "name": "テクノロジー",
+      "items": [
+        {
+          "title": "情報教育の拡充へ、人材不足などが課題",
+          "summary": [
+            "学校などでの情報教育を広げる取り組みが進められている。",
+            "一方で、教える側の人材不足などが課題となっている。",
+            "体制づくりをどう進めるかが問われそうだ。"
+          ],
+          "source": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/pickup/6606014?source=rss",
+          "region": "国内",
+          "publishedAt": "2026-12-12T12:51:43.000Z",
+          "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/12/12/4e3a9c766ebe72a86eea305856a49fe196be6ad9ecf9a47bdeac187201bd318c.jpg",
+          "score": {
+            "total": 48,
+            "parts": {
+              "people": 30,
+              "money": 0,
+              "certainty": 5,
+              "outlook": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "情報教育",
+              "meaning": "コンピューターやネットの仕組み、情報の正しい扱い方を学ぶ教育。"
+            },
+            {
+              "word": "人材不足",
+              "meaning": "仕事に必要な知識や技術を持つ人が足りないこと。"
+            }
+          ]
+        },
+        {
+          "title": "ダムフォン「INFOBAR ZERO」、予約が好調",
+          "summary": [
+            "機能をしぼった携帯電話「INFOBAR ZERO」の予約が好調だ。",
+            "スマホとは違う「ダムフォン」と呼ばれるタイプの端末だ。",
+            "ITmediaは、誰が何の目的で買うのかに注目している。"
+          ],
+          "source": "ITmedia",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA1ZWdMSi14MXdxaUJ4UWk1aHR2ekcyUjg5UE9jbXB3aFZBYUwtWVB0ZTRoVzM3OEV2dkRKcW5UTEdFcXlNS0ZoUW0wcERaeWlESzBsQ3lEbGlsMmw1QTBQUDFSdjJPamk1Qld2VllsNNIBaEFVX3lxTFBsTjdMTWNreXBqU0JwSDlYcUlNc3J1UlM3ZVlwNlhTaVd5NDAwbzRvazVNRGREWWN3MFZKaE1jVi1ZMzhMZE8wY29qTGxsTXVvUkxnNGpqNWxFXzFYSHp1bk4yaDBSNXJH?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-12T04:00:00.000Z",
+          "score": {
+            "total": 28,
+            "parts": {
+              "people": 15,
+              "money": 0,
+              "certainty": 10,
+              "outlook": 0,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "ダムフォン",
+              "meaning": "ネットやアプリをあえて使えなくし、電話などに機能をしぼった携帯電話。"
+            },
+            {
+              "word": "INFOBAR",
+              "meaning": "デザイン性の高さで知られる日本の携帯電話のシリーズ名。"
+            },
+            {
+              "word": "ITmedia",
+              "meaning": "IT関連のニュースを配信する日本のニュースサイト。"
+            }
+          ]
+        },
+        {
+          "title": "闘病中の子どもたち、メタバースで修学旅行",
+          "summary": [
+            "病気と闘う子どもたちが、メタバースを使って修学旅行に参加した。",
+            "現地に行けない子どもも、仮想空間で旅行を体験できる。",
+            "病気の子どもの学びや思い出づくりにITを生かす試みだ。"
+          ],
+          "source": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/pickup/6606006?source=rss",
+          "region": "国内",
+          "publishedAt": "2026-12-12T11:56:55.000Z",
+          "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/12/12/2b1d7aa0058c0b6319b737725bb6c19429d87018b3e8c10345db1e3be00cfbd3.jpg",
+          "score": {
+            "total": 18,
+            "parts": {
+              "people": 5,
+              "money": 0,
+              "certainty": 10,
+              "outlook": 0,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "メタバース",
+              "meaning": "ネット上につくられた3Dの仮想空間。アバターという分身で動き回り、人と交流できる。"
+            },
+            {
+              "word": "仮想空間",
+              "meaning": "コンピューターの中につくった、現実のように動き回れる空間。"
+            }
+          ]
+        },
+        {
+          "title": "NVIDIAのGPU、レンタル価格が最大4割下落",
+          "summary": [
+            "NVIDIAのGPUを借りる料金が、最大で40％下がっている。",
+            "AI向け半導体が「供給過剰」になっていることが背景にある。",
+            "ITmediaビジネスオンラインが、なぜ余るようになったのかを解説した。"
+          ],
+          "source": "Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ycnE0TG5vaTUtMVcwQlhPWGR1WGlidC1qSV9Yc1Bydm5wdWd5LVludEdzMGJheUk4V01HaGE0ZVRGR1Z6YnIzR3ZvZXB1cFNnTDVfY1hxNFdTTkpGMWg1SWV0dmtHYnp5QVZLRW9QYXlGbWpKMlF2VVBhY0pqTW8?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-12T04:12:59.000Z",
+          "score": {
+            "total": 63,
+            "parts": {
+              "japan": 20,
+              "global": 20,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "NVIDIA",
+              "meaning": "AI向け半導体で世界最大手の米国の会社。エヌビディアとも書く。"
+            },
+            {
+              "word": "GPU",
+              "meaning": "画像処理のために作られた半導体。たくさんの計算を同時にこなせ、AIの学習に欠かせない。"
+            },
+            {
+              "word": "供給過剰",
+              "meaning": "売りたい量が買いたい量を上回っている状態。値下がりしやすい。"
+            }
+          ]
+        },
+        {
+          "title": "中国の試験用衛星、宇宙で他国の衛星を妨害か",
+          "summary": [
+            "中国の試験用の人工衛星が、宇宙空間で他国の衛星を妨害した疑いがある。",
+            "テレビ朝日系のANNが伝えた。",
+            "衛星の安全を守るルールづくりが課題になりそうだ。"
+          ],
+          "source": "Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBoNDRsYjMwdEFYSzlRUkFwR1JfOFNlNzU3YW9lSHFFajI4TUhZTGdKbm1LMnZvVTBQcEwtRjJ0TXRUQjZfaGRqQ2NjQV81dzhlVkFEbFBXVFptRXBqRkRiVGtNNkliVGZIQ2ZnbWpsblhwcGRRVkRfVjV0WWYxUGc?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-12T13:30:37.000Z",
+          "score": {
+            "total": 50,
+            "parts": {
+              "japan": 20,
+              "global": 20,
+              "timing": 5,
+              "certainty": 2,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "人工衛星",
+              "meaning": "地球の周りを回る人工の機械。通信や天気予報、位置情報などに使われる。"
+            },
+            {
+              "word": "ANN",
+              "meaning": "テレビ朝日を中心とする民放のニュース系列。"
+            }
+          ]
+        },
+        {
+          "title": "SpaceXとテスラの合併、なぜ破談になったのか",
+          "summary": [
+            "SpaceXとテスラの合併計画が、突然取りやめになった。",
+            "マスク氏の企業をめぐる、ここしばらくで最大級の驚きとなった。",
+            "The Vergeが、WSJでテスラを担当する記者に破談の理由を聞いた。"
+          ],
+          "source": "The Verge",
+          "url": "https://www.theverge.com/podcast/1049445/why-the-spacex-tesla-merger-fell-apart",
+          "region": "海外",
+          "publishedAt": "2026-12-12T15:00:00.000Z",
+          "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268913_Tesla_Reporter_Sean_OKane_CVirginia.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+          "score": {
+            "total": 45,
+            "parts": {
+              "japan": 5,
+              "global": 10,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "SpaceX",
+              "meaning": "イーロン・マスク氏が率いる米国の宇宙企業。ロケットや衛星通信を手がける。"
+            },
+            {
+              "word": "合併",
+              "meaning": "2つ以上の会社が1つにまとまること。"
+            },
+            {
+              "word": "WSJ",
+              "meaning": "米国の経済紙ウォール・ストリート・ジャーナルの略。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "name": "AI",
+      "items": [
+        {
+          "title": "若者の生成AI利用率が8割に 2024年の3割から上昇",
+          "summary": [
+            "仙台大学の調査で、若者の生成AIの利用率が8割に達した。",
+            "2024年の3割から大きく伸びた。",
+            "ChatGPTを「チャッピー」と呼び、「日常の一部」とする声もある。"
+          ],
+          "source": "Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5FVkVjcVFPNlQzVzVycWJOQkZSTDhEbFVzUTRKYy1rVl9SUXdINEZ6QzktZmJVOXhBXzROVUpXVE1DaGkzcmY4R3BKRnhDeS1w?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-12T10:58:13.000Z",
+          "score": {
+            "total": 50,
+            "parts": {
+              "people": 30,
+              "money": 0,
+              "certainty": 10,
+              "outlook": 0,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "生成AI",
+              "meaning": "文章や画像などを自動でつくり出すAI。質問に答えたり、文章を要約したりできる。"
+            },
+            {
+              "word": "チャッピー",
+              "meaning": "対話型AI「ChatGPT」の愛称。若者を中心に使われている呼び方。"
+            }
+          ]
+        },
+        {
+          "title": "生成AIの社内ルール整備は41％ 会社員の15％が「シャドーAI」",
+          "summary": [
+            "公開調査6件をまとめた分析で、生成AIの全社的な指針を整えた会社は41.1％だった。",
+            "会社員の約15％は、会社が認めていない生成AIを使う「シャドーAI」状態にあった。",
+            "分析は株式会社ネクストスケールがまとめた。"
+          ],
+          "source": "山陽新聞",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1tSHUxU1M1UGVJODlTVTQxNURUUTR3TXhkc0hwUmRJUUpnal92NTZobW02d3pWTFhOdTViZFBobmU2WTZwYV9uWk1OOXZSVF9Uc3c?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-12T16:09:58.000Z",
+          "score": {
+            "total": 43,
+            "parts": {
+              "people": 30,
+              "money": 0,
+              "certainty": 10,
+              "outlook": 0,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "シャドーAI",
+              "meaning": "会社が認めていない生成AIを、社員が仕事で勝手に使うこと。情報漏えいの心配がある。"
+            },
+            {
+              "word": "指針",
+              "meaning": "物事を進めるときに従う方針やルール。"
+            },
+            {
+              "word": "生成AI",
+              "meaning": "文章や画像などを自動でつくり出すAI。質問に答えたり、文章を要約したりできる。"
+            }
+          ]
+        },
+        {
+          "title": "熊本市教委、2028年度以降に生成AIの活用を拡大",
+          "summary": [
+            "熊本市教育委員会が、2028年度以降に段階的に教育での生成AIの活用を広げる。",
+            "生成AIを「考えを深めるツール」と位置づけている。",
+            "TKUテレビ熊本が伝えた。"
+          ],
+          "source": "Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5hbUd2Z1owV25RWHFMUFZPUmJfRGpHWXR2Zy1Ubl9wek13aXF1WDFUQ3dnTHd3TTN5eEhBcEFKU2ZlbU5hX0Y0VXN0bS1RbWlqZWdxODBibG5vX1FnemlHQ3JsaTZfMUZ3ZGtxbmN3WGowMW9yRGc5T1REUEdPeU0?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-12T10:00:01.000Z",
+          "score": {
+            "total": 33,
+            "parts": {
+              "people": 15,
+              "money": 0,
+              "certainty": 5,
+              "outlook": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "教育委員会",
+              "meaning": "地域の公立学校の運営や教育の方針を決める組織。"
+            },
+            {
+              "word": "生成AI",
+              "meaning": "文章や画像などを自動でつくり出すAI。質問に答えたり、文章を要約したりできる。"
+            }
+          ]
+        },
+        {
+          "title": "OpenAI、新モデル「GPT-6.3 Astra」を発表",
+          "summary": [
+            "OpenAIが最上位のAIモデル「GPT-6.3 Astra」を発表し、動画や音声を直接理解できるようにした。",
+            "1日以上自律して動き続ける「Persistent mode」も導入した。",
+            "ChatGPTの同じ料金で前の世代の約3倍使え、APIの料金も据え置いた。"
+          ],
+          "source": "ITmedia AI+",
+          "url": "https://www.itmedia.co.jp/news/article/2612/12/2000003979/",
+          "region": "海外",
+          "publishedAt": "2026-12-12T00:26:31.000Z",
+          "image": "https://www.itmedia.co.jp/news/article/ogp/2612/12/2000003979/10014544/2048",
+          "score": {
+            "total": 70,
+            "parts": {
+              "japan": 20,
+              "global": 20,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "OpenAI",
+              "meaning": "対話型AI「ChatGPT」を開発した米国のAI企業。"
+            },
+            {
+              "word": "自律",
+              "meaning": "人が指示し続けなくても、自分で判断して動くこと。"
+            },
+            {
+              "word": "API",
+              "meaning": "ほかのソフトやサービスから、AIの機能を呼び出して使うための窓口。"
+            }
+          ]
+        },
+        {
+          "title": "OpenAI、売上の伸びが大きく鈍化か",
+          "summary": [
+            "OpenAIの売上の伸びが大きく鈍っていると報じられた。",
+            "11月は売上目標の多くを達成できなかったという。",
+            "TechCrunchが報道をもとに伝えた。"
+          ],
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+          "region": "海外",
+          "publishedAt": "2026-12-12T17:27:55.000Z",
+          "image": "https://techcrunch.com/wp-content/uploads/2026/07/OpenAI-logo-green.jpg?w=1024",
+          "score": {
+            "total": 50,
+            "parts": {
+              "japan": 20,
+              "global": 20,
+              "timing": 5,
+              "certainty": 2,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "OpenAI",
+              "meaning": "対話型AI「ChatGPT」を開発した米国のAI企業。"
+            },
+            {
+              "word": "売上目標",
+              "meaning": "会社が一定の期間に達成しようと決めた売上の金額。"
+            },
+            {
+              "word": "TechCrunch",
+              "meaning": "米国のIT・スタートアップ専門のニュースサイト。"
+            }
+          ]
+        },
+        {
+          "title": "OpenAIとAnthropicの元安全担当者、規制を議員に訴え",
+          "summary": [
+            "OpenAIとAnthropicで安全対策に携わった元社員たちが、議員に働きかけている。",
+            "最先端AIの開発のペースを落とす法律づくりを求めている。",
+            "社内の競争の圧力で、安全を確保する取り組みが損なわれたと訴えている。"
+          ],
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+          "region": "海外",
+          "publishedAt": "2026-12-12T18:00:00.000Z",
+          "image": "https://techcrunch.com/wp-content/uploads/2024/08/GettyImages-950173010.jpg?resize=1200,861",
+          "score": {
+            "total": 35,
+            "parts": {
+              "japan": 5,
+              "global": 20,
+              "timing": 2,
+              "certainty": 5,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "Anthropic",
+              "meaning": "AIの「Claude」を開発する米国の企業。"
+            },
+            {
+              "word": "最先端AI",
+              "meaning": "各社が開発しているもっとも高性能なAI。フロンティアAIとも呼ばれる。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "markets",
+      "name": "株価・マーケット",
+      "items": [
+        {
+          "title": "来週の日経平均、予想は5万5500〜5万9500円",
+          "summary": [
+            "ダイヤモンド・オンラインは、12月14〜18日の日経平均の予想レンジを5万5500〜5万9500円とした。",
+            "18日の日銀金融政策決定会合の後の会見が注目点だ。",
+            "米オラクルなどAI関連株の決算にも注目が集まる。"
+          ],
+          "source": "ダイヤモンド・オンライン",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBOWi1GY2hFSU5VbTZydnlKVmtzSG5ZYnpQX05OeVoydG5SWUY1QkZvLUxsd1ltZ2NieVFjZ1BOYjBZQ3l0OF9fN0FiYVVSbkFrZlVZ?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-12T17:39:09.000Z",
+          "score": {
+            "total": 45,
+            "parts": {
+              "people": 15,
+              "money": 15,
+              "certainty": 2,
+              "outlook": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "予想レンジ",
+              "meaning": "株価が一定の期間に動きそうな上限と下限の幅の予想。"
+            },
+            {
+              "word": "金融政策決定会合",
+              "meaning": "日銀が金利などの政策を決める会議。年に8回開かれる。"
+            },
+            {
+              "word": "決算",
+              "meaning": "会社が一定の期間のもうけや損を計算して発表すること。"
+            }
+          ]
+        },
+        {
+          "title": "米株は打撃続く、オラクルとマイクロンの決算へ",
+          "summary": [
+            "米国株は大きく売られ、相場は打撃を受けている。",
+            "そうしたなか、オラクルとマイクロンの決算発表が控えている。",
+            "インベスターズ・ビジネス・デイリーが先物の動きとともに伝えた。"
+          ],
+          "source": "Investor's Business Daily",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQcUFMVVZWRWMzc2FHdk96NDV3cFFETUVrM0tQbGlucVdYbFdVWjNlTktXak1ib3Z5S3dFbUt6UnNydTQtd2ZzWF9mZ2V4RHJLalhjNDBYMGZpQVFtUjB0cXlLdEFUbUJ3eGw4X1ZoVHJBRGkwNHl0Zk5wOWxpX25aUS1yTVc3OFhZQ0lQQmVsMDlXUjVSVXFENE04VG1kb3FUT0NaaU5SVk5wMmlTS2NuZ29zYzU?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-12T18:34:00.000Z",
+          "score": {
+            "total": 58,
+            "parts": {
+              "japan": 20,
+              "global": 20,
+              "timing": 10,
+              "certainty": 5,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "先物",
+              "meaning": "将来の決まった日に、今決めた値段で売り買いする約束をする取引。相場の先行きを映す。"
+            },
+            {
+              "word": "オラクル",
+              "meaning": "米国の大手ソフトウエア会社。AI向けのクラウド事業にも力を入れている。"
+            },
+            {
+              "word": "マイクロン",
+              "meaning": "米国の大手半導体メーカー。データを記憶するメモリーを作っている。"
+            }
+          ]
+        },
+        {
+          "title": "米BofA、弱気相場の警戒サイン10個中4個が点灯",
+          "summary": [
+            "米バンク・オブ・アメリカ（BofA）は、弱気相場の警戒サイン10個のうち4個が点灯していると指摘した。",
+            "ヤフー・ファイナンスが「今日のチャート」として紹介した。",
+            "米国株の先行きに慎重な見方が広がっている。"
+          ],
+          "source": "Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPak1Fa3ZSM0h2V0N1V0l4cWF3MUctcC1qTUs2MV9DYlFwWGFqZ0Y4c2h3aDFNbjNmLUNrXzFGVm5kc0w0cjBnRFJpbEJHa0xabXZnbjNsVE9rRGlZUzRtV0RrQnVsWU5FSF96X3A1ZzZMWkpZLUsxOGJhVGNaLWh2NnNVUUEtV3lwMGRTWHZWZTRpQmRlNm94RjVHU1Zhb1RHYkZqTEhkRkJEMzRST2I0cV9zUXRvQ0M4WkxKaUNQUnB5MThOaGl5REthTGNocVk?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-12T14:00:00.000Z",
+          "score": {
+            "total": 50,
+            "parts": {
+              "japan": 20,
+              "global": 20,
+              "timing": 5,
+              "certainty": 2,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "弱気相場",
+              "meaning": "株価が高値から2割以上下がるなど、下落が続く相場のこと。"
+            },
+            {
+              "word": "BofA",
+              "meaning": "バンク・オブ・アメリカの略。米国の大手銀行。"
+            }
+          ]
+        },
+        {
+          "title": "株安は利上げの「狙いどおり」、FRBには逆資産効果が必要",
+          "summary": [
+            "米国の株安は利上げの「欠陥ではなく機能」だとする見方を、フォーチュン誌が伝えた。",
+            "FRBは物価を抑えるため、「逆資産効果」を必要としているという。",
+            "株価の下落で消費が冷えることを、ある程度は受け入れているとの見方だ。"
+          ],
+          "source": "Fortune",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMnVLT1dOS0poZ19Ub1lIaFl5Rkd4ei1ZT3VsNGdoaGVfTzFzN0lwYW9aQXVJMFhrR2Q1eVBxb01od0hjZmdvTDFFTTRwX2JNWm11RzdUUW43SjFjeVRqdHNzdUxFNVcwR0xHdUNfSXJqTEZUdGtNbm13MmREdTc1NDJOOVZaTFZUcjR4TjVqclFGSktMS1JCRWpRMWFwR1d0QWhXVWhBaHg5YTNseW5N?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-12T21:35:00.000Z",
+          "score": {
+            "total": 50,
+            "parts": {
+              "japan": 20,
+              "global": 20,
+              "timing": 5,
+              "certainty": 2,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "逆資産効果",
+              "meaning": "株などの資産が値下がりして懐が寂しく感じ、人々が買い物を控えるようになること。"
+            },
+            {
+              "word": "FRB",
+              "meaning": "米国の中央銀行。金利を上げ下げして、物価や景気を調整する役割を持つ。"
+            },
+            {
+              "word": "利上げ",
+              "meaning": "中央銀行が金利を引き上げること。物価高を抑える効果があるが、景気や株価には重荷になる。"
+            }
+          ]
+        }
+      ],
+      "comment": "12日の日経平均は前日比約2249円安（3.8％安）の5万7564円と急落。米国株はナスダックが1.1％高、ダウは小幅安。ドル円は161円台。"
+    },
+    {
+      "id": "crime",
+      "name": "犯罪・事件",
+      "items": [
+        {
+          "title": "足立区の住宅で女性死亡、殺人事件として捜査",
+          "summary": [
+            "東京・足立区の集合住宅の一室で、20代とみられる女性が死亡しているのが見つかった。",
+            "胸や背中などに複数の刺し傷があり、警視庁は殺人事件とみて捜査している。",
+            "港区で自殺した知人の男性が関わった疑いがある。"
+          ],
+          "source": "産経ニュース",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE15TjJUVFp4YVpKdER2NERFdnF4LWRvZlBLNFBEaEhxVVRzeXN6cWkwM3ZNV2pkZzY3cEdxTGd0elBfc2JMXzA3RVBtbHJPZGxVbHFwRVlXRGd4OFphdFBfMUxoMVZnNGUtVlNXeTJIeENWcHF6RUE?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-12T10:51:04.000Z",
+          "score": {
+            "total": 30,
+            "parts": {
+              "people": 5,
+              "money": 0,
+              "certainty": 10,
+              "outlook": 5,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "警視庁",
+              "meaning": "東京都の警察組織。都内で起きた事件の捜査を担当する。"
+            },
+            {
+              "word": "集合住宅",
+              "meaning": "アパートやマンションなど、複数の世帯が住む建物。"
+            }
+          ]
+        },
+        {
+          "title": "特殊詐欺をスマホで疑似体験、群馬県がサイト開設",
+          "summary": [
+            "群馬県が、特殊詐欺の手口をスマホで疑似体験できるサイトを開設した。",
+            "実際の事件をもとにした7つの手口を体験できる。",
+            "内容は群馬県警が監修した。"
+          ],
+          "source": "上毛新聞電子版",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5tRktaV2tWQjdTcnZUanU5TnBQdzc5LWlqdVNnZnp5OFk2cWw2VVFSNE9OOXlpeFhzcTUzaEZ0YW5PUzItVGtrZmc4bk13TEdfdm4yR0EzZ212QQ?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-12T21:00:00.000Z",
+          "score": {
+            "total": 28,
+            "parts": {
+              "people": 15,
+              "money": 0,
+              "certainty": 10,
+              "outlook": 0,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "特殊詐欺",
+              "meaning": "電話やメールで家族や役所などを装い、お金をだまし取る詐欺。オレオレ詐欺などが含まれる。"
+            },
+            {
+              "word": "監修",
+              "meaning": "内容が正しいかを専門家などが確かめ、責任を持つこと。"
+            }
+          ]
+        },
+        {
+          "title": "ルフィ事件の「かけ子」女性、元ボスの強盗関与を証言",
+          "summary": [
+            "ルフィ事件で「かけ子」をしていた女性が、法廷で証言した。",
+            "かつて尊敬していた「ボス」が強盗に関わったと述べた。",
+            "東京新聞は、女性が語った半生を伝えている。"
+          ],
+          "source": "東京新聞",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE40REhCNExfdjc4TFRyaFBCR2IyQkUtMFFlR0NyS1BRWHU0SzBoemhrcDN2RERpNDJKd3RzVDluNkoxMTlNLXdzRGdSMGl1cWgzdE93?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-12T20:00:00.000Z",
+          "score": {
+            "total": 23,
+            "parts": {
+              "people": 5,
+              "money": 0,
+              "certainty": 10,
+              "outlook": 5,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "ルフィ事件",
+              "meaning": "「ルフィ」などと名乗る人物の指示で、日本各地で起きた強盗や詐欺の事件。"
+            },
+            {
+              "word": "かけ子",
+              "meaning": "詐欺グループの中で、被害者に電話をかけてだます役の人。"
+            }
+          ]
+        },
+        {
+          "title": "AIチャットボットがFBIに通報、シナゴーグ脅迫で男逮捕",
+          "summary": [
+            "米テキサス州サンアントニオで、シナゴーグへの脅迫の疑いで男が逮捕された。",
+            "きっかけは、AIチャットボットがFBIに情報を伝えたことだった。",
+            "AIが事件の発見につながった例として注目される。"
+          ],
+          "source": "kens5.com",
+          "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPYmg2VkRKdnpneW1jbzBldTFwNURONUd3NlFzTGJnSE1iUWxOMTVQeVo3X2VsZzJNaUJSdGRyYVE5VDFCTlNNMURHQ0NmUFF5MVB2RmpDZTVuSnNNUng0YzFJTG5hTUJoV2NCZlZPWXpIc3dJNjN5TzBQYzQwR3M0YzVLTDFzY25XdjRod1lRRE5JNlN1d3J5SU1NX3JuMk5ZY2J4WlNjbGR0bkZ6bmU4bTNZdHRyejVvS3BvOGVtLVZsV2ZhUUctUTBxTXhRdFA3TjFHbkFsS1VQT1NPZDNxS2ljYUgyN29GSjctVE9tMWJxWktLWnM2NnZ0RkdySGs?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-12T15:52:45.000Z",
+          "score": {
+            "total": 38,
+            "parts": {
+              "japan": 5,
+              "global": 10,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "シナゴーグ",
+              "meaning": "ユダヤ教の礼拝所。信者が集まって祈りや学びを行う場所。"
+            },
+            {
+              "word": "FBI",
+              "meaning": "米国の連邦捜査局。国全体にかかわる事件やテロなどを捜査する。"
+            },
+            {
+              "word": "チャットボット",
+              "meaning": "文字で会話しながら質問に答える自動のプログラム。"
+            }
+          ]
+        },
+        {
+          "title": "米NY州の高校の給食職員、性犯罪の疑いで逮捕",
+          "summary": [
+            "米ニューヨーク州ボールドウィンズビルの高校で給食を担当する職員が逮捕された。",
+            "オノンダガ郡の保安官事務所が、性犯罪の疑いで逮捕した。",
+            "学区の教育長が明らかにした。"
+          ],
+          "source": "Syracuse.com",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQZldxRUdPWlJBNE9SQ2xlaE9wQTJVMU80NWVUVmNWamd6OGRpaU9BSG5LdWNaal9SNGljNWxaSWxrYm5hSmxVRGx1a0NDT0xOWkx5MFMwLW44YVRuNGJ4ZlRkWk5CTmxQTl9IclNpVDlsejVGN2dFVjlUcDgxQ0dZcnN1dW83ek1RN0x6MlR4RnRkWWNCWDF2V0dwMEdzSHRFbE4zVm5RWWRndXFDWFNBSFZfTWNodU5DUy1JT2ZqMHlRRmQzbFFj?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-12T19:51:00.000Z",
+          "score": {
+            "total": 38,
+            "parts": {
+              "japan": 5,
+              "global": 3,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "保安官",
+              "meaning": "米国の郡などで治安を守る役職。警察のように捜査や逮捕を行う。"
+            },
+            {
+              "word": "教育長",
+              "meaning": "学区や自治体で、学校教育を取りまとめる責任者。"
+            }
+          ]
+        },
+        {
+          "title": "イスラエル南部のベドウィンの町で抗争、24人逮捕",
+          "summary": [
+            "イスラエル南部のベドウィンの町で、死者が出る抗争があった。",
+            "警察はこの抗争を受けて24人を逮捕した。",
+            "イスラエル紙ハアレツが伝えた。"
+          ],
+          "source": "Haaretz",
+          "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxORDMtYnRNMWxuTnU5N1V5R1IxUWV3M1pPeFYxUEJCZDUyaEhPamFFcUtFNW9xSWdMT29WS2drQVI2N2ZDU19Nd3FWME1HdmdBRER1bHBFYVR1bGlZMGZ6UWplOXZISWZCQ0F2SGxiaUV4cVZ0Mlhja3FWN1RCcmhibUEtUzNwLWhkR0NJY3J4LW93cmJUWmN4WkNrYXJNWGlUTVIydWUwTFQzQ0FzcU1VNFBIOFpjWVRiSTJsazJQelFrMzEzemdMWVNoNUdWUW1TeVZVTHJ0MzdYZEMtYl9oUHFhd1c3b1dYaHgxaXlTcWJ1aXVjVl9ROXpzNllnMTJpcXphU3pNcmhlZkpLRkdJbUJQRE15Qm8?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-12T20:02:00.000Z",
+          "score": {
+            "total": 38,
+            "parts": {
+              "japan": 5,
+              "global": 10,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "ベドウィン",
+              "meaning": "中東の砂漠地帯で暮らしてきたアラブ系の人々。イスラエル南部にも多く住む。"
+            },
+            {
+              "word": "抗争",
+              "meaning": "グループどうしが対立し、争いを繰り返すこと。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
