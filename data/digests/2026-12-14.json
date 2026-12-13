@@ -1,0 +1,1578 @@
+{
+  "date": "2026-12-14",
+  "generatedAt": "2026-12-13T22:02:04Z",
+  "headline": [
+    "ANAが不正アクセスの試みで会員サービスと国内貨物を停止。年末の物流に影響も。",
+    "日銀の利上げ公算大で住宅ローンに関心。米FRB議長は購買力を守るため利上げと説明。",
+    "中国が南京事件の式典で日本批判を強める。ルフィ事件の首謀者とされる被告にきょう判決。"
+  ],
+  "markets": [
+    {
+      "symbol": "^N225",
+      "name": "日経平均",
+      "price": 57564.61,
+      "change": -2249.4290624999994,
+      "changePercent": -3.7607041720582677
+    },
+    {
+      "symbol": "^GSPC",
+      "name": "S&P 500",
+      "price": 7066.17,
+      "change": 19.600175781250073,
+      "changePercent": 0.27815201254211847
+    },
+    {
+      "symbol": "^IXIC",
+      "name": "NASDAQ",
+      "price": 23587.96,
+      "change": 253.62015624999913,
+      "changePercent": 1.0868966422374713
+    },
+    {
+      "symbol": "^DJI",
+      "name": "NYダウ",
+      "price": 48993.88,
+      "change": -154.70984375000262,
+      "changePercent": -0.3147798222529804
+    },
+    {
+      "symbol": "JPY=X",
+      "name": "ドル円",
+      "price": 161.37,
+      "change": 0.27600585937500455,
+      "changePercent": 0.17133218457174057
+    }
+  ],
+  "categories": [
+    {
+      "id": "economy",
+      "name": "経済",
+      "items": [
+        {
+          "title": "ANAに不正アクセスの試み、会員サービスと国内貨物を停止",
+          "summary": [
+            "ANAが不正アクセスの試みを検知し、予防的措置として会員サービスを止めた。",
+            "国内貨物便の荷物受け付けも一時停止し、日本郵便やヤマト運輸などに影響。",
+            "運航に大きな影響はないとされるが、サービス停止は続いている。"
+          ],
+          "source": "Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9jamtIc0lTYmVwU3loRkpVMVNmSjBGUS1WWkR0OHVXUUgwRVd3TTZCYkU0WG5HeVJ5X0tmSUdIeklkN3I1b0d3ekFnWlJmRDkwckxXT2ZZaFllMGVrOGVJbkhyVFdXLWYxdC0xc3d4LUZFbVRTRVBrY3czYnJWNnc?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-13T11:36:50.000Z",
+          "insight": {
+            "angle": "影響を受ける人",
+            "what": "ANAのシステムに外部から入り込もうとする動きが見つかり、会員向けサービスと国内の貨物便の荷物受け付けを一時止めました。郵便や宅配会社の配送にも影響が出ています。",
+            "why": "航空会社は予約、マイル、貨物の管理を大きなシステムで動かしているため、侵入されると被害が一気に広がります。ANAは被害を防ぐため、実際の被害がはっきりする前にサービスを止める判断をしたとみられます。最近は企業や団体への不正アクセスが相次いでおり、止めて守る対応が増えています。",
+            "points": [
+              {
+                "label": "ANAの会員",
+                "text": "マイルの確認や予約関連のサービスが使いにくい状態が続く可能性がある。",
+                "level": "中",
+                "when": "すぐ"
+              },
+              {
+                "label": "荷物を送る人",
+                "text": "航空便で運ぶ荷物が届くまでに時間がかかるおそれがある。年末の発送は余裕を持つのが無難。",
+                "level": "中",
+                "when": "すぐ"
+              },
+              {
+                "label": "物流会社",
+                "text": "日本郵便やヤマト運輸、佐川急便などは別の輸送手段への切り替えを迫られる可能性がある。",
+                "level": "小",
+                "when": "すぐ"
+              }
+            ],
+            "watch": "サービス再開の時期と、個人情報の流出があったかどうかの発表が焦点。"
+          },
+          "score": {
+            "total": 70,
+            "parts": {
+              "people": 30,
+              "money": 15,
+              "certainty": 10,
+              "outlook": 5,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "予防的措置",
+              "meaning": "被害が出る前に、念のため先回りしてサービスなどを止めておく対応のこと。"
+            },
+            {
+              "word": "不正アクセス",
+              "meaning": "許可なく他人のシステムに入り込もうとすること。情報を盗んだり壊したりする目的が多い。"
+            },
+            {
+              "word": "国内貨物便",
+              "meaning": "国内の空港間で荷物を運ぶ飛行機の便。宅配便や郵便の一部もこれで運ばれる。"
+            }
+          ]
+        },
+        {
+          "title": "マンション地下のデータセンターで室温・水温が上昇",
+          "summary": [
+            "マンション地下でデータセンターが稼働し、住民の部屋の室温が上がった。",
+            "冷房を入れても下がらず、水道から40℃の湯が出るトラブルも起きた。",
+            "大阪府の吉村知事は「住民への丁寧な説明が重要」と述べた。"
+          ],
+          "source": "テレ朝NEWS",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE13b0lZLWFMeHJfU2wwX2k1NzBYbUljWUphcFNiaFVfS0x3RzZybzlkSGxtQVpxU0NEX3NaUGxiMXlZc3BNdUltYTNVUDR0d1BkbjBDM2dQYl9WeTlOSTJJUllQX2VQQ3o3b1FnXzNaUzg5Slc5R0dmZXJuTQ?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-13T05:44:00.000Z",
+          "insight": {
+            "angle": "影響を受ける人",
+            "what": "マンションの地下に置かれたデータセンターが動き出した後、住民の部屋が暑くなり、水道から熱い湯が出るといったトラブルが起きました。千葉県印西市など各地でも住民の不満が出ていると報じられています。",
+            "why": "AIの広がりでデータセンターの需要が急に増え、土地の確保しやすい住宅地の近くや建物の地下にも作られるようになっています。コンピューターは大量の熱を出すため、冷やす仕組みや建物の配管が近くの住まいに影響することがあります。一方、事務所扱いになるなど、住民への説明や規制が追いついていないとの指摘があります。",
+            "points": [
+              {
+                "label": "近くに住む人",
+                "text": "室温や水温の変化、騒音などの暮らしへの影響を、事前に知らされないまま受けるおそれがある。",
+                "level": "中",
+                "when": "すぐ"
+              },
+              {
+                "label": "マンション購入者",
+                "text": "建物や周辺にデータセンターがあるかどうかが、住まい選びの確認項目になりそう。",
+                "level": "小",
+                "when": "数カ月後"
+              },
+              {
+                "label": "自治体",
+                "text": "立地のルールや住民説明の仕組みを見直すよう求められる可能性がある。",
+                "level": "中",
+                "when": "数カ月後"
+              }
+            ],
+            "watch": "自治体が立地や住民説明のルール作りに動くかが注目点。"
+          },
+          "score": {
+            "total": 55,
+            "parts": {
+              "people": 15,
+              "money": 15,
+              "certainty": 10,
+              "outlook": 5,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "データセンター",
+              "meaning": "たくさんのコンピューターを集めて動かす施設。AIやネットのサービスを支え、大量の熱と電気を使う。"
+            },
+            {
+              "word": "吉村知事",
+              "meaning": "大阪府の吉村洋文知事。日本維新の会の中心人物の一人。"
+            }
+          ]
+        },
+        {
+          "title": "日銀の利上げ公算大、住宅ローン負担に関心",
+          "summary": [
+            "日銀が近く利上げする公算が大きいと報じられた。",
+            "利上げが決まれば、住宅ローンの金利が上がる可能性がある。",
+            "変動金利で借りている人の返済負担がどう変わるかに関心が集まる。"
+          ],
+          "source": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/pickup/6606127?source=rss",
+          "region": "国内",
+          "publishedAt": "2026-12-13T13:22:23.000Z",
+          "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/12/13/bcb1f95e859e78bd478b67dbeca887a1b63674057d64b369c79959a7a03defa6.jpg",
+          "insight": {
+            "angle": "影響を受ける人",
+            "what": "日銀が近く金利を引き上げる可能性が高いとされ、住宅ローンを借りている人の返済額がどう変わるかに関心が集まっています。",
+            "why": "物価が上がり続ける中、日銀は金利を少しずつ上げて物価上昇を落ち着かせようとしています。日銀が決める短い期間の金利が上がると、銀行は変動金利の住宅ローンの基準になる金利を引き上げることが多く、借りている人の利息が増えます。来週は日銀の金融政策決定会合が予定されています。",
+            "points": [
+              {
+                "label": "変動金利で借りている人",
+                "text": "金利が上がれば、毎月の返済額や利息の負担が増える可能性がある。",
+                "level": "大",
+                "when": "数カ月後"
+              },
+              {
+                "label": "これから家を買う人",
+                "text": "借りられる額や返済計画を、金利上昇を前提に見直す必要が出てきそう。",
+                "level": "中",
+                "when": "数カ月後"
+              },
+              {
+                "label": "預金している人",
+                "text": "銀行の預金金利も上がり、受け取る利息が少し増える可能性がある。",
+                "level": "小",
+                "when": "数カ月後"
+              }
+            ],
+            "watch": "来週の日銀の金融政策決定会合で利上げが決まるかが焦点。"
+          },
+          "score": {
+            "total": 48,
+            "parts": {
+              "people": 30,
+              "money": 30,
+              "certainty": 5,
+              "outlook": 10,
+              "coverage": 3
+            },
+            "penalty": -30
+          },
+          "terms": [
+            {
+              "word": "日銀",
+              "meaning": "日本銀行。お札を発行し、金利を上げ下げして物価や景気を調整する日本の中央銀行。"
+            },
+            {
+              "word": "変動金利",
+              "meaning": "世の中の金利の動きに合わせて、途中で金利が変わる住宅ローンの借り方。"
+            },
+            {
+              "word": "利上げ",
+              "meaning": "中央銀行が金利を引き上げること。お金を借りるコストが上がり、物価上昇を抑える狙いがある。"
+            }
+          ]
+        },
+        {
+          "title": "FRBウォーシュ議長「利上げは購買力を守るため」",
+          "summary": [
+            "米FRBのウォーシュ議長が、利上げの狙いを説明した。",
+            "利上げは米国民の購買力を守るためだと強調した。",
+            "トランプ氏の圧力をかわし、インフレ抑制の強い姿勢を示したとの報道も。"
+          ],
+          "source": "Fox Business",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMlRBY1dWSUtsdFRYajJDcG01YzFIblZ3NDQ3Tm9GUm53LU8yTE5USUdsX0JyNTIxWTgwWWZtUXFidmluYmZOUW1GNU1vaF9adWk1TUg1UDI0RjZ5ekloQ3FCcHh2N3lnd3lpbTVpVnI3RVAzN2pGUWhIM3dMYm02Nm0xa0JoM3FkR3E2LXBEMTV3eEtuQnBfamZ2Q1NsYmxrbjhXcm94VGduOUQx0gGyAUFVX3lxTE96ZWhfcXpjZkJzcF9uU0hGOGhGMGlXc1MxQ2FxOVRfcjBSOW42QTY1Z2g4VWZBQ09sUDlybmtpcWxsSGNBMjZ6b0VKQVQ3cm1zcnpNX1NuUTNVX1B1Rmk5TlJ5SzJjMUt1STZNa2JLTEREeXplV2ktc3oxZHB4bjhRVUU2TzJ5eWRybmNoYzRFRmJUTFI1aTdBTnhCQjdGakM0TF9Ib3lGbi1RRkstSUdINWc?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-13T14:00:00.000Z",
+          "insight": {
+            "angle": "日本への影響",
+            "what": "米国の中央銀行にあたるFRBのウォーシュ議長が、利上げについて「米国民の購買力を守るため」と説明しました。トランプ大統領の意向に左右されず、物価を抑える姿勢をはっきり示したと報じられています。",
+            "why": "米国では物価の上昇が続いており、FRBは金利を上げてお金の流れを絞り、物価を落ち着かせようとしています。大統領は景気を重視して利下げを求めることが多い一方、中央銀行は物価の安定を優先する役割があり、両者の考えがぶつかっています。来年も2〜3回の利上げが見込まれているとの報道もあります。",
+            "points": [
+              {
+                "label": "円相場",
+                "text": "米国の金利が上がると、ドルを持つ方が有利になり、円安が進みやすくなる。",
+                "level": "大",
+                "when": "すぐ"
+              },
+              {
+                "label": "ガソリン・食品価格",
+                "text": "円安が続けば、輸入する燃料や食品の値段が上がりやすくなる。",
+                "level": "中",
+                "when": "数カ月後"
+              },
+              {
+                "label": "日本の株価",
+                "text": "米国の利上げ懸念で日米の株価が下がり、投資信託などの資産が目減りする可能性がある。",
+                "level": "中",
+                "when": "すぐ"
+              }
+            ],
+            "watch": "来年の米国の利上げ回数と、日米の金利差が円相場にどう響くかが注目点。"
+          },
+          "score": {
+            "total": 85,
+            "parts": {
+              "japan": 35,
+              "global": 20,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "FRB",
+              "meaning": "米連邦準備制度理事会。米国の中央銀行にあたり、金利を決めてドルや物価を調整する。"
+            },
+            {
+              "word": "購買力",
+              "meaning": "手持ちのお金でどれだけ物が買えるかという力。物価が上がると購買力は下がる。"
+            },
+            {
+              "word": "インフレ",
+              "meaning": "物の値段が全体的に上がり続けること。お金の価値が下がることでもある。"
+            }
+          ]
+        },
+        {
+          "title": "米国が量子技術の輸出を規制、中国のAI開発は停滞",
+          "summary": [
+            "米国の半導体規制で、中国のAI開発が停滞していると報じられた。",
+            "中国は官民挙げて国産技術への切り替えを急ぐが、副作用も出ている。",
+            "トランプ政権は量子コンピューター関連の機器などの輸出も規制した。"
+          ],
+          "source": "産経ニュース",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1RT3VSdWpWNXZPQ1pWY2p4a1ptb3huUmVUaGRzcXhLTXVMbHY4YlFYVU9kQXU3ZEp4aFB5Nkg1dlpQUHFza0h1bDh2bW9vLTZOOEZfOTA5dEFJRTFRRzFlRUVrMF9vTng2bmZIb01XVU80ejJfWVE?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-13T09:00:00.000Z",
+          "insight": {
+            "angle": "日本への影響",
+            "what": "米国の半導体の輸出規制で、中国のAI開発が遅れていると報じられています。さらにトランプ政権は、量子コンピューター関連のソフトや機器の輸出も許可制にしました。暗号解読に使われることを心配したためとされます。",
+            "why": "米国は、最先端の半導体や計算技術が中国の軍事や監視に使われることを警戒し、輸出を段階的に制限してきました。中国は自国製への切り替えを急いでいますが、性能の差などの副作用が出ているとされます。AIに続いて量子技術も、米中の技術競争の新たな対象になっています。",
+            "points": [
+              {
+                "label": "輸出企業",
+                "text": "量子関連の部品や装置を扱う日本企業も、米国の規制に合わせた取引の見直しを求められる可能性がある。",
+                "level": "中",
+                "when": "数カ月後"
+              },
+              {
+                "label": "日本の外交",
+                "text": "日本も米国と歩調を合わせた輸出管理を求められ、中国との関係に気を配る必要が出てきそう。",
+                "level": "中",
+                "when": "数カ月後"
+              },
+              {
+                "label": "日本の株価",
+                "text": "米中の対立が強まると、半導体関連の銘柄の値動きが大きくなりやすい。",
+                "level": "小",
+                "when": "すぐ"
+              }
+            ],
+            "watch": "日本や欧州が量子技術の輸出規制で米国に足並みをそろえるかが焦点。"
+          },
+          "score": {
+            "total": 65,
+            "parts": {
+              "japan": 20,
+              "global": 20,
+              "timing": 5,
+              "certainty": 10,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "半導体規制",
+              "meaning": "高性能な半導体を中国などへ輸出することを、米国が制限するルール。軍事やAIへの利用を防ぐ狙い。"
+            },
+            {
+              "word": "量子コンピューター",
+              "meaning": "今のコンピューターとは違う仕組みで、特定の計算を極めて速くこなせると期待される新型の計算機。"
+            },
+            {
+              "word": "トランプ政権",
+              "meaning": "2025年に発足した米国のトランプ大統領の政権。"
+            }
+          ]
+        },
+        {
+          "title": "エヌビディア半導体の迂回輸出、ラトニック氏が責任転嫁か",
+          "summary": [
+            "エヌビディア製半導体が中国に迂回輸出された問題で、米政権内の対立が再燃。",
+            "ラトニック商務長官がベッセント財務長官に責任を転嫁したと米国で報じられた。",
+            "17日には商務長官を追及する公聴会が予定されている。"
+          ],
+          "source": "Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE85bko3eTZueEFqc0lqdmtsek1VdTkyaVhSLXhLLUN5YkhoMDJNMHo5S2ZuTWRCQWxJM05McnR0WjYyUFZOSnNXbVpWTE11X0t4MWJGenFUcHU0cHNPQ3RfVHoydXhQUnc0WGI2c2xTOGN5V0pzX0VqT095Z0VmU0k?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-13T14:53:41.000Z",
+          "insight": {
+            "angle": "日本への影響",
+            "what": "エヌビディアの高性能な半導体が、別の国を経由して中国に渡っていた問題で、米国のラトニック商務長官がベッセント財務長官に責任を押し付けたと報じられました。17日には商務長官が議会で追及を受ける予定です。",
+            "why": "米国はAI向けの高性能半導体を中国に売ることを制限していますが、東南アジアなどを経由して中国に流れる抜け道が問題になっています。輸出の取り締まりを担う商務省のトップに批判が集まる中、政権内の責任のなすり合いが表に出た形です。",
+            "points": [
+              {
+                "label": "輸出企業",
+                "text": "米国が抜け道対策を強めれば、半導体の部品や製造装置を扱う日本企業にも確認作業の負担が増える可能性がある。",
+                "level": "中",
+                "when": "数カ月後"
+              },
+              {
+                "label": "日本の株価",
+                "text": "エヌビディアなど半導体株が揺れると、日本の半導体関連株にも波及しやすい。",
+                "level": "小",
+                "when": "すぐ"
+              }
+            ],
+            "watch": "17日の公聴会で、輸出管理の強化策が示されるかが注目点。"
+          },
+          "score": {
+            "total": 60,
+            "parts": {
+              "japan": 20,
+              "global": 20,
+              "timing": 5,
+              "certainty": 5,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "迂回輸出",
+              "meaning": "規制で直接売れない国へ、別の国を経由して品物を届けること。"
+            },
+            {
+              "word": "商務長官",
+              "meaning": "米国で貿易や輸出の規制などを担当する大臣にあたる役職。"
+            },
+            {
+              "word": "公聴会",
+              "meaning": "議会が関係者を呼んで質問し、問題の事実関係を確かめる場。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "politics",
+      "name": "政治",
+      "items": [
+        {
+          "title": "再処理工場、完成を約2年延期で調整",
+          "summary": [
+            "使用済み核燃料の再処理工場の完成時期が、約2年延期される見通し。",
+            "事業者が延期の方向で調整していると報じられた。",
+            "原発の燃料を再利用する計画に、また遅れが出ることになる。"
+          ],
+          "source": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/pickup/6606045?source=rss",
+          "region": "国内",
+          "publishedAt": "2026-12-12T23:39:24.000Z",
+          "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/12/13/879d8185a9fddeae823627290b4bf3a5474463f53f0a3c2d8d5c72d18f770971.jpg",
+          "insight": {
+            "angle": "影響を受ける人",
+            "what": "原発で使い終わった燃料を再び使えるようにする再処理工場について、完成時期を約2年遅らせる方向で調整が進んでいると報じられました。",
+            "why": "日本は使用済み核燃料を処理して再利用する方針をとっており、その中心がこの工場です。ただ、安全対策の審査や工事に時間がかかり、完成は何度も延期されてきました。工場が動かないと、各地の原発にたまる使用済み燃料の行き場が決まらないという問題が続きます。",
+            "points": [
+              {
+                "label": "原発のある地域の住民",
+                "text": "使用済み核燃料が原発の敷地内に置かれる期間が長くなる可能性がある。",
+                "level": "中",
+                "when": "数年後"
+              },
+              {
+                "label": "電気を使う人",
+                "text": "計画の遅れで費用が膨らめば、電気料金にはね返る可能性がある。",
+                "level": "小",
+                "when": "数年後"
+              }
+            ],
+            "watch": "延期の正式決定と、新たな完成目標の時期が注目点。"
+          },
+          "score": {
+            "total": 55,
+            "parts": {
+              "people": 15,
+              "money": 15,
+              "certainty": 5,
+              "outlook": 10,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "再処理工場",
+              "meaning": "原発で使い終わった燃料から、まだ使えるウランやプルトニウムを取り出す工場。青森県六ケ所村にある。"
+            },
+            {
+              "word": "使用済み核燃料",
+              "meaning": "原発で燃やし終わった燃料。強い放射線を出すため、長い期間の管理が必要になる。"
+            }
+          ]
+        },
+        {
+          "title": "臨時国会が延長、高市政権の先行きに注目",
+          "summary": [
+            "臨時国会の会期が延長された。",
+            "延長後の国会運営が、高市政権の先行きを左右する。",
+            "政権が今後どう国会を乗り切るかに関心が集まっている。"
+          ],
+          "source": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/pickup/6606111?source=rss",
+          "region": "国内",
+          "publishedAt": "2026-12-13T10:08:14.000Z",
+          "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/12/13/2b7b6c64b371e5d0d43c8a428d20f900dfdfa4e77e6ac37723ee3a1a33e50de3.jpg",
+          "insight": {
+            "angle": "影響を受ける人",
+            "what": "開かれている臨時国会の会期が延長されました。延長された期間の国会の動きが、高市政権の今後を占うものとして注目されています。",
+            "why": "国会には会期があり、その期間内に成立しなかった法案は原則として廃案になります。政府が成立させたい法案が残っているときなどに、会期を延ばして審議の時間を確保します。延長した分だけ与野党の駆け引きが続くため、政権の求心力が試される場にもなります。",
+            "points": [
+              {
+                "label": "国民全体",
+                "text": "延長中に審議される法案の内容によっては、税や社会保障の仕組みが変わる可能性がある。",
+                "level": "中",
+                "when": "数カ月後"
+              },
+              {
+                "label": "政党の支持者",
+                "text": "政権の国会運営の評価が、内閣支持率や今後の政局に影響しそう。",
+                "level": "小",
+                "when": "数カ月後"
+              }
+            ],
+            "watch": "延長した会期内にどの法案が成立するかが焦点。"
+          },
+          "score": {
+            "total": 48,
+            "parts": {
+              "people": 40,
+              "money": 15,
+              "certainty": 10,
+              "outlook": 10,
+              "coverage": 3
+            },
+            "penalty": -30
+          },
+          "terms": [
+            {
+              "word": "臨時国会",
+              "meaning": "通常の国会とは別に、必要に応じて開かれる国会。補正予算や急ぎの法案を話し合う。"
+            },
+            {
+              "word": "会期",
+              "meaning": "国会が開かれている期間。期間内に成立しなかった法案は原則として廃案になる。"
+            },
+            {
+              "word": "高市政権",
+              "meaning": "高市早苗首相が率いる現在の内閣。"
+            }
+          ]
+        },
+        {
+          "title": "EVの欧州市場めぐり、日EUが協議開始で合意へ",
+          "summary": [
+            "電気自動車（EV）の欧州市場をめぐり、日本とEUが協議を始める。",
+            "両者は協議開始で合意する見通しと報じられた。",
+            "日本の自動車メーカーの欧州での販売に関わる話し合いになりそう。"
+          ],
+          "source": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/pickup/6606050?source=rss",
+          "region": "国内",
+          "publishedAt": "2026-12-13T00:10:42.000Z",
+          "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/12/13/88304b7d9d39f5186e00b325788b744be6e8708e42025692832585948f00a877.jpg",
+          "insight": {
+            "angle": "影響を受ける人",
+            "what": "電気自動車（EV）の欧州での販売をめぐり、日本とEUが話し合いを始めることで合意する見通しです。",
+            "why": "欧州は温暖化対策としてEVの普及を進め、域内の産業を守るルール作りも強めています。日本の自動車メーカーにとって欧州は大事な市場で、ルールの中身次第で売りやすさが大きく変わります。政府どうしで協議の場を設けることで、日本企業が不利にならないよう調整を図るねらいがあるとみられます。",
+            "points": [
+              {
+                "label": "自動車メーカー",
+                "text": "欧州でのEVの売りやすさが協議の結果に左右され、生産や輸出の計画に響く可能性がある。",
+                "level": "中",
+                "when": "数年後"
+              },
+              {
+                "label": "部品メーカー",
+                "text": "電池やモーターなどの部品を作る中小企業の受注にも影響が及ぶ可能性がある。",
+                "level": "小",
+                "when": "数年後"
+              }
+            ],
+            "watch": "協議でどんなルールが話し合われ、いつ合意に至るかが注目点。"
+          },
+          "score": {
+            "total": 48,
+            "parts": {
+              "people": 15,
+              "money": 15,
+              "certainty": 5,
+              "outlook": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "EV",
+              "meaning": "電気自動車。ガソリンではなく電池にためた電気でモーターを回して走る車。"
+            },
+            {
+              "word": "EU",
+              "meaning": "欧州連合。ドイツやフランスなど欧州の27カ国が加わる、経済や政治の共同体。"
+            }
+          ]
+        },
+        {
+          "title": "南京事件の式典、中国が日本批判を強める",
+          "summary": [
+            "中国で南京事件から89年の式典が開かれ、演説で日本への批判が増えた。",
+            "中国は日本の「歴史歪曲」を非難した。",
+            "原爆資料館の表記や生成AIをめぐる点も批判の対象になった。"
+          ],
+          "source": "Yahoo!ニュース 国際",
+          "url": "https://news.yahoo.co.jp/pickup/6606087?source=rss",
+          "region": "海外",
+          "publishedAt": "2026-12-13T06:44:49.000Z",
+          "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/12/13/9d3bd2ed924dcd37c50c42a9d907af308c77136f563e0f23fdb7ae5c9079e420.jpg",
+          "insight": {
+            "angle": "日本への影響",
+            "what": "中国で南京事件から89年の式典が開かれ、演説の中で日本を批判する内容が増えたと報じられました。中国は原爆資料館の表記や生成AIをめぐって、日本が歴史をゆがめていると非難しています。",
+            "why": "南京事件は日中間の歴史認識で対立が続く問題で、中国は毎年この時期に国家として式典を開いています。日中関係が冷え込む中で、批判の言葉を強めて国内向けに姿勢を示している可能性があります。",
+            "points": [
+              {
+                "label": "日本の外交",
+                "text": "中国の批判が強まれば、首脳や閣僚の会談など関係改善の動きが進みにくくなる可能性がある。",
+                "level": "中",
+                "when": "数カ月後"
+              },
+              {
+                "label": "中国で働く日本人",
+                "text": "反日的な空気が強まると、現地の日本企業や在留邦人が安全面で注意を求められることがある。",
+                "level": "小",
+                "when": "すぐ"
+              }
+            ],
+            "watch": "日本政府がどう反応し、日中の対話が続くかが注目点。"
+          },
+          "score": {
+            "total": 90,
+            "parts": {
+              "japan": 50,
+              "global": 10,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "南京事件",
+              "meaning": "1937年、日中戦争中に日本軍が南京を占領した際、多くの中国人が殺害されたとされる事件。"
+            },
+            {
+              "word": "歴史歪曲",
+              "meaning": "歴史の事実を自分たちに都合よくねじ曲げているという非難の言葉。"
+            },
+            {
+              "word": "原爆資料館",
+              "meaning": "広島市にある平和記念資料館。原爆の被害を伝える展示をしている。"
+            }
+          ]
+        },
+        {
+          "title": "タイで桟橋事故、日本人5人を含む24人けが",
+          "summary": [
+            "タイで桟橋の事故があり、24人がけがをした。",
+            "けが人には邦人（日本人）5人が含まれている。",
+            "事故の詳しい状況は今後明らかになる見通し。"
+          ],
+          "source": "Yahoo!ニュース 国際",
+          "url": "https://news.yahoo.co.jp/pickup/6606136?source=rss",
+          "region": "海外",
+          "publishedAt": "2026-12-13T14:34:54.000Z",
+          "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/12/13/d8c2603d6954bfecf90f031d8e232c38291a145d97ad5da296e4a40a9ab6a12d.jpg",
+          "insight": {
+            "angle": "日本への影響",
+            "what": "タイで桟橋の事故が起き、日本人5人を含む24人がけがをしました。",
+            "why": "タイは日本人に人気の旅行先で、船で島や観光地に渡る機会が多くあります。観光地の桟橋は多くの人が一度に乗り降りするため、設備の傷みや混雑が事故につながることがあります。",
+            "points": [
+              {
+                "label": "旅行者",
+                "text": "年末年始にタイなどへ旅行する人は、現地の交通や施設の安全に注意が必要になりそう。",
+                "level": "小",
+                "when": "すぐ"
+              },
+              {
+                "label": "日本の外交",
+                "text": "日本政府は在外公館を通じ、けがをした日本人の状況確認や支援にあたるとみられる。",
+                "level": "小",
+                "when": "すぐ"
+              }
+            ],
+            "watch": "けがをした日本人の容体と、事故の原因の発表が注目点。"
+          },
+          "score": {
+            "total": 76,
+            "parts": {
+              "japan": 50,
+              "global": 3,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "桟橋",
+              "meaning": "船に乗り降りするため、岸から水の上に突き出して作られた足場。"
+            },
+            {
+              "word": "邦人",
+              "meaning": "外国にいる日本人のこと。ニュースでよく使われる言い方。"
+            }
+          ]
+        },
+        {
+          "title": "米中間選挙、下院の全議席が確定",
+          "summary": [
+            "米ルイジアナ州の決選投票で、共和党が下院の残り2議席を獲得した。",
+            "11月の中間選挙で過半数を得た候補がいなかったため、投票が行われた。",
+            "これで米下院の全議席が確定した。"
+          ],
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cky86e85y1p2o?at_medium=RSS&at_campaign=rss",
+          "region": "海外",
+          "publishedAt": "2026-12-13T11:33:40.000Z",
+          "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/d823/live/78e79aa0-f6d4-11f1-8195-9b194497d3ab.png",
+          "insight": {
+            "angle": "日本への影響",
+            "what": "米ルイジアナ州の決選投票で共和党が下院の残り2議席を獲得し、11月の中間選挙による下院の全議席が確定しました。",
+            "why": "ルイジアナ州では、11月の中間選挙で過半数をとった候補がいなかった選挙区があり、改めて投票が行われました。下院の勢力は、トランプ政権が法律や予算を通せるかどうかを左右します。",
+            "points": [
+              {
+                "label": "日本の外交",
+                "text": "米議会の勢力図が固まり、関税や安全保障をめぐる米国の政策の行方を読みやすくなる。",
+                "level": "小",
+                "when": "数カ月後"
+              },
+              {
+                "label": "円相場",
+                "text": "予算や減税の議論の行方が、米国の金利やドルの動きに影響する可能性がある。",
+                "level": "小",
+                "when": "数カ月後"
+              }
+            ],
+            "watch": "新しい議会が始まる来年1月以降、予算や関税の審議がどう進むかが注目点。"
+          },
+          "score": {
+            "total": 65,
+            "parts": {
+              "japan": 20,
+              "global": 20,
+              "timing": 5,
+              "certainty": 10,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "中間選挙",
+              "meaning": "米国で大統領の任期の中間に行われる選挙。議会の議員を選び、政権への評価とされる。"
+            },
+            {
+              "word": "決選投票",
+              "meaning": "最初の投票で過半数をとる人がいなかったとき、上位の候補で改めて行う投票。"
+            },
+            {
+              "word": "共和党",
+              "meaning": "米国の二大政党の一つ。トランプ大統領が所属する。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "name": "テクノロジー",
+      "items": [
+        {
+          "title": "グーグルマップへの腹いせ投稿、約140万円の賠償命令",
+          "summary": [
+            "グーグルマップに「詐欺」「ぼったくり」と投稿した人に、大阪地裁が賠償を命じた。",
+            "賠償額は計約140万円で、投稿者を突き止める調査費用も全額認められた。",
+            "投稿に使ったスマホを貸した母親にも連帯責任が認められた。"
+          ],
+          "source": "Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9wVG41Q1RiMlJfTmJnU2pHNjAycVJ4MXhtc0FQemZpbndldF9ITERpWlJrdVJQVzhmWVVrSVFsX05aQnRLbEMxMEVhcUU5bGtoR0dZWC1FZ1NvelNGbGIxYUwxZWNBeVdWVWNGNWV3cE1QOUJ3WUd3VUxEU1A1Yjg?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-13T00:00:00.000Z",
+          "score": {
+            "total": 53,
+            "parts": {
+              "people": 30,
+              "money": 5,
+              "certainty": 10,
+              "outlook": 5,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "大阪地裁",
+              "meaning": "大阪地方裁判所。お金のトラブルや事件などを最初に審理する裁判所。"
+            },
+            {
+              "word": "連帯責任",
+              "meaning": "複数の人が一緒に責任を負うこと。相手は誰に対しても全額の支払いを求められる。"
+            },
+            {
+              "word": "調査費用",
+              "meaning": "匿名の投稿者がだれかを突き止めるために、弁護士などにかかったお金。"
+            }
+          ]
+        },
+        {
+          "title": "総務省の会議でソフトバンクが「原則、規制なし」を提唱",
+          "summary": [
+            "総務省の会議で、ソフトバンクが「原則、規制なし」を提唱した。",
+            "スマホ業界のルールのあり方をめぐる議論の場での発言。",
+            "宮川社長のモバイル事業への関心にも注目が集まっている。"
+          ],
+          "source": "ITmedia",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBBTWYtQ3RyNVJKMGdyemxjNk94Y0NhZGp1YXhtTGtHZGdrb3VXOWJLejJjdnphNy1OOWtoN19GRjI0OTI3MFZTbDRFelNiaFZ2cEhJbF9zai1wWTBHMDJqV2JzbFBKeGJ5MkIzZ1pnVdIBaEFVX3lxTE42WTVERHBGS2J1eUR4ODc2Y2E1TWIzTXZkYkRJMERUQXhjc0tzckliSFk5WUtpWUp2R1B3ZFNfemN1QVdhdzhiOF8zb25MS2VTcWZoZ1Zzc2tUMHlBenc5RTFMN2syZlNv?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-13T02:00:00.000Z",
+          "score": {
+            "total": 33,
+            "parts": {
+              "people": 15,
+              "money": 5,
+              "certainty": 5,
+              "outlook": 5,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "総務省",
+              "meaning": "通信や放送、地方自治などを担当する国の役所。携帯電話料金のルールも作る。"
+            },
+            {
+              "word": "モバイル事業",
+              "meaning": "携帯電話やスマホの通信サービスを提供する事業。"
+            }
+          ]
+        },
+        {
+          "title": "gumi、暗号資産で評価損119億円超 中間赤字138億円",
+          "summary": [
+            "ゲーム開発のgumiが、暗号資産事業で119億円を超える評価損を出した。",
+            "評価損は自社の売上の約4.4倍に匹敵する規模。",
+            "中間決算の最終損益は138億円の赤字になった。"
+          ],
+          "source": "Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE45LWwwOThwZHhrT1pKUXpDVVVLOWR3Qk9GRFZrVmFlbE9mOXF3S0JWUGV2VkRLQ0tkQThyMDJzcU8tSE9rLV9BekhKZG95Y20tOThuM01mMEgzMTVua1ptUHdtZkFSdUIzb2FWWDJTMV9OZWt5LUM1cnpQdzZjbUE?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-13T06:40:00.000Z",
+          "score": {
+            "total": 28,
+            "parts": {
+              "people": 5,
+              "money": 5,
+              "certainty": 10,
+              "outlook": 5,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "暗号資産",
+              "meaning": "ビットコインなど、インターネット上でやり取りされるデジタルのお金。値動きが激しい。"
+            },
+            {
+              "word": "評価損",
+              "meaning": "持っている資産の値段が下がり、売っていなくても帳簿上で出る損のこと。"
+            },
+            {
+              "word": "中間決算",
+              "meaning": "会社の1年の前半（半年分）のもうけや損をまとめて発表するもの。"
+            }
+          ]
+        },
+        {
+          "title": "OpenAIとAnthropic、暗号技術の「弱点」を発見",
+          "summary": [
+            "OpenAIとAnthropicが、暗号技術の弱点を発見したと報じられた。",
+            "発見をきっかけに、世界規模でのセキュリティの刷新が進む見通し。",
+            "AIが安全対策の見直しを迫る事例として注目されている。"
+          ],
+          "source": "Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1WNnJDTVJoNWFXSGpaX2ZnaHVMRzg2UzdTcURpV19pbjBDZ1NKX0N2QmFSODZsaGw4OEl4bzR5eDRkY3d6b1ZYZjJkdk9iZmdtT21ZdnBhT0dIRUdvUF82RHJhcnZQU2V3am1NNThsZ2wwWGluYXpSdDkzYVh5ek0?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-13T04:30:00.000Z",
+          "score": {
+            "total": 53,
+            "parts": {
+              "japan": 20,
+              "global": 20,
+              "timing": 5,
+              "certainty": 5,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "暗号技術",
+              "meaning": "データを他人に読まれないよう、決まった手順で変換して守る技術。ネットの通信を支える。"
+            },
+            {
+              "word": "Anthropic",
+              "meaning": "米国のAI企業。AIアシスタント「Claude」を開発している。"
+            },
+            {
+              "word": "セキュリティ",
+              "meaning": "情報やシステムを盗み見や攻撃から守ること、またその仕組み。"
+            }
+          ]
+        },
+        {
+          "title": "半導体密輸の解明に貢献した団体「氷山の一角」と警告",
+          "summary": [
+            "米ワシントンの60人規模の団体が、Megaspeedをめぐる問題の解明に貢献した。",
+            "団体を率いる人物は、半導体密輸の問題は思われているより大きいと話す。",
+            "問題は「氷山の一角」にすぎないと警告している。"
+          ],
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/13/the-quiet-dc-outfit-that-helped-crack-open-megaspeed-says-its-just-the-tip-of-the-iceberg/",
+          "region": "海外",
+          "publishedAt": "2026-12-13T18:46:34.000Z",
+          "image": "https://techcrunch.com/wp-content/uploads/2026/12/Varun-Vira-Headshot2026.jpg?resize=1200,903",
+          "score": {
+            "total": 50,
+            "parts": {
+              "japan": 20,
+              "global": 20,
+              "timing": 5,
+              "certainty": 2,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "密輸",
+              "meaning": "法律で禁じられたり、許可が必要だったりする品物を、こっそり国外に運び出すこと。"
+            },
+            {
+              "word": "氷山の一角",
+              "meaning": "表に見えているのは全体のごく一部で、見えない部分の方がずっと大きいというたとえ。"
+            }
+          ]
+        },
+        {
+          "title": "Apple、来年はスマートグラスと多数のiPhoneを発売か",
+          "summary": [
+            "Appleが来年、スマートグラスを発売する可能性があると報じられた。",
+            "iPhoneも多くの新機種が出る見通し。",
+            "iPhone発売20周年に合わせ、新製品を次々と出すとみられる。"
+          ],
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
+          "region": "海外",
+          "publishedAt": "2026-12-13T21:51:05.000Z",
+          "image": "https://techcrunch.com/wp-content/uploads/2026/11/iphone-duo-GettyImages-2301595744.jpg?w=1024",
+          "score": {
+            "total": 40,
+            "parts": {
+              "japan": 20,
+              "global": 10,
+              "timing": 5,
+              "certainty": 2,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "スマートグラス",
+              "meaning": "眼鏡の形をした機器。レンズに情報を映したり、カメラで周りを認識したりできる。"
+            },
+            {
+              "word": "20周年",
+              "meaning": "初代iPhoneは2007年に発売され、2027年で20年になる。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "name": "AI",
+      "items": [
+        {
+          "title": "フリーランスの正社員回帰が加速、生成AIで求められるスキルが変化",
+          "summary": [
+            "フリーランスから正社員に戻る動きが加速している。",
+            "生成AIの普及で、仕事に求められるスキルが変わったことが背景にある。",
+            "戻る理由が「戦略」なのか「やむを得ず」なのかが問われている。"
+          ],
+          "source": "読売新聞",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5OUzFSNjlzVDFZWEhrN3NPZm9qeXNCOThST0lUM3NGN255cUItQWZlOWRtWGk2WGhUdDk1MGlWSTBiSGRHWnktdVZjcHZLbFJ3aThpYXlidkp3Z05wZVRRaWM3M3c?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-13T01:00:00.000Z",
+          "score": {
+            "total": 58,
+            "parts": {
+              "people": 30,
+              "money": 15,
+              "certainty": 5,
+              "outlook": 5,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "フリーランス",
+              "meaning": "会社に雇われず、仕事ごとに契約して働く個人のこと。"
+            },
+            {
+              "word": "生成AI",
+              "meaning": "文章や画像、音声などを新しく作り出すAI。ChatGPTなどが代表例。"
+            }
+          ]
+        },
+        {
+          "title": "LINE WORKSの生成AI、組織単位で月額9,800円から",
+          "summary": [
+            "LINE WORKSの生成AIサービスが、組織単位で月額9,800円から使えるようになる。",
+            "料金プランを刷新し、利用規模に応じた3つのプランを用意した。",
+            "利用量によって費用が変わる仕組みも示された。"
+          ],
+          "source": "DXマガジン",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBDSTZmb05WU0xUd1prMlo2RVhfcWNUTFBFZDRJRUdSZXB1cFpGV1ItMmxBWHB2OVUyMlM2Q3ZZVE44a0NObVNNNnphaW55VE9DSF9TWQ?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-13T11:23:13.000Z",
+          "score": {
+            "total": 45,
+            "parts": {
+              "people": 15,
+              "money": 5,
+              "certainty": 10,
+              "outlook": 5,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "LINE WORKS",
+              "meaning": "LINEに似た使い勝手の、仕事用のチャットやカレンダーなどをまとめたサービス。"
+            },
+            {
+              "word": "料金プラン",
+              "meaning": "サービスの使い方や量に合わせて選べる料金の組み合わせ。"
+            }
+          ]
+        },
+        {
+          "title": "LINEヤフーなど、生成AIの情報モラル教材を無償提供",
+          "summary": [
+            "LINEヤフーなど3者が、生成AIの情報モラル教材「AI情報訓練」を作った。",
+            "教材は無償で提供を始めた。",
+            "生成AIとの付き合い方を学校などで学べるようにする狙いとみられる。"
+          ],
+          "source": "教育家庭新聞社",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9mZkE5MnNxVUlRYzhJV3ZFOFZuRmhFeEpGeWtLS0NhdzQzUEZ0ZmFyUUx4dGpkSE5UUUROeXNTR0F4UFZMN0hudEIxMmxPZDNFZ0w4?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-13T01:05:52.000Z",
+          "score": {
+            "total": 33,
+            "parts": {
+              "people": 15,
+              "money": 0,
+              "certainty": 10,
+              "outlook": 5,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "情報モラル",
+              "meaning": "ネットや情報を使うときに守るべき考え方やマナー。"
+            },
+            {
+              "word": "無償",
+              "meaning": "お金を取らずに、ただで提供すること。"
+            }
+          ]
+        },
+        {
+          "title": "Anthropic、AI研究の自動化のリスク評価を引き上げ",
+          "summary": [
+            "Anthropicが、AI研究開発の自動化に伴うリスク評価を「低」から「不確実」に上げた。",
+            "次の最先端モデルの事前学習を1月まで延期すると発表した。",
+            "AIが後継AIを作る「再帰的自己改善」で、能力が急加速するとの予測も示した。"
+          ],
+          "source": "ITmedia AI+",
+          "url": "https://www.itmedia.co.jp/news/article/2612/13/2000003981/",
+          "region": "海外",
+          "publishedAt": "2026-12-12T22:57:07.000Z",
+          "image": "https://www.itmedia.co.jp/news/article/ogp/2612/13/2000003981/10014552/2048",
+          "score": {
+            "total": 58,
+            "parts": {
+              "japan": 20,
+              "global": 20,
+              "timing": 5,
+              "certainty": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "事前学習",
+              "meaning": "AIに大量の文章などを読ませて、言葉や知識の基礎を身につけさせる最初の訓練。"
+            },
+            {
+              "word": "再帰的自己改善",
+              "meaning": "AIが自分より優れたAIを作り、それがさらに次を作ることを繰り返して、能力が一気に伸びるという考え方。"
+            },
+            {
+              "word": "Anthropic",
+              "meaning": "米国のAI企業。AIアシスタント「Claude」を開発している。"
+            }
+          ]
+        },
+        {
+          "title": "グーグル、AI学習データ供給のMercorとの取引を停止か",
+          "summary": [
+            "グーグルが、AIの学習データを扱う新興企業Mercorとの仕事を止めた可能性がある。",
+            "Mercorの中国事業をめぐる疑惑とは、表向き関係ないとされる。",
+            "Mercorは企業価値3兆円超の有力企業として知られる。"
+          ],
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+          "region": "海外",
+          "publishedAt": "2026-12-12T20:50:56.000Z",
+          "image": "https://techcrunch.com/wp-content/uploads/2025/10/54888410931_c37fed4674_k.jpg?resize=1200,800",
+          "score": {
+            "total": 32,
+            "parts": {
+              "japan": 5,
+              "global": 10,
+              "timing": 5,
+              "certainty": 2,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "学習データ",
+              "meaning": "AIを訓練するために読ませる文章や画像などのデータ。質がAIの性能を左右する。"
+            },
+            {
+              "word": "企業価値",
+              "meaning": "会社全体にどれだけの値打ちがあるかを金額で表したもの。"
+            }
+          ]
+        },
+        {
+          "title": "Claude利用者の一番の要望は「AIの安全性」",
+          "summary": [
+            "Anthropicが、ClaudeとClaude Codeの利用者49万人余りに調査した。",
+            "AIが生活にどう影響したか、会社に何を望むかを尋ねた。",
+            "利用者の一番の要望はAIの安全性だった。"
+          ],
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+          "region": "海外",
+          "publishedAt": "2026-12-13T19:33:17.000Z",
+          "image": "https://techcrunch.com/wp-content/uploads/2026/04/GettyImages-2269811684.jpg?w=1024",
+          "score": {
+            "total": 30,
+            "parts": {
+              "japan": 5,
+              "global": 10,
+              "timing": 2,
+              "certainty": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "Claude Code",
+              "meaning": "Anthropicが提供する、プログラムを書く作業をAIが手伝う道具。"
+            },
+            {
+              "word": "Anthropic",
+              "meaning": "米国のAI企業。AIアシスタント「Claude」を開発している。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "markets",
+      "name": "株価・マーケット",
+      "items": [
+        {
+          "title": "MARUWA、AIで業績好調も株価は伸び悩み",
+          "summary": [
+            "電子部品のMARUWAは、AI関連の需要で業績が好調。",
+            "一方で株価は伸び悩んでいる。",
+            "株価を上げるカギは株主還元だとの見方が出ている。"
+          ],
+          "source": "日本経済新聞",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBJNkI5Z2NLcUtTdjM3THNMVVhFMW1FaThjckxydjBWLXNYVWlTRDFlQmNfejlNNVQtek02NzNiYmlMTFlTSkUzeG5SeENMZm9jWTI3bFU1b1lVT0J2OEsxbFZkVHo4WGhBazRDMg?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-13T20:00:00.000Z",
+          "score": {
+            "total": 28,
+            "parts": {
+              "people": 5,
+              "money": 5,
+              "certainty": 10,
+              "outlook": 5,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "電子部品",
+              "meaning": "スマホやパソコン、サーバーなどの中に組み込まれる小さな部品。"
+            },
+            {
+              "word": "株主還元",
+              "meaning": "会社がもうけを配当や自社株買いで株主に返すこと。"
+            }
+          ]
+        },
+        {
+          "title": "日経平均7万円台回復をにらむ、2027年の証券各社予想",
+          "summary": [
+            "証券各社が2027年の日経平均の見通しを示した。",
+            "7万円台の回復をにらむ予想が出ている。",
+            "AI関連以外の企業の利益成長が支えになるとの見方。"
+          ],
+          "source": "日本経済新聞",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5MQmROSHVNQ0JJdGpnNmNBLTg2M0hqNGxFbnBlNnlaOXZaRlNjNnNMTWpPVnJEOXRjMUQ2X2ZCXzBjTFpSQi1WWTlIbjlMU09HUVd3RlJIQXlUOEZ2bWQ5MXoxRGxGbTdUTDdZUg?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-13T20:00:00.000Z",
+          "score": {
+            "total": 15,
+            "parts": {
+              "people": 15,
+              "money": 15,
+              "certainty": 2,
+              "outlook": 10,
+              "coverage": 3
+            },
+            "penalty": -30
+          },
+          "terms": [
+            {
+              "word": "日経平均",
+              "meaning": "日本を代表する225社の株価をもとに計算する指数。日本の株式市場の調子を表す。"
+            },
+            {
+              "word": "利益成長",
+              "meaning": "会社のもうけが年々増えていくこと。株価を押し上げる大きな要因になる。"
+            }
+          ]
+        },
+        {
+          "title": "ウォーシュFRB議長が「FRBプット」を終わらせた",
+          "summary": [
+            "FRBのウォーシュ議長が「FRBプット」を終わらせたと米CNBCが論じた。",
+            "株価が下がってもFRBが助けてくれるという期待が薄れた。",
+            "株式投資の考え方を変える必要があると指摘している。"
+          ],
+          "source": "CNBC",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOeTZyZnhqbExjdVRnM2ZJVnhaNkgxZ3JNSmdkTnZFcTZYazNEOTVUZ1RRazAzZ2VIdnE4aWtWM1lZV0h5QkNSZG8tZEp2NTNjRFhLMWZMd3ZMRThqNVRsU1lRdVZRSGVrSHlsaTRhYWotYXVfTkx6dDhxZ1kyYVRlRlNCR0ZPZU50NWNkN2lyc2JYdHBKbDN2c0w1MDFmVThLbnZKQXBmVWFOWVBWcENYYUZVUkg2blRDdVg4R3dZaw?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-13T17:33:08.000Z",
+          "score": {
+            "total": 65,
+            "parts": {
+              "japan": 35,
+              "global": 20,
+              "timing": 5,
+              "certainty": 2,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "FRBプット",
+              "meaning": "株価が大きく下がるとFRBが利下げなどで支えてくれる、という投資家の期待を表す言葉。"
+            },
+            {
+              "word": "FRB",
+              "meaning": "米連邦準備制度理事会。米国の中央銀行にあたり、金利を決めてドルや物価を調整する。"
+            }
+          ]
+        },
+        {
+          "title": "米国債と株の連動が復活、AIに焦点",
+          "summary": [
+            "米国債市場と株式市場の値動きが、再び連動するようになった。",
+            "米ブルームバーグが報じた。",
+            "この動きの中で、AI関連株の行方に焦点が当たっている。"
+          ],
+          "source": "Bloomberg",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZktxUE5LZTBicHI3SHZ4WjBSQmZ3RlNBeDVMNHlPZVVyb3VvTGVXLWdTcU4zRlRpSExmLWFEOUxvWnhWSTdBVzJZNFFHWHdOOFpVS3VaTWxGOW81TnM1c015cnZFTzUxNmgtN3A1dU81c0NkRmtDWVJQMmltVE1TbGkxMXUwM0lfcEt0WnF6ZTVFRlNsLVJ5cV9iMExUd0FnN2ZCcTZrWGo5c3VIU0NkcGoyVGN1WXNnWkFja2JB?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-13T20:00:00.000Z",
+          "score": {
+            "total": 65,
+            "parts": {
+              "japan": 35,
+              "global": 20,
+              "timing": 5,
+              "certainty": 2,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "米国債",
+              "meaning": "米国政府が発行する借金の証書。世界で最も多く売買される安全資産とされる。"
+            },
+            {
+              "word": "連動",
+              "meaning": "二つのものが、片方が動くともう片方も同じように動く関係にあること。"
+            }
+          ]
+        },
+        {
+          "title": "米国株が急落、根強い物価高と利上げ懸念",
+          "summary": [
+            "米国の株式市場が大きく下落した。",
+            "物価の上昇が収まらないことが背景にある。",
+            "FRBの利上げへの懸念も売りを広げた。"
+          ],
+          "source": "Crowdfund Insider",
+          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQR3hIbHRGUnozQ1FaTS1WWFhDM1MtcGNuY3QxTDNRbi1oRXlDNXRUVm5hbjVPUFRRQkRFNXNOUWZYelI0c0ZJS2ltWjIzZDZnQWJpZzZuazliREY2YWRzZFZaSU5SZjUxbndiNTJPWVowLWVJUHhsOUkxNm1GMmtBdzJyYUFtYVVDSE1CTHQwRmdTU0lGa2h3bFVKU2FVYldvdGFwNTZCZmVxbGMwb2FmaEhUQ21KeU9yTE1IMWxqWE1LRmRlUmVBNTVuRmROWGR4ZDVYSG1hU2dnODBLcHc?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-13T20:05:52.000Z",
+          "score": {
+            "total": 48,
+            "parts": {
+              "japan": 35,
+              "global": 20,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 3
+            },
+            "penalty": -30
+          },
+          "terms": [
+            {
+              "word": "FRB",
+              "meaning": "米連邦準備制度理事会。米国の中央銀行にあたり、金利を決めてドルや物価を調整する。"
+            },
+            {
+              "word": "利上げ",
+              "meaning": "中央銀行が金利を引き上げること。お金を借りるコストが上がり、物価上昇を抑える狙いがある。"
+            }
+          ]
+        }
+      ],
+      "comment": "12日の日経平均は前日比約2249円安（3.8％安）の5万7564円。米国株はナスダックが1.1％高、ダウは小幅安。ドル円は161円台で、今週は日銀会合に注目。"
+    },
+    {
+      "id": "crime",
+      "name": "犯罪・事件",
+      "items": [
+        {
+          "title": "「ルフィ」事件、死刑求刑の被告にきょう判決",
+          "summary": [
+            "「ルフィ」広域強盗事件で、詐欺グループのトップの被告にきょう判決が言い渡される。",
+            "被告には異例の死刑が求刑されている。",
+            "被告が「首謀者」と認められるかが焦点になる。"
+          ],
+          "source": "朝日新聞",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9NYWoxb1hHT3lPNmNMT0FlMW81djFnWV9GQ0xGeF9UOHhpakYtc011TkpoakNsdzdnMHIxTWRieDdTZUhiLWY3TDlqTmo3a0pPSDVtaUtzdlllZEFDay1tQ29FN3NhRFk?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-13T20:00:00.000Z",
+          "score": {
+            "total": 45,
+            "parts": {
+              "people": 15,
+              "money": 0,
+              "certainty": 10,
+              "outlook": 10,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "広域強盗事件",
+              "meaning": "2022〜23年に各地で相次いだ強盗事件。海外から「ルフィ」などを名乗る人物が指示したとされる。"
+            },
+            {
+              "word": "求刑",
+              "meaning": "裁判で検察官が「この刑にすべきだ」と裁判官に求めること。"
+            },
+            {
+              "word": "首謀者",
+              "meaning": "事件を計画し、中心になって仲間を動かした人物。"
+            }
+          ]
+        },
+        {
+          "title": "定員5人に7人乗り、重傷ひき逃げで20歳の男逮捕",
+          "summary": [
+            "トラックと衝突した後に逃げた重傷ひき逃げ事件で、20歳の男が逮捕された。",
+            "車は定員5人なのに7人が乗っていた。",
+            "出頭した複数の男らは飲酒していた疑いがある。"
+          ],
+          "source": "Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAxY1FvbE5aNEktcVd3cmJZbVA5eGozdlVkSFR5NE9DNWdOQXpSOE41bnYzdTlHZW1Ia29ESHJlTTY2WlBzeF9ZYmcyNUM2UDVMbVBKdXRFYmlya3BVSGsxY041ekNCYTlITVlibDQ1SUxZSkhsTDQ2d01xZmlENU0?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-13T08:19:22.000Z",
+          "score": {
+            "total": 23,
+            "parts": {
+              "people": 5,
+              "money": 0,
+              "certainty": 10,
+              "outlook": 5,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "ひき逃げ",
+              "meaning": "人をけがさせたり死なせたりする交通事故を起こしたのに、救護や通報をせずに逃げること。"
+            },
+            {
+              "word": "出頭",
+              "meaning": "自分から警察などに出向くこと。"
+            }
+          ]
+        },
+        {
+          "title": "千葉刑務所の刑務官、酒酔い運転の疑いで逮捕",
+          "summary": [
+            "千葉刑務所の刑務官が逮捕された。",
+            "酒酔い運転の疑いが持たれている。",
+            "受刑者を指導する立場の職員による事件となった。"
+          ],
+          "source": "NHKニュース",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE04OGlhQTVfaFA0eWczc0pQUWtQR3RkYjJ5NmxRTUhWc2ZhU1RpcXcxYjBfZGhnNUx0TW9LN1BDNkIzLXd6TWdrY3VCNF9DN24tb1FTckdQQVc0a0xyMGQw?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-13T21:09:34.000Z",
+          "score": {
+            "total": 18,
+            "parts": {
+              "people": 5,
+              "money": 0,
+              "certainty": 10,
+              "outlook": 0,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "刑務官",
+              "meaning": "刑務所で受刑者を見守り、生活の指導などをする国の職員。"
+            },
+            {
+              "word": "酒酔い運転",
+              "meaning": "酒に酔ってまともに運転できない状態での運転。酒気帯び運転より重い罰になる。"
+            }
+          ]
+        },
+        {
+          "title": "NYで中国系移民が暴行され死亡、人種対立に警鐘",
+          "summary": [
+            "米ニューヨークで、中国からの移民が暴行を受けて死亡した。",
+            "顔を何度も踏まれていたと報じられた。",
+            "「黒人対アジア系」の対立をあおらないよう警鐘が鳴らされている。"
+          ],
+          "source": "朝日新聞",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE94T0d2dmtmYjFzRzgyemNFX1RXWjhJalVpUGhxZ2VWTk1Tc1hOcW5UWmlZdmw4UGJmbEtUaDhXNFV0anRuaklDZlVnemY5YjdxU3k1elNsVjlOYlNkS0t1a2p3azRGbXc?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-13T08:00:00.000Z",
+          "score": {
+            "total": 40,
+            "parts": {
+              "japan": 5,
+              "global": 10,
+              "timing": 5,
+              "certainty": 10,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "移民",
+              "meaning": "生まれた国を離れて、別の国に移り住んだ人。"
+            },
+            {
+              "word": "警鐘",
+              "meaning": "危ないことが起きないよう、人々に注意を呼びかけること。"
+            }
+          ]
+        },
+        {
+          "title": "カルト集団の指導者、メキシコの要請でグアテマラが逮捕",
+          "summary": [
+            "グアテマラが、カルト集団「レブ・タホール」の指導者を逮捕した。",
+            "逮捕された人物はヨセフ・ロスナー容疑者。",
+            "メキシコの要請を受けての逮捕だった。"
+          ],
+          "source": "The Jerusalem Post",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBfbUwycUYtelJZcGNaTGVteHZ3SllUYjdIUElHWXZJa1hWMEdTbUNpbWpONVZYeXZETFlKNzRMV0dIM0p2dEpGQm9NWjhxQTZOV1FpRzdnYXA?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-13T19:18:13.000Z",
+          "score": {
+            "total": 33,
+            "parts": {
+              "japan": 5,
+              "global": 10,
+              "timing": 5,
+              "certainty": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "カルト集団",
+              "meaning": "指導者を強く信じ込ませ、メンバーを社会から切り離して支配するような宗教的な団体。"
+            },
+            {
+              "word": "要請",
+              "meaning": "正式に「こうしてほしい」と頼むこと。"
+            }
+          ]
+        },
+        {
+          "title": "米警察署長の銃撃事件、ICEは何度も拘束の機会があった",
+          "summary": [
+            "米エルコ・ニューマーケットの警察署長が撃たれた事件の続報。",
+            "ICEには容疑者を調べたり拘束したりする機会が何十回もあったという。",
+            "地元の保安官がこう指摘した。"
+          ],
+          "source": "CBS News",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZTcwamo5SE1zU2pFaTYxcWNXQmxpcXJuM1drREg1bEpTNlhpWkh1MXZXZFJLaC13dUhEbDBiS0JNcUhmSGxmWlJ3YnlPdVkyd3k0Y01sTUhqRm1XdGdDZUlYUFpwWEY1MlhES0hUc3A0aklJNmdxQTVWaEh4X0NFQ3JMR1VNSXpHY0pwaGRULUhFcFlpXzl2MXkxdw?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-13T17:59:25.000Z",
+          "score": {
+            "total": 28,
+            "parts": {
+              "japan": 5,
+              "global": 10,
+              "timing": 5,
+              "certainty": 5,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "ICE",
+              "meaning": "米移民・関税執行局。不法滞在の外国人の取り締まりなどを担う米国の役所。"
+            },
+            {
+              "word": "保安官",
+              "meaning": "米国の郡などで選ばれ、警察の仕事をする役職。"
+            },
+            {
+              "word": "拘束",
+              "meaning": "身柄を押さえて、自由に動けないようにすること。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
