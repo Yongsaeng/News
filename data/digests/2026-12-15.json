@@ -1,0 +1,1496 @@
+{
+  "date": "2026-12-15",
+  "generatedAt": "2026-12-14T22:03:11Z",
+  "headline": [
+    "消費減税法案が参院で可決・成立。介護報酬には物価対応の費用を上乗せへ。",
+    "ルフィ事件の首謀者とされる被告に死刑判決。ヨドバシでメアド1043万件流出。",
+    "米国株は半導体株安で下落。G20ではプーチン氏がウクライナ侵攻を否定した。"
+  ],
+  "markets": [
+    {
+      "symbol": "^N225",
+      "name": "日経平均",
+      "price": 58683.56,
+      "change": -1130.4790625000023,
+      "changePercent": -1.8899895078457396
+    },
+    {
+      "symbol": "^GSPC",
+      "name": "S&P 500",
+      "price": 6984.58,
+      "change": -81.58992187500007,
+      "changePercent": -1.1546555315973817
+    },
+    {
+      "symbol": "^IXIC",
+      "name": "NASDAQ",
+      "price": 23308.75,
+      "change": -279.2109375,
+      "changePercent": -1.1837010339291858
+    },
+    {
+      "symbol": "^DJI",
+      "name": "NYダウ",
+      "price": 48499.55,
+      "change": -494.3289062499971,
+      "changePercent": -1.008960542185071
+    },
+    {
+      "symbol": "JPY=X",
+      "name": "ドル円",
+      "price": 161.805,
+      "change": 0.24500244140625682,
+      "changePercent": 0.1516479605772466
+    }
+  ],
+  "categories": [
+    {
+      "id": "economy",
+      "name": "経済",
+      "items": [
+        {
+          "title": "介護報酬に物価対応の費用を上乗せへ、27年度改定",
+          "summary": [
+            "厚生労働省は2027年度の介護報酬改定で、物価対応の費用を上乗せする新制度を設ける。",
+            "過去最大のプラス改定になるとの報道もある。",
+            "ケアマネジャーの賃上げなどは予算編成の過程で判断する。"
+          ],
+          "source": "Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1CeTdBVmhNTU9CNmpIYndCX2I1Q0w4ZmRTaldweGpzVk9PbnNtTjBwU1ZERGo2QkJxLUU2U1ZMQ2IwdERjVDhSd2pOSjFSV0VCQ1BXaE9FUmo2Z1ZqOWZhVWZsTVpGMHhMSExJZ1hKZFhzcHlXQnVZck5zUXIzRGM?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-14T17:18:05.000Z",
+          "insight": {
+            "angle": "影響を受ける人",
+            "what": "介護サービスの料金にあたる介護報酬を2027年度に見直す際、物価の上昇に対応するための費用を上乗せする新しい仕組みを設ける方向になりました。",
+            "why": "介護報酬は国が原則3年ごとに決める公定価格で、事業者は物価が上がっても自分で料金を上げられません。食材費や光熱費、人件費が上がる中で経営が苦しくなり、職員の賃金も他の業界に追いつきにくい状況が続いてきました。そこで物価の動きを報酬に反映させる仕組みが検討されています。",
+            "points": [
+              {
+                "label": "介護の仕事をする人",
+                "text": "事業者の収入が増えれば、賃上げにつながる可能性がある。ケアマネジャーの扱いが焦点。",
+                "level": "中",
+                "when": "数カ月後"
+              },
+              {
+                "label": "介護サービスの利用者",
+                "text": "報酬が上がると、利用者が払う自己負担も少し増える可能性がある。",
+                "level": "中",
+                "when": "数カ月後"
+              },
+              {
+                "label": "40歳以上の保険料負担者",
+                "text": "介護保険料や税の負担が増える方向に働く可能性がある。",
+                "level": "小",
+                "when": "数年後"
+              }
+            ],
+            "watch": "年末の予算編成で決まる改定率と、賃上げに回す上乗せの中身が焦点。"
+          },
+          "score": {
+            "total": 85,
+            "parts": {
+              "people": 30,
+              "money": 30,
+              "certainty": 5,
+              "outlook": 10,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "介護報酬",
+              "meaning": "介護サービスを提供した事業者に支払われる料金。国が決め、多くは保険料と税金でまかなわれる。"
+            },
+            {
+              "word": "プラス改定",
+              "meaning": "介護報酬の水準を引き上げること。事業者の収入は増えるが、利用者や保険料の負担も増えやすい。"
+            },
+            {
+              "word": "ケアマネジャー",
+              "meaning": "介護が必要な人に合ったサービスの計画を立て、事業者との調整をする専門職。"
+            }
+          ]
+        },
+        {
+          "title": "ふるさと納税の仲介手数料、3年で3％に引き下げへ",
+          "summary": [
+            "ふるさと納税の仲介サイトに自治体が払う手数料を、3年で3％に段階的に引き下げる。",
+            "政府・与党が調整しており、自治体の負担に上限を設ける。",
+            "上限を超える分は寄付者が負担する可能性も出ている。"
+          ],
+          "source": "47NEWS",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFByMmJWUmgxaUdzWDY5a2JLTzVLX1B2aGNXc2xKX1hPRmtZbmVLNmFtZ0xoZVh2a3FYU05IbE0wR1F5Um12TzFnTXp4NA?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-14T12:58:45.000Z",
+          "insight": {
+            "angle": "影響を受ける人",
+            "what": "ふるさと納税で、自治体が仲介サイトに払っている手数料を3年かけて3％まで下げる方向になりました。自治体が負担する分には上限を設け、超えた分を寄付者が負担する案も出ています。",
+            "why": "ふるさと納税は寄付の一部が返礼品や仲介サイトへの手数料に使われ、本来の目的である地域のための財源が目減りしていると指摘されてきました。手数料を抑えれば自治体の手元に残るお金が増えます。一方で仲介サイト側は収入が減るため、その分を寄付者に求める形になる可能性があります。",
+            "points": [
+              {
+                "label": "ふるさと納税をする人",
+                "text": "上限を超えた手数料を寄付者が負担する形になれば、寄付の実質的な負担が増える可能性がある。",
+                "level": "中",
+                "when": "数年後"
+              },
+              {
+                "label": "地方の自治体",
+                "text": "手数料が下がれば、寄付のうち地域の事業に使えるお金が増えそう。",
+                "level": "中",
+                "when": "数年後"
+              },
+              {
+                "label": "仲介サイトの運営会社",
+                "text": "収入が減り、サービス内容やポイント付与などの見直しにつながる可能性がある。",
+                "level": "中",
+                "when": "数カ月後"
+              }
+            ],
+            "watch": "寄付者の負担がどんな形になるか、正式な制度案の中身に注目。"
+          },
+          "score": {
+            "total": 70,
+            "parts": {
+              "people": 30,
+              "money": 15,
+              "certainty": 5,
+              "outlook": 10,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "ふるさと納税",
+              "meaning": "好きな自治体に寄付すると、その分だけ住んでいる所の税金が軽くなる制度。返礼品がもらえる。"
+            },
+            {
+              "word": "仲介サイト",
+              "meaning": "ふるさと納税の返礼品を選んで寄付を申し込めるインターネットのサービス。自治体から手数料を受け取る。"
+            },
+            {
+              "word": "寄付者",
+              "meaning": "ふるさと納税で、応援したい自治体にお金を寄付する人のこと。返礼品を受け取れる。"
+            }
+          ]
+        },
+        {
+          "title": "「賃上げ促進税制」、廃止を見送りへ",
+          "summary": [
+            "「賃上げ促進税制」の廃止が見送られる方向になった。",
+            "賃上げをした企業の税金を軽くする仕組みが続くことになる。",
+            "詳しい内容は今後の税制改正の議論で固まる見通し。"
+          ],
+          "source": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/pickup/6606255?source=rss",
+          "region": "国内",
+          "publishedAt": "2026-12-14T12:18:56.000Z",
+          "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/12/14/35c12e08428af38dffa0c8584e4fc7ee750c2fc2bb064eac05591372043ca959.jpg",
+          "insight": {
+            "angle": "影響を受ける人",
+            "what": "給料を上げた企業の税金を軽くする「賃上げ促進税制」について、廃止は見送られる方向になりました。",
+            "why": "この税制は、企業に賃上げを促すため、給料を増やした分に応じて法人税を減らす仕組みです。一方で、税の優遇がなくても賃上げする企業が多く効果がはっきりしない、という見直し論もありました。物価高が続く中で賃上げの流れを止めたくないという判断が働いた可能性があります。",
+            "points": [
+              {
+                "label": "会社員",
+                "text": "企業が賃上げを続ける後押しになり、給料の伸びが続く可能性がある。",
+                "level": "小",
+                "when": "数カ月後"
+              },
+              {
+                "label": "中小企業",
+                "text": "賃上げをした場合に税の優遇が受けられる状態が続きそう。",
+                "level": "中",
+                "when": "数カ月後"
+              }
+            ],
+            "watch": "年末にまとまる税制改正大綱で、制度の条件がどう変わるかに注目。"
+          },
+          "score": {
+            "total": 55,
+            "parts": {
+              "people": 30,
+              "money": 15,
+              "certainty": 2,
+              "outlook": 5,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "賃上げ促進税制",
+              "meaning": "従業員の給料を増やした企業が払う法人税を軽くする仕組み。賃上げを後押しする目的がある。"
+            },
+            {
+              "word": "税制改正",
+              "meaning": "税金の仕組みを毎年見直すこと。年末に与党が大綱をまとめ、翌年の国会で法律を変える。"
+            }
+          ]
+        },
+        {
+          "title": "米政府機関にAIを使ったハッキングの波",
+          "summary": [
+            "米国の宇宙、エネルギー、特許を担う政府機関が新たなハッキングの被害を受けた。",
+            "AIを使った攻撃とされ、ロイターがデータをもとに報じた。",
+            "マイクロソフト製品の欠陥を突き、80超の政府機関が狙われたという。"
+          ],
+          "source": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZXJWR2VaR0FwNnZTUUVveFNYckF1aXFzY2wwV24zcGJXUGllZ3lKNTVnWmtGSjBTMVpVYV9uT0czUnlCc3RadkpqMWppT3hYR0h2eUI5ZHdJSmtDUVgxaDEtcW16anNNQWlEcmhQVHZ3QThFeW5mbUdGVGNEMlRiTzVNeVlmSkNfcXlnS3YwNXM4Y1lqckhXZTFRd1VaTkprMDcybFRtWHBJZGRUTDVrRmNhd1pLVjdlNkVnbGxRQQ?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-14T19:29:57.000Z",
+          "insight": {
+            "angle": "日本への影響",
+            "what": "米国のNASAなどの宇宙機関、エネルギー、特許を扱う機関を含む80を超える政府機関が、AIを使ったとみられるサイバー攻撃の標的になりました。",
+            "why": "攻撃者はマイクロソフト製品の欠陥を突いたとされます。AIを使うと、弱点探しや攻撃の作業を短時間で大量にこなせるため、攻撃の規模が大きくなりやすくなります。同じ製品は世界中の役所や企業で使われているため、米国だけの問題では終わらない可能性があります。",
+            "points": [
+              {
+                "label": "日本の役所・企業",
+                "text": "同じマイクロソフト製品を使っていれば、修正プログラムの適用を急ぐ必要がある。",
+                "level": "中",
+                "when": "すぐ"
+              },
+              {
+                "label": "安全保障",
+                "text": "宇宙やエネルギーの情報が狙われており、同盟国の日本も対策の強化を迫られる可能性がある。",
+                "level": "小",
+                "when": "数カ月後"
+              }
+            ],
+            "watch": "被害の範囲と、攻撃した集団の特定が焦点。"
+          },
+          "score": {
+            "total": 70,
+            "parts": {
+              "japan": 20,
+              "global": 20,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "ハッキング",
+              "meaning": "他人のコンピューターに不正に入り込み、情報を盗んだり操作したりすること。"
+            },
+            {
+              "word": "欠陥",
+              "meaning": "ソフトウェアの設計や作りの誤り。攻撃者に悪用されると侵入の入り口になる。"
+            },
+            {
+              "word": "修正プログラム",
+              "meaning": "見つかった欠陥をふさぐために配られる更新用のソフト。早く入れるほど被害を防げる。"
+            }
+          ]
+        },
+        {
+          "title": "ボーイング、ワシントン州で800人超を削減",
+          "summary": [
+            "米ボーイングがワシントン州で800人を超える従業員を削減する。",
+            "複数の拠点の従業員が対象になると報じられている。",
+            "地元メディアが相次いで規模を伝えた。"
+          ],
+          "source": "CNBC",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQWWdSMldKZXVxak5HczRUdm1tYUx2c19Xd3lrTDY4c1JHZlByTkxnLW9FWEtmMlAzR2ZEcnZCcm5vUG1ia0VSSUNwTWhzQkp5NE5oNkdGbWMyM0Zuc2FORUNvOFFOSnhnZEoyS3hzdTRlLVVxVGdRU2RUbTZTNGM3d2FvajlDVTRqUUZRczM5MUFDdjZGWFNB0gGcAUFVX3lxTE1XaU8yMWttb19OS0JiMHY3dU5OUWNIUkp1SldVekdsODFqY1Fxei1rdUpvZ1BlZ19JSlN1SXpmelN4VnB2MV9Mb05LSWxxOEJNRDktR1VqOTdtbXpOa2tibjhxOUY2U0FfUmZlcG8wWFE0eDlEMk5nSFI1eGpqSjdIQ09iZ0tZMGYxbDRrdVZwbjRGOUVmT0pfbUZfQQ?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-14T18:51:14.000Z",
+          "insight": {
+            "angle": "日本への影響",
+            "what": "米国の航空機大手ボーイングが、主な生産拠点のあるワシントン州で800人を超える人員を削減することが分かりました。",
+            "why": "航空機メーカーは注文の増減やコストに合わせて人員を調整します。人員削減は、会社が費用を抑えたい状況にあることを示している可能性があります。ボーイングの機体には日本企業の部品も多く使われており、生産のペースは日本の取引先にも関係します。",
+            "points": [
+              {
+                "label": "日本の部品メーカー",
+                "text": "ボーイングのサプライヤーである日本企業は、生産計画の変化の影響を受ける可能性がある。",
+                "level": "小",
+                "when": "数カ月後"
+              },
+              {
+                "label": "航空会社",
+                "text": "機体の納入が遅れれば、日本の航空会社の機材計画にも影響しうる。",
+                "level": "小",
+                "when": "数年後"
+              }
+            ],
+            "watch": "削減が生産計画や機体の納入に影響するかどうかに注目。"
+          },
+          "score": {
+            "total": 60,
+            "parts": {
+              "japan": 20,
+              "global": 10,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "ボーイング",
+              "meaning": "米国の大手航空機メーカー。旅客機のほか、防衛や宇宙の分野も手がける。"
+            },
+            {
+              "word": "サプライヤー",
+              "meaning": "製品をつくるメーカーに部品や素材を納める会社のこと。航空機では多くの日本企業が加わっている。"
+            }
+          ]
+        },
+        {
+          "title": "アンソロピック株、資金流出予想でも証券会社は強気",
+          "summary": [
+            "アンソロピックの上場を担った証券会社が、同社株に強気の見方を示した。",
+            "600億ドルの現金流出の予想があるなかでの評価となる。",
+            "株の売却制限の解除を控え、株価の動きに注目が集まる。"
+          ],
+          "source": "Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxON0k3d3E0YlYySUtnS2hodWJLd19tbnZFaUo1b00xc2JPc3Exc2pCLWFMN2JSTHc2YlNBTlp2cTkwY0lfTGsyT0lkSDRWbDc1aVpjNHh2Sl9VeWxNc21UOUcwX2JmVVBPQ2JzajJ1ZTFBbXR6SVV6MzNqMVBYX25ZaUhSaEs3cjhVQXpfc2lEVU5jcFNLb3M1LUM0TW5nb2VMTXFGaDJHbmlvSTJQSTRkek56RFIyS1d1MmlmZUlrTG42RkVENGxubW9jTkc?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-14T15:53:28.000Z",
+          "insight": {
+            "angle": "日本への影響",
+            "what": "AI開発のアンソロピックの株について、上場を手がけた大手銀行が強気の予想を出しました。600億ドルの現金流出が予想される一方で、株価は売却制限の解除を前に上昇しています。",
+            "why": "AI企業は計算に使う設備に巨額のお金を使うため、しばらくは赤字や現金流出が続くと見込まれます。それでも銀行が強気なのは、将来の売上の伸びに期待しているためとみられます。ナスダック100への採用も決まり、指数に連動する投資信託などの買いも見込まれています。",
+            "points": [
+              {
+                "label": "日本の投資家",
+                "text": "米国株の投資信託を通じて、日本の個人も同社株の値動きの影響を受ける可能性がある。",
+                "level": "小",
+                "when": "すぐ"
+              },
+              {
+                "label": "日本の株価",
+                "text": "AI関連株の評価が揺れると、日本の半導体関連株にも波及しやすい。",
+                "level": "小",
+                "when": "すぐ"
+              }
+            ],
+            "watch": "売却制限が解けた後に株価がどう動くかが焦点。"
+          },
+          "score": {
+            "total": 55,
+            "parts": {
+              "japan": 20,
+              "global": 10,
+              "timing": 10,
+              "certainty": 5,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "アンソロピック",
+              "meaning": "米国のAI開発企業。対話型AI「Claude」を開発している。"
+            },
+            {
+              "word": "現金流出",
+              "meaning": "事業に使うお金が入るお金を上回り、手元の現金が減っていくこと。AI開発は巨額の費用がかかる。"
+            },
+            {
+              "word": "売却制限",
+              "meaning": "上場前からの株主が、上場後の一定期間は株を売れない決まり。解除されると売りが増えることがある。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "politics",
+      "name": "政治",
+      "items": [
+        {
+          "title": "消費減税法案、参院で可決・成立",
+          "summary": [
+            "消費税を下げる法案が参議院で可決され、成立した。",
+            "これで消費税の引き下げは法律として決まったことになる。",
+            "一方で、業界からは減税の「副作用」を不安視する声も出ている。"
+          ],
+          "source": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/pickup/6606197?source=rss",
+          "region": "国内",
+          "publishedAt": "2026-12-14T05:17:39.000Z",
+          "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/12/14/3ee142cb6df0087941a1e8b3e292d26246fc09bc01db74be27603d4c9d928bfc.jpg",
+          "insight": {
+            "angle": "影響を受ける人",
+            "what": "消費税を引き下げる法案が参議院で可決され、法律として成立しました。",
+            "why": "物価高が長く続き、家計の負担を軽くする対策として消費税の引き下げが議論されてきました。消費税は買い物のたびにかかるため、下がれば幅広い人に効果があります。ただ、国の税収が減るほか、店のレジや価格表示の変更、減税前後の買い控えや駆け込みなど、業界には負担や混乱を心配する声もあります。",
+            "points": [
+              {
+                "label": "全世帯",
+                "text": "減税が始まれば、日々の買い物で払う税金が減る可能性がある。",
+                "level": "大",
+                "when": "数カ月後"
+              },
+              {
+                "label": "小売・飲食の事業者",
+                "text": "レジや値札の変更など、準備の手間と費用がかかりそう。",
+                "level": "中",
+                "when": "数カ月後"
+              },
+              {
+                "label": "将来の納税者",
+                "text": "税収が減る分、国の借金や別の財源の議論につながる可能性がある。",
+                "level": "中",
+                "when": "数年後"
+              }
+            ],
+            "watch": "減税がいつから始まるか、店の価格表示がどう変わるかに注目。"
+          },
+          "score": {
+            "total": 93,
+            "parts": {
+              "people": 40,
+              "money": 30,
+              "certainty": 10,
+              "outlook": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "消費税",
+              "meaning": "買い物やサービスの代金にかかる税金。ほぼすべての人が負担している。"
+            },
+            {
+              "word": "参議院",
+              "meaning": "国会の2つの議院のうちの1つ。衆議院と参議院の両方で可決されると法律が成立する。"
+            },
+            {
+              "word": "駆け込み",
+              "meaning": "値上げや制度の変更の前に、急いで買ったり手続きしたりすること。"
+            }
+          ]
+        },
+        {
+          "title": "3尉死亡の私的訓練、別の隊員もけが",
+          "summary": [
+            "自衛隊の3尉が死亡した私的な訓練で、別の隊員もけがをしていたことが分かった。",
+            "訓練は「格闘イベント」として大臣に報告されていた。",
+            "訓練の経緯について、防衛省の説明が焦点になる。"
+          ],
+          "source": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/pickup/6606275?source=rss",
+          "region": "国内",
+          "publishedAt": "2026-12-14T21:51:52.000Z",
+          "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/12/15/326285af38b40c9e6ba97de442348eba0b5ef74b615b4b916b7f181b6beca4a1.jpg",
+          "insight": {
+            "angle": "影響を受ける人",
+            "what": "自衛隊の3尉が亡くなった私的な訓練で、ほかの隊員もけがをしていたことが分かりました。この訓練は、大臣には「格闘イベント」として報告されていました。",
+            "why": "自衛隊の訓練は本来、計画と安全管理のもとで行われます。私的な訓練は記録や監督が行き届かず、事故が起きても実態が見えにくくなります。報告の言い方が実態と合っていなかったのであれば、組織の報告の仕組みにも問題があった可能性があります。",
+            "points": [
+              {
+                "label": "自衛隊員",
+                "text": "私的な訓練への規制や安全管理の見直しが進む可能性がある。",
+                "level": "中",
+                "when": "数カ月後"
+              },
+              {
+                "label": "国民",
+                "text": "防衛組織への信頼に関わり、国会での追及につながる可能性がある。",
+                "level": "小",
+                "when": "数カ月後"
+              }
+            ],
+            "watch": "防衛省の調査結果と、再発防止策の中身に注目。"
+          },
+          "score": {
+            "total": 35,
+            "parts": {
+              "people": 5,
+              "money": 0,
+              "certainty": 10,
+              "outlook": 10,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "3尉",
+              "meaning": "自衛隊の階級の1つ。幹部と呼ばれる階級のうち、いちばん下にあたる。"
+            },
+            {
+              "word": "私的な訓練",
+              "meaning": "正式な計画に基づかず、隊員が自主的に行う訓練。安全管理が不十分になりやすい。"
+            }
+          ]
+        },
+        {
+          "title": "6億円の海自ドローン、訓練中に沈没",
+          "summary": [
+            "海上自衛隊の約6億円のドローンが、訓練中に海に沈んだ。",
+            "無人機「V-BAT」で、呉地方総監部の部隊が運用していた。",
+            "海上幕僚長は貴重な装備品を失ったとして国民に謝罪した。"
+          ],
+          "source": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/pickup/6606243?source=rss",
+          "region": "国内",
+          "publishedAt": "2026-12-14T10:16:17.000Z",
+          "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/12/14/f0ac2aa23804b2fa61787684be5bb339190d43ad3ec64718be884107887711f4.jpg",
+          "insight": {
+            "angle": "影響を受ける人",
+            "what": "海上自衛隊が訓練で使っていた1機約6億円の無人機「V-BAT」が海に落ちて沈み、海上幕僚長が国民に謝罪しました。",
+            "why": "自衛隊は人手不足を補うため、無人機の導入を進めています。無人機は人が乗らない分、危険な任務にも使えますが、扱いに慣れるまでは事故の危険もあります。高価な装備品は税金で買われているため、失った経緯の説明が求められます。",
+            "points": [
+              {
+                "label": "納税者",
+                "text": "装備品は税金で買われており、失った分の補充に追加の費用がかかる可能性がある。",
+                "level": "小",
+                "when": "数カ月後"
+              },
+              {
+                "label": "自衛隊の現場",
+                "text": "原因が分かるまで、同じ無人機を使う訓練が制限される可能性がある。",
+                "level": "小",
+                "when": "すぐ"
+              }
+            ],
+            "watch": "沈んだ原因の調査結果と、機体を引き揚げるかどうかに注目。"
+          },
+          "score": {
+            "total": 30,
+            "parts": {
+              "people": 5,
+              "money": 0,
+              "certainty": 10,
+              "outlook": 5,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "海上自衛隊",
+              "meaning": "日本の周りの海を守る自衛隊の組織。船や航空機、無人機などを運用する。"
+            },
+            {
+              "word": "海上幕僚長",
+              "meaning": "海上自衛隊のトップの役職。防衛大臣を支え、部隊を指揮監督する。"
+            },
+            {
+              "word": "装備品",
+              "meaning": "自衛隊が使う船、航空機、武器、通信機器などをまとめた呼び方。"
+            }
+          ]
+        },
+        {
+          "title": "G20開幕、プーチン氏「侵攻ではない」と主張",
+          "summary": [
+            "主要20カ国・地域（G20）の会議が開幕し、貿易やAIをめぐる宣言に注目が集まる。",
+            "プーチン氏はオンラインで参加し、ウクライナ戦争は侵攻ではないと述べた。",
+            "西側の制裁を批判し、英国のバーナム氏は「殺害をやめよ」と迫った。"
+          ],
+          "source": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cwe9kepe14mdo?at_medium=RSS&at_campaign=rss",
+          "region": "海外",
+          "publishedAt": "2026-12-14T19:35:45.000Z",
+          "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/3eef/live/6436ffd0-f7ea-11f1-8195-9b194497d3ab.jpg",
+          "insight": {
+            "angle": "日本への影響",
+            "what": "G20の会議が始まり、貿易やAIのルールについての宣言がまとまるかが注目されています。オンラインで参加したロシアのプーチン氏は、ウクライナでの戦争は侵攻ではないと主張し、西側の制裁を批判しました。",
+            "why": "G20は先進国と新興国が集まる場で、日本も参加しています。ロシアのウクライナ侵攻をめぐっては、各国の立場が分かれ、首脳宣言の文言でもめることがよくあります。今回も、ロシアが自らの立場を強く主張したことで、宣言のまとめ方が難しくなる可能性があります。",
+            "points": [
+              {
+                "label": "日本の外交",
+                "text": "日本はロシアへの制裁を続けており、宣言の調整で各国との立場の違いが表に出る可能性がある。",
+                "level": "中",
+                "when": "すぐ"
+              },
+              {
+                "label": "輸出企業",
+                "text": "貿易についての合意がまとまれば、関税をめぐる不安が和らぐ可能性がある。",
+                "level": "小",
+                "when": "数カ月後"
+              },
+              {
+                "label": "AIを使う企業",
+                "text": "AIのルールで国際的な合意ができれば、日本の規制の議論にも影響しそう。",
+                "level": "小",
+                "when": "数年後"
+              }
+            ],
+            "watch": "首脳宣言で貿易やAI、ウクライナについて合意できるかに注目。"
+          },
+          "score": {
+            "total": 80,
+            "parts": {
+              "japan": 35,
+              "global": 20,
+              "timing": 5,
+              "certainty": 10,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "G20",
+              "meaning": "日本、米国、中国、ロシアなど主要な20の国と地域が参加する会議。世界経済などを話し合う。"
+            },
+            {
+              "word": "制裁",
+              "meaning": "ある国の行動をやめさせるため、貿易や送金などを制限すること。"
+            },
+            {
+              "word": "首脳宣言",
+              "meaning": "会議の終わりに参加国の首脳がそろって合意する文書。各国の方針を示す。"
+            }
+          ]
+        },
+        {
+          "title": "ロシア、ウクライナでの年末年始の停戦を確認",
+          "summary": [
+            "ロシアが、ウクライナでクリスマスと新年に停戦することを確認した。",
+            "12月と1月の停戦が守られれば、合わせて6日間の休止になる。",
+            "停戦が実際に守られるかが焦点となる。"
+          ],
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/ckq6e3jy6gv5o?at_medium=RSS&at_campaign=rss",
+          "region": "海外",
+          "publishedAt": "2026-12-14T16:23:19.000Z",
+          "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/e158/live/820f6680-f7d8-11f1-b390-bfacab8ed0b3.jpg",
+          "insight": {
+            "angle": "日本への影響",
+            "what": "ロシアが、ウクライナでの戦闘をクリスマスと新年の時期に止めることを確認しました。守られれば、ウクライナには合わせて6日間の休止がもたらされます。",
+            "why": "戦争が長引くなか、年末年始に合わせた停戦案が出ていました。ロシアが実施を確認したことで、案から一歩進んだ形です。ただ、短い停戦は戦争の終わりを意味するわけではなく、過去にも守られないことがありました。",
+            "points": [
+              {
+                "label": "エネルギー価格",
+                "text": "停戦が守られ和平への期待が高まれば、エネルギー価格が落ち着く可能性がある。",
+                "level": "小",
+                "when": "数カ月後"
+              },
+              {
+                "label": "日本の外交",
+                "text": "和平の動きが進めば、ロシアへの制裁をどうするかの判断を迫られる可能性がある。",
+                "level": "小",
+                "when": "数カ月後"
+              }
+            ],
+            "watch": "停戦が実際に守られるか、和平協議につながるかに注目。"
+          },
+          "score": {
+            "total": 70,
+            "parts": {
+              "japan": 20,
+              "global": 20,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "停戦",
+              "meaning": "戦っている国どうしが、一定の期間、攻撃をやめること。戦争を終わらせる合意とは別。"
+            },
+            {
+              "word": "エネルギー価格",
+              "meaning": "石油や天然ガス、電気などの値段。戦争や国際情勢で大きく動きやすい。"
+            }
+          ]
+        },
+        {
+          "title": "中国・甘粛省で地震、61人死亡",
+          "summary": [
+            "中国北西部の甘粛省でマグニチュード5.8の地震があり、61人が亡くなった。",
+            "建物や住宅が倒れ、数十人が閉じ込められているとみられる。",
+            "高市首相は中国側に哀悼の書簡を送った。"
+          ],
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c6p9d30727jro?at_medium=RSS&at_campaign=rss",
+          "region": "海外",
+          "publishedAt": "2026-12-14T15:03:43.000Z",
+          "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/0c69/live/792a4350-f760-11f1-8606-dbcf1cda6cae.jpg",
+          "insight": {
+            "angle": "日本への影響",
+            "what": "中国北西部の甘粛省でマグニチュード5.8の地震が起き、61人が死亡しました。雪の中で救助活動が続き、高市首相は中国側に哀悼の書簡を送りました。",
+            "why": "被害が出た地域は山が多く、冬は気温が大きく下がるため、閉じ込められた人の救助は時間との勝負になります。日中関係は冷え込みが続いていますが、災害の際に見舞いや哀悼の気持ちを伝えるのは外交上の大切な対応とされます。",
+            "points": [
+              {
+                "label": "日本の外交",
+                "text": "哀悼の書簡が、冷え込んだ日中関係の対話のきっかけになるか注目される。",
+                "level": "小",
+                "when": "数カ月後"
+              },
+              {
+                "label": "日本の企業",
+                "text": "被災地に工場や取引先がある企業は、操業や物流への影響を確認する必要がある。",
+                "level": "小",
+                "when": "すぐ"
+              }
+            ],
+            "watch": "被害の全容と、日本からの支援の申し出があるかに注目。"
+          },
+          "score": {
+            "total": 60,
+            "parts": {
+              "japan": 20,
+              "global": 10,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "マグニチュード",
+              "meaning": "地震そのものの大きさを表す数字。数字が1上がると、エネルギーは約32倍になる。"
+            },
+            {
+              "word": "甘粛省",
+              "meaning": "中国の北西部にある省。山が多い地域で、冬は雪が降り寒さが厳しくなる。"
+            },
+            {
+              "word": "哀悼",
+              "meaning": "人の死を悲しみ、いたむこと。首脳どうしが書簡で気持ちを伝えることがある。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "name": "テクノロジー",
+      "items": [
+        {
+          "title": "ヨドバシ、顧客のメールアドレス1043万件流出",
+          "summary": [
+            "ヨドバシカメラで、顧客のメールアドレス1043万件が流出した。",
+            "NHKも約1000万件の流出として伝えた。",
+            "不審なメールに注意が必要になる。"
+          ],
+          "source": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/pickup/6606218?source=rss",
+          "region": "国内",
+          "publishedAt": "2026-12-14T07:40:51.000Z",
+          "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/12/14/fda0b9d7305b8cf33a0887b805676bb7ff931fd4876a101ceecdacddcab44904.jpg",
+          "score": {
+            "total": 55,
+            "parts": {
+              "people": 30,
+              "money": 0,
+              "certainty": 10,
+              "outlook": 5,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "流出",
+              "meaning": "会社などが守るべき情報が、攻撃や不注意によって外部にもれてしまうこと。"
+            },
+            {
+              "word": "不審なメール",
+              "meaning": "送り主や内容があやしいメール。偽サイトに誘導して情報を盗もうとするものがある。"
+            }
+          ]
+        },
+        {
+          "title": "日産、新型「スカイライン」を初公開",
+          "summary": [
+            "日産自動車がスポーツセダン「スカイライン」の新型を初めて公開した。",
+            "全面的な作り直しは13年ぶりとなる。",
+            "AIを使って開発期間を短くしたという。"
+          ],
+          "source": "読売新聞",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9LVTljY3MxX2dHNk9ZaERqQzFiNGM2aW43Ny1YY2R6Wmp6M25sQXZmdXNUR0dTZkFFU3l0QWpZVHdrUVZuWE15cWw1bFpYY1NqLTl6SmdYbGZ1VXBCYmRHUm44ZFc?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-14T12:22:00.000Z",
+          "score": {
+            "total": 35,
+            "parts": {
+              "people": 15,
+              "money": 0,
+              "certainty": 10,
+              "outlook": 0,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "スポーツセダン",
+              "meaning": "走る性能を重視した、4ドアで荷物を入れる場所が分かれた形の乗用車。"
+            },
+            {
+              "word": "全面的な作り直し",
+              "meaning": "車の外観や中身を大きく作り直すこと。フルモデルチェンジとも言う。"
+            }
+          ]
+        },
+        {
+          "title": "カクヤスの通販サイトに不正アクセス、129万件漏えい",
+          "summary": [
+            "酒類販売のカクヤスの通販サイトが不正アクセスを受け、129万件分の個人情報が漏れた。",
+            "システムのプログラムの不備を悪用された。",
+            "7月の詳細なセキュリティテストでは、この不備は見つからなかったという。"
+          ],
+          "source": "ITmedia",
+          "url": "https://www.itmedia.co.jp/news/article/2612/15/2000004023/",
+          "region": "国内",
+          "publishedAt": "2026-12-14T21:06:30.000Z",
+          "image": "https://www.itmedia.co.jp/news/article/ogp/2612/15/2000004023/10014730/2048",
+          "score": {
+            "total": 33,
+            "parts": {
+              "people": 15,
+              "money": 0,
+              "certainty": 10,
+              "outlook": 5,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "不正アクセス",
+              "meaning": "許可なく他人のシステムに入り込むこと。情報を盗んだり壊したりする目的が多い。"
+            },
+            {
+              "word": "セキュリティテスト",
+              "meaning": "システムに弱点がないかを調べる検査。攻撃者の立場で試すこともある。"
+            }
+          ]
+        },
+        {
+          "title": "Azureの大規模障害、約11時間で復旧",
+          "summary": [
+            "マイクロソフトのクラウド「Azure」で世界規模の障害が起き、約11時間後に復旧した。",
+            "14日午前2時20分ごろから日本を含む広い地域で影響が出た。",
+            "管理部品のメモリ破損が原因の一端で、根本原因は調査中。"
+          ],
+          "source": "ITmedia",
+          "url": "https://www.itmedia.co.jp/news/article/2612/14/2000004007/",
+          "region": "海外",
+          "publishedAt": "2026-12-14T06:16:05.000Z",
+          "image": "https://www.itmedia.co.jp/news/article/ogp/2612/14/2000004007/10014668/2048",
+          "score": {
+            "total": 85,
+            "parts": {
+              "japan": 35,
+              "global": 20,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "クラウド",
+              "meaning": "インターネット経由で借りて使うコンピューターやデータの保管場所。多くの企業のサービスを支える。"
+            },
+            {
+              "word": "メモリ破損",
+              "meaning": "コンピューターが一時的に使う記憶の中身が壊れること。誤作動や停止の原因になる。"
+            }
+          ]
+        },
+        {
+          "title": "Apple、iOS 27.3でSiriのAIを拡充",
+          "summary": [
+            "AppleがiOS 27.3を配信し、AIを使ったSiriの機能を広げた。",
+            "Safariやヘルスケア、Apple TVのアプリも更新された。",
+            "Apple Watch向けの「Siri Recap」などの公開は延期された。"
+          ],
+          "source": "The Verge",
+          "url": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
+          "region": "海外",
+          "publishedAt": "2026-12-14T18:32:19.000Z",
+          "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/Siri-AI-Being-invoked-3.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+          "score": {
+            "total": 60,
+            "parts": {
+              "japan": 20,
+              "global": 10,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "iOS",
+              "meaning": "iPhoneを動かすための基本ソフト。定期的に更新され、新しい機能が加わる。"
+            },
+            {
+              "word": "Siri",
+              "meaning": "Appleの音声アシスタント。話しかけると調べものや操作をしてくれる。"
+            }
+          ]
+        },
+        {
+          "title": "Microsoft 365で新たな障害、Teamsなどに影響",
+          "summary": [
+            "マイクロソフトが、Microsoft 365の新たな障害を調べている。",
+            "TeamsやSharePoint、OneDriveなどが使いにくくなった。",
+            "報告の多くは欧州から寄せられているという。"
+          ],
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/14/microsoft-is-investigating-a-new-outage-affecting-microsoft-365-services-including-teams/",
+          "region": "海外",
+          "publishedAt": "2026-12-14T17:49:03.000Z",
+          "image": "https://techcrunch.com/wp-content/uploads/2026/11/ms-outage-hero-2304360163.jpg?resize=1200,894",
+          "score": {
+            "total": 33,
+            "parts": {
+              "japan": 5,
+              "global": 10,
+              "timing": 10,
+              "certainty": 5,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "Teams",
+              "meaning": "マイクロソフトの仕事用のチャット・会議アプリ。多くの企業で使われている。"
+            },
+            {
+              "word": "OneDrive",
+              "meaning": "マイクロソフトのインターネット上のファイル保管サービス。仕事の書類の共有にも使われる。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "name": "AI",
+      "items": [
+        {
+          "title": "総務省の「自治体AX」、生成AIで役所の仕事を再構成",
+          "summary": [
+            "総務省が「自治体AX」として、役所の仕事の進め方を作り直す取り組みを進める。",
+            "「書かない窓口」や複数の自治体での業務の共同委託を柱にする。",
+            "生成AIの活用も組み合わせて、行政の機能を再構成する。"
+          ],
+          "source": "JBpress",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9lNkpoNm5IQXZZYTlqWTFUMzhzYURHMlVJSTdkWUdsYXZtVFpqTHFtZXVxcGdQWHQ1VjJsNlJMVjJETEY1U1gzMURjeWhKRmhEdVcwRGh3?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-14T21:00:00.000Z",
+          "score": {
+            "total": 58,
+            "parts": {
+              "people": 40,
+              "money": 0,
+              "certainty": 5,
+              "outlook": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "自治体AX",
+              "meaning": "AIを使って、市役所などの仕事の進め方を根本から変える取り組み。AXはAIトランスフォーメーションの略。"
+            },
+            {
+              "word": "書かない窓口",
+              "meaning": "住民が申請書を手書きしなくても、職員の聞き取りや手元の情報で手続きできる窓口。"
+            },
+            {
+              "word": "共同委託",
+              "meaning": "複数の自治体が同じ業務をまとめて外部の会社に任せること。費用や手間を減らせる。"
+            }
+          ]
+        },
+        {
+          "title": "神奈川の景況感が過去最高、生成AI関連の需要強く",
+          "summary": [
+            "12月の日銀短観で、神奈川県内の企業の景況感が過去最高になった。",
+            "生成AIに関連する需要が旺盛なことが背景にある。",
+            "日本経済新聞が伝えた。"
+          ],
+          "source": "日本経済新聞",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE56cDZwMUNFU05JY3VoZTV5QkJ3MDQ2ejRHY216VVN1eFZWUDdwSzdidk9PbVByR0dRd1M1QUUyNzVjeW1vdDJvbl9BejdZVHBkakNyVDNYRHVZZEl0dmlCMEViTEFsMFYtTmRWUA?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-14T10:49:45.000Z",
+          "score": {
+            "total": 48,
+            "parts": {
+              "people": 15,
+              "money": 15,
+              "certainty": 10,
+              "outlook": 5,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "日銀短観",
+              "meaning": "日本銀行が3カ月ごとに企業に景気の実感を聞く調査。景気の先行きを見る重要な指標。"
+            },
+            {
+              "word": "景況感",
+              "meaning": "企業が感じている景気の良し悪し。「良い」と答えた割合から「悪い」を引いて示す。"
+            }
+          ]
+        },
+        {
+          "title": "生成AIの回答が購入の決め手、45.3％",
+          "summary": [
+            "商品やサービスを検討する人に生成AIの使い方を聞いた調査がまとまった。",
+            "45.3％が、生成AIの回答を購入や契約の決め手にしたと答えた。",
+            "買い物の情報集めにAIが広がっていることがうかがえる。"
+          ],
+          "source": "朝日新聞",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE91VXFZVThFWmFIU2JXbkdrLTJheHozQjNoYnMyTjdvenNIUzQ0c1BZWkFPTGRrVnp1NmwxTEZVdzdBZjNSU09Da3pCbjNlX1VQMDBvUFA2Mm9zWVE?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-14T12:44:16.000Z",
+          "score": {
+            "total": 43,
+            "parts": {
+              "people": 30,
+              "money": 0,
+              "certainty": 10,
+              "outlook": 0,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "生成AI",
+              "meaning": "文章や画像などを自動で作り出すAI。質問に答えたり、商品を比べたりできる。"
+            },
+            {
+              "word": "決め手",
+              "meaning": "迷っていたときに、最終的に買うかどうかを決める理由になったもの。"
+            }
+          ]
+        },
+        {
+          "title": "OpenAI、AIがパソコンを素早く操作する「Skydive」",
+          "summary": [
+            "OpenAIがMac向けChatGPTアプリを大きく更新し、「Skydive」を始めた。",
+            "AIが人よりはるかに短い時間でパソコンを操作し、作業を進めるという。",
+            "新モデル「GPT-6.1 Terra」を使い、声で操作を頼むこともできる。"
+          ],
+          "source": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+          "region": "海外",
+          "publishedAt": "2026-12-14T19:00:00.000Z",
+          "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Titlecard.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+          "score": {
+            "total": 70,
+            "parts": {
+              "japan": 20,
+              "global": 20,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "ChatGPT",
+              "meaning": "OpenAIの対話型AI。質問への回答や文章作成などができる。"
+            },
+            {
+              "word": "モデル",
+              "meaning": "AIの頭脳にあたるプログラム。新しいモデルほど賢く速くなることが多い。"
+            }
+          ]
+        },
+        {
+          "title": "グーグル、Geminiをエージェント型に刷新",
+          "summary": [
+            "グーグルがAI「Gemini」を大きく作り直し、作業を代わりにこなすエージェント型にした。",
+            "メタの「Muse」など人気のAIエージェントに対抗するねらい。",
+            "米国やカナダ、オーストラリア、韓国の利用者に提供する。"
+          ],
+          "source": "The Verge",
+          "url": "https://www.theverge.com/tech/1055733/google-gemini-ai-agent",
+          "region": "海外",
+          "publishedAt": "2026-12-14T17:00:00.000Z",
+          "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-14-at-8.31.28-AM.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+          "score": {
+            "total": 55,
+            "parts": {
+              "japan": 5,
+              "global": 20,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "エージェント",
+              "meaning": "人に代わって、調べものや予約などの作業を自分で順に進めるAIのこと。"
+            },
+            {
+              "word": "Gemini",
+              "meaning": "グーグルが開発する対話型AI。検索やGmailなどのサービスとも連携する。"
+            }
+          ]
+        },
+        {
+          "title": "ヘッジファンドの99％が生成AI利用、人員は変わらず",
+          "summary": [
+            "ゴールドマン・サックスが273社のヘッジファンドを調べた。",
+            "99％が生成AIを使っていたが、84％は人員に変化がなかった。",
+            "投資の成績が良くなったかどうかは見えにくいという。"
+          ],
+          "source": "財経新聞",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE95RVJ0QVdEblZzSElrTHNxU3BxQldMa2NONEhyQk5MMG5mTEhWYkNkSDd5anoxOHc3cFU4RVNDcHdGd1lZTmlUdTlmQ2ZLRFp4TWNaWGRrX3JrNTh6eXlJeTMyb9IBaEFVX3lxTE5JOEJsU1NfZEpWbk16akx6eUI4QmFQYzhJMm1ISEplTGRxaTBzdG1RcWpJdllsMFZVa1pNMXpwN2tCVmZSYkZhS1R0WFlkQW5hZ0VZcTdUQnNpMTFmLUJURnljTzlqMHdk?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-14T16:09:19.000Z",
+          "score": {
+            "total": 55,
+            "parts": {
+              "japan": 20,
+              "global": 10,
+              "timing": 5,
+              "certainty": 10,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "ヘッジファンド",
+              "meaning": "さまざまな方法で積極的に運用し、相場が下がっても利益をねらう投資会社。"
+            },
+            {
+              "word": "ゴールドマン・サックス",
+              "meaning": "米国の大手金融グループ。企業の資金集めの手伝いや、市場の調査で知られる。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "markets",
+      "name": "株価・マーケット",
+      "items": [
+        {
+          "title": "米国株が下落、半導体株安とAIへの不安",
+          "summary": [
+            "米国株は半導体株が売られて下落した。",
+            "AIへの不安が根強く、ダウは500ドル近く下げた。",
+            "オラクルの決算発表を前に、ハイテク株や銀行株がさえなかった。"
+          ],
+          "source": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQW1jTUFXdkxfTFRHUm4zR3B0SU1rQ2FyQnBBMmI3ZmRmUFBYSnhrZ1ZHSTQwR1Eyc3hlTXdQRVlxMjdyMHU1VmY5TmswZy1mRHdNMTZpWExpNW5BeGtERHpXWldxQ2UyTUZjZ1dHWUx5Nm50QmFjSEdiUW90X3JXbGtBT1hOZHg5d3dnVmxMUEhjV1VOMVhCR0NsaW5kOUU?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-14T21:01:31.000Z",
+          "score": {
+            "total": 85,
+            "parts": {
+              "japan": 35,
+              "global": 20,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "半導体",
+              "meaning": "パソコンやスマホ、AIの計算に欠かせない電子部品。関連株は値動きが大きい。"
+            },
+            {
+              "word": "ダウ",
+              "meaning": "米国の代表的な企業30社の株価から計算する株価指数。NYダウとも呼ぶ。"
+            },
+            {
+              "word": "決算",
+              "meaning": "会社が一定期間のもうけや売上をまとめて発表すること。株価が大きく動くことがある。"
+            }
+          ]
+        },
+        {
+          "title": "エヌビディア、目標株価36％下げでもBofAは強気",
+          "summary": [
+            "エヌビディア株の目標株価が36％引き下げられた。",
+            "それでもバンク・オブ・アメリカは40％の上昇余地があるとみる。",
+            "株価の下落が続くなか、買い時かどうかに関心が集まる。"
+          ],
+          "source": "Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNOTgzLVFVeHh3QjRkT0NFOXFqZm9nN0l2VkxKMTNuVTJZYkJWdWVMS1hlNlNRdGJCYjU4bm5IektHVjJtOWRJUXRwNWhFdzR6VlJUclBCYlo0NXZvOVpud3ZBMjZZSi12RHM2dkZMMnhmUkVsQWhQZzYzMGpZT2NGUWVfWkcxV0VHSWlMd3dES00zMWVL?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-14T19:58:55.000Z",
+          "score": {
+            "total": 63,
+            "parts": {
+              "japan": 35,
+              "global": 10,
+              "timing": 10,
+              "certainty": 5,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "目標株価",
+              "meaning": "証券会社などが予想する、その会社の株価が今後たどり着きそうな水準。"
+            },
+            {
+              "word": "バンク・オブ・アメリカ",
+              "meaning": "米国の大手銀行。証券部門のアナリストが企業の株価を分析している。"
+            }
+          ]
+        },
+        {
+          "title": "米株式市場、約30年で3度目の警告サイン",
+          "summary": [
+            "米国の株式市場が、ここ約30年で3度目となる警告サインを出しているという。",
+            "米国の投資情報サイトが、過去の例からS&P500の今後を分析した。",
+            "相場の先行きに慎重な見方が広がっている。"
+          ],
+          "source": "The Motley Fool",
+          "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQTUNFREZrQ25uY0cyYTNSQWdBSVctNldPY08zU051TTg2UGthNm9KVmdvS3hpLVU1dGZ3ZEJVOTJOZHBpa2Z4WFJ2MHN3Y0tRbmFaaks3MmJYTjd3Tng3THFXenJmdzVHeXQ1TUdubFVLaFVONEJmSW4zQWZLSW9fcGxELVRZLVhfRDdCWDFXX1BIQ0J6azdzemxXSUNJbjdvTXZPOWZqeW5EZVdSejFqU1dCQTc1WFdvRGxaNDV5QmRRcVlKWXZmWFg1OF9pQk1IR2YzMU1idHFGSkZXRU0xbHNDcDkxVXlrcUkxYjN4UV9aTkZpMEk0OXJsYXhSbjN6U0x1WFRWM3VVRjFIcG1qcVRR?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-14T19:00:02.000Z",
+          "score": {
+            "total": 40,
+            "parts": {
+              "japan": 20,
+              "global": 10,
+              "timing": 5,
+              "certainty": 2,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "S&P500",
+              "meaning": "米国の代表的な約500社の株価から計算する株価指数。米国株全体の動きを表す。"
+            },
+            {
+              "word": "警告サイン",
+              "meaning": "相場が下がる前ぶれとされる指標の動き。必ず下がるとは限らない。"
+            }
+          ]
+        }
+      ],
+      "comment": "14日の日経平均は前日比約1119円高（1.9％高）の5万8684円と反発。米国株は半導体株安で主要3指数が約1％下落。ドル円は161円台後半。"
+    },
+    {
+      "id": "crime",
+      "name": "犯罪・事件",
+      "items": [
+        {
+          "title": "「ルフィ」事件の首謀者とされる被告に死刑判決",
+          "summary": [
+            "東京地裁は「ルフィ」事件の首謀者とされる渡辺優樹被告（42）に死刑を言い渡した。",
+            "狛江市の強盗致死など7つの事件への関与が認められた。",
+            "強盗致死事件での死刑は異例で、裁判長は「桁外れの犯罪」と述べた。"
+          ],
+          "source": "Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBJUE5PQ2Q3cVE3V3loekNnV1ZHNzhVVUpGWHVOS3hmc2tlcHd0aTZvcHg2Y1IyZkQ4MmM2N3h6SGRMZDE4UHZRZ0ZFSEkzNjFjOFVib0Y2UU5TVk1pSUowOUhWejI2Q2NyUmZRVFlnbE0wNFBIQUtHUXFnOXFQVjQ?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-14T09:44:04.000Z",
+          "score": {
+            "total": 60,
+            "parts": {
+              "people": 30,
+              "money": 0,
+              "certainty": 10,
+              "outlook": 10,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "強盗致死",
+              "meaning": "強盗の際に相手を死なせてしまう犯罪。殺すつもりがなくても重く罰せられる。"
+            },
+            {
+              "word": "首謀者",
+              "meaning": "犯罪を計画し、仲間に指示して実行させたとされる中心人物。主犯と呼ばれることもある。"
+            },
+            {
+              "word": "東京地裁",
+              "meaning": "東京地方裁判所。重い事件などの最初の裁判を行い、裁判員も加わることがある。"
+            }
+          ]
+        },
+        {
+          "title": "京都府警、あえて投資詐欺風のバナー広告",
+          "summary": [
+            "京都府警が、あえて投資詐欺のように見えるバナー広告をネットに出した。",
+            "背景には「過去最悪」とされる特殊詐欺の被害がある。",
+            "だまされる前に手口を知ってもらうねらいとみられる。"
+          ],
+          "source": "京都新聞デジタル",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE11MkY4ZUZYa0hCdFF4RDA5NWRHOUNLNmc1RGZGRU1Xejl5aXVqMk9xa0daZGhZX0hvZ052TE9mY2dhVmFhNDkwc3ZVZjNrd1dDT0tDYW5PTkc?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-14T20:49:00.000Z",
+          "score": {
+            "total": 58,
+            "parts": {
+              "people": 30,
+              "money": 15,
+              "certainty": 10,
+              "outlook": 0,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "特殊詐欺",
+              "meaning": "電話やメール、ネットなどで人をだまし、お金をとる犯罪。オレオレ詐欺や投資詐欺など。"
+            },
+            {
+              "word": "バナー広告",
+              "meaning": "ウェブサイトに表示される画像の広告。クリックすると別のページに移る。"
+            }
+          ]
+        },
+        {
+          "title": "馬喰町駅の突き落とし事件、容疑者を鑑定留置",
+          "summary": [
+            "JR馬喰町駅で女子大学生が突き落とされた事件で、東京地検が容疑者の男を鑑定留置した。",
+            "男は殺人の疑いで逮捕されている。",
+            "責任能力があるかどうかを調べる。"
+          ],
+          "source": "Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1ob2w5ZXUwSlZwUERveFFXSmhQeVE4Y3hJbUo5SnkxZmV2NU1fQW13WmRZX08wRUtwdFRGbERSaHpCSWluZkxReHluSThTcHJQMDVFaXc4eDgyd0xfQmZ6UGI5bEljRTlaVXVOZi0wTG1uYXI5emEtbXFnMzdXTnc?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-14T07:54:46.000Z",
+          "score": {
+            "total": 30,
+            "parts": {
+              "people": 5,
+              "money": 0,
+              "certainty": 10,
+              "outlook": 5,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "鑑定留置",
+              "meaning": "容疑者の心の状態を専門家が調べるため、一定期間とどめておくこと。"
+            },
+            {
+              "word": "責任能力",
+              "meaning": "自分の行動の善い悪いを判断し、行動をおさえられる力。ないと罰せられないことがある。"
+            }
+          ]
+        },
+        {
+          "title": "キューバ上空を飛んだカナダ人パイロット、米で逮捕",
+          "summary": [
+            "キューバ上空を飛行したカナダ人のパイロットが、米フロリダ州中部で逮捕された。",
+            "米マイアミの地元紙が伝えた。",
+            "逮捕の詳しい理由は今後明らかになりそうだ。"
+          ],
+          "source": "Miami Herald",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBvYktjVF9NYWY0NHI3WlExTUhwZ3FlZ3UzbnZ0RnotYlpTRkg3Z0RlZUtndkg2bW9iMWRWS3lGTC1zM0Z3RUtwUWdveE9JcG9WbVdMRGMxU0NaOW4tRG9iUGY1eEJhT1JrN2xLMkM0RUM0Y0M20gF0QVVfeXFMTkFjSnROamhzWlAxaGtsbzFXQXpmS3FEVkhMRlV3aXU0eG5rdjdEdXd5cVpydGlyZVY1cV85d082MFRuU2M2NEZKellBaTQ2bk95Ry1IRUVGcWRVTkRpTW80dDFVU1pabkxvX3BrUDVsTXBFZGg?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-14T20:59:35.000Z",
+          "score": {
+            "total": 38,
+            "parts": {
+              "japan": 5,
+              "global": 10,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "フロリダ州",
+              "meaning": "米国の南東部にある州。キューバとは海をはさんで近い位置にある。"
+            },
+            {
+              "word": "キューバ",
+              "meaning": "米フロリダ州の南にあるカリブ海の島国。米国との関係は長く緊張が続いてきた。"
+            }
+          ]
+        },
+        {
+          "title": "米加州のシク教徒パレードで暴力、6人逮捕",
+          "summary": [
+            "米カリフォルニア州サッター郡のシク教徒のパレードで暴力事件が起きた。",
+            "6人が逮捕され、ほかに3人の容疑者を捜している。",
+            "地元紙サクラメント・ビーが伝えた。"
+          ],
+          "source": "Sacramento Bee",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBfVGlDQm9jRXJESFB0SHQ2eXVyMjNUNG9PN0xUYVdFM0NhekdxaFdKWVREbWM4RUxTYlhXcmNZSzU4THhPTlRyYmQ2SWs2Z0phbVBzWkdGNHpuU1A5SFVHaEkyQXNkQXBQRU55ckx30gFuQVVfeXFMTTh5bFozUmZCMFBZSW9iNVZ4TlhVcnZEVzdDNzBJaHNwUE5Rbnk2ak0yOHc2SUFzcTVHcDJ1LTBwZ2U1eFVYSFpkUlFFVGNTOERYSFRUWFFQYklTM3g3andmcnlxMjE0OFZWM1VOOEE?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-14T20:34:43.000Z",
+          "score": {
+            "total": 31,
+            "parts": {
+              "japan": 5,
+              "global": 3,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "シク教徒",
+              "meaning": "インド北部で生まれたシク教を信じる人。ターバンを巻く男性が多い。"
+            },
+            {
+              "word": "容疑者",
+              "meaning": "罪を犯した疑いがある人。裁判で有罪と決まるまでは犯人と決まったわけではない。"
+            }
+          ]
+        },
+        {
+          "title": "米バージニア州の宝石店で190万ドル窃盗",
+          "summary": [
+            "米バージニア州の宝石店で、190万ドル相当の窃盗事件が起きた。",
+            "1人が逮捕され、ほかの容疑者の行方を追っている。",
+            "宝飾業界の専門メディアが伝えた。"
+          ],
+          "source": "nationaljeweler.com",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPS1hJcExXSW9WazU4aWk5cXNRYlFzUFExb0xWT003M3EwWVBuVHFXVTNicUFFdVYyWEp6LWJUQ2NCS3RmbnJZcnhucjlzeDFsbjJITXJmSkhwS28zWGV6RGY1d2pscjExR3JfQktWMFd5QUNEbFRhUldoWU8xTy1ISDFfd290YUtSSldOVlRuRHpYZ1l5TnFqRnJSZmJERlJHSC1UV1o2dTdiZGo3Sm1yWXN6NG5RdjRxcGN6dA?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-14T18:56:15.000Z",
+          "score": {
+            "total": 31,
+            "parts": {
+              "japan": 5,
+              "global": 3,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "窃盗",
+              "meaning": "他人のお金や品物を、気づかれないように盗むこと。強盗より刑は軽い。"
+            },
+            {
+              "word": "容疑者",
+              "meaning": "罪を犯した疑いがある人。裁判で有罪と決まるまでは犯人と決まったわけではない。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
