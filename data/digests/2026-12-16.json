@@ -1,0 +1,1528 @@
+{
+  "date": "2026-12-16",
+  "generatedAt": "2026-12-15T21:59:18.000Z",
+  "headline": [
+    "卵1パック314円で最高値を更新。森永製菓も75品値上げ、トキエアは民事再生を申請。",
+    "G20で日米中の首脳が貿易めぐり応酬。トランプ氏はFRBの利上げを批判した。",
+    "日経平均は約485円安。オラクル決算は好調だが、米国株の先行きには慎重な見方も。"
+  ],
+  "markets": [
+    {
+      "symbol": "^N225",
+      "name": "日経平均",
+      "price": 58198.21,
+      "change": 633.6006249999991,
+      "changePercent": 1.1006773638859582
+    },
+    {
+      "symbol": "^GSPC",
+      "name": "S&P 500",
+      "price": 6979.74,
+      "change": -4.840078125000218,
+      "changePercent": -0.06929662300184451
+    },
+    {
+      "symbol": "^IXIC",
+      "name": "NASDAQ",
+      "price": 23399.617,
+      "change": 90.86699999999837,
+      "changePercent": 0.3898407250495989
+    },
+    {
+      "symbol": "^DJI",
+      "name": "NYダウ",
+      "price": 48225.37,
+      "change": -274.1807812499974,
+      "changePercent": -0.565326434644001
+    },
+    {
+      "symbol": "JPY=X",
+      "name": "ドル円",
+      "price": 161.948,
+      "change": 0.5379963378906325,
+      "changePercent": 0.33331040560339564
+    }
+  ],
+  "categories": [
+    {
+      "id": "economy",
+      "name": "経済",
+      "items": [
+        {
+          "title": "卵1パック314円、12月に最高値を更新",
+          "summary": [
+            "12月の卵の価格は1パック314円となった。",
+            "これまでの最高値を上回り、記録を更新した。",
+            "毎日の食卓に身近な食品の値段が、過去にない水準になった。"
+          ],
+          "source": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/pickup/6606372?source=rss",
+          "region": "国内",
+          "publishedAt": "2026-12-15T13:14:55.000Z",
+          "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/12/15/6c6a1045e6982db91fca0f9aaf8de9e8b94484a0053487b6ded6ac84cd9db774.jpg",
+          "insight": {
+            "angle": "影響を受ける人",
+            "what": "卵の12月の価格が1パック314円となり、これまでの最高値を更新しました。",
+            "why": "卵の値段は、ニワトリのエサ代や、鳥インフルエンザによる処分数、年末の需要の増加などで大きく動きます。エサの多くは輸入に頼っているため、円安になると仕入れ費用が上がりやすい仕組みです。記事は値上がりの理由を示していませんが、こうした要因が重なっている可能性があります。",
+            "points": [
+              {
+                "label": "子育て世帯",
+                "text": "卵をよく使う家庭では、毎月の食費がじわじわ増える可能性がある。",
+                "level": "中",
+                "when": "すぐ"
+              },
+              {
+                "label": "飲食店・パン店",
+                "text": "卵を材料に使う店は仕入れ費用が増え、値上げを迫られる可能性がある。",
+                "level": "中",
+                "when": "数カ月後"
+              }
+            ],
+            "watch": "年明け以降も卵の価格が高止まりするか、来月の価格に注目。"
+          },
+          "score": {
+            "total": 88,
+            "parts": {
+              "people": 40,
+              "money": 30,
+              "certainty": 10,
+              "outlook": 5,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "最高値",
+              "meaning": "これまでの記録の中で一番高い値段のこと。"
+            },
+            {
+              "word": "鳥インフルエンザ",
+              "meaning": "鳥の間で広がる感染症。発生すると養鶏場のニワトリが処分され、卵が減ることがある。"
+            },
+            {
+              "word": "円安",
+              "meaning": "円の価値が外国のお金に比べて下がること。輸入品の値段が上がりやすくなる。"
+            }
+          ]
+        },
+        {
+          "title": "森永製菓、「おっとっと」など75品を2月から値上げ",
+          "summary": [
+            "森永製菓が「おっとっと」など75品を値上げする。",
+            "2月出荷分からで、チョコモナカジャンボやハイチュウも対象になる。",
+            "「パックンチョ」は内容量を減らす実質値上げとなる。"
+          ],
+          "source": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/pickup/6606383?source=rss",
+          "region": "国内",
+          "publishedAt": "2026-12-15T14:45:46.000Z",
+          "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/12/15/ea11178489fbf2d381122034dffb469b21b27a3883a88a9b4ec6818604d561c8.jpg",
+          "insight": {
+            "angle": "影響を受ける人",
+            "what": "森永製菓が、お菓子やアイスなど75品の値段を2月の出荷分から上げます。「パックンチョ」は値段ではなく中身の量を減らします。",
+            "why": "記事は理由に触れていませんが、お菓子メーカーはこれまで、原材料や包装材、物流費などの値上がりを受けて値上げを重ねてきました。中身の量を減らすやり方は、店頭の値段を変えずに1個あたりの費用の上昇を吸収する方法で、実質値上げと呼ばれます。値段が変わらないため、買う側が気づきにくい点が特徴です。",
+            "points": [
+              {
+                "label": "子育て世帯",
+                "text": "子どものおやつ代が少しずつ増え、まとめ買いの負担が大きくなりそう。",
+                "level": "小",
+                "when": "数カ月後"
+              },
+              {
+                "label": "スーパーなどの小売店",
+                "text": "値札の付け替えや、安いほかの商品に流れる客への対応が求められる。",
+                "level": "小",
+                "when": "数カ月後"
+              }
+            ],
+            "watch": "ほかのお菓子メーカーも2月以降の値上げを打ち出すかに注目。"
+          },
+          "score": {
+            "total": 70,
+            "parts": {
+              "people": 30,
+              "money": 15,
+              "certainty": 10,
+              "outlook": 5,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "実質値上げ",
+              "meaning": "値段は同じでも中身の量を減らし、1つあたりの値段を上げたのと同じにすること。"
+            },
+            {
+              "word": "出荷",
+              "meaning": "工場や倉庫から商品を店などへ送り出すこと。"
+            },
+            {
+              "word": "値札",
+              "meaning": "商品の値段を書いて店頭に示す札。"
+            }
+          ]
+        },
+        {
+          "title": "トキエアが民事再生法を申請、負債約93億円",
+          "summary": [
+            "新潟の航空会社トキエアが民事再生法の適用を申請した。",
+            "負債総額は約93億円で、就航からわずか3年での経営破綻となった。",
+            "自主再建は断念したが、運航は続けるとしている。"
+          ],
+          "source": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/pickup/6606384?source=rss",
+          "region": "国内",
+          "publishedAt": "2026-12-15T14:57:19.000Z",
+          "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/12/15/0d18526e10b8fefa1ee3f1e5a67dce0dbe9402fd36caaa106ad28e8b1fb02136.jpg",
+          "insight": {
+            "angle": "影響を受ける人",
+            "what": "新潟の航空会社トキエアが、自力での立て直しをあきらめ、民事再生法の適用を申請しました。負債は約93億円ですが、飛行機の運航は続けます。",
+            "why": "トキエアは就航から3年の地域の航空会社です。小さな航空会社は、機体の借り賃や整備費などの決まった費用が重く、利用客が十分に増えないと赤字が膨らみやすい構造です。社長は「県民の税金、非常に重く受け止める」と述べており、地元の公的な支援も受けていたとみられます。現在は新潟県内の企業とスポンサー交渉を進めています。",
+            "points": [
+              {
+                "label": "利用客",
+                "text": "運航は続くが、今後の再建計画の中で路線や便数が見直される可能性がある。",
+                "level": "中",
+                "when": "数カ月後"
+              },
+              {
+                "label": "新潟県民",
+                "text": "支援に使われた税金が戻らない可能性があり、県の判断の是非も問われそう。",
+                "level": "中",
+                "when": "数カ月後"
+              },
+              {
+                "label": "従業員・取引先",
+                "text": "支払いの遅れや働く条件の見直しなど、影響が出るおそれがある。",
+                "level": "中",
+                "when": "すぐ"
+              }
+            ],
+            "watch": "どの企業がスポンサーになり、どんな再建計画が示されるかに注目。"
+          },
+          "score": {
+            "total": 60,
+            "parts": {
+              "people": 15,
+              "money": 15,
+              "certainty": 10,
+              "outlook": 10,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "民事再生法",
+              "meaning": "経営が行き詰まった会社が、事業を続けながら借金を減らしてもらい、立て直すための法律。"
+            },
+            {
+              "word": "負債",
+              "meaning": "会社が返さなければならない借金などのお金。"
+            },
+            {
+              "word": "スポンサー",
+              "meaning": "経営が苦しい会社にお金や人を出して、立て直しを支える企業。"
+            }
+          ]
+        },
+        {
+          "title": "トランプ氏、G20でFRBを批判「成長を阻害」",
+          "summary": [
+            "トランプ米大統領がG20の場でFRBを批判した。",
+            "「米国の成長を阻害」「仕事していない」と述べた。",
+            "FRBが今月決めた利上げへのいら立ちが背景にある。"
+          ],
+          "source": "Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1qWHZ5ZTcxWndDTXBBaTFYaFJmdElJY3BOYXZqV1NwYnd5U0pxZXZwRk9nR2hXZkc5cmdJNVU1VU13RGF5WlJQMVFoMm1kSDB5elNHb3Q1TmtWSHBKWklPcXI0blFaQUI3VHRFWlV0V0d3UFdCOVB2cUxlclp4UVk?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-15T13:03:24.000Z",
+          "insight": {
+            "angle": "日本への影響",
+            "what": "トランプ大統領が、G20の会議の場で、アメリカの中央銀行にあたるFRBを「米国の成長を阻害している」「仕事をしていない」と批判しました。",
+            "why": "FRBは今月、利上げを決めました。金利が上がるとお金を借りにくくなり、企業の投資や個人の消費が鈍るため、景気の勢いを重視する大統領にとっては不満の種になります。中央銀行は政治から独立して判断するのが原則で、大統領が国際会議の場で公然と批判するのは異例と受け止められやすいです。",
+            "points": [
+              {
+                "label": "円相場",
+                "text": "米国の金利の先行きが読みにくくなり、ドル円が大きく動く可能性がある。",
+                "level": "中",
+                "when": "すぐ"
+              },
+              {
+                "label": "日本の株価",
+                "text": "米国の利上げが続くかどうかの見方が変わると、日本株も上下しやすくなる。",
+                "level": "中",
+                "when": "すぐ"
+              },
+              {
+                "label": "輸入品の価格",
+                "text": "円安が続けば、輸入する食品やエネルギーの値段が上がりやすい。",
+                "level": "小",
+                "when": "数カ月後"
+              }
+            ],
+            "watch": "FRBが次の会合でも利上げを続けるかと、トランプ氏の発言に注目。"
+          },
+          "score": {
+            "total": 85,
+            "parts": {
+              "japan": 35,
+              "global": 20,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "G20",
+              "meaning": "日本や米国、中国など主要な20の国・地域が集まる会議。首脳会議では世界経済などを話し合う。"
+            },
+            {
+              "word": "FRB",
+              "meaning": "アメリカの中央銀行。金利を上げ下げして景気や物価を調整する。"
+            },
+            {
+              "word": "利上げ",
+              "meaning": "中央銀行が金利を引き上げること。物価の上昇を抑える効果がある。"
+            }
+          ]
+        },
+        {
+          "title": "オラクル決算、クラウド売上80％増で予想上回る",
+          "summary": [
+            "米オラクルの決算が、利益と見通しの両方で予想を上回った。",
+            "クラウドの売上高は80％増と大きく伸びた。",
+            "AIへの投資が続くなか、それが利益を生んでいるかが注目されている。"
+          ],
+          "source": "Barron's",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9ERTRxRDdIRXJhUUZGaTd3UUxzc3dTbDBYWkhaNEtDSWtqeVRPd3BDVF9QaHRTd2ZRbHN1NFYyWGJTQ0pSNi1sVWJqMVBoOVRTaml5dWRSbDR4YndRRjVxV0JlemcxNTNQdXlIdko0MUtoc3NVUmdEZA?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-15T11:23:00.000Z",
+          "insight": {
+            "angle": "日本への影響",
+            "what": "米国のソフトウエア大手オラクルが決算を発表し、利益と今後の見通しがともに市場の予想を上回りました。クラウドの売上高は80％増えました。",
+            "why": "オラクルはAI向けのデータセンターに大きな投資を続けています。市場では、AIへの巨額投資が本当に利益になるのかを疑問視する声がありました。今回の決算は投資が収益につながり始めていることを示す材料と受け止められていますが、「AIの刃の上にいる」と危うさを指摘する見方もあります。",
+            "points": [
+              {
+                "label": "日本の株価",
+                "text": "AI関連株への不安が和らげば、日本の半導体関連株にも買いが入りやすい。",
+                "level": "中",
+                "when": "すぐ"
+              },
+              {
+                "label": "半導体・電子部品企業",
+                "text": "データセンターへの投資が続けば、日本の部品や素材メーカーの受注が支えられる。",
+                "level": "中",
+                "when": "数カ月後"
+              }
+            ],
+            "watch": "AI投資の利益がほかの米IT大手の決算でも確認できるかに注目。"
+          },
+          "score": {
+            "total": 85,
+            "parts": {
+              "japan": 35,
+              "global": 20,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "クラウド",
+              "meaning": "インターネット経由でサーバーやソフトを貸し出すサービス。"
+            },
+            {
+              "word": "決算",
+              "meaning": "会社が一定期間の売上や利益をまとめて発表すること。"
+            },
+            {
+              "word": "データセンター",
+              "meaning": "大量のサーバーを置いて、計算やデータの保存を行う施設。"
+            }
+          ]
+        },
+        {
+          "title": "米卸売物価、11月は0.1％下落もコアは0.4％上昇",
+          "summary": [
+            "米国の11月の卸売物価は前月より0.1％下がった。",
+            "エネルギー価格の下落が全体を押し下げた。",
+            "一方、食品とエネルギーを除くコアは0.4％上がった。"
+          ],
+          "source": "CNBC",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNSnVPTkZzWmdrenluR0I2WkpfUUFPczlUTmRET0FOTU1mVk1BLUpFQ1NaazJaZWJBeWF4Z1UwNExjUkNVMGZGYXQ3ZUZXTjQ0bnRsWWNxN0ZraHN6VHAyX1NaX19QcHQ5Y2hDTXVIZlVfU1pGcGM2ckZ0VERqd0F3bXdHQjhkWnF2U0tQZWktU3FKVGNjaGdtTzllOC1vUlJZbEdRX2pPczNVUURROVdlODluMnpEWHAtSnRNU2EyUVJTWFN4UVFwcVUxbEpzOTE1M3YtNy12TdIB3AFBVV95cUxOcWd6V1BDN3RWS21kMW9CNDN0ZHlaVkZaTC11MzBJMVU0YzhXZEpvUHRQVS1hZmZLbTdlOTJBeWhVS0pRN1FITTliODlLamIzaWRZM09jQnhwd3paWnIwcS1VZjVRNTBvUWp5LTBDTHFEUnk0TUQ0MzRuZGNVOEJYZ0VxalNUaFM0R0NMQ3BOSXgza2VOVUw3dkFWa0FoSzVGUkZqZ2lTZUsza04weXZiRlFVOEdoWTB2c1Bud2xiN3dxdmtSc0w1NXFnazNuYnNnUlQ4ZHlCcmV1QkRN?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-15T13:33:42.000Z",
+          "insight": {
+            "angle": "日本への影響",
+            "what": "企業どうしの取引価格を示す米国の生産者物価指数（卸売物価）が、11月は0.1％下がりました。ただ、値動きの大きい食品とエネルギーを除いた「コア」は0.4％上がりました。",
+            "why": "卸売物価は、企業が仕入れる段階の値段で、のちに店頭の値段に反映されやすいため、物価の先行きの目安になります。エネルギーが下がって全体は落ち着いて見えますが、コアが上がっていることは、物価を押し上げる力がまだ根強い可能性を示します。FRBが利上げを続けるかどうかの判断材料の一つになります。",
+            "points": [
+              {
+                "label": "円相場",
+                "text": "米国の物価高が続けば利上げの観測が強まり、円安ドル高に振れやすい。",
+                "level": "中",
+                "when": "すぐ"
+              },
+              {
+                "label": "輸入品の価格",
+                "text": "円安が進むと、輸入する食品やエネルギーの値段が上がりやすくなる。",
+                "level": "中",
+                "when": "数カ月後"
+              }
+            ],
+            "watch": "続いて発表される米国の消費者物価指数の結果に注目。"
+          },
+          "score": {
+            "total": 70,
+            "parts": {
+              "japan": 20,
+              "global": 20,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "卸売物価",
+              "meaning": "企業どうしが商品を売り買いするときの値段の動き。店頭の値段の先行きの目安になる。"
+            },
+            {
+              "word": "コア",
+              "meaning": "値動きの大きい食品とエネルギーを除いた物価。物価の基本的な流れを見るのに使う。"
+            },
+            {
+              "word": "生産者物価指数",
+              "meaning": "企業が出荷する段階の値段の変化を表す指数。卸売物価とも呼ばれる。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "politics",
+      "name": "政治",
+      "items": [
+        {
+          "title": "減税めぐる外食支援策、識者が問題点を指摘",
+          "summary": [
+            "減税をめぐって打ち出された外食向けの支援策に、識者が難点を指摘した。",
+            "支援策がねらいどおりに働くかに疑問が出ている形だ。",
+            "制度の細かな部分をどう詰めるかが焦点になりそうだ。"
+          ],
+          "source": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/pickup/6606359?source=rss",
+          "region": "国内",
+          "publishedAt": "2026-12-15T11:16:39.000Z",
+          "image": "https://newsatcl-pctr.c.yimg.jp/t/iwiz-yn/rpr/miwadaisuke/02787995/title-1797299656944.jpeg?exp=10800",
+          "insight": {
+            "angle": "影響を受ける人",
+            "what": "減税をめぐる外食向けの支援策について、専門家が「難がある」と問題点を指摘しました。",
+            "why": "消費税を下げるとき、持ち帰りと店内での食事で税の扱いが違うと、外食店が不利になるのではという心配が出やすくなります。そのため外食を支える策が考えられていますが、記事は識者が難点を指摘したと伝えるだけで、具体的な中身は見出しからは分かりません。一般に、制度が複雑になると店の事務の負担や不公平感が生まれやすくなります。",
+            "points": [
+              {
+                "label": "飲食店の経営者",
+                "text": "支援策の中身しだいで、客足や価格の付け方、事務作業の負担が変わる可能性がある。",
+                "level": "中",
+                "when": "数カ月後"
+              },
+              {
+                "label": "外食をよく利用する人",
+                "text": "減税の効果が外食にどこまで及ぶかで、支払う金額が変わりそう。",
+                "level": "小",
+                "when": "数カ月後"
+              }
+            ],
+            "watch": "政府が外食向けの支援策をどう見直すかに注目。"
+          },
+          "score": {
+            "total": 60,
+            "parts": {
+              "people": 30,
+              "money": 15,
+              "certainty": 2,
+              "outlook": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "外食",
+              "meaning": "レストランや食堂など、店で食事をすること。"
+            },
+            {
+              "word": "識者",
+              "meaning": "その分野に詳しい専門家や学者。"
+            },
+            {
+              "word": "消費税",
+              "meaning": "買い物やサービスの代金にかかる税金。ほぼすべての人が負担している。"
+            }
+          ]
+        },
+        {
+          "title": "維新、非核三原則「堅持」案に反発",
+          "summary": [
+            "日本維新の会が、非核三原則を「堅持」するとした案に反発した。",
+            "核兵器をめぐる日本の基本方針の扱いで、意見が割れている。",
+            "政党間の調整が今後どう進むかが注目される。"
+          ],
+          "source": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/pickup/6606364?source=rss",
+          "region": "国内",
+          "publishedAt": "2026-12-15T12:14:44.000Z",
+          "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/12/15/2b2bc5fe169505bbdc890817ace63aee6ea7f32e588b19446e7587af0f645dbb.jpg",
+          "insight": {
+            "angle": "影響を受ける人",
+            "what": "日本維新の会が、核兵器に関する日本の基本方針「非核三原則」を「堅持する」とした案に反発しました。",
+            "why": "非核三原則は「核兵器を持たず、作らず、持ち込ませず」という日本の長年の方針です。周りの国の軍事力が強まり安全保障の環境が厳しくなるなか、「持ち込ませず」の部分を見直すべきだという意見も一部の政治家から出ています。そのため、文書に「堅持」と書くかどうかが政党間の争点になっているとみられます。",
+            "points": [
+              {
+                "label": "全国民",
+                "text": "日本の安全保障の基本方針が変われば、防衛や外交のあり方が大きく変わる可能性がある。",
+                "level": "中",
+                "when": "数年後"
+              },
+              {
+                "label": "被爆地の住民・被爆者",
+                "text": "原則の見直しが議論されること自体に、強い反発や不安が広がりそう。",
+                "level": "中",
+                "when": "すぐ"
+              }
+            ],
+            "watch": "「堅持」の文言が最終的な文書に残るかどうかに注目。"
+          },
+          "score": {
+            "total": 55,
+            "parts": {
+              "people": 40,
+              "money": 0,
+              "certainty": 2,
+              "outlook": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "非核三原則",
+              "meaning": "核兵器を「持たず、作らず、持ち込ませず」とする日本政府の基本方針。"
+            },
+            {
+              "word": "日本維新の会",
+              "meaning": "大阪を地盤に生まれた政党。改革を掲げ、国会でも議席を持つ。"
+            },
+            {
+              "word": "安全保障",
+              "meaning": "外国からの攻撃などから国と国民を守るための取り組み。"
+            }
+          ]
+        },
+        {
+          "title": "家族会元事務局長の蓮池透さん死去",
+          "summary": [
+            "蓮池透さんが亡くなった。家族会の元事務局長を務めた。",
+            "蓮池透さんは、蓮池薫さんの兄にあたる。",
+            "複数のメディアが訃報を伝えている。"
+          ],
+          "source": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/pickup/6606363?source=rss",
+          "region": "国内",
+          "publishedAt": "2026-12-15T12:09:17.000Z",
+          "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/12/15/839cba78b39027501d471b93a514912ae603abc62d4bc571db5fdb4037d34d3a.jpg",
+          "insight": {
+            "angle": "影響を受ける人",
+            "what": "北朝鮮による拉致被害者の家族でつくる「家族会」で事務局長を務めた蓮池透さんが亡くなりました。弟は蓮池薫さんです。",
+            "why": "蓮池薫さんは1978年に北朝鮮に拉致され、2002年に帰国した被害者の一人です。兄の透さんは家族会の事務局長として、被害者の帰国を求める活動の中心にいました。拉致問題には今も帰国できていない被害者が残っており、家族の高齢化が大きな課題になっています。",
+            "points": [
+              {
+                "label": "拉致被害者の家族",
+                "text": "活動を担ってきた世代が少なくなり、家族の高齢化という課題がより重くなる。",
+                "level": "中",
+                "when": "数年後"
+              },
+              {
+                "label": "政府",
+                "text": "拉致問題の解決を急ぐべきだという声が、改めて強まる可能性がある。",
+                "level": "小",
+                "when": "数カ月後"
+              }
+            ],
+            "watch": "政府が拉致問題の解決に向けて新たな動きを示すかに注目。"
+          },
+          "score": {
+            "total": 25,
+            "parts": {
+              "people": 5,
+              "money": 0,
+              "certainty": 10,
+              "outlook": 0,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "家族会",
+              "meaning": "北朝鮮に拉致された被害者の家族がつくる会。被害者の帰国を国内外に訴えてきた。"
+            },
+            {
+              "word": "拉致問題",
+              "meaning": "北朝鮮が日本人を連れ去った問題。今も帰国できていない被害者がいる。"
+            },
+            {
+              "word": "事務局長",
+              "meaning": "団体の運営や連絡などの実務をまとめる役職。"
+            }
+          ]
+        },
+        {
+          "title": "G20で日米中の首脳が貿易めぐり応酬",
+          "summary": [
+            "米マイアミで開催中のG20で、日米中の首脳が貿易をめぐって応酬した。",
+            "主要国のトップが、貿易の考え方で互いに主張をぶつけた。",
+            "世界経済を左右する3カ国の対立が表に出た形だ。"
+          ],
+          "source": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/pickup/6606329?source=rss",
+          "region": "海外",
+          "publishedAt": "2026-12-15T06:56:24.000Z",
+          "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/12/15/4a182e0b6b0e267916d7bf5be64def918507746e7431c2bf51942d89e7e6a52f.jpg",
+          "insight": {
+            "angle": "日本への影響",
+            "what": "G20の首脳会議で、日本・米国・中国の首脳が、貿易のあり方をめぐって互いに主張をぶつけ合いました。",
+            "why": "米国は関税を使って自国の産業を守る姿勢を強め、中国はそれに対抗してきました。日本は自由な貿易のルールを大事にする立場で、米中の間で板挟みになりやすい位置にいます。世界の経済規模が大きい3カ国がそろう場での応酬は、貿易をめぐる対立が続いていることを示しています。",
+            "points": [
+              {
+                "label": "輸出企業",
+                "text": "米中の関税が上がると、日本の自動車や部品メーカーの輸出が影響を受ける。",
+                "level": "大",
+                "when": "数カ月後"
+              },
+              {
+                "label": "日本の外交",
+                "text": "米中のどちらとも関係を保つ、難しいかじ取りが求められる。",
+                "level": "中",
+                "when": "すぐ"
+              },
+              {
+                "label": "物価",
+                "text": "関税で部品や製品の流れが滞ると、輸入品の値段が上がる可能性がある。",
+                "level": "小",
+                "when": "数カ月後"
+              }
+            ],
+            "watch": "G20の首脳宣言に貿易に関する文言が盛り込まれるかに注目。"
+          },
+          "score": {
+            "total": 93,
+            "parts": {
+              "japan": 50,
+              "global": 20,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "G20",
+              "meaning": "日本や米国、中国など主要な20の国・地域が集まる会議。首脳会議では世界経済などを話し合う。"
+            },
+            {
+              "word": "関税",
+              "meaning": "外国から入ってくる品物にかける税金。国内の産業を守るために使われる。"
+            },
+            {
+              "word": "首脳宣言",
+              "meaning": "首脳会議の最後に出す、合意した内容をまとめた文書。"
+            }
+          ]
+        },
+        {
+          "title": "ロシアとウクライナ、過去最大の3000人捕虜交換へ",
+          "summary": [
+            "ロシアとウクライナが、計3000人の捕虜を交換する。",
+            "戦争が始まってから最大規模の交換となる。",
+            "先月のアブダビでの協議で合意し、ベラルーシで行う。"
+          ],
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
+          "region": "海外",
+          "publishedAt": "2026-12-15T13:18:32.000Z",
+          "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/0043/live/d52c8a30-f889-11f1-9640-53a78e398cb4.png",
+          "insight": {
+            "angle": "日本への影響",
+            "what": "ロシアとウクライナが、互いにとらえた兵士など計3000人を交換します。戦争が始まってから最大の規模で、ベラルーシで行われます。",
+            "why": "捕虜の交換は、戦闘が続くなかでも両国が合意できる数少ない分野で、話し合いの窓口が保たれているかを示す目安になります。今回は先月のアブダビでの協議で合意した内容です。年末年始の停戦をめぐる話し合いも伝えられており、和平に向けた対話が動いている可能性があります。",
+            "points": [
+              {
+                "label": "エネルギー価格",
+                "text": "和平への期待が高まれば原油や天然ガスの値段が落ち着き、電気・ガス代にも影響しうる。",
+                "level": "小",
+                "when": "数カ月後"
+              },
+              {
+                "label": "日本の外交",
+                "text": "停戦後の復興支援などで、日本の役割が問われる場面が増えそう。",
+                "level": "小",
+                "when": "数年後"
+              }
+            ],
+            "watch": "交換が予定どおり行われ、停戦協議が前に進むかに注目。"
+          },
+          "score": {
+            "total": 70,
+            "parts": {
+              "japan": 20,
+              "global": 20,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "捕虜",
+              "meaning": "戦争中に相手の国にとらえられた兵士など。"
+            },
+            {
+              "word": "ベラルーシ",
+              "meaning": "ロシアとウクライナの間にある国。ロシアと関係が深い。"
+            },
+            {
+              "word": "アブダビ",
+              "meaning": "アラブ首長国連邦の首都。国どうしの話し合いの場になることがある。"
+            }
+          ]
+        },
+        {
+          "title": "英首相「危険なAI事故は数週間内にも」と警告",
+          "summary": [
+            "英国のバーナム首相が、危険なAI事故が数週間内にも起こりうると警告した。",
+            "G20に合わせてマイアミで、AI企業のトップと会った後の発言。",
+            "AIの急速な進歩に、政治のトップが強い懸念を示した形だ。"
+          ],
+          "source": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cm0ev0nq0e40o?at_medium=RSS&at_campaign=rss",
+          "region": "海外",
+          "publishedAt": "2026-12-15T13:21:46.000Z",
+          "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/7177/live/f68a3b50-f85c-11f1-8532-635291c868b6.jpg",
+          "insight": {
+            "angle": "日本への影響",
+            "what": "英国のバーナム首相が、AIによる危険な事故が「数週間先」にも起こりうると警告しました。G20の場でAI企業のトップと会った後の発言です。",
+            "why": "AIは文章作成やプログラミングだけでなく、自分で作業を進める能力も急速に高まっています。そのため、サイバー攻撃への悪用や、人の思いどおりに動かなくなるリスクを心配する声が専門家から出ています。首相がAI企業から直接話を聞いたうえで警告したことで、各国の規制の議論に影響する可能性があります。",
+            "points": [
+              {
+                "label": "安全保障",
+                "text": "AIを使ったサイバー攻撃などへの備えを、日本も急ぐ必要が出てくる。",
+                "level": "中",
+                "when": "数カ月後"
+              },
+              {
+                "label": "日本のIT企業",
+                "text": "国際的なAIの規制が強まれば、開発や利用のルールへの対応が必要になる。",
+                "level": "小",
+                "when": "数年後"
+              }
+            ],
+            "watch": "G20や各国がAIの安全対策で共通のルールづくりに動くかに注目。"
+          },
+          "score": {
+            "total": 50,
+            "parts": {
+              "japan": 20,
+              "global": 20,
+              "timing": 5,
+              "certainty": 2,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "G20",
+              "meaning": "日本や米国、中国など主要な20の国・地域が集まる会議。首脳会議では世界経済などを話し合う。"
+            },
+            {
+              "word": "サイバー攻撃",
+              "meaning": "インターネットを通じてコンピューターに侵入したり、情報を盗んだり壊したりする攻撃。"
+            },
+            {
+              "word": "規制",
+              "meaning": "法律やルールで、行動や事業のやり方を制限すること。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "name": "テクノロジー",
+      "items": [
+        {
+          "title": "新品スマホに「中古メモリー」、27年は20台に1台か",
+          "summary": [
+            "新品なのに中古のメモリーを載せたスマホが急に増えるとの予測が出た。",
+            "2027年には約20台に1台になる見通しだという。",
+            "見た目では分からない部品の中身に、注意が必要になりそうだ。"
+          ],
+          "source": "Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5Hal9pNW00a1JRbUxJM0ZhazFrMWc1MUhjTmNUZ2lIeDZ1SmJkUjJHZGJEMVJlckpwSVhwU216VXpFTFNvenhOM2hLbVMzUHVUdTZlTTNpS2tINERKaTB1MkMwM0kxU2lGNnVfZlI3Vm5GMEJqTlRiYzhzeTNweUE?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-15T13:10:00.000Z",
+          "score": {
+            "total": 55,
+            "parts": {
+              "people": 30,
+              "money": 15,
+              "certainty": 2,
+              "outlook": 5,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "メモリー",
+              "meaning": "スマホやパソコンで、データを一時的に記憶しておく部品。"
+            },
+            {
+              "word": "スマホ",
+              "meaning": "スマートフォンの略。電話やネット、アプリが使える携帯端末。"
+            }
+          ]
+        },
+        {
+          "title": "国民・玉木氏「フロンティアAIは人間の手に負えない」",
+          "summary": [
+            "国民民主党の玉木代表が、フロンティアAIの国際管理を提唱した。",
+            "核物質と同じように、米中ロでも開発ペースを制御する必要があるとした。",
+            "AIを使ったサイバー攻撃への防御を、安全保障政策の柱に挙げた。"
+          ],
+          "source": "ITmedia",
+          "url": "https://www.itmedia.co.jp/news/article/2612/15/2000004048/",
+          "region": "国内",
+          "publishedAt": "2026-12-15T07:14:41.000Z",
+          "image": "https://www.itmedia.co.jp/news/article/ogp/2612/15/2000004048/10014791/2048",
+          "score": {
+            "total": 25,
+            "parts": {
+              "people": 15,
+              "money": 0,
+              "certainty": 2,
+              "outlook": 5,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "フロンティアAI",
+              "meaning": "最先端で最も高性能なAIのこと。予想外の能力を持つおそれも指摘される。"
+            },
+            {
+              "word": "国民民主党",
+              "meaning": "「手取りを増やす」などを掲げる政党の一つ。玉木雄一郎氏が代表。"
+            },
+            {
+              "word": "核物質",
+              "meaning": "核兵器や原子力発電に使われるウランなどの物質。国際的に厳しく管理されている。"
+            },
+            {
+              "word": "サイバー攻撃",
+              "meaning": "インターネットを通じてコンピューターに侵入したり、情報を盗んだり壊したりする攻撃。"
+            }
+          ]
+        },
+        {
+          "title": "コーセー、顧客約3千人の顔写真が流出",
+          "summary": [
+            "化粧品大手のコーセーで、顧客約3千人分の顔写真が流出した。",
+            "顔写真は本人と結びつきやすく、扱いに注意が必要な個人情報だ。",
+            "流出の経緯や影響の範囲についての説明が求められる。"
+          ],
+          "source": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/pickup/6606344?source=rss",
+          "region": "国内",
+          "publishedAt": "2026-12-15T08:48:50.000Z",
+          "image": "https://s.yimg.jp/images/news-web/versions/20261215-c33a793/all/images/ogp_default.png",
+          "score": {
+            "total": 23,
+            "parts": {
+              "people": 5,
+              "money": 0,
+              "certainty": 10,
+              "outlook": 5,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "個人情報",
+              "meaning": "名前や顔写真など、それがだれなのかを分かるようにする情報。"
+            },
+            {
+              "word": "流出",
+              "meaning": "外に漏れ出てしまうこと。"
+            }
+          ]
+        },
+        {
+          "title": "古いiPhoneは要注意、サイトを見るだけで感染するマルウェア",
+          "summary": [
+            "Webサイトを見るだけで感染するマルウェアが見つかった。",
+            "iPhoneをアップデートしていない人は特に注意が必要だという。",
+            "OSを最新に更新しておくことが、基本の対策になる。"
+          ],
+          "source": "Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBKeHRxaExUbHFFemVOQ3R3NHNJX1lLM3pqMlRIRXF3NkdkSU9UUktpWGxVRmFCbGhQZjh3b1FOaWNodVZtRmhjMGNYNjc2UDllZVBvaFlYeGNpektoYS1GYzY0NHF6U2FxNXJhZXJ4M1YwY3gta0tpVXc1YmMwWU0?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-15T12:01:02.000Z",
+          "score": {
+            "total": 78,
+            "parts": {
+              "japan": 35,
+              "global": 20,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "マルウェア",
+              "meaning": "パソコンやスマホに入り込み、情報を盗むなどの悪さをするソフト。"
+            },
+            {
+              "word": "アップデート",
+              "meaning": "ソフトを新しい版に更新すること。弱点の修正も含まれる。"
+            },
+            {
+              "word": "OS",
+              "meaning": "スマホやパソコンを動かす基本のソフト。iPhoneならiOS。"
+            }
+          ]
+        },
+        {
+          "title": "テスラの運転支援「FSD」、EU全域で承認",
+          "summary": [
+            "テスラの運転支援システムがEUの承認を得た。",
+            "欧州のより多くのテスラ所有者が、FSDの機能をフルに使えるようになる見込み。",
+            "これまで限られていた機能の利用が、欧州で広がりそうだ。"
+          ],
+          "source": "The Verge",
+          "url": "https://www.theverge.com/transportation/1056326/tesla-assisted-driving-fsd-eu-approval-rollout",
+          "region": "海外",
+          "publishedAt": "2026-12-15T14:57:35.000Z",
+          "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/06/gettyimages-2233586805.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+          "score": {
+            "total": 65,
+            "parts": {
+              "japan": 20,
+              "global": 20,
+              "timing": 5,
+              "certainty": 10,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "FSD",
+              "meaning": "テスラの運転支援機能の名前。ハンドルやブレーキの操作をシステムが手伝う。"
+            },
+            {
+              "word": "EU",
+              "meaning": "欧州連合。ヨーロッパの多くの国が加わる政治・経済の集まり。"
+            },
+            {
+              "word": "運転支援",
+              "meaning": "人の運転を機械が手伝う仕組み。完全な自動運転とは違う。"
+            }
+          ]
+        },
+        {
+          "title": "HashiCorp、社内システムへの不正アクセスを検知",
+          "summary": [
+            "米HashiCorpが、社内の開発システムとクラウドサービスへの不正アクセスを検知した。",
+            "同社はユーザーに、設定や監視の強化を呼びかけている。",
+            "同社のツールを使う企業は、自社への影響の確認が必要になる。"
+          ],
+          "source": "ITmedia",
+          "url": "https://www.itmedia.co.jp/news/article/2612/15/2000004033/",
+          "region": "海外",
+          "publishedAt": "2026-12-15T02:16:51.000Z",
+          "image": "https://www.itmedia.co.jp/news/article/ogp/2612/15/2000004033/10014769/2048",
+          "score": {
+            "total": 53,
+            "parts": {
+              "japan": 20,
+              "global": 10,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "不正アクセス",
+              "meaning": "許可なく他人のコンピューターやサービスに入り込むこと。"
+            },
+            {
+              "word": "クラウドサービス",
+              "meaning": "インターネット経由で使えるソフトやデータの保存場所などのサービス。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "name": "AI",
+      "items": [
+        {
+          "title": "生成AIで資料を作った人の6割、説明に苦労",
+          "summary": [
+            "生成AIで資料を作った人の6割が、内容の説明に苦労している。",
+            "理解が深まる面がある一方、自分で説明できないジレンマがある。",
+            "AIに任せた部分を自分の言葉で語れるかが問われている。"
+          ],
+          "source": "Forbes JAPAN",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5IN2tfTERMSnRtNVNGbE5UVDU2MUlJVlhUTlZjUDFMRTZRdVBOdU5TdC0yWEtKdU8zWGVHRjJZcEltazM2Mk1zWUxiVmV4QlVmeDh0LVBGMTNUdw?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-15T08:15:00.000Z",
+          "score": {
+            "total": 43,
+            "parts": {
+              "people": 30,
+              "money": 0,
+              "certainty": 10,
+              "outlook": 0,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "生成AI",
+              "meaning": "文章や画像などを自動でつくるAI。ChatGPTなどが有名。"
+            },
+            {
+              "word": "ジレンマ",
+              "meaning": "2つの選択肢のどちらにも難点があり、決めかねる状態。"
+            }
+          ]
+        },
+        {
+          "title": "社内データとつなぐ生成AI活用、36.5％に拡大",
+          "summary": [
+            "社内のデータと連携させて生成AIやAIエージェントを使う割合が36.5％に広がった。",
+            "インプレス総合研究所が調査報告書にまとめた。",
+            "報告書は12月17日に発売される。"
+          ],
+          "source": "インプレス総合研究所",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1FVU1zQnd6WjA4VUFYeXo0UTFpdEk5eDNmcTBLSjY1X0ZCRGx0V0NUbktaMXUyRG40TkxkLTZ0dFhZWm9ocjc3QnVPTXRhYkMxeHJzMFh0Yk94aF9jZnBBb2tKYlNLamdXUVpVbw?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-15T11:05:47.000Z",
+          "score": {
+            "total": 43,
+            "parts": {
+              "people": 30,
+              "money": 0,
+              "certainty": 10,
+              "outlook": 0,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "生成AI",
+              "meaning": "文章や画像などを自動でつくるAI。ChatGPTなどが有名。"
+            },
+            {
+              "word": "AIエージェント",
+              "meaning": "人の指示を受けて、自分で手順を考えながら作業を進めるAI。"
+            }
+          ]
+        },
+        {
+          "title": "NEC「全員AIの部署」を外販へ、AI社員200体超",
+          "summary": [
+            "NECは「全員AIの部署」で働くAI社員が200体を超えたと発表した。",
+            "AI社員の働きぶりを監督する仕組みも開発した。",
+            "社内で培った技術や知見をパッケージ化し、外販を目指す。"
+          ],
+          "source": "ITmedia AI+",
+          "url": "https://www.itmedia.co.jp/business/articles/2612/15/news040.html",
+          "region": "国内",
+          "publishedAt": "2026-12-15T08:00:00.000Z",
+          "image": "https://image.itmedia.co.jp/business/articles/2612/15/cover_news040.jpg",
+          "score": {
+            "total": 33,
+            "parts": {
+              "people": 15,
+              "money": 0,
+              "certainty": 10,
+              "outlook": 5,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "外販",
+              "meaning": "社内で使っていた商品や技術を、ほかの会社に売ること。"
+            },
+            {
+              "word": "パッケージ化",
+              "meaning": "技術やノウハウをまとめて、商品として売れる形にすること。"
+            }
+          ]
+        },
+        {
+          "title": "DeepSeek、新版「V4.1-Flash」をMITライセンスで公開",
+          "summary": [
+            "中国のDeepSeekが、AIモデル「DeepSeek-V4.1-Flash」の新版を公開した。",
+            "商用利用できる「MITライセンス」で、モデルのウェイトを公開した。",
+            "学習にはHuawei製GPUも併用し、「RSI」に向けた能力も高めた。"
+          ],
+          "source": "ITmedia AI+",
+          "url": "https://www.itmedia.co.jp/aiplus/article/2612/15/2000004049/",
+          "region": "海外",
+          "publishedAt": "2026-12-15T08:04:30.000Z",
+          "image": "https://www.itmedia.co.jp/aiplus/article/ogp/2612/15/2000004049/10014801/2048",
+          "score": {
+            "total": 63,
+            "parts": {
+              "japan": 20,
+              "global": 20,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "MITライセンス",
+              "meaning": "自由に使ったり改変したり、商売に使ったりできる、ゆるい条件のライセンス。"
+            },
+            {
+              "word": "ウェイト",
+              "meaning": "AIが学習で身につけた知識を数値にしたもの。これがあれば自分でAIを動かせる。"
+            },
+            {
+              "word": "GPU",
+              "meaning": "AIの計算を高速にこなす半導体チップ。"
+            },
+            {
+              "word": "RSI",
+              "meaning": "AIが自分自身を改良していく「再帰的自己改善」の略。"
+            }
+          ]
+        },
+        {
+          "title": "Apple、Siriの新機能「Recap」などの提供を延期",
+          "summary": [
+            "AppleがSiri RecapとLive Rewindの提供を延期した。",
+            "最新のソフト更新には含めず、開発者向けと一般向けのベータ版に残す。",
+            "音声に関するAI機能を、引き続き改良するとしている。"
+          ],
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
+          "region": "海外",
+          "publishedAt": "2026-12-14T19:32:28.000Z",
+          "image": "https://techcrunch.com/wp-content/uploads/2026/12/Apple-Siri-AI-hero_big.jpg.large_2x.jpg?resize=1200,800",
+          "score": {
+            "total": 60,
+            "parts": {
+              "japan": 20,
+              "global": 10,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "Siri",
+              "meaning": "Appleのスマホなどに入っている音声アシスタント。話しかけると操作や質問に答える。"
+            },
+            {
+              "word": "ベータ版",
+              "meaning": "正式公開の前に試してもらうための版。不具合が残っている場合がある。"
+            }
+          ]
+        },
+        {
+          "title": "トランプ政権のAI規制に懸念噴出、成長重視に誤算",
+          "summary": [
+            "トランプ政権のAI規制をめぐり、懸念の声が噴き出している。",
+            "経済成長を重視する「トランプ流」の進め方に、誤算が生じた。",
+            "AIのルールづくりは、米国の内側でも揺れている。"
+          ],
+          "source": "毎日新聞",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5jVUswcDV5RGpIdG5vRXR0ZEVHclZnS3pPOTZvRkx2ZDZMb0E1X2tsZTJUMzJjUjRJVUxNaVlURDk0MTZPUmVOUnlVUVFiclFXMXVZbGFCNUpNVi1YOEwzZTZrcTkwcC1s?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-15T10:27:59.000Z",
+          "score": {
+            "total": 50,
+            "parts": {
+              "japan": 20,
+              "global": 20,
+              "timing": 5,
+              "certainty": 2,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "規制",
+              "meaning": "法律やルールで、行動や事業のやり方を制限すること。"
+            },
+            {
+              "word": "経済成長",
+              "meaning": "国の経済の規模が年々大きくなること。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "markets",
+      "name": "株価・マーケット",
+      "items": [
+        {
+          "title": "S&P500、12月の出だしは1950年以降で4番目の悪さ",
+          "summary": [
+            "S&P500は、12月の出だしが1950年以降で4番目に悪い。",
+            "年末は株価が上がりやすいとされるが、今年は売りが目立つ。",
+            "それでも過去の例から「サンタラリー」はまだ来うるとの見方もある。"
+          ],
+          "source": "Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPWDFTZkNRazB5VW5NMWNnX3hCR2ZSUlJHaXAwVWx4ZWdMZUNGNmpwN2pCTU02eVdQcC1KZ21TdmF6OGV4emZWYmxaZ1I2bXN2bVFWdnRRU1FaMzN3dzBHMzFMNUZYNHVFdFF1STBhZV83NVI0UHZ1aU8tUWNXbHVGYVNCbjJvSHkwYnJLc2M1LWJzQTBza0lHZGdVV1ltN2llVVNleHhYbUNYMHZ1QmpGeXluZnZXa08yZVlUeExyTzRLaWNYbVpoZUdHdFowcjRYSkZ3YUJrYS02MlBxSzVzb3BfSGVLRTdiU1VqUTlYVHZoMFR4ZVhQYkhMNXd6YlhaNU52ejU5VW5CNnJZUURN?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-15T12:50:14.000Z",
+          "score": {
+            "total": 78,
+            "parts": {
+              "japan": 35,
+              "global": 20,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "S&P500",
+              "meaning": "米国の代表的な500社の株価をもとにした株価指数。"
+            },
+            {
+              "word": "サンタラリー",
+              "meaning": "年末から年始にかけて株価が上がりやすいとされる現象。"
+            }
+          ]
+        },
+        {
+          "title": "欧州株が下落、米株先物は物価統計を前に反発",
+          "summary": [
+            "欧州の株式市場が下落した。",
+            "一方、米国の株価指数先物は反発を試みる動きになった。",
+            "市場は発表を控えたインフレ関連の統計に注目している。"
+          ],
+          "source": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQWnVEZ2YwcUxkRXYyYks4U09MWFNxMnhObWtHSk9rNUtlLU5lbjFJRVdYSTcyMkpOOG1pX1hFYXlHekhNeXZFQ3UxMG80akNFRWFSMTNTZ3AtdDhLNUpBaVFMZF8xM1h3dGxsQi04aE1SU0ozQjhlT1hyRzlGcGN1UnlRSQ?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-15T13:20:35.000Z",
+          "score": {
+            "total": 78,
+            "parts": {
+              "japan": 35,
+              "global": 20,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "先物",
+              "meaning": "将来の決まった日に売り買いする約束の取引。翌日の株価の手がかりになる。"
+            },
+            {
+              "word": "インフレ",
+              "meaning": "物の値段が全体的に上がり続けること。"
+            }
+          ]
+        },
+        {
+          "title": "米株の売りは「限界点」に近づく、反発の兆し乏しく",
+          "summary": [
+            "米国株の売りが、重要な限界点に近づいているとの分析が出た。",
+            "アナリストは、すぐに反発する兆しはほとんど見えないとみる。",
+            "年末に向けて、不安定な値動きが続く可能性がある。"
+          ],
+          "source": "MarketWatch",
+          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNb1JyMFhTOXEyMGFWOFFFdmk4OTVBbG84bWotYWZWS1pRbzNXWUNVVkhIMEtkdDlJaElSTlZvVGxqXzItN0VCMUNRVzl4dkFlbE1BSl93OThVVTRhRjBkNTlyYkFvWXNPQjFScVdWWkVBc21nUVVrUXlQWEU2bW0zZXlnWWJ6bkpaZGR6VTJzR29zSmJjYmxYOEJacmR5N0JDUzdaNndTcFp1bXI0eW1LNE5DUTliSXRoMWExYnprMUozdjZlUl9MRFQwcGJxdXd6TDBDMHhOaWNlMXlRWXIwQkdDVGs5Mzg?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-15T12:30:00.000Z",
+          "score": {
+            "total": 70,
+            "parts": {
+              "japan": 35,
+              "global": 20,
+              "timing": 10,
+              "certainty": 2,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "アナリスト",
+              "meaning": "企業や市場を分析し、株価などの見通しを示す専門家。"
+            },
+            {
+              "word": "反発",
+              "meaning": "下がっていた株価などが上がりに転じること。"
+            }
+          ]
+        }
+      ],
+      "comment": "15日の日経平均は前日比約485円安（0.8％安）の5万8198円。米国はダウが0.6％安、ナスダックは0.4％高とまちまち。ドル円は161円台後半。"
+    },
+    {
+      "id": "crime",
+      "name": "犯罪・事件",
+      "items": [
+        {
+          "title": "山形で特殊詐欺の被害11億円超、過去最悪ペース",
+          "summary": [
+            "山形で、特殊詐欺の手口や対策をまとめたポータルサイトが開設された。",
+            "被害額は11億円を超え、過去最悪のペースになっている。",
+            "合言葉は「知る・備える・止める」で、被害防止を呼びかける。"
+          ],
+          "source": "TBS NEWS DIG",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1ZcW5RZjM5blAxQ2RGOFVvLUVlLWVSZzVJY3B2dFhsUlBTeVVfNXdWaXdpcm9ySmNNQnBtRGRCQ1JpLVh5RFRlblZ0VjlSVHlFbmE3dUsyNFNxdw?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-15T09:51:00.000Z",
+          "score": {
+            "total": 48,
+            "parts": {
+              "people": 15,
+              "money": 15,
+              "certainty": 10,
+              "outlook": 5,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "特殊詐欺",
+              "meaning": "電話やネットで人をだまし、お金をだまし取る犯罪。オレオレ詐欺や投資詐欺などが含まれる。"
+            },
+            {
+              "word": "ポータルサイト",
+              "meaning": "さまざまな情報をまとめ、入口として使えるウェブサイト。"
+            }
+          ]
+        },
+        {
+          "title": "自衛官死亡、防衛相への報告は「格闘技イベントで死亡」",
+          "summary": [
+            "「私的な訓練」で男性自衛官が死亡した事件で、報告の中身が分かった。",
+            "小泉防衛相には「格闘技イベントで死亡」と報告されていた。",
+            "集団暴行を受けたことは、報道で知ったという。"
+          ],
+          "source": "Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1lWlFoak5kYnRGeldjcGhOS2RVQ1RQdllHRFJDTGVjS21FOWxLdnl2amFjQ2lxY1c0Yi10NzRscTJvbzVvcFA1V1dna2F1YnBwU1Q1S0JfYXdqaE1OcTJaRWpmd0xWZFRfTUdvQ1hKRGExY2tYZXJiN1VoZmtvNWs?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-15T12:15:00.000Z",
+          "score": {
+            "total": 45,
+            "parts": {
+              "people": 15,
+              "money": 0,
+              "certainty": 10,
+              "outlook": 10,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "防衛相",
+              "meaning": "自衛隊や国の防衛を担当する大臣。"
+            },
+            {
+              "word": "集団暴行",
+              "meaning": "複数の人で一人に暴力をふるうこと。"
+            }
+          ]
+        },
+        {
+          "title": "青森の特殊詐欺被害13億円超、保育園児が啓発",
+          "summary": [
+            "青森県内の特殊詐欺の被害額が13億6000万円を超えた。",
+            "年金支給日に、弘前郵便局で保育園児19人が啓発活動をした。",
+            "郵便局を訪れる人に、被害を防ぐよう呼びかけた。"
+          ],
+          "source": "日テレNEWS NNN",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNeHk4Y25kUVdtM2VMekttaDNiWV9uTlp3Qjg4Mk4zYlhyNmdxUmJlaWlKRUdmS3JmUk1aMDdMc0tGcmpta3NIX1hvU1FyWGwtbFhMUEQ2Z3hrRDcyWGhVSWMyd0JRdVRfLTR4aENQT1FycmRUdmdkTlJXX0lvcHNoblBNaVQtMVU?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-15T12:10:59.000Z",
+          "score": {
+            "total": 43,
+            "parts": {
+              "people": 15,
+              "money": 15,
+              "certainty": 10,
+              "outlook": 0,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "特殊詐欺",
+              "meaning": "電話やネットで人をだまし、お金をだまし取る犯罪。オレオレ詐欺や投資詐欺などが含まれる。"
+            },
+            {
+              "word": "啓発",
+              "meaning": "人々に知らせて、注意や理解を広めること。"
+            },
+            {
+              "word": "年金支給日",
+              "meaning": "年金が口座に振り込まれる日。原則として偶数月の15日。"
+            }
+          ]
+        },
+        {
+          "title": "欧州警察、ランサムウェア集団「Akira」の基盤を摘発",
+          "summary": [
+            "ユーロポール主導の作戦で、ランサムウェア「Akira」の基盤が無力化された。",
+            "ルーマニアで容疑者が逮捕された。",
+            "300万ユーロを超える暗号資産も押収された。"
+          ],
+          "source": "Industrial Cyber",
+          "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxONGhGY0VyRFRtRzVUN3NPSEhhVDVJelotaEl1OVloTGdiME5LeEFwNWpvMTVUelJWUEswM1ZFaG1NN2pKcDRzUEgxOFhFejJmRnZVWThNUWl1bVUwOU9oY1c1eDdfTWJCQzFOQ0RmQUV0eVJqbElrMGJRcnN5RDlMWE9HTHA1OGVLYVAwTHZlMnlFeHhaeGdBbkdfa2c1dkprLWNqcFNJY1BCMHAyRXZJc0lKYTdBcU5zRFRYOUNuMVJkbkdTVDIxYVV4djlhdHJXeXZwdTRTNHg4YTVUWW5vTW5oMzRIRC1zMVBsSktJWlZZd0E?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-15T13:55:56.000Z",
+          "score": {
+            "total": 63,
+            "parts": {
+              "japan": 20,
+              "global": 20,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "ランサムウェア",
+              "meaning": "データを使えなくし、元に戻す代わりに身代金を要求する悪質なソフト。"
+            },
+            {
+              "word": "ユーロポール",
+              "meaning": "欧州連合の警察機関。各国の捜査協力をまとめる。"
+            },
+            {
+              "word": "暗号資産",
+              "meaning": "ビットコインなど、インターネット上でやり取りされるお金のようなもの。"
+            }
+          ]
+        },
+        {
+          "title": "NZで大規模摘発、コカイン1.4トン押収・11人逮捕",
+          "summary": [
+            "ニュージーランドの「モーダル作戦」で11人が逮捕された。",
+            "コカイン1.4トンが押収された。",
+            "大規模な犯罪ネットワークが打撃を受けたとしている。"
+          ],
+          "source": "World Border Security Congress",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNT2JkS1lEc0pPUTNTNXJDanBBdjVUZ054amxMNGpWOElWeDV0b1RhNEoyYWd6M0ttakRFalgtck9YeHJ0Mzd1alJuZ0VrUjJQZ3QyUXl5Ql8wRmRZVDBwaU5YMDFYRkhtZWh1TnlBZFo5eDg0RS1vY2ZIUlA5MXhqSDhNWmFSNXFKWktJMkIxdWVWQkQycDl4VDllVlJSR2FLQ28tOEFnZnlqbU9hbDZPdmdaRnkxR3A1SFNnRi0ybTNTdEN2VHlBUktzUXhEb28?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-15T09:57:45.000Z",
+          "score": {
+            "total": 38,
+            "parts": {
+              "japan": 5,
+              "global": 10,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "コカイン",
+              "meaning": "強い依存性のある違法な薬物。"
+            },
+            {
+              "word": "押収",
+              "meaning": "警察などが証拠品や違法な物を取り上げること。"
+            }
+          ]
+        },
+        {
+          "title": "バンに隠れた移民が見つかり、運転手2人を逮捕",
+          "summary": [
+            "バンの中に移民が隠れているのが見つかった。",
+            "運転していた2人が逮捕された。",
+            "車に人を隠して運ぶ密入国の手口が問題になっている。"
+          ],
+          "source": "Google News",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOSFdpVDNfbU8tUV96UEhwRFdpckxHaXZnN3ppR2l4Yi1FR0VEelZjRzdKV0QxRnNTc2pzN2JsZXhVc1Bidm9JZ3o5Z3BaWWNhT055U0t5WnF3bTRjRU1BLUd6bXJBRGlCMWowSkNGaTNyUXZ3WTlpQTFoQkhTMEpWN2RhYjJZa2p5STNKdDZwYWdHMHFNX2FuNFBiU1YtX2I5YTU3TXRZRnJ6VlhrUFJjVXR4dUhCckVIbHp3Z245Z0k?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-15T14:17:47.000Z",
+          "score": {
+            "total": 38,
+            "parts": {
+              "japan": 5,
+              "global": 10,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "移民",
+              "meaning": "ほかの国から移り住んできた人。"
+            },
+            {
+              "word": "密入国",
+              "meaning": "正式な手続きをせずに、こっそりほかの国に入ること。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
