@@ -1,0 +1,1548 @@
+{
+  "date": "2026-12-17",
+  "generatedAt": "2026-12-16T22:01:52.000Z",
+  "headline": [
+    "来年度の税制改正で交際費の上限引き上げが固まる。ニデックは監査意見を4度得られず。",
+    "首相と習氏が「台湾」発言後で初の対話。陸自3尉死亡では5人が逮捕へ。",
+    "日経平均は約165円安。米国株はハイテク株が反発し、ダウが6日ぶりに上昇した。"
+  ],
+  "markets": [
+    {
+      "symbol": "^N225",
+      "name": "日経平均",
+      "price": 58033.11,
+      "change": -650.4485937499994,
+      "changePercent": -1.1084000516275343
+    },
+    {
+      "symbol": "^GSPC",
+      "name": "S&P 500",
+      "price": 6974.08,
+      "change": 80.62003906249993,
+      "changePercent": 1.1695148665451265
+    },
+    {
+      "symbol": "^IXIC",
+      "name": "NASDAQ",
+      "price": 23448.498,
+      "change": 342.0683124999996,
+      "changePercent": 1.4804031480685655
+    },
+    {
+      "symbol": "^DJI",
+      "name": "NYダウ",
+      "price": 47916.42,
+      "change": 202.90828124999825,
+      "changePercent": 0.42526377527198717
+    },
+    {
+      "symbol": "JPY=X",
+      "name": "ドル円",
+      "price": 162.21,
+      "change": 0.44800659179688296,
+      "changePercent": 0.2769541734481148
+    }
+  ],
+  "categories": [
+    {
+      "id": "economy",
+      "name": "経済",
+      "items": [
+        {
+          "title": "交際費の経費上限、1人1.2万円に引き上げへ",
+          "summary": [
+            "政府・与党は、交際費を経費にできる上限を1人1.2万円に引き上げる方針に転じた。",
+            "自民党の税制調査会は、新築マンションの短期売買への税率を52％に上げる方向だ。",
+            "租税回避スキームの指南役への規制案も、政府税調で浮上している。"
+          ],
+          "source": "日本経済新聞",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9WVjcxRVROSVZiVG9ZdGMxOVBVV2hJandIeXI2UnY2QkgxOW1TeXBYVHhWZk9mZmxCTEg1bkZVRTl5TTdHalVzQjRIU0t3UElTakxoRXFVcUt0VUNPem9DS3g5cXpwVVhWVE5ZUg?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-16T13:11:31.000Z",
+          "insight": {
+            "angle": "影響を受ける人",
+            "what": "会社が取引先との飲食などにかける交際費のうち、経費として認める上限を1人1.2万円に引き上げる方針が固まりました。あわせて新築マンションを短期で売り買いしたときの税率を52％に上げる案も出ています。",
+            "why": "毎年12月には、翌年度の税金のルールを決める「税制改正大綱」がまとめられます。物価が上がって飲食代も高くなるなか、交際費の上限が実態に合わないという声があったとみられます。一方、マンションの短期転売は価格をつり上げる一因と指摘されてきたため、税率を上げて投機的な売買を抑える狙いがあると考えられます。",
+            "points": [
+              {
+                "label": "会社員・営業職",
+                "text": "取引先との会食で使える経費の幅が広がり、接待の負担感が軽くなる可能性がある。",
+                "level": "小",
+                "when": "数カ月後"
+              },
+              {
+                "label": "飲食店",
+                "text": "接待需要が戻りやすくなり、夜の会食の売り上げを支える可能性がある。",
+                "level": "中",
+                "when": "数カ月後"
+              },
+              {
+                "label": "マンション購入を考える人",
+                "text": "短期転売が減れば、新築マンション価格の上昇がやや落ち着く可能性がある。",
+                "level": "中",
+                "when": "数年後"
+              }
+            ],
+            "watch": "年末にまとまる2027年度の税制改正大綱で、最終的な金額や税率がどうなるか。"
+          },
+          "score": {
+            "total": 85,
+            "parts": {
+              "people": 30,
+              "money": 30,
+              "certainty": 5,
+              "outlook": 10,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "交際費",
+              "meaning": "取引先との食事や贈り物などにかかるお金。一定の範囲なら会社の経費として扱える。"
+            },
+            {
+              "word": "税制調査会",
+              "meaning": "税金の仕組みをどう変えるかを話し合う会議。自民党と政府の両方にある。"
+            },
+            {
+              "word": "租税回避スキーム",
+              "meaning": "法律のすき間を使って、払うべき税金を不自然に減らす仕組みのこと。"
+            }
+          ]
+        },
+        {
+          "title": "ニデック、半期報告書を出すも監査の「お墨付き」なし",
+          "summary": [
+            "ニデックは今年度の半期報告書を提出したが、監査法人の意見は得られなかった。",
+            "監査意見の不表明は4度目で、社長は会見で陳謝し上場維持に全力を尽くすとした。",
+            "自主規制のトップは、上場の是非を不表明だけで判断しないとの考えを示した。"
+          ],
+          "source": "NHKニュース",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBMRnF1Rjc3WTU5NWVyWHl5NVNXQVR0OUFVakpjNWZSV0dvWWJKNVBDV1hVZ3pNMUJOYkphd056VEZnUlhWZHNvSUVsU21DallObTBzV2xtY3d4QVZHV2pJ?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-16T09:44:28.000Z",
+          "insight": {
+            "angle": "影響を受ける人",
+            "what": "モーターの大手ニデックが今年度の半期報告書を提出しましたが、監査法人から「正しい」という意見をもらえませんでした。意見が出ないのは4度目です。",
+            "why": "上場企業の決算書は、外部の監査法人がチェックして意見を付けるのが決まりです。意見が出ない状態は、数字が信頼できるか確かめきれないことを意味し、投資家の判断材料が欠けてしまいます。この状態が長く続くと、取引所が上場を続けてよいか審査することになります。社長は提出期限を延ばしたことも含めて謝罪しました。",
+            "points": [
+              {
+                "label": "ニデック株を持つ投資家",
+                "text": "上場の行方が決まるまで株価が不安定になりやすく、売買の判断が難しくなる。",
+                "level": "大",
+                "when": "すぐ"
+              },
+              {
+                "label": "取引先・従業員",
+                "text": "経営の先行きへの不安から、取引条件や採用などに影響が出る可能性がある。",
+                "level": "中",
+                "when": "数カ月後"
+              }
+            ],
+            "watch": "取引所がニデックの上場維持についてどう判断するか。"
+          },
+          "score": {
+            "total": 60,
+            "parts": {
+              "people": 15,
+              "money": 15,
+              "certainty": 10,
+              "outlook": 10,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "半期報告書",
+              "meaning": "上場企業が半年ごとに出す、業績やお金の状態をまとめた公式の報告書。"
+            },
+            {
+              "word": "監査法人",
+              "meaning": "会社の決算書が正しいかを外部の立場で調べる専門家の組織。"
+            },
+            {
+              "word": "上場",
+              "meaning": "会社の株を証券取引所で誰でも売り買いできるようにすること。"
+            }
+          ]
+        },
+        {
+          "title": "南鳥島沖のレアアース、2031年の商用化目指す",
+          "summary": [
+            "高市首相はXで、南鳥島周辺の海底にあるレアアースを2031年に商用利用する目標を示した。",
+            "希土類を含む泥を引き上げ、商用生産につなげることを目指す。",
+            "商業開発の方針を話し合う有識者会議も立ち上げられる見通しだ。"
+          ],
+          "source": "読売新聞",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1lRTJHcjd3V2ZSSVZWall6TXNWMlRqeEJYZFNMUmlHYmFSdy1nZzhSTENNTVpQWnBQOTc3Y0MzX3BEMXB0VjhUZlZ3UDhPMks3NWVQM0hCSnVCaE1FblVqMll0ZzdMUQ?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-16T12:10:00.000Z",
+          "insight": {
+            "angle": "影響を受ける人",
+            "what": "高市首相が、東京都の南鳥島の沖の海底にあるレアアースを2031年に商売として使えるようにするという目標を表明しました。",
+            "why": "レアアースは電気自動車やハイテク製品に欠かせませんが、日本は多くを中国からの輸入に頼っています。中国が輸出を絞ると日本の産業が困るため、国内で手に入れられる場所を確保したいという考えがあるとみられます。南鳥島沖の海底の泥にはレアアースが多く含まれるとされ、深い海から引き上げる技術の開発が進められてきました。",
+            "points": [
+              {
+                "label": "製造業",
+                "text": "調達先が増えれば、部品の材料を安定して確保しやすくなる可能性がある。",
+                "level": "中",
+                "when": "数年後"
+              },
+              {
+                "label": "納税者",
+                "text": "商業開発には多額の国の予算が使われる可能性があり、費用対効果が問われそう。",
+                "level": "小",
+                "when": "数年後"
+              }
+            ],
+            "watch": "有識者会議でまとまる商業開発の方針と、必要な予算の規模。"
+          },
+          "score": {
+            "total": 55,
+            "parts": {
+              "people": 15,
+              "money": 15,
+              "certainty": 5,
+              "outlook": 10,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "レアアース",
+              "meaning": "スマホや電気自動車のモーターなどに欠かせない、量の少ない特殊な金属の仲間。"
+            },
+            {
+              "word": "希土類",
+              "meaning": "レアアースの日本語での呼び名。"
+            },
+            {
+              "word": "有識者会議",
+              "meaning": "専門家を集めて、国の方針について意見を聞く会議。"
+            }
+          ]
+        },
+        {
+          "title": "米国の景況感、12月は製造業・サービス業とも低下",
+          "summary": [
+            "米国の12月の製造業PMI速報値は52.2で、製造業の景況感は10カ月ぶりの低水準となった。",
+            "サービス業も低下し、総合PMIは3月以来の低さとなった。",
+            "製造業の生産は1年半超ぶりに縮小した。"
+          ],
+          "source": "ザイFX！",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBUSmw1c2xpVVpVYWQzTmZ6S3ZvbnBjWk42aG5pNGxrYjNhLW12NWhKWjlaT2dPWmZPTFhpSHo5UzBQdWU1LXRPLUhlWWZBTTlPY3c?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-16T14:48:00.000Z",
+          "insight": {
+            "angle": "日本への影響",
+            "what": "米国の12月の企業の景気の実感を示す数字（PMI）が下がり、製造業とサービス業を合わせた総合では3月以来の低さになりました。製造業の生産は1年半あまりぶりに縮小しました。",
+            "why": "PMIは、企業で物を仕入れる担当者に「注文や生産が増えたか減ったか」を聞いて作る数字で、景気の変化をいち早く映すとされます。米国では物価高が続き、利上げを意識した動きもあるため、企業の活動が鈍り始めている可能性があります。",
+            "points": [
+              {
+                "label": "円相場",
+                "text": "米国の景気減速が意識されると、ドルが売られて円高方向に動く可能性がある。",
+                "level": "中",
+                "when": "すぐ"
+              },
+              {
+                "label": "輸出企業",
+                "text": "米国向けの販売が伸び悩めば、自動車や機械などの業績に響く可能性がある。",
+                "level": "中",
+                "when": "数カ月後"
+              }
+            ],
+            "watch": "来月発表される米国の雇用統計や物価の数字。"
+          },
+          "score": {
+            "total": 85,
+            "parts": {
+              "japan": 35,
+              "global": 20,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "PMI",
+              "meaning": "企業の購買担当者に景気の実感を聞いて数字にした指標。50を上回ると景気が良い方向とされる。"
+            },
+            {
+              "word": "景況感",
+              "meaning": "企業や人が、景気が良いか悪いかをどう感じているかということ。"
+            },
+            {
+              "word": "速報値",
+              "meaning": "正式な数字の前に、早めに発表されるおおよその数字。"
+            }
+          ]
+        },
+        {
+          "title": "NY州司法長官、エヌビディアの調査を開始",
+          "summary": [
+            "ニューヨーク州のジェームズ司法長官が、エヌビディアへの調査を始めた。",
+            "フアンCEOが、さらに多くの外国人女性との関係を認めたと報じられている。",
+            "経営トップをめぐる問題が、会社への調査に広がった。"
+          ],
+          "source": "The New York Times",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQUTJGZHR6MXUyS1hINEo1b0ZwREpmSncybldKbjB1LTczMm9iSElaOTB5cVo0SXRhTTFsTEVWczBoNnVQeGFza0xLNDAtdlVsanczUXN0a0M5QzVUQWVHSUx0ZjVGUFVlMzJGTGdOaEJHY3ZwR1BiaWQzdGhNUXhrbWNTdlVrdS16d3NIblNRMGxUblZpaGpDelBZdTJGaTVDbnJQOA?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-16T21:30:46.000Z",
+          "insight": {
+            "angle": "日本への影響",
+            "what": "ニューヨーク州の司法長官が、AI向け半導体大手エヌビディアへの調査を始めました。フアンCEOが外国人女性との関係をさらに認めたと報じられたことが背景にあります。",
+            "why": "エヌビディアはAIブームの中心にいる企業で、株式市場への影響も大きい会社です。トップの私生活の問題は、情報が外国に漏れていないかといった安全面の懸念にもつながりかねず、米国の議会や州当局が関心を強めているとみられます。",
+            "points": [
+              {
+                "label": "日本の株価",
+                "text": "半導体株が売られると、日本の半導体関連株にも連動して影響が出る可能性がある。",
+                "level": "中",
+                "when": "すぐ"
+              },
+              {
+                "label": "半導体の取引先",
+                "text": "調査が長引けば、取引のある日本の部品・装置メーカーにも不透明感が広がりそう。",
+                "level": "小",
+                "when": "数カ月後"
+              }
+            ],
+            "watch": "調査の範囲と、エヌビディアの経営体制への影響。"
+          },
+          "score": {
+            "total": 65,
+            "parts": {
+              "japan": 20,
+              "global": 20,
+              "timing": 5,
+              "certainty": 10,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "司法長官",
+              "meaning": "米国の州で、法律に違反していないかを調べたり訴えたりする役職。"
+            },
+            {
+              "word": "CEO",
+              "meaning": "最高経営責任者。会社の経営を指揮するトップのこと。"
+            },
+            {
+              "word": "エヌビディア",
+              "meaning": "AIの計算に使う半導体で世界トップの米国企業。"
+            }
+          ]
+        },
+        {
+          "title": "エヌビディア、Anthropicに約170億ドルの半導体販売へ",
+          "summary": [
+            "エヌビディアが、Anthropicに170億ドル分の半導体を売る話がまとまりつつある。",
+            "ゴールドマンやアポロが、この購入を借金で支える仕組みを検討している。",
+            "AI企業の計算能力の確保が、金融を巻き込んだ大型取引に広がっている。"
+          ],
+          "source": "Financial Times",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNWUFlT3oxZnJRS0lXc1pwdEcybm5kZ203a2ktODJTWWJzNzB1ZjlfQS1IM0ZVcngyeXdtN3dYdElOYl9zYkdEX1dLdnVDVE5McGJMSGx5OWNPQUVYZ25fZXYwS0Jlc2FuZ3VYZ1lSaW5QdjR3ZkJSQXJIbzAtN3NGWE8xVW4?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-16T19:06:40.000Z",
+          "insight": {
+            "angle": "日本への影響",
+            "what": "AI半導体のエヌビディアが、AI企業Anthropicに約170億ドル分の半導体を売る取引に近づいていると報じられました。購入資金はウォール街の金融機関が借金の形で用意する案が検討されています。",
+            "why": "AIの開発には大量の高性能な半導体が必要で、AI企業はその購入に巨額の資金を使っています。手元のお金だけでは足りないため、金融機関から借りて買う仕組みが広がっているとみられます。まだ交渉段階の報道で、正式決定ではありません。",
+            "points": [
+              {
+                "label": "日本の株価",
+                "text": "AI投資が続くとの見方が強まれば、半導体関連株の支えになる可能性がある。",
+                "level": "中",
+                "when": "すぐ"
+              },
+              {
+                "label": "電力・データセンター",
+                "text": "AI向け設備の需要がさらに増え、国内のデータセンター投資にも波及しそう。",
+                "level": "小",
+                "when": "数年後"
+              }
+            ],
+            "watch": "取引が正式に決まるかと、借り入れの条件。"
+          },
+          "score": {
+            "total": 57,
+            "parts": {
+              "japan": 20,
+              "global": 20,
+              "timing": 5,
+              "certainty": 2,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "Anthropic",
+              "meaning": "AI「Claude」を開発する米国のAI企業。"
+            },
+            {
+              "word": "ゴールドマン",
+              "meaning": "米国の大手金融グループ、ゴールドマン・サックスのこと。"
+            },
+            {
+              "word": "計算能力",
+              "meaning": "AIを学習・動かすのに必要な、コンピューターの処理の力。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "politics",
+      "name": "政治",
+      "items": [
+        {
+          "title": "奨学金の利率が上昇、想定外の返済負担に",
+          "summary": [
+            "奨学金の利率が上がっている。",
+            "借りた人にとって、想定していなかった返済の負担が生じている。",
+            "金利の上昇が、若い世代の家計にも影響し始めている。"
+          ],
+          "source": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/pickup/6606456?source=rss",
+          "region": "国内",
+          "publishedAt": "2026-12-16T07:29:47.000Z",
+          "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/12/16/4ea2954b8b12e755aa94631ba768830b80a721ede9cd12a46e9dc1bf497f1633.jpg",
+          "insight": {
+            "angle": "影響を受ける人",
+            "what": "奨学金の利率が上がり、借りた人が予想していなかった返済の負担を抱えていると報じられました。",
+            "why": "貸与型の奨学金には、利率が借りた時点で決まるものと、世の中の金利に合わせて変わるもの（変動金利）があります。日本銀行が利上げを進めると、世の中の金利が上がり、それに連動して奨学金の利率も上がる仕組みです。長く続いた超低金利の時代に借りた人ほど、上昇を想定していなかった可能性があります。",
+            "points": [
+              {
+                "label": "奨学金を返している人",
+                "text": "毎月の返済額や総返済額が増え、生活費を圧迫する可能性がある。",
+                "level": "大",
+                "when": "すぐ"
+              },
+              {
+                "label": "進学を考える家庭",
+                "text": "借りる額や進学先の選び方を見直す動きが出る可能性がある。",
+                "level": "中",
+                "when": "数カ月後"
+              }
+            ],
+            "watch": "日銀の利上げの行方と、返済支援制度の見直しがあるか。"
+          },
+          "score": {
+            "total": 70,
+            "parts": {
+              "people": 30,
+              "money": 30,
+              "certainty": 2,
+              "outlook": 5,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "奨学金",
+              "meaning": "学費などのために借りたりもらったりするお金。借りた場合は卒業後に返す。"
+            },
+            {
+              "word": "利率",
+              "meaning": "借りたお金に対してかかる利息の割合。"
+            },
+            {
+              "word": "変動金利",
+              "meaning": "世の中の金利に合わせて、途中で利率が変わる借り方。"
+            }
+          ]
+        },
+        {
+          "title": "首相と習氏が対話、「台湾」発言後で初",
+          "summary": [
+            "高市首相と中国の習近平国家主席が対話した。",
+            "首相の「台湾」をめぐる発言の後、両首脳の対話は初めてとなる。",
+            "冷え込んでいた日中関係の行方が注目される。"
+          ],
+          "source": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/pickup/6606485?source=rss",
+          "region": "国内",
+          "publishedAt": "2026-12-16T11:20:13.000Z",
+          "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/12/16/94721bf249a40488726311d706fe01a13e056784556fb0732e132937a3807a52.jpg",
+          "insight": {
+            "angle": "影響を受ける人",
+            "what": "高市首相と中国の習近平国家主席が言葉を交わしました。首相が台湾について発言して以降、両首脳の対話は初めてです。",
+            "why": "台湾の問題は中国が最も敏感に反応するテーマで、首相の発言の後、中国側は反発を強めていたとみられます。首脳どうしが直接話すことは、関係を落ち着かせるきっかけになることがあります。G20の場での接触とみられ、具体的な中身はまだ分かっていません。",
+            "points": [
+              {
+                "label": "中国と取引する企業",
+                "text": "関係が改善すれば、輸出入や現地での事業の不安が和らぐ可能性がある。",
+                "level": "中",
+                "when": "数カ月後"
+              },
+              {
+                "label": "観光業",
+                "text": "中国からの観光客の動きに影響が出る可能性がある。",
+                "level": "中",
+                "when": "数カ月後"
+              }
+            ],
+            "watch": "対話の中身と、正式な首脳会談につながるか。"
+          },
+          "score": {
+            "total": 68,
+            "parts": {
+              "people": 30,
+              "money": 15,
+              "certainty": 10,
+              "outlook": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "習近平",
+              "meaning": "中国の最高指導者で国家主席。共産党のトップも務める。"
+            },
+            {
+              "word": "台湾",
+              "meaning": "中国が自国の一部だと主張している島。日中関係で最も敏感な問題の一つ。"
+            },
+            {
+              "word": "日中関係",
+              "meaning": "日本と中国の国としての関係。貿易や観光でも結びつきが強い。"
+            }
+          ]
+        },
+        {
+          "title": "陸自3尉死亡、防衛相の責任問題が浮上",
+          "summary": [
+            "陸上自衛隊の3尉が「私的訓練」で死亡した事件で、防衛相の責任を問う声が出ている。",
+            "事件をめぐる対応のあり方が問題視されている。",
+            "国会での追及が強まる可能性がある。"
+          ],
+          "source": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/pickup/6606438?source=rss",
+          "region": "国内",
+          "publishedAt": "2026-12-16T05:07:15.000Z",
+          "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/12/16/56ae2ac222e16e9da7486b53efb181f21f8fbe3449e2ab6774eeedaf02e7c47d.jpg",
+          "insight": {
+            "angle": "影響を受ける人",
+            "what": "陸上自衛隊の3尉が「私的訓練」の中で死亡した事件で、防衛相の責任問題が浮上しています。",
+            "why": "これまでの報道では、防衛相への報告が「格闘技イベントで死亡」とされていたことなどが明らかになっています。組織の中で情報が正しく上がっていたのか、大臣の監督が十分だったのかが問われているとみられます。事件では関係者5人が逮捕される見通しとなり、問題が大きくなっています。",
+            "points": [
+              {
+                "label": "自衛隊員",
+                "text": "隊内の訓練や報告のルールが見直され、管理が厳しくなる可能性がある。",
+                "level": "中",
+                "when": "数カ月後"
+              },
+              {
+                "label": "国民全体",
+                "text": "防衛への信頼が揺らげば、防衛政策の議論にも影響しそう。",
+                "level": "小",
+                "when": "数カ月後"
+              }
+            ],
+            "watch": "国会で野党がどこまで追及し、防衛相がどう説明するか。"
+          },
+          "score": {
+            "total": 30,
+            "parts": {
+              "people": 15,
+              "money": 0,
+              "certainty": 2,
+              "outlook": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "3尉",
+              "meaning": "自衛隊の階級の一つ。幹部の中で最も下の階級。"
+            },
+            {
+              "word": "防衛相",
+              "meaning": "防衛省のトップの大臣。自衛隊を指揮・監督する。"
+            },
+            {
+              "word": "陸上自衛隊",
+              "meaning": "日本の陸上の防衛を担う組織。"
+            }
+          ]
+        },
+        {
+          "title": "G20、トランプ米大統領の「G2」演出が目立つ",
+          "summary": [
+            "G20の場で、米大統領による「G2」の演出が目立った。",
+            "G2は米国と中国の2大国を指す言葉だ。",
+            "多国間の会議で、米中2国の存在感が強調された。"
+          ],
+          "source": "Yahoo!ニュース 国際",
+          "url": "https://news.yahoo.co.jp/pickup/6606499?source=rss",
+          "region": "海外",
+          "publishedAt": "2026-12-16T13:44:19.000Z",
+          "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/12/16/7f6ab62374e5d4b957f4b3f3a490fa6c1e602bc519db9690b677794b8ade2ed1.jpg",
+          "insight": {
+            "angle": "日本への影響",
+            "what": "G20首脳会議で、米大統領が米国と中国の2国（G2）を中心に見せる演出が目立ったと報じられました。",
+            "why": "G20は多くの国が対等に話し合う場ですが、米国と中国は経済規模が飛び抜けて大きく、2国の関係が世界経済を左右します。米大統領が中国との関係を前面に出すことで、2国で物事を決める姿勢を示した可能性があります。日本を含む他の国は、その間でどう立ち回るかが問われそうです。",
+            "points": [
+              {
+                "label": "日本の外交",
+                "text": "米中2国が直接取引を進めると、日本の意見が通りにくくなる可能性がある。",
+                "level": "中",
+                "when": "数カ月後"
+              },
+              {
+                "label": "輸出企業",
+                "text": "米中の貿易の取り決め次第で、日本企業のビジネス環境が変わる可能性がある。",
+                "level": "中",
+                "when": "数カ月後"
+              }
+            ],
+            "watch": "G20閉幕後の米中の貿易交渉の進み方。"
+          },
+          "score": {
+            "total": 73,
+            "parts": {
+              "japan": 35,
+              "global": 20,
+              "timing": 5,
+              "certainty": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "G20",
+              "meaning": "主要20カ国・地域の首脳が集まり、世界経済などを話し合う会議。"
+            },
+            {
+              "word": "G2",
+              "meaning": "米国と中国の2大国をまとめて呼ぶ言葉。"
+            },
+            {
+              "word": "多国間",
+              "meaning": "3つ以上の国が参加して話し合ったり協力したりする形。"
+            }
+          ]
+        },
+        {
+          "title": "シリア南部で国連平和維持部隊4人死亡、イスラエル砲撃で",
+          "summary": [
+            "シリア南部で、国連の平和維持部隊の4人がイスラエルの砲撃で死亡した。",
+            "死亡したのはネパール出身の隊員で、ゴラン高原の国連の拠点に砲弾が当たった。",
+            "イスラエル軍は「意図せず」当たったと説明している。"
+          ],
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
+          "region": "海外",
+          "publishedAt": "2026-12-16T20:46:34.000Z",
+          "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/d609/live/c5bcdb40-f97e-11f1-857b-116d6e26972c.jpg",
+          "insight": {
+            "angle": "日本への影響",
+            "what": "シリア南部のゴラン高原で、国連の平和維持部隊の拠点にイスラエル軍の砲弾が当たり、ネパール出身の隊員4人が亡くなりました。",
+            "why": "ゴラン高原では、国連の部隊が長年、シリアとイスラエルの停戦を見守ってきました。中東では緊張が続いており、軍事行動が国連の要員まで巻き込んだ形です。イスラエル軍は意図的ではないとしていますが、国際社会からの批判が強まる可能性があります。",
+            "points": [
+              {
+                "label": "ガソリン価格",
+                "text": "中東の緊張が高まると、原油価格が上がりやすくなる可能性がある。",
+                "level": "小",
+                "when": "すぐ"
+              },
+              {
+                "label": "日本の外交",
+                "text": "国連の平和活動に関わる国として、安全確保を求める立場が問われそう。",
+                "level": "小",
+                "when": "数カ月後"
+              }
+            ],
+            "watch": "国連安全保障理事会などで、事実関係の調査が求められるか。"
+          },
+          "score": {
+            "total": 48,
+            "parts": {
+              "japan": 5,
+              "global": 20,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "平和維持部隊",
+              "meaning": "紛争地域で停戦を見守るなどの活動をする、国連の要員や部隊。"
+            },
+            {
+              "word": "ゴラン高原",
+              "meaning": "シリアとイスラエルの境にある高地。長く両国の争いの場になってきた。"
+            },
+            {
+              "word": "国連",
+              "meaning": "世界の平和と協力のために、ほとんどの国が参加する国際組織。"
+            }
+          ]
+        },
+        {
+          "title": "米最高裁、トランプ氏へのキャロル氏訴訟の判決を審理へ",
+          "summary": [
+            "米連邦最高裁は、作家E・ジーン・キャロル氏の訴訟でトランプ氏に出た判決を見直す。",
+            "トランプ氏は2024年、キャロル氏の名誉を傷つけたとして8300万ドルの支払いを命じられた。",
+            "最高裁の判断が、大統領をめぐる裁判の行方を左右しそうだ。"
+          ],
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
+          "region": "海外",
+          "publishedAt": "2026-12-16T21:50:42.000Z",
+          "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/6f3c/live/131b85e0-f965-11f1-86f1-6bc2a33d8627.jpg",
+          "insight": {
+            "angle": "日本への影響",
+            "what": "米国の最高裁判所が、作家キャロル氏の名誉を傷つけたとしてトランプ大統領に約8300万ドルの支払いを命じた判決を審理することになりました。",
+            "why": "トランプ氏は下級の裁判所で敗れ、支払いを命じられていました。最高裁が取り上げることで、判決が見直される可能性が出てきました。米国では大統領をめぐる裁判が政治的にも注目されており、最高裁の判断が大きな意味を持ちます。",
+            "points": [
+              {
+                "label": "日米関係",
+                "text": "直接の影響は小さいが、米国内の政治の対立が深まれば政策の先行きに影響しうる。",
+                "level": "小",
+                "when": "数カ月後"
+              },
+              {
+                "label": "米国の政治",
+                "text": "判決の行方が、大統領の評価や支持に影響する可能性がある。",
+                "level": "小",
+                "when": "数カ月後"
+              }
+            ],
+            "watch": "最高裁がいつ判断を示し、判決を変えるかどうか。"
+          },
+          "score": {
+            "total": 33,
+            "parts": {
+              "japan": 5,
+              "global": 10,
+              "timing": 5,
+              "certainty": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "最高裁",
+              "meaning": "米国の裁判所の中で一番上の裁判所。ここでの判断が最終的な決定になる。"
+            },
+            {
+              "word": "名誉",
+              "meaning": "人の社会的な評価のこと。うそを広めて傷つけると、賠償を求められることがある。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "name": "テクノロジー",
+      "items": [
+        {
+          "title": "情報漏えいのタイムズカーに行政指導",
+          "summary": [
+            "情報漏えいが起きたタイムズカーに、行政指導が出された。",
+            "同社は4年前に弱点を把握していたのに、対応していなかったという。",
+            "知っていた弱点を放置した対応が問題視された。"
+          ],
+          "source": "Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1sYlZxaVBPLVpHTHU5N3VCQVo4aFBWeFo1SWhESlREbkxvT0d0X2NWYWowVzhyWVFIeS1sS2lZVDVJUGtQeFc5RkpIcG4wWVpIZzl1SWFxWTZzdmtjMGo1MEFoOUJfUVB1bHNkamJsaFRxRVhQUllKbWxnTjVEcE0?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-16T10:39:48.000Z",
+          "score": {
+            "total": 55,
+            "parts": {
+              "people": 30,
+              "money": 0,
+              "certainty": 10,
+              "outlook": 5,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "行政指導",
+              "meaning": "国や役所が会社に対して、改善するよう求めること。罰則ではない。"
+            },
+            {
+              "word": "情報漏えい",
+              "meaning": "会員の名前や連絡先などの情報が、外部に漏れてしまうこと。"
+            }
+          ]
+        },
+        {
+          "title": "「年賀状離れ」加速、2027年は企業の約7割が出さず",
+          "summary": [
+            "東京商工リサーチが4935社を調べたところ、2027年に年賀状を出す企業は32.6％だった。",
+            "出さない理由で最も多いのは「必要性を感じないから」で54.3％だった。",
+            "個人情報のリスクを心配する声も出ている。"
+          ],
+          "source": "ITmedia",
+          "url": "https://www.itmedia.co.jp/news/article/2612/16/2000004073/",
+          "region": "国内",
+          "publishedAt": "2026-12-16T03:08:12.000Z",
+          "image": "https://www.itmedia.co.jp/news/article/ogp/2612/16/2000004073/10014892/2048",
+          "score": {
+            "total": 43,
+            "parts": {
+              "people": 30,
+              "money": 0,
+              "certainty": 10,
+              "outlook": 0,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "東京商工リサーチ",
+              "meaning": "企業の信用情報や倒産の調査などを行う民間の調査会社。"
+            },
+            {
+              "word": "個人情報",
+              "meaning": "名前や住所など、特定の人が分かる情報のこと。"
+            }
+          ]
+        },
+        {
+          "title": "AIでツールを自作した税理士、月100時間の「保守地獄」",
+          "summary": [
+            "プログラミング未経験の税理士が、AIを使って記帳ツールを約1カ月で作った。",
+            "使い始めると不具合が相次ぎ、7月だけで修正や改善に約100時間かかった。",
+            "それでも手入力には戻らず、立て直しを進めたという。"
+          ],
+          "source": "ITmedia",
+          "url": "https://www.itmedia.co.jp/news/article/2612/16/2000004051/",
+          "region": "国内",
+          "publishedAt": "2026-12-16T03:01:15.000Z",
+          "image": "https://www.itmedia.co.jp/news/article/ogp/2612/16/2000004051/10014808/2048",
+          "score": {
+            "total": 18,
+            "parts": {
+              "people": 5,
+              "money": 0,
+              "certainty": 10,
+              "outlook": 0,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "記帳",
+              "meaning": "お金の出入りを帳簿に記録すること。"
+            },
+            {
+              "word": "不具合",
+              "meaning": "プログラムが思った通りに動かないこと。バグとも呼ぶ。"
+            }
+          ]
+        },
+        {
+          "title": "グーグル、学校向けにAI機能を外せるように",
+          "summary": [
+            "グーグルは米連邦取引委員会（FTC）との和解で、学校向け製品のAI要件を撤回した。",
+            "AIによる要約などの機能を必ず使わせる方針を改めた。",
+            "学校の管理者が、AI機能を止められるようにするという。"
+          ],
+          "source": "The Verge",
+          "url": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
+          "region": "海外",
+          "publishedAt": "2026-12-16T18:20:59.000Z",
+          "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/09/STK483_EDUCATION_D.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+          "score": {
+            "total": 55,
+            "parts": {
+              "japan": 5,
+              "global": 20,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "連邦取引委員会",
+              "meaning": "米国で、企業の不公正な取引や消費者をだます行為を取り締まる役所。FTCとも呼ぶ。"
+            },
+            {
+              "word": "和解",
+              "meaning": "裁判などで争う代わりに、話し合いで条件を決めて決着すること。"
+            }
+          ]
+        },
+        {
+          "title": "ChatGPT Plusでも、AIエージェントにメールで仕事を依頼可能に",
+          "summary": [
+            "OpenAIは、AIエージェント「dot」のメール機能をChatGPT Plusにも順次広げる。",
+            "専用アドレスへの転送やCCで仕事を頼め、代わりに第三者へメールも送れる。",
+            "読み上げ音声も改善し、2027年1月5日に旧音声を終える。"
+          ],
+          "source": "ITmedia",
+          "url": "https://www.itmedia.co.jp/news/article/2612/16/2000004074/",
+          "region": "海外",
+          "publishedAt": "2026-12-16T03:29:50.000Z",
+          "image": "https://www.itmedia.co.jp/news/article/ogp/2612/16/2000004074/10014896/2048",
+          "score": {
+            "total": 53,
+            "parts": {
+              "japan": 20,
+              "global": 10,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "AIエージェント",
+              "meaning": "人の代わりに、手順を考えながら作業を進めてくれるAIのこと。"
+            },
+            {
+              "word": "CC",
+              "meaning": "メールを本来の相手以外にも同時に送る機能。"
+            }
+          ]
+        },
+        {
+          "title": "Apple Vision Pro、米国の多くの店で品切れ状態に",
+          "summary": [
+            "米国のほぼ全てのApple Storeで、Vision Proの店頭受け取りができなくなった。",
+            "Appleが販売を縮小し、スマートグラスに力を移している兆しとみられる。",
+            "3499ドルの機器の安価版の計画も、実現しない可能性がある。"
+          ],
+          "source": "The Verge",
+          "url": "https://www.theverge.com/tech/1057759/apple-vision-pro-low-supply",
+          "region": "海外",
+          "publishedAt": "2026-12-16T20:21:56.000Z",
+          "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25255195/246965_vision_pro_VPavic_0034.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+          "score": {
+            "total": 40,
+            "parts": {
+              "japan": 20,
+              "global": 10,
+              "timing": 5,
+              "certainty": 2,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "Vision Pro",
+              "meaning": "Appleが販売する、頭にかぶって使うゴーグル型の機器。"
+            },
+            {
+              "word": "スマートグラス",
+              "meaning": "画面表示や音声操作などの機能を持った、めがね型の機器。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "name": "AI",
+      "items": [
+        {
+          "title": "奈良市、ガバメントクラウドで生成AIを活用",
+          "summary": [
+            "奈良市は、個人情報を守りながら生成AIを使う取り組みを進めている。",
+            "税の問い合わせへの対応や、保護者向けの文書づくりを支援する。",
+            "国の共通基盤であるガバメントクラウドの上で運用している。"
+          ],
+          "source": "デジタル庁ニュース",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBvTHdSVDlmcEhlQkZEQkU5amYzYnUxdk9QNFRQQUNFeG1BUHowYklSX3AzOU5nazdhVXJ0R2VfaFVHSGF1VzhKelBacDFLcXNRN2NUSTloMWRuNFBSYmZ4eWIxY1UtM0xBRkNMWGFGRnI?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-16T11:09:18.000Z",
+          "score": {
+            "total": 33,
+            "parts": {
+              "people": 15,
+              "money": 0,
+              "certainty": 10,
+              "outlook": 5,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "ガバメントクラウド",
+              "meaning": "国や自治体が共同で使う、インターネット上のシステムの共通基盤。"
+            },
+            {
+              "word": "生成AI",
+              "meaning": "文章や画像などを自動で作り出すAIのこと。"
+            }
+          ]
+        },
+        {
+          "title": "医学書院の医学情報を生成AIで参照、病院で実証",
+          "summary": [
+            "医学書院の医学情報を生成AIで参照する実証を、NTT東日本関東病院で共同で行う。",
+            "AIの回答には、出典と書籍の該当箇所が表示される。",
+            "根拠を確かめながら使える仕組みを目指す。"
+          ],
+          "source": "文化通信",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1MYXNlY2hwMVZjYVh1dEpKV3Y0bjVjMVRRc09rbmJncEdTV1dWYnEwVFdDNTBMbWxPdVhRSWhmRlFzY3lfOGZqMEtKTzFEeDZfa1E?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-16T17:31:03.000Z",
+          "score": {
+            "total": 28,
+            "parts": {
+              "people": 15,
+              "money": 0,
+              "certainty": 5,
+              "outlook": 5,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "実証",
+              "meaning": "新しい仕組みが実際に役立つか、現場で試して確かめること。"
+            },
+            {
+              "word": "出典",
+              "meaning": "情報のもとになった本や資料のこと。"
+            }
+          ]
+        },
+        {
+          "title": "電通、生成AIの利用ルールづくりを支援するサービス",
+          "summary": [
+            "電通は、企業が生成AIを使うためのルールづくりを支援するサービスを始めた。",
+            "ルールの作成から社内に定着させるところまでを手伝う。",
+            "安全に使うための社内体制づくりへの需要に応える。"
+          ],
+          "source": "デジタルクロス",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9jR2ljNi01ck9iSThzalJqUlVWVDFMQUVWQlh4VEljaGxTWFd4d2VZTl9JLTd0Vks0bDN2TndNRWNkdjlPNXNQX3d4NTNnNS0tcnBLeG12V2I5NGVvYXlv?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-16T21:00:00.000Z",
+          "score": {
+            "total": 28,
+            "parts": {
+              "people": 15,
+              "money": 0,
+              "certainty": 10,
+              "outlook": 0,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "電通",
+              "meaning": "日本最大級の広告会社。"
+            },
+            {
+              "word": "生成AI",
+              "meaning": "文章や画像などを自動で作り出すAIのこと。"
+            }
+          ]
+        },
+        {
+          "title": "米4州、AI大手を提訴し「超危険」なAIの開発停止を求める",
+          "summary": [
+            "米国の4州が、OpenAIやAnthropic、グーグル、メタ、SpaceXなどを訴えた。",
+            "より強力なAIモデルの開発が公共の安全を脅かすとして、開発の停止を求めている。",
+            "新しい法律を待たず、既存の法律で歯止めをかけようとしている。"
+          ],
+          "source": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
+          "region": "海外",
+          "publishedAt": "2026-12-16T13:13:06.000Z",
+          "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STK470_AI_LAW_CVIRGINIA_C.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+          "score": {
+            "total": 60,
+            "parts": {
+              "japan": 20,
+              "global": 20,
+              "timing": 5,
+              "certainty": 5,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "AIモデル",
+              "meaning": "AIの中身となる、大量のデータで学習したプログラムのこと。"
+            },
+            {
+              "word": "OpenAI",
+              "meaning": "ChatGPTを開発する米国のAI企業。"
+            }
+          ]
+        },
+        {
+          "title": "アドビ、PhotoshopとLightroomで生成AIをオフにできる設定",
+          "summary": [
+            "アドビは、PhotoshopとLightroomで生成AI機能をまとめて止められる設定を導入する。",
+            "「生成塗りつぶし」などの機能をオフにできる。",
+            "写真家からの不満や、画像の真正性への懸念を受けた対応だ。"
+          ],
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
+          "region": "海外",
+          "publishedAt": "2026-12-16T14:00:00.000Z",
+          "image": "https://techcrunch.com/wp-content/uploads/2026/12/Adobe-Gen-AI-Preference-12.16.jpeg?resize=1200,526",
+          "score": {
+            "total": 60,
+            "parts": {
+              "japan": 20,
+              "global": 10,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "生成塗りつぶし",
+              "meaning": "選んだ部分をAIが自動で描き足したり消したりする機能。"
+            },
+            {
+              "word": "真正性",
+              "meaning": "写真などが本物で、手を加えられていないこと。"
+            }
+          ]
+        },
+        {
+          "title": "メタ、180億ドルの和解後に10代の安全対策を追加",
+          "summary": [
+            "メタは180億ドルの和解を受け、10代向けの安全機能を加える。",
+            "15分ごとに休憩を促すリマインダーなどを導入する。",
+            "来年からはInstagramとFacebookの利用を、合わせて1日2時間に制限する。"
+          ],
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement/",
+          "region": "海外",
+          "publishedAt": "2026-12-16T15:34:04.000Z",
+          "image": "https://techcrunch.com/wp-content/uploads/2026/05/meta-apps-GettyImages-2164040793.jpg?w=1024",
+          "score": {
+            "total": 33,
+            "parts": {
+              "japan": 5,
+              "global": 10,
+              "timing": 5,
+              "certainty": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "メタ",
+              "meaning": "FacebookやInstagramを運営する米国の企業。"
+            },
+            {
+              "word": "リマインダー",
+              "meaning": "決まった時間などに知らせてくれる通知機能。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "markets",
+      "name": "株価・マーケット",
+      "items": [
+        {
+          "title": "日経平均先物、夜間取引で690円高の5万8850円",
+          "summary": [
+            "大阪取引所の夜間取引で、日経平均先物が上昇した。",
+            "前日より690円高い5万8850円となった。",
+            "米国株の反発を受けて、買いが入ったとみられる。"
+          ],
+          "source": "日本経済新聞",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9uLTJXNXpaM2QwY05tVm1ubEpjMVdnT2VKdmFUSHB2N241NlVScWlQTVhCc0NHRkh2cWdKMVdzVmFFYjJ0bTFiYlg3MW9HdlpMOFFFTHpSNnI2VjJmamNTS190MUo4SUVCWllyQQ?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-16T21:30:48.000Z",
+          "score": {
+            "total": 48,
+            "parts": {
+              "people": 15,
+              "money": 15,
+              "certainty": 10,
+              "outlook": 5,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "日経平均先物",
+              "meaning": "日経平均株価の将来の値段を、前もって売り買いする取引。"
+            },
+            {
+              "word": "夜間取引",
+              "meaning": "通常の取引時間が終わった後の夕方から翌朝まで行われる取引。"
+            }
+          ]
+        },
+        {
+          "title": "トレンドマイクロ、日本市場で成長足踏み 株価は急反落",
+          "summary": [
+            "トレンドマイクロの決算で、地元の日本市場での成長が足踏みした。",
+            "これを受けて、株価は急反落した。",
+            "主力の国内事業の伸び悩みが嫌気された。"
+          ],
+          "source": "日本経済新聞",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB6bUxPMzE2VkdJQi1XQ2NYLUczeHc4TnBlTEpHZXdJelhoblhXcmhsUjZDMk10bEdVVHNUWmU3VE10U0dnUkVOOC1PWHBTTUpZSExlRUZmdlZqOG5haWdLelN0T0VLblByNzN1bg?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-16T19:00:00.000Z",
+          "score": {
+            "total": 33,
+            "parts": {
+              "people": 5,
+              "money": 15,
+              "certainty": 10,
+              "outlook": 0,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "急反落",
+              "meaning": "上がっていた株価が、一転して大きく下がること。"
+            },
+            {
+              "word": "決算",
+              "meaning": "会社が一定期間の売り上げや利益をまとめて発表すること。"
+            }
+          ]
+        },
+        {
+          "title": "米国株が上昇、ハイテク株がけん引",
+          "summary": [
+            "米国株は、ハイテク株に引っ張られて上昇した。",
+            "ナスダックは342ポイント上がり、ハイテク株の買い戻しが進んだ。",
+            "ここ数日の下落から、いったん持ち直した形だ。"
+          ],
+          "source": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObWJZSE1KUmZuVF9nclFsaDZkZHFESThiVjg5VXBseHIyVmVSTlFUd1ZSRHZ1V0RZaTYzRzFyYldxMEJiX1NjZE9RRXk3SFY3YmE4MUwtSGZfdVk5TmYxaG1qQ0VFNEJ4Y3FjMDlNNnRGNExFT1pFQWRqYkR1dGJZVVBMUl9ja3NyOVBvTy1IYVUzdVlFLVd0aA?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-16T21:25:21.000Z",
+          "score": {
+            "total": 85,
+            "parts": {
+              "japan": 35,
+              "global": 20,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "ナスダック",
+              "meaning": "米国のハイテク企業が多く集まる株式市場と、その株価指数。"
+            },
+            {
+              "word": "買い戻し",
+              "meaning": "値下がりした株が、見直されて再び買われること。"
+            }
+          ]
+        },
+        {
+          "title": "米銀行株、記録的な連続安で弱気相場入り",
+          "summary": [
+            "米国の銀行株が記録的な連続安となった。",
+            "銀行株は弱気相場に入った。",
+            "業界には2つの大きな懸念がのしかかっているという。"
+          ],
+          "source": "CNBC",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPQWNUbGI0YzB2WVJDdjA0VEYtVm9zU3BlRnRXUUlUMzVfOU5hWjRjc3B5SG5tV0xmd3F1WnVGUE5ZaGtTX2wzbUtKdExBMGRabkhyMlBral9QQ2hTYWNTRVZMbzVCUUsxN01FdktFWGVrcUFfUzlRMkVLcTBid2dveVVkb3owUnBCU0c4cXNfLWpjdGVGd3BLOFo1dWXSAaIBQVVfeXFMUGlmV1NaMGN4dTljWS13TjVMMWhwNnBVQ1k5bmI4ZXJSWm9nRGxHSFVPRG83YXFySEhIYkJzOWNKcDcwWnZGZ0RPalVMREhhQ3RmY2dGQkV3QkRydWttXzBYMWRuek9pQmFmREtHZzNQYjZMV2NfWlJTd0dzNGM1bGpoM2pscGU2VVVWbjBmS01ZemZNUjhUQWR4d1hHWkdxMUZB?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-16T17:23:58.000Z",
+          "score": {
+            "total": 58,
+            "parts": {
+              "japan": 20,
+              "global": 20,
+              "timing": 5,
+              "certainty": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "弱気相場",
+              "meaning": "株価が直近の高値から20％以上下がり、下落の流れが続いている状態。"
+            },
+            {
+              "word": "連続安",
+              "meaning": "株価が何日も続けて下がること。"
+            }
+          ]
+        },
+        {
+          "title": "米国株の24時間取引、出足は低調もアジアに波及",
+          "summary": [
+            "米国株の24時間取引が始まったが、出足は低調だった。",
+            "それでも、米国市場の影響はアジアにも広がっている。",
+            "アジアの時間帯にも米国株が売り買いされるようになった。"
+          ],
+          "source": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOOXVuVlNiMndYek12X291OFFXY2E4OXRXZVdsSUtHcFlZRDVYNExXUThzV3FuUS1xV09KS29kQmE1TFFCT254dGx2OWZuMnhvdlpzNHVMTXlaM0xSekdjWnIyZkdpa0E2TVdrSFZJOTFCa3B6Mmo2Q2hxYXduOGJXVUJLZjh2WEVUVHJfb3BlTVNPQ21RemNRbkVGM19PalV5VEhoRTM3M29oMER5Ylc3VUxWM2taSGFLV0tMVDJKdGxlNmM?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-16T18:20:38.000Z",
+          "score": {
+            "total": 48,
+            "parts": {
+              "japan": 20,
+              "global": 10,
+              "timing": 5,
+              "certainty": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "24時間取引",
+              "meaning": "昼夜を問わず、一日中株を売り買いできる仕組み。"
+            },
+            {
+              "word": "出足",
+              "meaning": "取引などが始まったばかりのころの様子。"
+            }
+          ]
+        }
+      ],
+      "comment": "16日の日経平均は前日比約165円安（0.3％安）の5万8033円。米国はダウが202ドル高で6日ぶり反発、ナスダックも1.5％高。ドル円は162円台前半。"
+    },
+    {
+      "id": "crime",
+      "name": "犯罪・事件",
+      "items": [
+        {
+          "title": "陸自「私的訓練」死亡事件、元隊員ら5人逮捕へ",
+          "summary": [
+            "長野県の「私的訓練」で陸上自衛隊員が死亡した事件で、警察が5人を逮捕する。",
+            "対象は元隊員と隊員らで、傷害の疑いがかかっている。",
+            "関係先の捜索や関係者への聴取を重ねていた。"
+          ],
+          "source": "NHKニュース",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5CbWhUUDdnWlV0UkprNDI1bGd3NTY5a0xCRTBkN2tRekc1OXM2ZzlhalpUeU53MkRsQTlMajZOSGR6VmItSEg4MVNmOXdrZHU1S1lOY1dBRWZURmtzUnhB?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-16T21:01:35.000Z",
+          "score": {
+            "total": 45,
+            "parts": {
+              "people": 15,
+              "money": 0,
+              "certainty": 10,
+              "outlook": 10,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "傷害",
+              "meaning": "人に暴力をふるうなどして、けがをさせること。"
+            },
+            {
+              "word": "陸上自衛隊",
+              "meaning": "日本の陸上の防衛を担う組織。"
+            },
+            {
+              "word": "聴取",
+              "meaning": "警察などが関係者から事情を聞くこと。"
+            }
+          ]
+        },
+        {
+          "title": "徳島・阿波市の現職市長、詐欺容疑で逮捕",
+          "summary": [
+            "徳島県阿波市の現職市長が、詐欺の疑いで逮捕された。",
+            "自分の事故の修理費350万円を、工事費に上乗せして市に請求した疑いがある。",
+            "業者との癒着がなかったかの解明が求められている。"
+          ],
+          "source": "ktv.jp",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9VX0ROZWQxSkZpa0pHU3BxRGhjT0tkeURSLXM2VHdnQ2tCMDVDWVdJbnh5SUtqZHFrVGNicUV1Wng2aVRSeU9YM2VaVjJjUmZWd0traTRJcjRnTHdFS2JuanNiR3Jka0RoYWxzMUVTaDlfdw?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-16T20:01:34.000Z",
+          "score": {
+            "total": 33,
+            "parts": {
+              "people": 15,
+              "money": 0,
+              "certainty": 10,
+              "outlook": 5,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "詐欺",
+              "meaning": "うそをついて、人や組織からお金などをだまし取ること。"
+            },
+            {
+              "word": "癒着",
+              "meaning": "立場のある人と業者などが、不正に深く結びつくこと。"
+            }
+          ]
+        },
+        {
+          "title": "沖縄県議会、米兵の強盗殺人事件で県民大会を主催せず",
+          "summary": [
+            "米兵による強盗殺人事件を受けた県民大会を、沖縄県議会は主催しないことになった。",
+            "7会派の間で意見の隔たりがあった。",
+            "野党は市民団体などと開催を検討している。"
+          ],
+          "source": "沖縄タイムス社",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9ONW55ejloZHVjVU9RZ1oxUUlpd2dyaXdITGdRaUdoTE1HT19icmVLbjdqUkVxVkEyWlJQaXBoQVlzMFFZMHpJcU45ekt3UTFvUXgyWkhybU1YNzFYeXc?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-16T21:27:00.000Z",
+          "score": {
+            "total": 33,
+            "parts": {
+              "people": 15,
+              "money": 0,
+              "certainty": 10,
+              "outlook": 5,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "県民大会",
+              "meaning": "大きな事件などに抗議するため、県民が集まって開く大規模な集会。"
+            },
+            {
+              "word": "会派",
+              "meaning": "議会の中で、考えの近い議員が集まって作るグループ。"
+            }
+          ]
+        },
+        {
+          "title": "米連邦当局、NY地下鉄の暴力犯罪取り締まりを開始",
+          "summary": [
+            "米国の連邦当局が、ニューヨークの地下鉄での暴力犯罪の取り締まりを始めた。",
+            "犯罪をくり返す人を重点的に狙う。",
+            "地下鉄の安全をめぐる対策が強化される。"
+          ],
+          "source": "Gothamist",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxObVRwN1VUZ1NPSzZQbGNMVHFoSHZfNEtXMVRpUUpLaURkeERxX1lvcU1sV3lVaVktQVdrbF80NW5nVFVJaUs1ZVNhc0xUcGpHVWZsN1JJTGNhTHNwdFJ5UlM4cGdCSWJVZXA4bEpSc280bnRHdUNxTFBfY1V3NDRUUGxjbFVuOWt0amlEVmFaUVMySkhPRHBwblgycGtRV2UzRFRpQ3duTzRIejA?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-16T20:28:00.000Z",
+          "score": {
+            "total": 38,
+            "parts": {
+              "japan": 5,
+              "global": 10,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "連邦当局",
+              "meaning": "米国の国全体を担当する政府の機関。州や市の警察とは別。"
+            },
+            {
+              "word": "取り締まり",
+              "meaning": "法律違反をなくすため、警察などが調べたり捕まえたりすること。"
+            }
+          ]
+        },
+        {
+          "title": "米フロリダ州、母親を殺害し隠そうとした男を逮捕",
+          "summary": [
+            "米フロリダ州パームコーストで、母親を殺害した疑いで男が逮捕された。",
+            "男は犯行を隠そうとしたとされる。",
+            "地元の保安官事務所が発表した。"
+          ],
+          "source": "Flagler County Sheriff's Office",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOcXNCQ3hkbGdNUW02b0cwSjV4YWFtM1I0NHYtVXJjcXhveW12bF8wMFAwN2g3MERnZFFPbUhNbTR1VWhKRWVPdDNPRmhhWTQ5Y0lNelRSZktKbXRWS1NhWTRzTmo0UWhYYzFMb1VYQkZhenRqWTdrYkpTTk1DWG8zRXJWUlc1RUlwRW9TRVFaTmU4T01jWkdhMVczZnVnbjZRYnYwQlVONGh4Zw?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-16T20:50:31.000Z",
+          "score": {
+            "total": 31,
+            "parts": {
+              "japan": 5,
+              "global": 3,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "保安官事務所",
+              "meaning": "米国の郡などで、警察の役割を担う役所。"
+            },
+            {
+              "word": "殺害",
+              "meaning": "人の命を奪うこと。重い罪にあたる。"
+            }
+          ]
+        },
+        {
+          "title": "米加州ユニオンシティ、ヘイトクライムの疑いで男を逮捕",
+          "summary": [
+            "米カリフォルニア州ユニオンシティで起きた襲撃事件で、男が逮捕された。",
+            "ヘイトクライム（憎悪犯罪）の可能性があるという。",
+            "警察が動機などを調べている。"
+          ],
+          "source": "The Mercury News",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPeTFFMUdfM3A0OUNTcG4tekotZC1KZXlFVlF0UkxueVlYYjl3VkZfaHA1eWtKVDNwMHdTd0hPQ09BMWVCQnZwa29Qc0R1ejlaa2ZZcmUyVGlKSmw5WlZtbHNkZlRqT1FBbmtnejBjWVNtdGU5dUk0czJDWmE0d1owOURVMGJTU3VhdDRRWTVYWEVqeE1ZNnJvd2Vn?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-16T18:39:50.000Z",
+          "score": {
+            "total": 26,
+            "parts": {
+              "japan": 5,
+              "global": 3,
+              "timing": 10,
+              "certainty": 5,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "ヘイトクライム",
+              "meaning": "人種や宗教などへの偏見や憎しみがもとで起こされる犯罪。"
+            },
+            {
+              "word": "動機",
+              "meaning": "事件を起こした理由やきっかけのこと。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
