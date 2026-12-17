@@ -1,0 +1,1424 @@
+{
+  "date": "2026-12-18",
+  "generatedAt": "2026-12-17T22:02:15Z",
+  "headline": [
+    "米国株はAI・半導体株が買われナスダックが約4％高。日経平均も約1700円高の5万9766円。",
+    "給付付き税額控除は費用の3分の2を国が負担で合意。欧州中銀は今年3回目の利上げ。",
+    "陸自の私的訓練死亡事件で指導役5人を逮捕。日本はウクライナに5600億円の追加支援。"
+  ],
+  "markets": [
+    {
+      "symbol": "^N225",
+      "name": "日経平均",
+      "price": 59765.96,
+      "change": 1567.7490624999991,
+      "changePercent": 2.6938097189682173
+    },
+    {
+      "symbol": "^GSPC",
+      "name": "S&P 500",
+      "price": 7196.6,
+      "change": 222.51992187500036,
+      "changePercent": 3.1906705885548914
+    },
+    {
+      "symbol": "^IXIC",
+      "name": "NASDAQ",
+      "price": 24420.176,
+      "change": 971.6759999999995,
+      "changePercent": 4.143872742392901
+    },
+    {
+      "symbol": "^DJI",
+      "name": "NYダウ",
+      "price": 48973.79,
+      "change": 1057.3681250000009,
+      "changePercent": 2.206692577668605
+    },
+    {
+      "symbol": "JPY=X",
+      "name": "ドル円",
+      "price": 161.519,
+      "change": -0.27399926757811954,
+      "changePercent": -0.16935174501893702
+    }
+  ],
+  "categories": [
+    {
+      "id": "economy",
+      "name": "経済",
+      "items": [
+        {
+          "title": "日本、ウクライナ支援に5600億円を追加拠出",
+          "summary": [
+            "日本はウクライナへの追加支援として、約5600億円（35億ドル）を拠出する。",
+            "世界銀行の信用補完の仕組みを通じた支援で、G7財務相の協議で示された。",
+            "片山財務相が17日夜、財務省で取材に応じて明らかにした。"
+          ],
+          "source": "47NEWS",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE80T0NOcDF1RXpWdHNVa3dLV2RsbDV0aVhPOFh0M211LW1TSWRGNWNvc2FPeFpWam90VXpOQVJqejlaNDk4VG5BSlpRTQ?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-17T14:30:29.000Z",
+          "insight": {
+            "angle": "影響を受ける人",
+            "what": "G7の財務相の話し合いで、日本がウクライナへの追加支援として約5600億円を出すことが決まりました。世界銀行の仕組みを使った支援です。",
+            "why": "ロシアの侵攻が続くウクライナは、国の運営や復興に多額のお金が必要です。日本は直接お金を渡すのではなく、世界銀行の信用補完という仕組みを使い、ウクライナが資金を借りやすくする形で支える方針とみられます。G7で足並みをそろえて支える姿勢を示す狙いもありそうです。",
+            "points": [
+              {
+                "label": "納税者",
+                "text": "支援の財源は国のお金のため、財政の使い道として国会などで議論になる可能性がある。",
+                "level": "小",
+                "when": "数カ月後"
+              },
+              {
+                "label": "復興に関わる企業",
+                "text": "ウクライナの復興事業が進めば、日本企業が参加する機会が広がる可能性がある。",
+                "level": "中",
+                "when": "数年後"
+              }
+            ],
+            "watch": "支援のお金がどの分野に使われるかと、G7のほかの国の拠出額。"
+          },
+          "score": {
+            "total": 80,
+            "parts": {
+              "people": 40,
+              "money": 15,
+              "certainty": 10,
+              "outlook": 5,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "信用補完",
+              "meaning": "お金を借りる側の信用を、別の組織が保証などで高め、資金を借りやすくする仕組み。"
+            },
+            {
+              "word": "世界銀行",
+              "meaning": "途上国や復興が必要な国に、お金を貸したり支援したりする国際機関。"
+            }
+          ]
+        },
+        {
+          "title": "消費減税、世論調査で「効果なし」54％",
+          "summary": [
+            "時事通信の世論調査で、消費税の減税は「効果なし」との答えが54％にのぼった。",
+            "高市首相は消費減税について「後世の評価」を得られると確信していると述べた。",
+            "ローソンは食品減税をにらみ、外食20社とのコラボ商品で消費を促す考えだ。"
+          ],
+          "source": "Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBXV2tVaGhMNFVOZzNZX3ljSmNpQ1VMOHUwUzdtekVFQldYRW0zRGMxSlJYZjZnbVZFSEJPYm01MTZMbTNyR1dqYjVRZmluTl9pUGZiYkF2LTltTkgtaS1uSlpEVEdPbi1famRxT0J4eDBPeHByb1A5ZHRNYWFOczg?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-17T12:00:00.000Z",
+          "insight": {
+            "angle": "影響を受ける人",
+            "what": "成立した消費税の減税について、時事通信の世論調査では54％が「効果なし」と答えました。一方、首相は将来評価されると自信を見せています。",
+            "why": "消費税の減税は、毎日の買い物の負担を軽くして消費を後押しするのが狙いです。ただ、値下がりの実感が小さい、減税は一時的といった見方があると、期待が広がりにくくなります。企業は減税を商機とみて、コンビニと外食の協力商品など、需要を取り込む動きを始めています。",
+            "points": [
+              {
+                "label": "家計全般",
+                "text": "食品などの支払いが軽くなる一方、効果を実感できるかは値下げの幅しだいになりそう。",
+                "level": "中",
+                "when": "数カ月後"
+              },
+              {
+                "label": "小売・外食業",
+                "text": "減税に合わせた商品や値下げ競争が広がり、売り方が変わる可能性がある。",
+                "level": "中",
+                "when": "数カ月後"
+              },
+              {
+                "label": "内閣",
+                "text": "効果への評価が低いままだと、政権の支持にも響く可能性がある。",
+                "level": "小",
+                "when": "数カ月後"
+              }
+            ],
+            "watch": "減税開始後に、店頭価格や消費の数字が実際にどう動くか。"
+          },
+          "score": {
+            "total": 70,
+            "parts": {
+              "people": 40,
+              "money": 30,
+              "certainty": 10,
+              "outlook": 10,
+              "coverage": 10
+            },
+            "penalty": -30
+          },
+          "terms": [
+            {
+              "word": "消費税",
+              "meaning": "買い物やサービスの代金にかかる税金。お店で払い、お店がまとめて国に納める。"
+            },
+            {
+              "word": "世論調査",
+              "meaning": "多くの人に同じ質問をして、世の中の考え方の傾向を調べること。"
+            }
+          ]
+        },
+        {
+          "title": "SBI子会社に不正アクセス、地銀の顧客情報が漏えい",
+          "summary": [
+            "SBIの子会社が不正アクセスを受け、システムを使う地方銀行の顧客情報が漏れた。",
+            "漏えいしたのは顧客の氏名や口座番号などで、愛媛銀行なども影響を受けた。",
+            "山口FGは「4桁の暗証番号は絶対に教えないで」と注意を呼びかけている。"
+          ],
+          "source": "読売新聞",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBSMnVPS3V5S3Q5amN3MTZ3TmhySFJRLXEtN3ROMUdIRjJsOWY2c3NYOXFQbTAxcHdGUUtNWUVMU1dlcXVnR3pjZFZfMGVqZTlNbzJwTk1NV0U2VjQ4anlHRzRlY0o?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-17T14:02:00.000Z",
+          "insight": {
+            "angle": "影響を受ける人",
+            "what": "SBIの子会社が運営するシステムに不正アクセスがあり、そのシステムを使う複数の地方銀行で、顧客の氏名や口座番号などが漏れました。",
+            "why": "地方銀行は、アプリなどのシステムを自前で作らず、外部の会社のものを共同で使うことが多くあります。費用を抑えられる半面、1カ所が攻撃されると複数の銀行の顧客に被害が広がります。漏れた情報を使い、銀行を名乗って暗証番号を聞き出す詐欺が起きる恐れがあるため、銀行が注意を呼びかけています。",
+            "points": [
+              {
+                "label": "地方銀行の利用者",
+                "text": "銀行を名乗る電話やメールで暗証番号を聞かれる詐欺に注意が必要になる。",
+                "level": "中",
+                "when": "すぐ"
+              },
+              {
+                "label": "地方銀行",
+                "text": "共同で使うシステムの安全対策を見直す必要に迫られる可能性がある。",
+                "level": "中",
+                "when": "数カ月後"
+              }
+            ],
+            "watch": "被害を受けた銀行と人数の全体像、不正な引き出しが起きていないか。"
+          },
+          "score": {
+            "total": 60,
+            "parts": {
+              "people": 20,
+              "money": 15,
+              "certainty": 10,
+              "outlook": 5,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "不正アクセス",
+              "meaning": "許可なく他人のコンピューターやシステムに入り込むこと。法律で禁じられている。"
+            },
+            {
+              "word": "地方銀行",
+              "meaning": "特定の地域を中心に営業する銀行。地元の個人や中小企業との取引が多い。"
+            },
+            {
+              "word": "暗証番号",
+              "meaning": "本人確認のための秘密の数字。他人に知られるとお金を引き出される恐れがある。"
+            }
+          ]
+        },
+        {
+          "title": "欧州中銀、今年3回目の利上げ",
+          "summary": [
+            "ECB（欧州中央銀行）は政策金利を0.25％引き上げることを決めた。",
+            "利上げは今年3回目で、インフレの長期化を警戒した判断とされる。",
+            "2027年の物価上昇率の見通しも3.1％に引き上げた。"
+          ],
+          "source": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/pickup/6606618?source=rss",
+          "region": "海外",
+          "publishedAt": "2026-12-17T13:46:01.000Z",
+          "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/12/17/10a2a30399e749cce6f2143becb3979a7bbbfc7e9735c7f8e2bb86451fb8a498.jpg",
+          "insight": {
+            "angle": "日本への影響",
+            "what": "ユーロ圏の中央銀行であるECBが、政策金利を0.25％上げました。今年3回目の利上げで、2027年の物価見通しも3.1％に引き上げています。",
+            "why": "物価が上がり続けると暮らしが苦しくなるため、中央銀行は金利を上げてお金を借りにくくし、景気の過熱と値上がりを抑えようとします。ECBは物価上昇が長引くと見て、追加で利上げに踏み切ったとみられます。米国の利上げの流れに続く動きでもあります。",
+            "points": [
+              {
+                "label": "円相場",
+                "text": "欧州の金利が上がると、金利の低い円が売られてユーロ高・円安が進む可能性がある。",
+                "level": "中",
+                "when": "すぐ"
+              },
+              {
+                "label": "輸入品の価格",
+                "text": "円安が進めば、欧州から買うワインや高級品などが値上がりする可能性がある。",
+                "level": "小",
+                "when": "数カ月後"
+              },
+              {
+                "label": "輸出企業",
+                "text": "欧州の景気が冷えると、日本企業の欧州向けの売り上げが伸び悩む可能性がある。",
+                "level": "小",
+                "when": "数カ月後"
+              }
+            ],
+            "watch": "ECBがさらに利上げするかと、日銀の金融政策との差がどう変わるか。"
+          },
+          "score": {
+            "total": 85,
+            "parts": {
+              "japan": 35,
+              "global": 20,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "ECB",
+              "meaning": "ユーロを使う国々の金融政策を決める中央銀行。本部はドイツにある。"
+            },
+            {
+              "word": "政策金利",
+              "meaning": "中央銀行が決める基本の金利。上げると、お金を借りるコストが上がる。"
+            },
+            {
+              "word": "インフレ",
+              "meaning": "物の値段が全体的に上がり続けること。お金の価値は下がっていく。"
+            }
+          ]
+        },
+        {
+          "title": "米新規失業保険申請、57年ぶり低水準",
+          "summary": [
+            "米国の先週の新規失業保険申請件数は、約57年ぶりの低い水準となった。",
+            "12月の米雇用統計の調査対象週にあたり、市場で注目されていた。",
+            "結果を受けて、外国為替市場ではドルが底堅く推移した。"
+          ],
+          "source": "ザイFX！",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5LYjJaOGJDWXZzMEhVcEpSWUFpQUNEdjNWZE1qSXNBSk81aFgwRG82NktvcC1PUmtkVExEZlVOVXc1ZWFIWkNWTW9oeHFRclRVbVE?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-17T14:30:00.000Z",
+          "insight": {
+            "angle": "日本への影響",
+            "what": "米国で仕事を失って失業手当を申し込んだ人の数が、約57年ぶりの少なさになりました。雇用統計の調査対象の週だったため、市場が注目していました。",
+            "why": "失業手当の申請が少ないということは、会社が人を減らしていないことを示し、雇用が強い目安になります。雇用が強いと物価も下がりにくいと考えられ、米国の金利が高いまま続くとの見方につながります。その結果、金利の高いドルが買われやすくなります。一部の報道ではサイバー攻撃の影響も指摘されています。",
+            "points": [
+              {
+                "label": "円相場",
+                "text": "米国の金利高が続くとの見方から、ドル高・円安が進みやすくなる可能性がある。",
+                "level": "中",
+                "when": "すぐ"
+              },
+              {
+                "label": "物価",
+                "text": "円安が続けば、ガソリンや食品など輸入品の値上がりにつながる可能性がある。",
+                "level": "小",
+                "when": "数カ月後"
+              }
+            ],
+            "watch": "来月発表される12月の米雇用統計で、雇用の強さが確かめられるか。"
+          },
+          "score": {
+            "total": 70,
+            "parts": {
+              "japan": 20,
+              "global": 20,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "新規失業保険申請件数",
+              "meaning": "仕事を失い、失業手当を新たに申し込んだ人の数。少ないほど雇用が安定している目安。"
+            },
+            {
+              "word": "雇用統計",
+              "meaning": "働く人の数や失業率などをまとめた統計。米国の景気を測る重要な指標。"
+            }
+          ]
+        },
+        {
+          "title": "米議会、中国車の販売を2042年まで禁止へ",
+          "summary": [
+            "米下院は、中国車の販売を2042年まで禁止する法案を賛成多数で可決した。",
+            "法案は上院を通っており、トランプ大統領のもとに送られる。",
+            "高い関税で中国車はすでに事実上締め出されており、象徴的な措置とされる。"
+          ],
+          "source": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/c6g7llryv48ko?at_medium=RSS&at_campaign=rss",
+          "region": "海外",
+          "publishedAt": "2026-12-17T16:30:26.000Z",
+          "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/cd61/live/61336bf0-f9db-11f1-9b31-b7e6dbffca9a.jpg",
+          "insight": {
+            "angle": "日本への影響",
+            "what": "米国の議会で、中国の自動車メーカーの車を2042年まで販売禁止にする法案が可決され、大統領に送られることになりました。",
+            "why": "米国は安全保障や自国の産業を守る理由から、中国製の車に厳しい姿勢をとっています。すでに高い関税で中国車はほとんど売られていませんが、法律で長期間禁止することで、将来も市場に入らせない意思を示す狙いがあるとみられます。米中の対立が経済の分野で続いていることを示す動きです。",
+            "points": [
+              {
+                "label": "日本の自動車メーカー",
+                "text": "米国市場で中国車と競争せずに済む状況が長く続き、販売面では追い風になる可能性がある。",
+                "level": "小",
+                "when": "数年後"
+              },
+              {
+                "label": "米中関係",
+                "text": "中国が反発して対抗措置をとれば、日本企業のサプライチェーンにも影響する可能性がある。",
+                "level": "中",
+                "when": "数カ月後"
+              }
+            ],
+            "watch": "トランプ大統領が法案に署名するかと、中国の反応。"
+          },
+          "score": {
+            "total": 65,
+            "parts": {
+              "japan": 20,
+              "global": 20,
+              "timing": 5,
+              "certainty": 10,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "関税",
+              "meaning": "外国から入ってくる品物にかける税金。高くすると輸入品が売れにくくなる。"
+            },
+            {
+              "word": "上院",
+              "meaning": "米国議会の2つの議院の一つ。法律は下院と上院の両方で可決される必要がある。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "politics",
+      "name": "政治",
+      "items": [
+        {
+          "title": "給付付き税額控除、費用の3分の2を国が負担",
+          "summary": [
+            "給付付き税額控除の費用について、3分の2を国が負担することで合意した。",
+            "新たな制度の財源をどう分け合うかが、論点の一つになっていた。",
+            "制度の導入に向けた準備が一歩進んだことになる。"
+          ],
+          "source": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/pickup/6606591?source=rss",
+          "region": "国内",
+          "publishedAt": "2026-12-17T08:45:13.000Z",
+          "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/12/17/ef0958a7da4d89de949f7650e1092fb4328c2dc3749579a81e4145bc7e277688.jpg",
+          "insight": {
+            "angle": "影響を受ける人",
+            "what": "給付付き税額控除という新しい仕組みについて、かかる費用の3分の2を国が負担することで合意しました。",
+            "why": "給付付き税額控除は、税金を差し引く「減税」と、税金が少ない人への「給付」を組み合わせた制度です。所得が低くて税金をあまり払っていない人は、減税だけでは恩恵が少ないため、その分を現金で受け取れるようにします。費用が大きいため、国と地方などで誰がどれだけ負担するかが調整の焦点になっていたとみられます。",
+            "points": [
+              {
+                "label": "所得の低い世帯",
+                "text": "税金の負担が少ない人でも、現金の給付で支援を受けられる可能性がある。",
+                "level": "大",
+                "when": "数年後"
+              },
+              {
+                "label": "会社員・共働き世帯",
+                "text": "所得に応じて減税と給付の組み合わせが決まり、手取りが変わる可能性がある。",
+                "level": "中",
+                "when": "数年後"
+              },
+              {
+                "label": "自治体",
+                "text": "残りの費用の負担のしかたによって、予算のやりくりに影響が出る可能性がある。",
+                "level": "中",
+                "when": "数年後"
+              }
+            ],
+            "watch": "対象となる所得の範囲や給付額、制度が始まる時期がいつ決まるか。"
+          },
+          "score": {
+            "total": 93,
+            "parts": {
+              "people": 40,
+              "money": 30,
+              "certainty": 10,
+              "outlook": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "給付付き税額控除",
+              "meaning": "所得税を減らし、減らしきれない分を現金で給付する仕組み。所得の低い人にも恩恵が届く。"
+            },
+            {
+              "word": "財源",
+              "meaning": "政策を行うためのお金の出どころ。税金や借金などがある。"
+            }
+          ]
+        },
+        {
+          "title": "地方税収の偏り是正、国と東京都が合意",
+          "summary": [
+            "地方の税収が一部の地域に偏っている問題の是正について、国と東京都が合意した。",
+            "税収の多い東京都と、ほかの地域の差をどう縮めるかが課題になっていた。",
+            "合意を受けて、具体的な制度の見直しが進むとみられる。"
+          ],
+          "source": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/pickup/6606557?source=rss",
+          "region": "国内",
+          "publishedAt": "2026-12-17T04:04:53.000Z",
+          "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/12/17/d9547e716b7efa37c9f0de031d5dcc3d76fb7f642ac47b8c09cb5f40be53d2a4.jpg",
+          "insight": {
+            "angle": "影響を受ける人",
+            "what": "地方の税収が東京など一部に集中している状態を正すことについて、国と東京都が合意しました。",
+            "why": "企業の本社や働く人が多い東京都には、法人の税金などが多く集まります。その結果、東京と地方とで使えるお金に大きな差が生まれ、住民サービスにも違いが出ます。国はこの偏在を是正したい一方、東京都は自分たちの財源が減るため慎重でした。両者が折り合ったことで、税の配分の見直しが動き出すとみられます。",
+            "points": [
+              {
+                "label": "東京都の住民",
+                "text": "都の財源が減れば、独自の子育て支援などのサービスに影響が出る可能性がある。",
+                "level": "中",
+                "when": "数年後"
+              },
+              {
+                "label": "地方の住民",
+                "text": "地方に回るお金が増えれば、医療や交通など身近なサービスの維持に役立つ可能性がある。",
+                "level": "中",
+                "when": "数年後"
+              }
+            ],
+            "watch": "どの税をどれだけ地方に回すのか、具体的な制度の中身。"
+          },
+          "score": {
+            "total": 68,
+            "parts": {
+              "people": 30,
+              "money": 15,
+              "certainty": 10,
+              "outlook": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "税収",
+              "meaning": "国や自治体に入ってくる税金の額。住民サービスの主なお金になる。"
+            },
+            {
+              "word": "偏在",
+              "meaning": "ある場所にかたよって存在すること。ここでは税収が一部の地域に集中していること。"
+            }
+          ]
+        },
+        {
+          "title": "「第3子に1000万円」案、調査で反対が半数",
+          "summary": [
+            "第3子に1000万円を支給する案について、調査で反対が半数にのぼった。",
+            "少子化対策として示された案だが、賛否が分かれている。",
+            "子育て支援のあり方をめぐる議論に影響しそうだ。"
+          ],
+          "source": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/pickup/6606602?source=rss",
+          "region": "国内",
+          "publishedAt": "2026-12-17T10:33:35.000Z",
+          "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/12/17/233f5027e49cef87b78e81e887b230180c69a5203d6800cca50be51b2346bce1.jpg",
+          "insight": {
+            "angle": "影響を受ける人",
+            "what": "3人目の子どもに1000万円を支給するという案について、調査では反対する人が半数にのぼりました。",
+            "why": "日本では生まれる子どもの数が減り続けており、政府や政党はさまざまな少子化対策を検討しています。多くの子どもを持つ家庭に大きなお金を出す案は分かりやすい一方、財源の大きさや、子どもの数で支援に差をつけることへの疑問も出やすく、反対が多くなったとみられます。",
+            "points": [
+              {
+                "label": "子育て世帯",
+                "text": "案が実現すれば、3人目を考える家庭の経済的な支えになる可能性がある。",
+                "level": "中",
+                "when": "数年後"
+              },
+              {
+                "label": "納税者",
+                "text": "大きな財源が必要になり、ほかの支出の削減や負担増の議論につながる可能性がある。",
+                "level": "小",
+                "when": "数年後"
+              }
+            ],
+            "watch": "案が政府や与党の正式な検討に進むかどうか。"
+          },
+          "score": {
+            "total": 55,
+            "parts": {
+              "people": 30,
+              "money": 15,
+              "certainty": 2,
+              "outlook": 5,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "少子化対策",
+              "meaning": "生まれる子どもが減り続けるのを食い止めるための政策。手当や保育の充実などがある。"
+            },
+            {
+              "word": "第3子",
+              "meaning": "その家庭で3番目に生まれた子ども。"
+            }
+          ]
+        },
+        {
+          "title": "米中、「貿易休戦」を延長する方針",
+          "summary": [
+            "米国と中国は、互いの関税引き上げを控える「貿易休戦」を延長する方針だ。",
+            "貿易をめぐる対立の激化を避ける狙いがある。",
+            "両国の関係が当面、一定の落ち着きを保つことになりそうだ。"
+          ],
+          "source": "Yahoo!ニュース 国際",
+          "url": "https://news.yahoo.co.jp/pickup/6606601?source=rss",
+          "region": "海外",
+          "publishedAt": "2026-12-17T10:18:38.000Z",
+          "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/12/17/e3cfb6d57644d368bf1987caceba0156a458e492c5540ff4881d505e52f78739.jpg",
+          "insight": {
+            "angle": "日本への影響",
+            "what": "米国と中国が、互いに関税を上げ合うのをやめている「貿易休戦」を延長する方針になりました。",
+            "why": "米中は互いの輸入品に高い関税をかけ合い、世界経済に悪影響が出ていました。一時的に対抗措置を止める休戦を結び、その期限が近づいていたとみられます。両国とも景気への悪影響を避けたい事情があり、延長で衝突を先送りする形になったと考えられます。",
+            "points": [
+              {
+                "label": "日本の株価",
+                "text": "米中対立が和らぐとの見方で、輸出関連株などに買いが入りやすくなる可能性がある。",
+                "level": "中",
+                "when": "すぐ"
+              },
+              {
+                "label": "輸出企業",
+                "text": "中国で部品を作り米国に売る日本企業にとって、関税の不安が和らぐ可能性がある。",
+                "level": "中",
+                "when": "数カ月後"
+              }
+            ],
+            "watch": "延長の期間と、半導体などの分野で新たな対立が起きないか。"
+          },
+          "score": {
+            "total": 68,
+            "parts": {
+              "japan": 35,
+              "global": 20,
+              "timing": 5,
+              "certainty": 5,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "貿易休戦",
+              "meaning": "対立する国どうしが、関税の引き上げなど相手への対抗措置を一時的に止めること。"
+            },
+            {
+              "word": "関税",
+              "meaning": "外国から入ってくる品物にかける税金。高くすると輸入品が売れにくくなる。"
+            }
+          ]
+        },
+        {
+          "title": "ゼレンスキー氏、トランプ氏の発言を「ばかげている」",
+          "summary": [
+            "ゼレンスキー大統領は、ウクライナが和平を望んでいないとのトランプ氏の発言を否定した。",
+            "トランプ氏は米マイアミで開かれたG20首脳会議で、この発言をしていた。",
+            "ゼレンスキー氏は、トランプ氏が「ロシアの側に立っている」と批判した。"
+          ],
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
+          "region": "海外",
+          "publishedAt": "2026-12-17T14:55:05.000Z",
+          "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/3fcd/live/900e16b0-fa0c-11f1-83aa-1be806eb3ef7.jpg",
+          "insight": {
+            "angle": "日本への影響",
+            "what": "ウクライナのゼレンスキー大統領が、トランプ米大統領の「ウクライナは和平を望んでいない」という発言を強く否定し、ロシア寄りだと批判しました。",
+            "why": "ロシアとウクライナの戦争を終わらせるため、米国は仲介役を務めようとしています。ただ、トランプ氏がウクライナ側に譲歩を求める発言をすると、ウクライナは不公平だと受け止めます。仲介役の米国とウクライナの関係がぎくしゃくすると、和平の話し合いが進みにくくなります。",
+            "points": [
+              {
+                "label": "エネルギー価格",
+                "text": "戦争の長期化が続けば、原油や天然ガスの価格が下がりにくい状態が続く可能性がある。",
+                "level": "小",
+                "when": "数カ月後"
+              },
+              {
+                "label": "日本の外交",
+                "text": "ウクライナを支える日本は、米国との調整で難しい対応を迫られる可能性がある。",
+                "level": "小",
+                "when": "数カ月後"
+              }
+            ],
+            "watch": "米国が仲介する和平協議が再開されるかどうか。"
+          },
+          "score": {
+            "total": 58,
+            "parts": {
+              "japan": 20,
+              "global": 20,
+              "timing": 5,
+              "certainty": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "G20",
+              "meaning": "主要な20の国と地域の首脳などが集まり、世界経済などを話し合う会議。"
+            },
+            {
+              "word": "和平",
+              "meaning": "戦争をやめて、平和な状態に戻すこと。"
+            }
+          ]
+        },
+        {
+          "title": "フィリピンのサラ・ドゥテルテ副大統領が罷免",
+          "summary": [
+            "フィリピン上院の弾劾裁判で、サラ・ドゥテルテ副大統領が有罪とされた。",
+            "説明のつかない資産をめぐる問題で、副大統領の職を失った。",
+            "今後は政治活動も禁じられることになった。"
+          ],
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss",
+          "region": "海外",
+          "publishedAt": "2026-12-17T11:20:14.000Z",
+          "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/26b7/live/b3cd85f0-fa29-11f1-89f2-4ff09550d950.jpg",
+          "insight": {
+            "angle": "日本への影響",
+            "what": "フィリピンで、サラ・ドゥテルテ副大統領が弾劾裁判で有罪となり、副大統領を辞めさせられ、政治活動も禁じられました。",
+            "why": "サラ氏は前大統領の娘で、次の大統領選挙の有力候補とみられてきました。説明のつかない資産を持っていた問題で議会が責任を問い、上院の弾劾裁判で有罪と判断しました。有力な政治家が排除されたことで、フィリピンの政治の勢力図が大きく変わる可能性があります。",
+            "points": [
+              {
+                "label": "日本の外交",
+                "text": "フィリピンは安全保障で日本と協力を深めており、政権の安定が協力の行方に関わる可能性がある。",
+                "level": "小",
+                "when": "数年後"
+              },
+              {
+                "label": "進出企業",
+                "text": "政治が不安定になれば、フィリピンに工場を持つ日本企業の事業環境に影響する可能性がある。",
+                "level": "小",
+                "when": "数カ月後"
+              }
+            ],
+            "watch": "ドゥテルテ氏の支持者の反応と、次の大統領選挙の構図。"
+          },
+          "score": {
+            "total": 48,
+            "parts": {
+              "japan": 20,
+              "global": 10,
+              "timing": 5,
+              "certainty": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "弾劾裁判",
+              "meaning": "大統領など高い地位の公務員の不正を、議会が裁いて職を辞めさせるかを決める手続き。"
+            },
+            {
+              "word": "上院",
+              "meaning": "議会を構成する議院の一つ。フィリピンでは弾劾裁判の場になる。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "name": "テクノロジー",
+      "items": [
+        {
+          "title": "ドコモの通信障害、機器の欠陥と判断ミスが重なる",
+          "summary": [
+            "NTTドコモは、3度起きた通信障害について原因を説明した。",
+            "機器の欠陥と作業の判断ミスが重なったとし、副社長が陳謝した。",
+            "障害は5G SAで起き、4Gに自動で切り替わらなかったことも問われている。"
+          ],
+          "source": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/pickup/6606575?source=rss",
+          "region": "国内",
+          "publishedAt": "2026-12-17T08:01:17.000Z",
+          "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/12/17/94d2a09829b3fd6ee64abaa9ab706ff5b36d30dff6123a714a1dbcb90b77f6d6.jpg",
+          "score": {
+            "total": 55,
+            "parts": {
+              "people": 30,
+              "money": 0,
+              "certainty": 10,
+              "outlook": 5,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "通信障害",
+              "meaning": "携帯電話やネットがつながりにくくなったり、使えなくなったりすること。"
+            },
+            {
+              "word": "5G SA",
+              "meaning": "4Gの設備を使わず、5Gだけで動かす新しい方式の通信網。"
+            }
+          ]
+        },
+        {
+          "title": "バッファロー、外付けSSDを最大6割値下げ",
+          "summary": [
+            "バッファローは、外付けSSD30製品などの値下げを発表した。",
+            "値下げ幅は最低0.9％、最高で60.1％になる。",
+            "半導体バブルの中でも、調達環境の変化や企業努力で見直しの余地が生まれたという。"
+          ],
+          "source": "ITmedia",
+          "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004155/",
+          "region": "国内",
+          "publishedAt": "2026-12-17T10:03:13.000Z",
+          "image": "https://www.itmedia.co.jp/news/article/ogp/2612/17/2000004155/10015134/2048",
+          "score": {
+            "total": 50,
+            "parts": {
+              "people": 15,
+              "money": 15,
+              "certainty": 10,
+              "outlook": 0,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "外付けSSD",
+              "meaning": "パソコンなどにつないで使う、記憶装置。ハードディスクより速く、壊れにくい。"
+            },
+            {
+              "word": "半導体バブル",
+              "meaning": "AIなどの需要で半導体の値段や企業の株価が急に上がっている状態。"
+            }
+          ]
+        },
+        {
+          "title": "PHPに「緊急」脆弱性、各地でサービス一時停止",
+          "summary": [
+            "プログラム言語PHPの「緊急」の脆弱性で、サービスを一時止める動きが広がった。",
+            "シャドバやコドモン、図書館や消防のサイトなど、官民に及んでいる。",
+            "PHPの緊急の修正は10月から3カ月連続で、停止しての保守が恒例になりつつある。"
+          ],
+          "source": "ITmedia",
+          "url": "https://www.itmedia.co.jp/news/article/2612/17/2000004148/",
+          "region": "国内",
+          "publishedAt": "2026-12-17T09:23:31.000Z",
+          "image": "https://www.itmedia.co.jp/news/article/ogp/2612/17/2000004148/10015100/2048",
+          "score": {
+            "total": 48,
+            "parts": {
+              "people": 30,
+              "money": 0,
+              "certainty": 10,
+              "outlook": 5,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "PHP",
+              "meaning": "Webサイトを動かすのによく使われるプログラム言語。多くのサービスで使われている。"
+            },
+            {
+              "word": "脆弱性",
+              "meaning": "ソフトの弱点や欠陥。放っておくと攻撃に悪用される恐れがある。"
+            }
+          ]
+        },
+        {
+          "title": "米商務長官、中国に流れた半導体を使えなくする技術を義務化へ",
+          "summary": [
+            "ラトニック米商務長官は、中国に密輸された半導体を使えなくする技術を求める考えを示した。",
+            "輸出規制の対象の半導体に、禁止された場所で動かなくなるソフトを組み込む。",
+            "中国への半導体の密輸が問題になるなかでの発言だ。"
+          ],
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
+          "region": "海外",
+          "publishedAt": "2026-12-17T19:55:41.000Z",
+          "image": "https://techcrunch.com/wp-content/uploads/2026/12/Howard-Lutnick-2.png?resize=1200,763",
+          "score": {
+            "total": 60,
+            "parts": {
+              "japan": 20,
+              "global": 20,
+              "timing": 5,
+              "certainty": 5,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "輸出規制",
+              "meaning": "安全保障などの理由で、特定の国への品物の輸出を制限すること。"
+            },
+            {
+              "word": "密輸",
+              "meaning": "法律で禁じられた方法で、品物を国の外へ持ち出したり持ち込んだりすること。"
+            }
+          ]
+        },
+        {
+          "title": "グーグル、iPhone向けに「Google Finance」アプリ",
+          "summary": [
+            "グーグルは、iPhone向けに「Google Finance」の専用アプリを出した。",
+            "投資の状況を確認したり、保有銘柄の一覧を作ったり変えたりできる。",
+            "お金に関する質問をすることもできる。"
+          ],
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/17/google-finance-lands-on-iphone-with-a-dedicated-ios-app/",
+          "region": "海外",
+          "publishedAt": "2026-12-17T19:01:29.000Z",
+          "image": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-17-at-1.47.23-PM.png?resize=1200,632",
+          "score": {
+            "total": 38,
+            "parts": {
+              "japan": 5,
+              "global": 10,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "Google Finance",
+              "meaning": "グーグルが提供する、株価や経済ニュースなどを調べられるサービス。"
+            },
+            {
+              "word": "銘柄",
+              "meaning": "売り買いの対象になる株式などの名前。会社ごとに分かれている。"
+            }
+          ]
+        },
+        {
+          "title": "Lovable、AIでスマホアプリも作れるように",
+          "summary": [
+            "AIでアプリを作るサービスのLovableが、iPhoneやAndroidのアプリ作りに対応した。",
+            "これまではWebアプリが中心だった。",
+            "アプリを作って試し、AppleやGoogleのストアへの申請までできる。"
+          ],
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
+          "region": "海外",
+          "publishedAt": "2026-12-17T18:09:35.000Z",
+          "image": "https://techcrunch.com/wp-content/uploads/2018/02/tc-backlight-e1689786273147.png?w=1200",
+          "score": {
+            "total": 38,
+            "parts": {
+              "japan": 5,
+              "global": 10,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "Android",
+              "meaning": "グーグルが開発したスマホ向けの基本ソフト。多くのメーカーのスマホで使われている。"
+            },
+            {
+              "word": "Webアプリ",
+              "meaning": "ブラウザの中で動くアプリ。インストールしなくても使える。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "name": "AI",
+      "items": [
+        {
+          "title": "生成AI検索の利用率が57.1％に急伸",
+          "summary": [
+            "生成AIを使った検索の利用率が57.1％に急に伸びた。",
+            "最新のカオスマップでは、AI検索で見つけてもらうためのツールが急増している。",
+            "検索の使われ方の変化に、企業の対応が進んでいる。"
+          ],
+          "source": "Media Innovation",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9VVUhrYTFKT09qTjNlX1lYQ1dRZmRoWms5NHdtYUhia3FvYkVtcUVHZ2MzZ0xSS0p0czVzTm5BVmVLWWNzVWJlUGNrRThsTmtFRmhHUjlYOGo3UzdaYWk0ZXF1RVB2ZWZJakE?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-17T07:00:03.000Z",
+          "score": {
+            "total": 48,
+            "parts": {
+              "people": 30,
+              "money": 0,
+              "certainty": 10,
+              "outlook": 5,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "生成AI",
+              "meaning": "文章や画像などを自動で作り出すAI。質問に答えることもできる。"
+            },
+            {
+              "word": "カオスマップ",
+              "meaning": "ある業界の会社やサービスを分類し、一枚の図にまとめたもの。"
+            }
+          ]
+        },
+        {
+          "title": "竹田綜合病院、電子カルテと生成AIを連携",
+          "summary": [
+            "竹田綜合病院は、電子カルテと「ユビー生成AI」を連携させた。",
+            "入院や退院の支援に使う書類の作成を効率化する。",
+            "病院の事務作業の負担を減らす取り組みだ。"
+          ],
+          "source": "医療テックニュース",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1RU05aM3RCRWl4UkNCd2M3aEdSMVhhQzE5WkZqbC14TDREYnhYbXJVZG9mYXB0OGY1blp6ckdVcW92SkJNblVDTVM5V19oeDhGU3NNMTJ5aUtpQQ?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-17T13:32:09.000Z",
+          "score": {
+            "total": 33,
+            "parts": {
+              "people": 15,
+              "money": 0,
+              "certainty": 10,
+              "outlook": 5,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "電子カルテ",
+              "meaning": "患者の診察や治療の記録を、紙ではなくコンピューターで管理する仕組み。"
+            },
+            {
+              "word": "生成AI",
+              "meaning": "文章や画像などを自動で作り出すAI。質問に答えることもできる。"
+            }
+          ]
+        },
+        {
+          "title": "CTC、声優の権利を守るAI音声サービス",
+          "summary": [
+            "伊藤忠テクノソリューションズ（CTC）が新サービス「JVOXPRO」を始めた。",
+            "権利をクリアにしたAI音声を使えるようにするサービスだ。",
+            "日本俳優連合と組み、声優の権利保護と生成AIの共生を目指す。"
+          ],
+          "source": "伊藤忠テクノソリューションズ",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9BUEcwUFk5eHBFSjJWYVQ3VlpNcVFjQ0lGWHV3anFmNVVQa08tV1Z5LUFhcGlocTJQZ2QwMUlTMVdORnVpXzZDbFRUQWppU0pVN19Hd1M1OUdYc0xxS2NfcGNwOHl5UHFPZ3JRWHZVMEVKckxYM0hXZW5n?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-17T09:18:49.000Z",
+          "score": {
+            "total": 33,
+            "parts": {
+              "people": 15,
+              "money": 0,
+              "certainty": 10,
+              "outlook": 5,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "日本俳優連合",
+              "meaning": "俳優や声優などが加わる団体。出演者の権利や働く環境を守る活動をしている。"
+            },
+            {
+              "word": "AI音声",
+              "meaning": "AIが人の声をまねたり、作り出したりした音声。"
+            }
+          ]
+        },
+        {
+          "title": "OpenAIの「GPT-6.3 Astra」、監視に使える能力が話題に",
+          "summary": [
+            "OpenAIの最新モデル「GPT-6.3 Astra」を監視に使う投稿が拡散している。",
+            "暗証番号の推測や読唇、シュレッダーにかけた書類の復元などができるという。",
+            "ペンの動きから手書きの文字を読み取ることもできるとされる。"
+          ],
+          "source": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
+          "region": "海外",
+          "publishedAt": "2026-12-17T18:53:08.000Z",
+          "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-17-at-1.45.23-PM.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+          "score": {
+            "total": 63,
+            "parts": {
+              "japan": 20,
+              "global": 20,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "OpenAI",
+              "meaning": "ChatGPTを開発した米国のAI企業。"
+            },
+            {
+              "word": "読唇",
+              "meaning": "話す人の唇の動きを見て、何を言っているかを読み取ること。"
+            }
+          ]
+        },
+        {
+          "title": "エヌビディアの取締役会に、来年公聴会での証言要求",
+          "summary": [
+            "米議員らは、エヌビディアの取締役会に来年、公聴会など公の場で証言するよう求めた。",
+            "AI半導体が中国へ密輸された疑惑で、同社の役割について説明を求めている。",
+            "議員らは、これまでの説明に強い不満を示している。"
+          ],
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
+          "region": "海外",
+          "publishedAt": "2026-12-17T17:42:57.000Z",
+          "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2308080376.jpg?w=1024",
+          "score": {
+            "total": 60,
+            "parts": {
+              "japan": 20,
+              "global": 20,
+              "timing": 5,
+              "certainty": 5,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "取締役会",
+              "meaning": "会社の大事な方針を決め、経営を監督する役員の集まり。"
+            },
+            {
+              "word": "公聴会",
+              "meaning": "議会などが、関係者を呼んで公開の場で話を聞く会。"
+            }
+          ]
+        },
+        {
+          "title": "仏ミストラル、中国に対抗する新AIモデル2つ",
+          "summary": [
+            "仏AI企業ミストラルが、小型で高性能なオープンウェイトのモデルを2つ公開した。",
+            "性能と効率で中国勢の競合モデルに匹敵するという。",
+            "中国が強いオープンなAIの分野で、主導権を狙う。"
+          ],
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+          "region": "海外",
+          "publishedAt": "2026-12-17T18:29:37.000Z",
+          "image": "https://techcrunch.com/wp-content/uploads/2026/03/GettyImages-2264771189.jpg?resize=1200,800",
+          "score": {
+            "total": 48,
+            "parts": {
+              "japan": 5,
+              "global": 20,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "オープンウェイト",
+              "meaning": "AIの中身の数値（重み）を公開し、誰でも使ったり改良したりできるようにしたモデル。"
+            },
+            {
+              "word": "ミストラル",
+              "meaning": "フランスのAI企業。公開型のAIモデルで知られる。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "markets",
+      "name": "株価・マーケット",
+      "items": [
+        {
+          "title": "日経平均、27年末に7万円台回復の予想",
+          "summary": [
+            "アセットマネジメントOneの石田氏は、日経平均が2027年末に7万円台を回復すると予想した。",
+            "株式市場の来年の見通しとして示された。",
+            "日経平均は足元で5万9000円台にある。"
+          ],
+          "source": "日本経済新聞",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE90NExmbDhVRENLNG5vcTNzT3g5bWc2Z25pY1d5TzdiZ1JKNHVHcVB3VmpKMXpTQjdGa2hJYWZYQk1sSkRtTWlDbWlETnI5bUpURDZLRlBibzNkeUtkWHFLZ2dvekJXYW1ldXR5cw?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-17T19:00:00.000Z",
+          "score": {
+            "total": 40,
+            "parts": {
+              "people": 15,
+              "money": 15,
+              "certainty": 2,
+              "outlook": 5,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "日経平均",
+              "meaning": "日本を代表する225社の株価をもとに計算する指数。日本の株式市場の代表的な目安。"
+            },
+            {
+              "word": "アセットマネジメントOne",
+              "meaning": "投資信託などで人から預かったお金を運用する日本の会社。"
+            }
+          ]
+        },
+        {
+          "title": "米ハイテク株、時価総額1.5兆ドル増",
+          "summary": [
+            "米国のハイテク株の時価総額が、1日で1.5兆ドル増えた。",
+            "エヌビディアの半導体が中国に直接流れた可能性は低いと、商務長官が述べた。",
+            "ナスダックは約4％上がり、AI関連株の上昇が相場を引っ張った。"
+          ],
+          "source": "NBC News",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQbV9nektHWDY0VnBWZWFVNEVhQ0VaVkhDVUJDQ2IzTlNfNzhCcVd3cHZUOEZIM0l6alNDZnkzbXlkOTZRemlwb0pVTUUwQU4wOWZjUENGNnhWcW5LY2hhZDIxdzBxalh4UEI4YUdfTUp6OThuM25pc2c5QU5nUkZBY3hXcHktNE42ek53QkJfXy1jaFp3RWI0bWdLdW5oTVh5by1PeklXWlQ3aHZnNk9wclVVelV1Y0kzYjh3dkFB?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-17T21:31:22.000Z",
+          "score": {
+            "total": 85,
+            "parts": {
+              "japan": 35,
+              "global": 20,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "時価総額",
+              "meaning": "株価に発行済みの株数をかけた金額。会社の値打ちを市場がどう見ているかの目安。"
+            },
+            {
+              "word": "ナスダック",
+              "meaning": "米国のハイテク企業が多く上場する株式市場。その株価指数を指すこともある。"
+            }
+          ]
+        },
+        {
+          "title": "エヌビディア株が約12％急騰",
+          "summary": [
+            "エヌビディアの株価が約12％上がった。",
+            "クラウド事業のビジネスモデルに関する報道がきっかけとなった。",
+            "AI関連株を買う動きが再び勢いづいている。"
+          ],
+          "source": "Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZkRwcE5LRWRpRkdPYm5WaTB1eFpzbm5VTWljV0x1N29heVVTcnBxdm5leXFqbDI0eThkSkVJWnpEdnVQb1hPOGhycEtFTV9hYU5EVUJOdWhQZnRFeUlPM3VJTmFzTkw3aDJRVF9ObFhEdlhpMXJ1MXlUbFhrSFNqZHNTSEZFVXNyMENmb0h2TUgyeFloMGF4VHB1M0ZWWmE3WFpOa1cycnZqaG9PWDRtdVN0NkNTdWJkZmxJZVBpb3hxZw?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-17T21:07:03.000Z",
+          "score": {
+            "total": 78,
+            "parts": {
+              "japan": 35,
+              "global": 20,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "エヌビディア",
+              "meaning": "AI向けの半導体で世界最大手の米国企業。"
+            },
+            {
+              "word": "クラウド",
+              "meaning": "インターネット経由で、コンピューターの計算能力や保存場所を借りて使う仕組み。"
+            }
+          ]
+        },
+        {
+          "title": "米銀大手、2027年のS&P500は約25％上昇と予想",
+          "summary": [
+            "米銀大手チェースは、2027年の株式市場の見通しを示した。",
+            "S&P500が年末までに約25％上がる可能性があるとしている。",
+            "その理由を解説している。"
+          ],
+          "source": "Chase Bank",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQOHFxMVN5eVZ0bDJVbGdiUlBlOTRTYnFoRExzTmZSdDcxUl80NEVXc05WZUpydkxndUJ6RXNocTNKMl9NNnlqWDZoTDJkcEY4S3BrQkEwOThhX1NyTGJqS0hoUW1vTVVVbEFGX0RCaHdFclExTzBCYl9tQnBpRUhONFF1eVhzMTUyZ284U25UZmVXMUVfaDlnRG1zbVd0eUlFT0dhQTlnc01nX3RDa0piWjFlZXpQT0lDV2pabkhkaw?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-17T18:11:23.000Z",
+          "score": {
+            "total": 37,
+            "parts": {
+              "japan": 20,
+              "global": 10,
+              "timing": 2,
+              "certainty": 2,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "S&P500",
+              "meaning": "米国の代表的な500社の株価をもとに計算する指数。米国株全体の目安。"
+            },
+            {
+              "word": "見通し",
+              "meaning": "これから先がどうなるかの予想。"
+            }
+          ]
+        }
+      ],
+      "comment": "17日の日経平均は前日比約1733円高（3.0％高）の5万9766円。米国はナスダックが4.1％高、ダウも1057ドル高。ドル円は161円台半ば。"
+    },
+    {
+      "id": "crime",
+      "name": "犯罪・事件",
+      "items": [
+        {
+          "title": "陸自の私的訓練で死亡、指導役5人を傷害容疑で逮捕",
+          "summary": [
+            "陸上自衛隊の隊員が私的な訓練で死亡した事件で、指導役の5人が傷害の疑いで逮捕された。",
+            "小泉防衛相は「最大の危機感」を示した。",
+            "遺族は、事件の真相を明らかにするよう求めている。"
+          ],
+          "source": "日テレNEWS NNN",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPY2J5S0hPZTdyX01sNTJzZWxHUU9XV1VDeHYxQjk2REVNRGs3MWxaS0Z4ODlvNUpUUF9lLVpzSVRPVV85Tm5wZTZIS1lzeXRzSmQ3U25SeHZUYWs5Y2dGNng3by16Q0tldWduNGJDRGJNMHd0dEwxOWFHcGlpaG11RG1NbW1tcXM?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-17T10:39:01.000Z",
+          "score": {
+            "total": 45,
+            "parts": {
+              "people": 15,
+              "money": 0,
+              "certainty": 10,
+              "outlook": 10,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "傷害",
+              "meaning": "人にけがをさせること。罪になる。"
+            },
+            {
+              "word": "陸上自衛隊",
+              "meaning": "日本の陸の防衛を担う組織。災害救助などにも出動する。"
+            }
+          ]
+        },
+        {
+          "title": "国際刑事裁判所、ベネズエラ高官2人の逮捕状を公開",
+          "summary": [
+            "国際刑事裁判所（ICC）は、ベネズエラ政府高官2人の逮捕状を公開した。",
+            "人権団体のアムネスティは、被害者が正義に一歩近づいたと評価している。",
+            "国際的な責任追及の動きとして注目される。"
+          ],
+          "source": "WSJ",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNWEVQVnVQNDdyRXhIUmM3cm56UDFhNlo2U3pmSVVsSUJqR3U4b253dUtCY1RtUzBrakdfNURCMGpjNjNlNS1WWFJzZ2Nnd0tLQWNHandYdXNVbUh2V2xUYjVfUW1kSlhzNm5XanFxT3pkRXJPRUV6SGo0bEpTeFVkRF82N0hEM3FldTJNRUlXZGhncU8ybE9hVzdHZTQ4NV85YzJxZDFSMV91WFphUVRpLWFrSndqTW9fcXdKa1dmVExtZnM?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-17T17:01:48.000Z",
+          "score": {
+            "total": 50,
+            "parts": {
+              "japan": 5,
+              "global": 20,
+              "timing": 5,
+              "certainty": 10,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "国際刑事裁判所",
+              "meaning": "戦争犯罪など重い罪を犯した個人を裁く国際的な裁判所。オランダにある。"
+            },
+            {
+              "word": "逮捕状",
+              "meaning": "裁判所が出す、容疑者を逮捕してよいという許可の書類。"
+            }
+          ]
+        },
+        {
+          "title": "米ワシントン州の殺人容疑者、ルイジアナ州で逮捕",
+          "summary": [
+            "米ワシントン州の殺人事件の容疑者が、ルイジアナ州レイクチャールズで逮捕された。",
+            "容疑者は州外に逃げ、この地域にいるとみられていた。",
+            "地元の保安官事務所が、ワシントン州の警察や連邦保安官局と協力した。"
+          ],
+          "source": "American Press",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQUXBwZk1fQTNQNTZHa0o1T3Q2dTI4ZDk4WTNFbTNTZ0l1eVRtaWVIcGp1TzNBRlR6YnpXNnd6RlFtQWVfR1dMdWd1aGhldDlSWE02RUxXRXBjSEFPNjBzNEwzRzh1dnVsUGQ2RXdscG9scVJPNFpIY0lLRVlZM0tHc0xFek16Zk9UdzJBMUVWenRRdw?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-17T21:41:52.000Z",
+          "score": {
+            "total": 31,
+            "parts": {
+              "japan": 5,
+              "global": 3,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "保安官事務所",
+              "meaning": "米国の郡などで、治安を守る役所。警察と似た仕事をする。"
+            },
+            {
+              "word": "連邦保安官局",
+              "meaning": "米国政府の機関で、逃げた容疑者の追跡などを担う。"
+            }
+          ]
+        },
+        {
+          "title": "米マサチューセッツ州の郡、子ども狙う犯罪で45人逮捕",
+          "summary": [
+            "米国のバークシャー郡で、子どもを狙う犯罪の捜査により45人が逮捕された。",
+            "子どもを対象にした犯罪を集中的に取り締まった捜査だった。",
+            "地元テレビ局が伝えた。"
+          ],
+          "source": "WRGB",
+          "url": "https://news.google.com/rss/articles/CBMikwNBVV95cUxQMjBFamVLYV9iUjNRV3dOZ2hBTC0wdi1GZ0RpRUJneTBhc2h2UXN2N2xyY3JxSlk1bzkzRWxVVjNULTI5d0FXNE9SM2tKOUNvdjRTOE9oUnFkWDNoSnBWVkpLTVYyZExfRGc4QVFvajFPVDN3bWRQNlVCNFp0cG51dGVMVjl0V01ZeXpEZHZQTXowOWJQaGxXTWNPWTkzSndXUDBFOHFPYm1OQ0FPNmpuX2ljU3diaHgtUEtjRlg2SUdlaGxNNzJqa3c5aTJIN2p6ekVKbGhqN1psbDhjVVgxdjhwXzdCTjNqcGxNNllyOFZNdmFCd1VVSDFLNWcya2w3cDM0X1RnLUlsRl8yLXZfR0MyN0VjVUFzc1RxbDN4SzVEUmM2NHp3WHloMUxKUXhtWWduWVZxWjUwUHloNW9jZ0JwTUcwNVdwbnduNmEtY1dabVNrUjNZb2pFclpweWR5ZUFNWlpuaWhGS2VQLUdIMDU3RFBTb1NPRl9oRzVHWjd1OXEyQTJHMkhpMk5iVGlSVU1N?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-17T18:06:55.000Z",
+          "score": {
+            "total": 31,
+            "parts": {
+              "japan": 5,
+              "global": 3,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "郡",
+              "meaning": "米国の州の中を分けた行政の区域。"
+            },
+            {
+              "word": "捜査",
+              "meaning": "犯罪の疑いについて、警察などが調べること。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
