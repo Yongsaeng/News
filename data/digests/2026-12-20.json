@@ -1,0 +1,1515 @@
+{
+  "date": "2026-12-20",
+  "generatedAt": "2026-12-19T22:02:49.000Z",
+  "headline": [
+    "EVなどの自動車税を28年から重さで課税へ。介護報酬は実質5％台の引き上げで調整。",
+    "米商務省が日本企業3社を輸出規制の対象に。トランプ氏はFRBに大幅な利下げを要求。",
+    "ノジマで会員情報が最大1848万件漏えい。20日は関東で積雪の恐れ、路面凍結に注意。"
+  ],
+  "markets": [
+    {
+      "symbol": "^N225",
+      "name": "日経平均",
+      "price": 60482.35,
+      "change": 716.3890624999985,
+      "changePercent": 1.19865731473666
+    },
+    {
+      "symbol": "^GSPC",
+      "name": "S&P 500",
+      "price": 7301.33,
+      "change": 104.72990234374993,
+      "changePercent": 1.4552691676984775
+    },
+    {
+      "symbol": "^IXIC",
+      "name": "NASDAQ",
+      "price": 24888.18,
+      "change": 468.0003125000003,
+      "changePercent": 1.9164490945148795
+    },
+    {
+      "symbol": "^DJI",
+      "name": "NYダウ",
+      "price": 49574.63,
+      "change": 600.8409374999974,
+      "changePercent": 1.2268622644925604
+    },
+    {
+      "symbol": "JPY=X",
+      "name": "ドル円",
+      "price": 161.779,
+      "change": -0.36499719238281614,
+      "changePercent": -0.22510681783041853
+    }
+  ],
+  "categories": [
+    {
+      "id": "economy",
+      "name": "経済",
+      "items": [
+        {
+          "title": "EVなどの自動車税、28年から「重さ」で課税へ",
+          "summary": [
+            "自動車税の決め方が、2028年に排気量から車の重さに変わる見通しだ。",
+            "EVやハイブリッド車が対象で、読売新聞は最大で年8万7800円と報じた。",
+            "電動車の普及で地方の税収が減るためで、購入補助は縮小して再開する。"
+          ],
+          "source": "ベストカーWeb",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9TSmw5ZThuLUlGNVpPU2RjUHBocVphU3E5MExFZndHaGdFd0Rwb0U4WDl5Q2Rsb1RjRlRrN1VzLUZadGdMOG9tZ0Q1SFVLLVl2b0lBd3R3?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-19T11:00:00.000Z",
+          "insight": {
+            "angle": "影響を受ける人",
+            "what": "車にかかる自動車税の決め方を、エンジンの大きさ（排気量）から車の重さに切り替える方針が示された。EVやハイブリッド車などの電動車が新しい課税の対象になる見通しだ。",
+            "why": "EVにはエンジンがないため、排気量で決める今の仕組みでは税金がほとんどかからない。電動車が増えるほど、道路の整備などに使う地方の税収が減ってしまう。そこで、重い車ほど道路への負担が大きいという考え方で、重さを基準にする方向になった。電池を積むEVは重くなりやすいため、負担が増える可能性がある。",
+            "points": [
+              {
+                "label": "EV・HVの持ち主",
+                "text": "重い車ほど税金が高くなるため、これまでより毎年の負担が増える可能性がある。",
+                "level": "大",
+                "when": "数年後"
+              },
+              {
+                "label": "車の購入を考える人",
+                "text": "購入補助が縮小されるため、EVを買うときの実質的な値段が上がるおそれがある。",
+                "level": "中",
+                "when": "数カ月後"
+              },
+              {
+                "label": "自動車メーカー",
+                "text": "税の負担が電動車の売れ行きに影響し、商品づくりの方針が変わる可能性がある。",
+                "level": "中",
+                "when": "数年後"
+              }
+            ],
+            "watch": "新しい税額の具体的な表と、2028年の開始に向けた法律の改正"
+          },
+          "score": {
+            "total": 85,
+            "parts": {
+              "people": 30,
+              "money": 30,
+              "certainty": 5,
+              "outlook": 10,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "自動車税",
+              "meaning": "車を持っている人が毎年都道府県に納める税金。これまではエンジンの大きさ（排気量）で金額が決まっていた。"
+            },
+            {
+              "word": "排気量",
+              "meaning": "エンジンが一度に吸い込める空気と燃料の量。大きいほど力が強く、税金も高くなる仕組みだった。"
+            },
+            {
+              "word": "EV",
+              "meaning": "電気自動車のこと。ガソリンを使わず、電池にためた電気でモーターを回して走る。"
+            },
+            {
+              "word": "地方の税収",
+              "meaning": "都道府県や市町村に入る税金のこと。道路の整備や学校、福祉などに使われる。"
+            }
+          ]
+        },
+        {
+          "title": "介護報酬、実質5％台の引き上げで調整",
+          "summary": [
+            "厚生労働省は来年度の介護報酬改定で、公費を入れて実質5％台の引き上げで調整している。",
+            "実現すれば過去最高の引き上げ幅になる。",
+            "介護職の賃金格差は8万円超とされ、処遇改善と保険料負担増の板挟みが課題だ。"
+          ],
+          "source": "Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9ydEdPUkszV0tlSzg1NVhNcmRYVzdwMWVHTXEtN1FjZ3NxSXZLeWVZOTROdHh6WjZXTFhFc2dpRHBqdm0tb0hoOUhrdUw1Z2NDOExWaERXamxRa2lfY1l5elJuSlA2Q3MxUnR1V29RMUdZbFpaMDFlZlUxS3o0cW8?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-19T00:33:23.000Z",
+          "insight": {
+            "angle": "影響を受ける人",
+            "what": "介護サービスの料金にあたる介護報酬を、来年度に実質5％台引き上げる方向で国が調整している。国の税金なども入れて上げ幅を確保し、過去最高の引き上げになる見込みだ。",
+            "why": "介護の現場では人手不足が続き、ほかの仕事との給料の差（記事では8万円超）が働き手が集まらない原因とされている。介護報酬が上がれば事業所の収入が増え、介護職の給料を上げやすくなる。ただ介護報酬は保険料と利用者の負担でもまかなわれるため、上げるほど国民の負担が増えるという板挟みがある。",
+            "points": [
+              {
+                "label": "介護職員",
+                "text": "事業所の収入が増えることで、給料が上がる可能性がある。",
+                "level": "大",
+                "when": "数カ月後"
+              },
+              {
+                "label": "介護サービスの利用者",
+                "text": "料金が上がり、自己負担分が増えるおそれがある。",
+                "level": "中",
+                "when": "数カ月後"
+              },
+              {
+                "label": "40歳以上の会社員",
+                "text": "介護保険料が上がり、手取りが少し減る可能性がある。",
+                "level": "中",
+                "when": "数カ月後"
+              }
+            ],
+            "watch": "年末の予算案での正式な改定率と、保険料への影響"
+          },
+          "score": {
+            "total": 85,
+            "parts": {
+              "people": 30,
+              "money": 30,
+              "certainty": 5,
+              "outlook": 10,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "介護報酬",
+              "meaning": "介護サービスを提供した事業所に支払われる料金。国が3年ごとに見直し、介護職の給料の元にもなる。"
+            },
+            {
+              "word": "公費",
+              "meaning": "国や自治体が出すお金のこと。もとは税金なので、国民全体で負担していることになる。"
+            },
+            {
+              "word": "処遇改善",
+              "meaning": "働く人の給料や働く環境をよくすること。介護職は他の仕事より給料が低いことが課題になっている。"
+            }
+          ]
+        },
+        {
+          "title": "政策金利1.5％へ、住宅ローンの返済はどう変わる",
+          "summary": [
+            "12月21日から政策金利が1.5％程度になり、住宅ローンへの影響に注目が集まる。",
+            "変動金利で3000万円を借りた場合、0.5％上がると毎月の返済額が増える。",
+            "メガ銀は「ようやくまともな値付けに」とし、識者は冷静な判断を求める。"
+          ],
+          "source": "Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOaFZxYTJJZXd4ZWlYc0VOeEZpQl80Qnk2QU4ySlNzNTkxS0M1QWhnZXI5R3ZvSGNvZVNIV2FJN19ja01XalZXNEJmeE9SeGpDZzRTeE9OZGIwTjJ6UzZtVFhOOFdseWdxLUV3Nkd1UGttNVZkRFpwV1NTb2JxTHcyR2JGX1JnTnFG?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-19T09:01:00.000Z",
+          "insight": {
+            "angle": "影響を受ける人",
+            "what": "日銀の利上げで、12月21日から政策金利が1.5％程度になる。変動金利で住宅ローンを借りている人の返済が、どれくらい増えるかが話題になっている。",
+            "why": "政策金利が上がると、銀行がお金を集めるコストが上がり、住宅ローンの金利にも上乗せされる。変動金利は世の中の金利に合わせて見直されるため、借りている人の返済額が後から増える。長く低い金利が続いてきたため、大手銀行は今の動きを「ようやくまともな値付け」と見ている。",
+            "points": [
+              {
+                "label": "変動金利で借りている人",
+                "text": "金利の見直しで毎月の返済額が増える可能性がある。家計の見直しが必要になりそう。",
+                "level": "大",
+                "when": "数カ月後"
+              },
+              {
+                "label": "家を買おうとしている人",
+                "text": "借りられる金額や返済計画が変わり、購入の判断が難しくなるおそれがある。",
+                "level": "中",
+                "when": "すぐ"
+              }
+            ],
+            "watch": "各銀行の住宅ローン金利の見直し時期と上げ幅"
+          },
+          "score": {
+            "total": 55,
+            "parts": {
+              "people": 30,
+              "money": 30,
+              "certainty": 10,
+              "outlook": 5,
+              "coverage": 10
+            },
+            "penalty": -30
+          },
+          "terms": [
+            {
+              "word": "政策金利",
+              "meaning": "日銀が決める基準の金利。これが上がると、預金やローンなど世の中の金利も上がりやすくなる。"
+            },
+            {
+              "word": "変動金利",
+              "meaning": "住宅ローンなどで、世の中の金利に合わせて途中で利率が見直されるタイプの金利。"
+            },
+            {
+              "word": "メガ銀",
+              "meaning": "三菱UFJ、三井住友、みずほの3つの大手銀行グループのこと。"
+            }
+          ]
+        },
+        {
+          "title": "米の禁輸リストに日本企業3社、ユビタスは社内調査へ",
+          "summary": [
+            "米商務省が、先端半導体の流出に関わったとして日本企業3社を輸出規制の対象にした。",
+            "AI開発用の半導体を横流ししたと指摘されている。",
+            "対象のユビタスは「重く受け止める」とし、社内調査に乗り出した。"
+          ],
+          "source": "日本経済新聞",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5mSWh1aXhuemhBLWZnVmxIbk5kWFJJTF9ZbjhsSXVtejBTdXJMUFVsYVNzUmN0ZXFHOGtqRE53UGhXNmo2RTVhd1p3MDlUM2JMaU5XVTV0bnRWNDFnNEV1d2cyT3NjbkFUTEhkSA?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-19T11:45:12.000Z",
+          "insight": {
+            "angle": "日本への影響",
+            "what": "アメリカ政府が、先端半導体を本来渡ってはいけない先へ流したとして、日本の会社3社を輸出規制の対象に加えた。名指しされたユビタスは社内調査を始めた。",
+            "why": "アメリカはAI開発に使う高性能な半導体が中国などに渡らないよう、輸出を厳しく管理している。第三国の会社を経由して流れる「横流し」も取り締まりの対象で、関わったと判断された会社は、アメリカ製の技術や製品を買いにくくなる。今回は日本企業が名指しされた点が大きい。",
+            "points": [
+              {
+                "label": "日本の半導体関連企業",
+                "text": "取引先の確認が一段と厳しくなり、手続きの負担が増える可能性がある。",
+                "level": "中",
+                "when": "すぐ"
+              },
+              {
+                "label": "日本の外交",
+                "text": "日米の経済安全保障の協力のあり方が問われる可能性がある。",
+                "level": "中",
+                "when": "数カ月後"
+              },
+              {
+                "label": "対象企業の取引先",
+                "text": "規制対象の会社との取引を見直す動きが出るおそれがある。",
+                "level": "小",
+                "when": "すぐ"
+              }
+            ],
+            "watch": "各社の社内調査の結果と、日本政府の対応"
+          },
+          "score": {
+            "total": 90,
+            "parts": {
+              "japan": 50,
+              "global": 10,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "米商務省",
+              "meaning": "アメリカの政府機関で、貿易や産業を担当する。輸出してよい相手を決める規制も行う。"
+            },
+            {
+              "word": "輸出規制",
+              "meaning": "特定の国や会社に、決められた製品や技術を売ることを制限するルール。"
+            },
+            {
+              "word": "先端半導体",
+              "meaning": "AIなどに使う、最新の技術でつくられた高性能な半導体（電子部品の頭脳）。"
+            }
+          ]
+        },
+        {
+          "title": "トランプ氏、FRBに「世界一低い金利」を要求",
+          "summary": [
+            "トランプ米大統領がFRBに利下げを求め、「世界一低い金利にすべき」と述べた。",
+            "FRBのクック理事について、解任したいとの考えにも再び触れた。",
+            "FRBへの影響力を強める狙いがあるとみられる。"
+          ],
+          "source": "Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA5d3pmYnJvNHZzaEp4QUJLUENFbHJmMUVDSzBSbDN4ODRMSUhlMXNoSzEwNWJhYUIwTl9ETTNZRlIwNXU1QXNBejBLUkIzd3hPX05mRG92aFJNMnh2dmRRSmdOTWpLQWFLaUYzdjBNTmxwN01EMFRRQnBTVU1MYkU?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-19T03:39:44.000Z",
+          "insight": {
+            "angle": "日本への影響",
+            "what": "トランプ大統領が、アメリカの中央銀行にあたるFRBに金利を大きく下げるよう求めた。FRBの理事を辞めさせたいとの考えも改めて示した。",
+            "why": "中央銀行は政治の圧力を受けずに金利を決めるのが原則とされ、大統領がここまで口を出すのは異例だ。大統領は金利を下げて景気を押し上げたい考えとみられる。理事の入れ替えでFRB内の考え方を自分寄りにしようとしている可能性がある。",
+            "points": [
+              {
+                "label": "円相場",
+                "text": "アメリカの金利が下がれば日米の金利差が縮み、円高に動く可能性がある。",
+                "level": "中",
+                "when": "数カ月後"
+              },
+              {
+                "label": "日本の株価",
+                "text": "FRBの独立性への不安が広がると、市場が不安定になるおそれがある。",
+                "level": "中",
+                "when": "すぐ"
+              },
+              {
+                "label": "輸出企業",
+                "text": "円高に振れれば、海外での売り上げを円に直したときの利益が減る可能性がある。",
+                "level": "小",
+                "when": "数カ月後"
+              }
+            ],
+            "watch": "FRBの次回の金利判断と、クック理事の処遇"
+          },
+          "score": {
+            "total": 72,
+            "parts": {
+              "japan": 35,
+              "global": 20,
+              "timing": 5,
+              "certainty": 2,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "FRB",
+              "meaning": "アメリカの中央銀行にあたる組織。金利を決めて、物価や景気を調整する。"
+            },
+            {
+              "word": "利下げ",
+              "meaning": "金利を下げること。お金を借りやすくなり景気を支えるが、物価が上がりやすくなる面もある。"
+            },
+            {
+              "word": "理事",
+              "meaning": "FRBで金利などを決める幹部。大統領が指名し、議会の承認を受けて就任する。"
+            }
+          ]
+        },
+        {
+          "title": "AI株は一服か崩壊か、4.5兆ドルを巡る議論",
+          "summary": [
+            "AI関連株の先行きを巡り、市場で4.5兆ドル規模の議論が起きている。",
+            "大きく下げたAI株を「絶好の買い場」とするアナリストもいる。",
+            "AI株の売りは行き過ぎだと見る市場の専門家も出ている。"
+          ],
+          "source": "Bloomberg.com",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZUpmRS1SSkcyQ3lZcVd5T3NULTZ3ZkVYM0FlTV9vSGxVWjdEeWF5N2k1OHRCRHhwekJjOG1vb0dIckRSQUpjbEIzQ0RXY0pzTnNxemF5Nl9tRDl6SnprcW5qLWNQLUdHNXJ6Nmtyek9kZzRGdHBVVnFkanNza0gzT3p5VGs5Q2tRYk83Mi1XZHFVRGliMWM4a25JbVZTRy13VkJqalZaT3VIRGd1dUtF?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-19T14:00:00.000Z",
+          "insight": {
+            "angle": "日本への影響",
+            "what": "AI関連の株が大きく値下がりした後、これが一時的な休みなのか、ブームの終わりなのかを巡って議論が起きている。一方で「売られすぎ」との見方も出ている。",
+            "why": "AIへの期待からこの数年、関連する会社の株価は大きく上がってきた。その分、期待どおりに利益が出ないのではという不安が出ると、一気に売られやすい。どちらの見方が正しいかで、市場全体のお金の流れが大きく変わる可能性がある。",
+            "points": [
+              {
+                "label": "日本の株価",
+                "text": "日本の半導体関連株もAI株の動きに連動しやすく、上下に振れる可能性がある。",
+                "level": "中",
+                "when": "すぐ"
+              },
+              {
+                "label": "投資信託を持つ人",
+                "text": "米国株中心の投資信託の値動きが大きくなるおそれがある。",
+                "level": "中",
+                "when": "すぐ"
+              }
+            ],
+            "watch": "年明けのAI関連企業の決算と、データセンター投資の計画"
+          },
+          "score": {
+            "total": 57,
+            "parts": {
+              "japan": 20,
+              "global": 20,
+              "timing": 5,
+              "certainty": 2,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "AI関連株",
+              "meaning": "AIの開発や、AIに使う半導体・データセンターなどを手がける会社の株。"
+            },
+            {
+              "word": "アナリスト",
+              "meaning": "会社や市場を調べて、株価の見通しなどを分析・発表する専門家。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "politics",
+      "name": "政治",
+      "items": [
+        {
+          "title": "27年度の防衛省予算案、全容が判明",
+          "summary": [
+            "2027年度の防衛省予算案の全容が明らかになった。",
+            "政府がまとめる来年度予算案の一部として示された。",
+            "新たな安保3文書の閣議決定に続く動きとなる。"
+          ],
+          "source": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/pickup/6606877?source=rss",
+          "region": "国内",
+          "publishedAt": "2026-12-19T14:16:45.000Z",
+          "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/12/19/2dda61b52f0e3c5641038f2098fd50b0307317d732bb3aa25b6e30feb92a054b.jpg",
+          "insight": {
+            "angle": "影響を受ける人",
+            "what": "2027年度に防衛省が使うお金の計画（予算案）の全体像が明らかになった。今後、政府全体の予算案に組み込まれ、国会で審議される。",
+            "why": "政府は防衛力を強める方針を掲げ、防衛費を増やしてきた。直前には安全保障の基本方針である安保3文書も新しくなったばかりで、その方針を実際のお金の使い道に落とし込むのが予算案だ。防衛費が増えるほど、その財源をどう確保するかが課題になる。",
+            "points": [
+              {
+                "label": "納税者全体",
+                "text": "防衛費の財源として、増税や他の予算の削減が議論になる可能性がある。",
+                "level": "中",
+                "when": "数年後"
+              },
+              {
+                "label": "防衛関連の企業",
+                "text": "装備の調達が増えれば、受注が増える可能性がある。",
+                "level": "中",
+                "when": "数カ月後"
+              },
+              {
+                "label": "自衛隊員",
+                "text": "待遇改善の予算が入れば、給料や働く環境が変わる可能性がある。",
+                "level": "小",
+                "when": "数カ月後"
+              }
+            ],
+            "watch": "政府予算案の閣議決定と、防衛費の財源を巡る議論"
+          },
+          "score": {
+            "total": 73,
+            "parts": {
+              "people": 40,
+              "money": 15,
+              "certainty": 5,
+              "outlook": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "予算案",
+              "meaning": "国が来年度にどんなことにいくらお金を使うかの計画。国会で認められて正式に決まる。"
+            },
+            {
+              "word": "防衛省",
+              "meaning": "自衛隊を管理し、日本を守るための政策を担当する国の役所。"
+            },
+            {
+              "word": "安保3文書",
+              "meaning": "日本の安全保障（国を守ること）の基本方針や防衛力の整備計画をまとめた3つの文書。"
+            }
+          ]
+        },
+        {
+          "title": "「家族じまい」の相談、年末に増える理由",
+          "summary": [
+            "家族との関係を整理する「家族じまい」の相談が、年末に増えている。",
+            "年末になぜ相談が増えるのか、その理由が注目されている。",
+            "家族のあり方の変化を映す話題となっている。"
+          ],
+          "source": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/pickup/6606858?source=rss",
+          "region": "国内",
+          "publishedAt": "2026-12-19T11:51:49.000Z",
+          "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/12/19/019087a0d438f455c01a4c42747fb71549d7e328043d2cf7e156d11ba0f3de54.jpg",
+          "insight": {
+            "angle": "影響を受ける人",
+            "what": "家族との関係を見直したり、距離を置いたりする「家族じまい」についての相談が、年末にかけて増えているという。",
+            "why": "年末年始は帰省などで家族と顔を合わせる機会が増え、関係の悩みが表に出やすい時期とされる。高齢の親の介護や相続など、家族の問題と向き合うきっかけにもなりやすい。家族の形が多様になり、無理に関係を続けないという考え方も広がっているとみられる。",
+            "points": [
+              {
+                "label": "離れて暮らす親子",
+                "text": "帰省をきっかけに、介護やお金の負担の分け方を話し合う必要が出る可能性がある。",
+                "level": "小",
+                "when": "すぐ"
+              },
+              {
+                "label": "高齢の一人暮らし",
+                "text": "家族の支えが得にくくなり、行政や民間のサービスに頼る場面が増えるおそれがある。",
+                "level": "中",
+                "when": "数年後"
+              }
+            ],
+            "watch": "相談窓口の利用の広がりと、身寄りのない人を支える制度づくり"
+          },
+          "score": {
+            "total": 40,
+            "parts": {
+              "people": 15,
+              "money": 15,
+              "certainty": 2,
+              "outlook": 5,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "家族じまい",
+              "meaning": "親やきょうだいなどとの関係を見直し、距離を置いたり縁を整理したりすること。"
+            }
+          ]
+        },
+        {
+          "title": "20日は関東で積雪の恐れ、路面凍結に注意",
+          "summary": [
+            "20日は関東で雪が積もる恐れがある。",
+            "午後からは関東の山沿いで大雪になる恐れも出ている。",
+            "路面凍結に注意が必要だ。"
+          ],
+          "source": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/pickup/6606879?source=rss",
+          "region": "国内",
+          "publishedAt": "2026-12-19T14:33:04.000Z",
+          "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/12/19/638539b64228c78d7b400bee5b55047f06351c76636da1b172c66184106bd2a1.jpg",
+          "insight": {
+            "angle": "影響を受ける人",
+            "what": "20日は関東地方で雪が積もる恐れがあり、道路の凍結への注意が呼びかけられている。",
+            "why": "冬型の気圧配置などで冷たい空気が流れ込むと、関東でも雪になることがある。関東は雪に慣れていない人や車が多く、少しの積雪でも交通の混乱や転倒によるけがが起きやすい。",
+            "points": [
+              {
+                "label": "車を運転する人",
+                "text": "スリップ事故の恐れがあり、冬用タイヤがない車は運転を控える必要がある。",
+                "level": "中",
+                "when": "すぐ"
+              },
+              {
+                "label": "鉄道を使う人",
+                "text": "遅れや運休が出て、移動に時間がかかる可能性がある。",
+                "level": "小",
+                "when": "すぐ"
+              }
+            ],
+            "watch": "気象庁の大雪情報と、21日朝の路面の状況"
+          },
+          "score": {
+            "total": 38,
+            "parts": {
+              "people": 30,
+              "money": 0,
+              "certainty": 5,
+              "outlook": 0,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "路面凍結",
+              "meaning": "道路の表面が凍ること。車がスリップしたり、歩く人が転んだりしやすくなる。"
+            },
+            {
+              "word": "山沿い",
+              "meaning": "山に近い地域のこと。平野部より気温が低く、雪が多くなりやすい。"
+            }
+          ]
+        },
+        {
+          "title": "トランプ氏、来年の米朝首脳会談に意欲",
+          "summary": [
+            "トランプ米大統領が、来年に北朝鮮との首脳会談を行うことに意欲を示した。",
+            "米朝首脳会談が再び開かれるかが焦点になる。",
+            "実現の時期や形はまだ決まっていない。"
+          ],
+          "source": "Yahoo!ニュース 国際",
+          "url": "https://news.yahoo.co.jp/pickup/6606783?source=rss",
+          "region": "海外",
+          "publishedAt": "2026-12-19T01:38:56.000Z",
+          "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/12/19/3d482fcc322f65810cd26ae5a33ae9e008a6268025130102b736041d2dfe2866.jpg",
+          "insight": {
+            "angle": "日本への影響",
+            "what": "トランプ大統領が、来年北朝鮮のトップと会談したいという考えを示した。まだ正式な予定ではなく、意欲を示した段階だ。",
+            "why": "北朝鮮は核兵器やミサイルの開発を続けており、アメリカは話し合いでこれを止めさせたい考えとみられる。トランプ氏は以前の任期中にも北朝鮮のトップと会談した経緯がある。日本にとっては、ミサイルの脅威や拉致問題がどう扱われるかが大きな関心事になる。",
+            "points": [
+              {
+                "label": "安全保障",
+                "text": "会談で緊張が和らげば、ミサイル発射が減る可能性がある。逆に日本の頭越しの合意への懸念もある。",
+                "level": "中",
+                "when": "数カ月後"
+              },
+              {
+                "label": "日本の外交",
+                "text": "拉致問題を会談の議題に入れてもらえるよう、アメリカへの働きかけが焦点になりそう。",
+                "level": "中",
+                "when": "数カ月後"
+              }
+            ],
+            "watch": "北朝鮮側の反応と、会談の日程が具体化するかどうか"
+          },
+          "score": {
+            "total": 65,
+            "parts": {
+              "japan": 35,
+              "global": 20,
+              "timing": 5,
+              "certainty": 2,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "米朝首脳会談",
+              "meaning": "アメリカと北朝鮮のトップが直接会って話し合う会談。"
+            },
+            {
+              "word": "北朝鮮",
+              "meaning": "朝鮮半島の北側にある国。核兵器やミサイルの開発を続け、日本の安全にも関わる。"
+            }
+          ]
+        },
+        {
+          "title": "ルーマニア、ロシアが自国海域で貨物船3隻攻撃と非難",
+          "summary": [
+            "ルーマニアが、ロシアが自国の海域で貨物船3隻を攻撃したと非難した。",
+            "ルーマニアはNATOの加盟国だ。",
+            "ウクライナを支える国々へのロシアの動きに、欧州で懸念が強まっている。"
+          ],
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+          "region": "海外",
+          "publishedAt": "2026-12-19T17:22:40.000Z",
+          "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/0da7/live/b6d4dbf0-fbbd-11f1-9370-d5018922a27d.jpg",
+          "insight": {
+            "angle": "日本への影響",
+            "what": "ルーマニアが、自国の海でロシアが貨物船3隻を攻撃したと非難した。ルーマニアはNATOの加盟国で、ロシアは否定や反論をする可能性もある。",
+            "why": "ロシアはウクライナと戦争を続けており、ウクライナを支援する欧州の国々との対立が深まっている。NATOの加盟国が攻撃されたとなれば、同盟全体で対応するかどうかが問題になり、緊張が一段と高まるおそれがある。",
+            "points": [
+              {
+                "label": "エネルギー・物価",
+                "text": "黒海周辺の緊張が高まれば、穀物や燃料の価格が上がるおそれがある。",
+                "level": "小",
+                "when": "数カ月後"
+              },
+              {
+                "label": "日本の外交",
+                "text": "ロシアへの対応を巡り、欧米との足並みをそろえる判断を迫られる可能性がある。",
+                "level": "小",
+                "when": "数カ月後"
+              }
+            ],
+            "watch": "NATOの対応と、ロシア側の説明"
+          },
+          "score": {
+            "total": 55,
+            "parts": {
+              "japan": 20,
+              "global": 20,
+              "timing": 10,
+              "certainty": 2,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "NATO",
+              "meaning": "北大西洋条約機構。アメリカや欧州の国々が、互いに守り合うことを約束した軍事同盟。"
+            },
+            {
+              "word": "海域",
+              "meaning": "国が管理する海の範囲のこと。"
+            }
+          ]
+        },
+        {
+          "title": "ゼレンスキー氏、一時停戦は「良い機会」",
+          "summary": [
+            "ウクライナのゼレンスキー大統領が、一時停戦について「良い機会」と述べた。",
+            "ロシアとの戦闘を一時的に止める案への前向きな姿勢を示した形だ。",
+            "停戦が実際に実現するかが焦点になる。"
+          ],
+          "source": "Yahoo!ニュース 国際",
+          "url": "https://news.yahoo.co.jp/pickup/6606855?source=rss",
+          "region": "海外",
+          "publishedAt": "2026-12-19T11:13:13.000Z",
+          "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/12/19/a2c8257148180ef43c39404f74a20df8721139da399794f176ce458f9ff65e72.jpg",
+          "insight": {
+            "angle": "日本への影響",
+            "what": "ウクライナの大統領が、ロシアとの戦いを一時的に止めることについて「良い機会」と前向きな考えを示した。",
+            "why": "ロシアとウクライナの戦争は長く続き、双方に大きな被害が出ている。一時的な停戦は、本格的な和平交渉に向けた第一歩になることがある。ただ、どちらかが約束を守らなければすぐに崩れるため、実現と継続の両方が課題になる。",
+            "points": [
+              {
+                "label": "エネルギー・物価",
+                "text": "戦闘が収まれば、燃料や穀物の価格が落ち着く可能性がある。",
+                "level": "小",
+                "when": "数カ月後"
+              },
+              {
+                "label": "日本の外交",
+                "text": "日本は追加支援を決めたばかりで、停戦後の復興支援の役割が問われる可能性がある。",
+                "level": "小",
+                "when": "数年後"
+              }
+            ],
+            "watch": "停戦の期間や条件が具体的に決まるかどうか"
+          },
+          "score": {
+            "total": 55,
+            "parts": {
+              "japan": 20,
+              "global": 20,
+              "timing": 10,
+              "certainty": 2,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "一時停戦",
+              "meaning": "戦っている国どうしが、決めた期間だけ戦闘を止めること。"
+            },
+            {
+              "word": "ゼレンスキー大統領",
+              "meaning": "ウクライナの大統領。ロシアの侵攻に対して国を率いて戦っている。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "name": "テクノロジー",
+      "items": [
+        {
+          "title": "ノジマ、会員情報が最大1848万件漏えい",
+          "summary": [
+            "ノジマで、モバイル会員のメールアドレスなどが最大1848万件漏えいした。",
+            "社内のデータ分析用システムに不正アクセスがあった。",
+            "生年月日や性別、郵便番号、町域レベルの住所なども含まれる。"
+          ],
+          "source": "ITmedia",
+          "url": "https://www.itmedia.co.jp/news/article/2612/19/2000004205/",
+          "region": "国内",
+          "publishedAt": "2026-12-19T08:02:16.000Z",
+          "image": "https://www.itmedia.co.jp/news/article/ogp/2612/19/2000004205/10015334/2048",
+          "score": {
+            "total": 70,
+            "parts": {
+              "people": 30,
+              "money": 15,
+              "certainty": 10,
+              "outlook": 5,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "不正アクセス",
+              "meaning": "許可なく他人のシステムに入り込むこと。情報を盗んだり壊したりする目的で行われる。"
+            },
+            {
+              "word": "データ分析用システム",
+              "meaning": "会員の情報などを集めて、販売の傾向などを調べるための社内のしくみ。"
+            },
+            {
+              "word": "町域",
+              "meaning": "住所のうち、番地より手前の「○○町」などの地域名までの部分。"
+            }
+          ]
+        },
+        {
+          "title": "ドンキの電子マネー「majica」で約75万件漏えい",
+          "summary": [
+            "ドン・キホーテの電子マネー「majica」に不正アクセスがあった。",
+            "氏名や電話番号など、顧客情報約75万件が漏えいした。",
+            "銀行口座番号582件、クレジットカード番号547件、パスポート番号169件も含まれる。"
+          ],
+          "source": "ITmedia",
+          "url": "https://www.itmedia.co.jp/news/article/2612/19/2000004204/",
+          "region": "国内",
+          "publishedAt": "2026-12-19T07:41:45.000Z",
+          "image": "https://www.itmedia.co.jp/news/article/ogp/2612/19/2000004204/10015331/2048",
+          "score": {
+            "total": 48,
+            "parts": {
+              "people": 15,
+              "money": 15,
+              "certainty": 10,
+              "outlook": 5,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "電子マネー",
+              "meaning": "現金の代わりにカードやスマホで支払えるお金。前もってお金を入れて使うものが多い。"
+            },
+            {
+              "word": "不正アクセス",
+              "meaning": "許可なく他人のシステムに入り込むこと。情報を盗んだり壊したりする目的で行われる。"
+            }
+          ]
+        },
+        {
+          "title": "えきねっとに不正アクセス、1万3336人分漏えい",
+          "summary": [
+            "JR東日本の予約サイト「えきねっと」に不正アクセスがあった。",
+            "「JRE ID」の1万3336人分の情報が漏えいし、ロッカー予約サイトでも1694人分が漏れた。",
+            "一時ログインを止めたが、18日中にJRE IDでのログインを再開した。"
+          ],
+          "source": "ITmedia",
+          "url": "https://www.itmedia.co.jp/news/article/2612/19/2000004203/",
+          "region": "国内",
+          "publishedAt": "2026-12-19T06:58:06.000Z",
+          "image": "https://www.itmedia.co.jp/news/article/ogp/2612/19/2000004203/10015325/2048",
+          "score": {
+            "total": 48,
+            "parts": {
+              "people": 15,
+              "money": 15,
+              "certainty": 10,
+              "outlook": 5,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "JRE ID",
+              "meaning": "JR東日本のさまざまなネットサービスを、ひとつのIDで使えるようにする共通のアカウント。"
+            },
+            {
+              "word": "ログイン",
+              "meaning": "IDとパスワードなどで本人であることを確認し、サービスを使える状態にすること。"
+            }
+          ]
+        },
+        {
+          "title": "1Password、不正アクセスの原因は偽の採用面接",
+          "summary": [
+            "パスワード管理の「1Password」を手がける会社が、11月の不正アクセスの調査結果を公表した。",
+            "LinkedInでの偽の採用面接が発端で、一部顧客の氏名やメールアドレスが流出した。",
+            "暗号化された保管庫やパスワードへの影響はないとしている。"
+          ],
+          "source": "ITmedia",
+          "url": "https://www.itmedia.co.jp/news/article/2612/19/2000004207/",
+          "region": "海外",
+          "publishedAt": "2026-12-19T09:56:09.000Z",
+          "image": "https://www.itmedia.co.jp/news/article/ogp/2612/19/2000004207/10015345/2048",
+          "score": {
+            "total": 53,
+            "parts": {
+              "japan": 20,
+              "global": 10,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "パスワード管理",
+              "meaning": "たくさんのパスワードをまとめて安全に保管し、ログイン時に自動で入力してくれるサービス。"
+            },
+            {
+              "word": "LinkedIn",
+              "meaning": "仕事用のSNS。経歴を公開して、転職や人脈づくりに使われる。"
+            },
+            {
+              "word": "保管庫",
+              "meaning": "1Passwordでパスワードなどをしまっておく場所。暗号化され、本人しか開けない仕組み。"
+            }
+          ]
+        },
+        {
+          "title": "OpenAI、見て聞いて話す「GPT-Live-1.2」発表",
+          "summary": [
+            "OpenAIが、聞く・話す・映像を見るを同時にこなす全二重の音声AIモデル「GPT-Live-1.2」を発表した。",
+            "ChatGPTの有料プラン向けに順次提供し、カメラ映像や画面共有をしながら会話できる。",
+            "APIやCodex、「dot」との通話にも対応する。"
+          ],
+          "source": "ITmedia",
+          "url": "https://www.itmedia.co.jp/news/article/2612/19/2000004206/",
+          "region": "海外",
+          "publishedAt": "2026-12-19T09:13:57.000Z",
+          "image": "https://www.itmedia.co.jp/news/article/ogp/2612/19/2000004206/10015340/2048",
+          "score": {
+            "total": 33,
+            "parts": {
+              "japan": 20,
+              "global": 20,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 3
+            },
+            "penalty": -30
+          },
+          "terms": [
+            {
+              "word": "全二重",
+              "meaning": "聞きながら同時に話せる通信のしかた。人どうしの会話のように、相手の話に割り込める。"
+            },
+            {
+              "word": "API",
+              "meaning": "ほかのアプリやサービスからAIの機能を呼び出して使うための窓口。"
+            },
+            {
+              "word": "画面共有",
+              "meaning": "自分のスマホやパソコンの画面を、相手（ここではAI）に見せる機能。"
+            }
+          ]
+        },
+        {
+          "title": "米航空管制のAI導入に「混乱」と内部告発",
+          "summary": [
+            "米連邦航空局（FAA）の航空管制官が、AIツールの導入を巡って内部告発した。",
+            "「SMART」と呼ばれるAIツールの急な導入で、同僚が混乱し不満を抱えているという。",
+            "管制の現場へのAI導入のあり方が問われている。"
+          ],
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+          "region": "海外",
+          "publishedAt": "2026-12-19T20:43:28.000Z",
+          "image": "https://techcrunch.com/wp-content/uploads/2025/10/westjet-plane-2234258492.jpg?w=1024",
+          "score": {
+            "total": 33,
+            "parts": {
+              "japan": 5,
+              "global": 10,
+              "timing": 10,
+              "certainty": 5,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "航空管制官",
+              "meaning": "空港や空の上で、飛行機どうしがぶつからないよう指示を出す専門職。"
+            },
+            {
+              "word": "内部告発",
+              "meaning": "組織の中の人が、組織の問題を外部に知らせること。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "name": "AI",
+      "items": [
+        {
+          "title": "デジタル赤字の拡大に懸念、生成AIは海外頼み",
+          "summary": [
+            "日本のデジタル赤字の拡大が懸念されている。",
+            "生成AIは海外のサービスへの依存度が高い。",
+            "AIの利用が広がるほど、海外へ支払うお金が増える構図だ。"
+          ],
+          "source": "琉球新報デジタル",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1Wa0NvcVF1NktIRV9MaHBzMFozaHBpYnBMbUdEMFZaUnNidkRmcDJKY01BQ3dTQUdJOVdBTzBaaVpDWWJSTmRVTnpVWEpqWnE2UkxCNW5qcnJLcThxOF9VZjZ3?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-19T20:00:00.000Z",
+          "score": {
+            "total": 65,
+            "parts": {
+              "people": 40,
+              "money": 15,
+              "certainty": 2,
+              "outlook": 5,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "デジタル赤字",
+              "meaning": "クラウドやネット広告、ソフトなどデジタルサービスで、海外に払うお金が受け取るお金を上回ること。"
+            },
+            {
+              "word": "生成AI",
+              "meaning": "文章や画像などを自動でつくり出すAI。ChatGPTなどが代表例。"
+            }
+          ]
+        },
+        {
+          "title": "生成AI対応が法務の最重要課題に、ソニーGは専門組織",
+          "summary": [
+            "企業の法務部門で、生成AIへの対応が最重要の課題になっている。",
+            "ソニーグループは専門の組織をつくり、情報を分析している。",
+            "AIの利用に伴う法的なリスクへの備えが進む。"
+          ],
+          "source": "日本経済新聞",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5fNUh2QmY5OXFzZFljeU5tYnc4Z0YwY3AtVC01R0ZFMWRYZWNxdmxLODNCOW1kbG4yTUYxM1lLeGRWaWN6NUZzWGUtcVpjMFJ4SmxTd0JzZVdBNk1jSXd2ZThFTEZ1ekpDTHBuTw?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-19T20:00:00.000Z",
+          "score": {
+            "total": 28,
+            "parts": {
+              "people": 15,
+              "money": 0,
+              "certainty": 5,
+              "outlook": 5,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "法務",
+              "meaning": "会社の契約や法律に関わる問題を扱う仕事・部署。"
+            },
+            {
+              "word": "ソニーグループ",
+              "meaning": "ゲーム、音楽、映画、電機などを手がける日本の大手企業グループ。"
+            }
+          ]
+        },
+        {
+          "title": "製造業の設計部門、生成AIで業務改善まで進んだのは約2割",
+          "summary": [
+            "製造業の設計業務でのAI活用の実態調査が公開された。",
+            "生成AIを使って業務改善まで進んだ設計部門は約2割にとどまった。",
+            "多くの職場では、活用がまだ初期の段階にあることがうかがえる。"
+          ],
+          "source": "Infoseek",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE93d0pHRDh2X2MtdjJQdHdrcWpxOVVwWmVscS1tSm9kcGhjRHRiS2Zra0J5cEQ5QjBFS05ubE5lWkNJRG5TeVJTQ093eU15LXhjbGdPeDFrRnpoQ1dYaXdYM0dpWkthdDg1MmJqb0NtWUpWUQ?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-19T12:10:00.000Z",
+          "score": {
+            "total": 28,
+            "parts": {
+              "people": 15,
+              "money": 0,
+              "certainty": 10,
+              "outlook": 0,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "製造業",
+              "meaning": "原料や部品から製品をつくる産業。自動車や電機、機械などがある。"
+            },
+            {
+              "word": "設計部門",
+              "meaning": "製品の形や仕組みを考えて、図面などにまとめる部署。"
+            }
+          ]
+        },
+        {
+          "title": "米当局、「人材ごと買う」買収も独禁審査の対象に",
+          "summary": [
+            "米連邦取引委員会（FTC）と司法省が、「逆アクハイヤー」にも独占禁止法の審査が必要との方針を示した。",
+            "大手が新興企業の人材と技術をまとめて取り込む取引のことだ。",
+            "AIの時代に、大手が新興企業を取り込む手法として広がっていた。"
+          ],
+          "source": "The Verge",
+          "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+          "region": "海外",
+          "publishedAt": "2026-12-18T22:37:33.000Z",
+          "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STKS500_FTC_B.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+          "score": {
+            "total": 58,
+            "parts": {
+              "japan": 20,
+              "global": 20,
+              "timing": 5,
+              "certainty": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "独占禁止法",
+              "meaning": "大企業が市場を独り占めして、競争をなくすことを防ぐための法律。"
+            },
+            {
+              "word": "FTC",
+              "meaning": "米連邦取引委員会。企業どうしの公正な競争を守るアメリカの政府機関。"
+            },
+            {
+              "word": "逆アクハイヤー",
+              "meaning": "会社を丸ごと買わずに、中心の人材と技術の利用権だけを取り込む取引。"
+            }
+          ]
+        },
+        {
+          "title": "ILO「世界で8億3400万人の仕事が生成AIの影響」",
+          "summary": [
+            "国際労働機関（ILO）が、世界で8億3400万人の仕事が生成AIの影響を受けるとの報告を出した。",
+            "ホワイトカラーのほうが、肉体労働の仕事よりリスクが高いという。",
+            "AIが働き方に与える影響の大きさを示す内容だ。"
+          ],
+          "source": "BigGo ファイナンス",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5kbHpJS09WYUxMbTRhYVlibTdNWGFhNXVkN2hHUGpVUzJhVmFfZDBBZDRWWTZTbTdIX2JDbzdUcm5VbzFwODlLYkxXWGFpOFBHeGhvWVFMbEZ4SElDZlllNVhIX2xaT181bVpaWXdDMUtSV3Vy?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-19T12:55:00.000Z",
+          "score": {
+            "total": 55,
+            "parts": {
+              "japan": 20,
+              "global": 20,
+              "timing": 2,
+              "certainty": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "ILO",
+              "meaning": "国際労働機関。働く人の権利や雇用について、世界の国々が協力するための国連の機関。"
+            },
+            {
+              "word": "ホワイトカラー",
+              "meaning": "事務や企画、営業など、主にオフィスで働く人のこと。"
+            }
+          ]
+        },
+        {
+          "title": "ChatGPTの音声操作「Skydive」、Windowsでも",
+          "summary": [
+            "OpenAIが、パソコンを声で動かす音声操作の機能「Skydive」をWindows版ChatGPTでも使えるようにした。",
+            "今週初めにmacOS向けに出したばかりだった。",
+            "一時的に、より安いプランでも使えるようにしている。"
+          ],
+          "source": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
+          "region": "海外",
+          "publishedAt": "2026-12-18T23:04:08.000Z",
+          "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DSC04475_processed.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+          "score": {
+            "total": 53,
+            "parts": {
+              "japan": 20,
+              "global": 10,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "音声操作",
+              "meaning": "キーボードやマウスを使わず、話しかけるだけでパソコンなどを動かすこと。"
+            },
+            {
+              "word": "macOS",
+              "meaning": "アップルのパソコン「Mac」で動く基本ソフト。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "markets",
+      "name": "株価・マーケット",
+      "items": [
+        {
+          "title": "来週の日経平均、予想レンジは5万8000〜6万3000円",
+          "summary": [
+            "来週（12/21〜25）の日経平均の予想レンジは5万8000〜6万3000円とされた。",
+            "クリスマス休暇で売買が減るとみられる。",
+            "内需関連株や出遅れ感の強い銘柄に注目が集まりそうだという。"
+          ],
+          "source": "ダイヤモンド・オンライン",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE02N2Y0eC04MFZGaXhGWkFXQWVpOXZ4ekhLT294Skg3aEpQNVVIMzRVckRxam1EY3N3cFV2cThyNGlkYnhqLWhPX29oNHNjMEE4cEg4?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-19T16:39:41.000Z",
+          "score": {
+            "total": 40,
+            "parts": {
+              "people": 15,
+              "money": 15,
+              "certainty": 2,
+              "outlook": 5,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "予想レンジ",
+              "meaning": "株価が一定の期間に動きそうな、下限から上限までの幅の予想。"
+            },
+            {
+              "word": "内需関連株",
+              "meaning": "国内の消費や需要で稼ぐ会社の株。小売りや鉄道、不動産などがある。"
+            },
+            {
+              "word": "出遅れ",
+              "meaning": "ほかの株が上がる中で、まだあまり値上がりしていない状態。"
+            }
+          ]
+        },
+        {
+          "title": "米国株、急落から反発へ激動の1週間",
+          "summary": [
+            "米CNBCが、急落から反発に転じた今週の米国株の動きを振り返った。",
+            "ウォール街は大きく揺れる1週間となった。",
+            "市場がどう乗り切ったかをまとめている。"
+          ],
+          "source": "CNBC",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNNGhjdU5oQTRHLUtnU1lwajdRYU40WFNVSGlzZUJsRkM1bEFVUndBRk94R3ljbk1ZQjdwT0xoRTNYeEFmTXl2bi1oZUZCV0lJMzVocFVZeEoxN1ViOS14Mi1HRGVvaTFSeUJ5Q0EwSm9VNXkzRjlVZTNSWExlWkRlRVFIcjNjbEF0dFRxM2RZaWdmYTRVTE9PSUd1VXM2VW9XOUJSZGNPLU85enh0VmVWTGhUeEdDcEMwVUhwUGlLenlXYWF1?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-19T18:19:58.000Z",
+          "score": {
+            "total": 63,
+            "parts": {
+              "japan": 20,
+              "global": 20,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "ウォール街",
+              "meaning": "ニューヨークの金融街のこと。転じてアメリカの株式市場全体を指す。"
+            }
+          ]
+        },
+        {
+          "title": "来週の米国株、新たな上昇基調に試練",
+          "summary": [
+            "米インベスターズ・ビジネス・デイリーが、来週の米国株の見通しを伝えた。",
+            "新たな上昇の流れが続くかどうか、試練を迎えると指摘した。",
+            "来週の値動きが、上昇基調の本物かどうかを占う場になりそうだ。"
+          ],
+          "source": "Investor's Business Daily",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOUVRNcVlaZ3hiRjNCcm5wV3BQYVZiRUJUNjVINkdjcDBQYUlYNDhEOUFJalJra1UxYjRnaUc1RzdDVmkyeGtINVdDMUlqLWxqU2dIYlRFWXd3YmYxMzkzajNLbEdTQzhSRVlrMWxVRE1zY1NKRGJYTFlSeU01dnpJdmRzaEZoSWFzZ1ZkZlpMQ3VfNmVMdnpZV3F0M2tDZzh3WVl4MjRZazY?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-19T18:20:00.000Z",
+          "score": {
+            "total": 55,
+            "parts": {
+              "japan": 20,
+              "global": 20,
+              "timing": 10,
+              "certainty": 2,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "上昇基調",
+              "meaning": "株価が上がり続ける流れのこと。"
+            }
+          ]
+        },
+        {
+          "title": "米国株の年末ラリー、すでに終わった可能性",
+          "summary": [
+            "米国株の年末の上昇（ホリデーラリー）は、すでに終わったかもしれないとの見方が出た。",
+            "米モット・キャピタル・マネジメントが伝えた。",
+            "年末にかけての株価の勢いが続くかに注目が集まる。"
+          ],
+          "source": "Mott Capital Management",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNdmRIbzJBamZ1WDQtVU9TakV6Zk9ITW04MGt0b201ZEhnNEh1c3hJZTctV0Yyakc0a0QxQXN1ZGdSVm1waDdCMEpBeHh5QlJfTWtGcWJDdVdpNEF0WW9BLWRnaTVzbDg1SkxxTm92R0lvUEJidzUzRUc3Q25Qcm9SWFZkOVRqM1BRRTYxNkZTWQ?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-19T16:41:03.000Z",
+          "score": {
+            "total": 55,
+            "parts": {
+              "japan": 20,
+              "global": 20,
+              "timing": 10,
+              "certainty": 2,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "ラリー",
+              "meaning": "株価が続けて大きく上がること。年末の上昇はホリデーラリーとも呼ばれる。"
+            }
+          ]
+        }
+      ],
+      "comment": "日経平均は6万482円（前日比約716円高）。米国はダウ601ドル高、ナスダック1.9％高。来週の日経は5万8000〜6万3000円との予想。"
+    },
+    {
+      "id": "crime",
+      "name": "犯罪・事件",
+      "items": [
+        {
+          "title": "SNS詐欺対策、政府が不審な連絡を知らせるAIを開発",
+          "summary": [
+            "政府が、SNS詐欺への対策として民間アプリ向けのAIを開発する。",
+            "見知らぬ個人からの不審な連絡について、利用者に注意を呼びかける。",
+            "AIを使って、被害を未然に防ぐ狙いがある。"
+          ],
+          "source": "日本経済新聞",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1WNVVxOUlPcFhiaTJSVHNCaV9fNkVvT1ZMMDc0eWdnNzYySXFzeUxZcnZjMm44R015cVFLMFlkUmVGWjU2ZHRZZzdodFZwR0dHT0NVRmFZZ203c3dhMmN1Rjl4Y1dZVWl5ZUlLcw?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-19T20:00:00.000Z",
+          "score": {
+            "total": 73,
+            "parts": {
+              "people": 40,
+              "money": 15,
+              "certainty": 5,
+              "outlook": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "SNS詐欺",
+              "meaning": "SNSで知り合った相手が投資や恋愛を装ってお金をだまし取る詐欺。"
+            },
+            {
+              "word": "民間アプリ",
+              "meaning": "企業がつくって提供しているスマホのアプリ。LINEなどのメッセージアプリを含む。"
+            }
+          ]
+        },
+        {
+          "title": "群馬・太田の女性死亡、同居の孫を窃盗容疑で逮捕",
+          "summary": [
+            "群馬県太田市の住宅で、腹部に刃物が刺さった78歳の女性が死亡した。",
+            "群馬県警は、同居する32歳の孫を窃盗の疑いで逮捕した。",
+            "事件の可能性もあり、警察が経緯を聴いている。"
+          ],
+          "source": "上毛新聞電子版",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9KeUdoY2VqYi1Mb1BqaklLSWEycTNiVktYRmE1cFhDSzJ1SjBTN2xIb2FRZFBucHZ2QlRXaE55RFAwRlRSVHZ4clUxUmVkS29NV1JvM2Z4WHl4UQ?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-19T13:59:00.000Z",
+          "score": {
+            "total": 30,
+            "parts": {
+              "people": 5,
+              "money": 0,
+              "certainty": 10,
+              "outlook": 5,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "窃盗",
+              "meaning": "他人の物をこっそり盗むこと。"
+            },
+            {
+              "word": "同居",
+              "meaning": "同じ家で一緒に暮らすこと。"
+            }
+          ]
+        },
+        {
+          "title": "北海道・弟子屈で男性遺体、なた所持の女を逮捕",
+          "summary": [
+            "北海道弟子屈町の共同住宅の風除室で、血を流した男性の遺体が見つかった。",
+            "なたを持っていた40歳の女が、銃刀法違反の疑いで現行犯逮捕された。",
+            "警察は男性の死との関係を調べている。"
+          ],
+          "source": "読売新聞",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9xdGxBQkdBams4ZWtzODIta0dtbUNsMGh4TlVzZVo4UXZlcHZYTlZ6aVV0emJtMVpsZDVRMVp0b0ZDdW02MjRTdkNNaWtwbktBVzVxbDBhUnRtTEt6V2xXdV9xaFZPZ1JVUmdoVWNId1haZw?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-19T15:51:00.000Z",
+          "score": {
+            "total": 30,
+            "parts": {
+              "people": 5,
+              "money": 0,
+              "certainty": 10,
+              "outlook": 5,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "風除室",
+              "meaning": "建物の入り口にある、外の風や寒さを防ぐための小部屋。寒い地方に多い。"
+            },
+            {
+              "word": "銃刀法違反",
+              "meaning": "許可なく銃や刃物などを持ち歩くことを禁じた法律に違反すること。"
+            },
+            {
+              "word": "現行犯逮捕",
+              "meaning": "罪を犯している最中や直後に、その場で逮捕すること。"
+            }
+          ]
+        },
+        {
+          "title": "イスラエル、反アイゼンコット集会で逮捕の16歳の勾留求める",
+          "summary": [
+            "イスラエル警察が、アイゼンコット氏に反対する集会で逮捕した16歳の勾留延長を求めている。",
+            "イスラエル紙ハアレツが伝えた。",
+            "未成年の勾留を続けるかどうかが焦点になる。"
+          ],
+          "source": "Haaretz",
+          "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxOS0hiNmd4ZV9HREV4V2haTW5yVUpXNXlKNGRLUU83WnhTVzd5eTd0dkFxeGlxbU5tMVRZeXlpV01aQWZXanpFeG5zclVoM21wZWM3RE81TEdVOWR1VXB4bUp3dGlzZDJlN180TTM1NzkyNW4xWW5qbVkwMzlfZHZLTjhWSkd3SjJfbkhOMHJPMms0WWRJX0JZdnd0dGxRU1JRTVBjNDlDNnk2TjhhdFg2dk1UbWFWd2xNd014X0FsQVE5SVB1bm1adV9PclN5bzJCdmpoTUFUdzBvMFF2UF8wd3V4Y253bVVkSERKSFd4RkcySER5ZWRQSVNqdWRFSTFwbTNIQnRHQllJRml2Z2JNMHFXVm5ob0xWSlNN?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-19T17:24:00.000Z",
+          "score": {
+            "total": 33,
+            "parts": {
+              "japan": 5,
+              "global": 10,
+              "timing": 10,
+              "certainty": 5,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "勾留",
+              "meaning": "逮捕した人を、取り調べのために一定の期間、警察などに留めておくこと。"
+            }
+          ]
+        },
+        {
+          "title": "金正男氏殺害から10年、現場の空港は今",
+          "summary": [
+            "北朝鮮の金正男氏がマレーシアの国際空港で殺害されてから10年がたった。",
+            "日本経済新聞が、事件現場となった空港の今を伝えた。",
+            "国際的な注目を集めた事件の現場を振り返る内容だ。"
+          ],
+          "source": "日本経済新聞",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBackRhc2RRRHVGZVlabUswSmVIOHM4ZFl3Uk8yTUgwS1ZudlNUcVhRVkRxcHJEQzVPekUtSmpOUWJBX3JVYXlJaTFkcTAwNDZWTzExbEVhUlhMVGhqT2VTalV4V1EyMVFCZkJaSw?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-19T20:00:00.000Z",
+          "score": {
+            "total": 30,
+            "parts": {
+              "japan": 5,
+              "global": 10,
+              "timing": 2,
+              "certainty": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "金正男",
+              "meaning": "北朝鮮の最高指導者・金正恩氏の兄。マレーシアの空港で毒物により殺害された。"
+            }
+          ]
+        },
+        {
+          "title": "米国で「秘密の逮捕」が増加",
+          "summary": [
+            "米国では、逮捕を公にしない「秘密の逮捕」はこれまでまれだった。",
+            "米マーシャル・プロジェクトは、その状況が変わりつつあると伝えた。",
+            "逮捕の透明性を巡る問題として報じている。"
+          ],
+          "source": "The Marshall Project",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQbWpvQThxaFAyWFgxRmpxaHFBQ2hLTUtLWmY5UkhWVWU2NHp2QjVNcXg2Uzd0MFZNRUJTS1J0UXFkdjZ2djI5Qk5PcmJMS0h6OXJCUllEOURteDRhZ3I4OTVHbHNsU0pzRnhaRGtnRDl1VU5GY0RtSW8xLXh1OXVJaw?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-19T17:00:00.000Z",
+          "score": {
+            "total": 28,
+            "parts": {
+              "japan": 5,
+              "global": 10,
+              "timing": 5,
+              "certainty": 5,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "秘密の逮捕",
+              "meaning": "誰がなぜ逮捕されたかを公表しないまま身柄を拘束すること。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
