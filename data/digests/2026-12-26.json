@@ -1,0 +1,1561 @@
+{
+  "date": "2026-12-26",
+  "generatedAt": "2026-12-25T22:02:31Z",
+  "headline": [
+    "1月の電気・ガス代が大手全社で値下がり。大手企業の冬ボーナスは2年連続で最高に。",
+    "中国が米国の半導体規制法に「世界経済が混乱」と警告。ロシアは日本企業社長ら16人を入国禁止に。",
+    "マイナポータルの不正アクセスで約30万人分の漏えいの恐れ。日本海側は26〜27日に大雪の恐れ。"
+  ],
+  "markets": [
+    {
+      "symbol": "^N225",
+      "name": "日経平均",
+      "price": 60245.04,
+      "change": 48.41109375000087,
+      "changePercent": 0.08042160272030535
+    },
+    {
+      "symbol": "^GSPC",
+      "name": "S&P 500",
+      "price": 7430.93,
+      "change": 52.49005859375029,
+      "changePercent": 0.7113977888359183
+    },
+    {
+      "symbol": "^IXIC",
+      "name": "NASDAQ",
+      "price": 25187.15,
+      "change": 158.18906250000146,
+      "changePercent": 0.6320240895937171
+    },
+    {
+      "symbol": "^DJI",
+      "name": "NYダウ",
+      "price": 50539.15,
+      "change": 432.68906250000146,
+      "changePercent": 0.8635394605891517
+    },
+    {
+      "symbol": "JPY=X",
+      "name": "ドル円",
+      "price": 161.8,
+      "change": -0.009005737304676131,
+      "changePercent": -0.005565658885078904
+    }
+  ],
+  "categories": [
+    {
+      "id": "economy",
+      "name": "経済",
+      "items": [
+        {
+          "title": "1月の電気代、大手10社すべてで値下がり",
+          "summary": [
+            "1月使用分の電気料金が、大手電力10社すべてで値下がりする。",
+            "政府の補助金が増えることが主な理由とされる。",
+            "東北電力の標準家庭では798円減の8801円。ガスも全社で値下げ。"
+          ],
+          "source": "NHKニュース",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1QN2pKSjNFMG1mcWJBT19RdHI1RXJFOE11RHBmWjY5RmcwUjhNQ1ZxVTRUeTNsUkJSSjVvT1FIV2dqbUFMQXF2eG5yRjJoN1Rrb24wX1R0SWE5NXpQRkZv?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-25T08:21:58.000Z",
+          "insight": {
+            "angle": "影響を受ける人",
+            "what": "1月に使う電気とガスの料金が、大手の電力・ガス会社すべてで12月より安くなる。東北電力の標準家庭では月798円下がる。",
+            "why": "冬は暖房で電気やガスを多く使い、家計の負担が重くなる。そこで政府は寒い時期に料金の一部を肩代わりする補助金を出しており、1月分はその額が増えるため、各社の料金がそろって下がる。燃料価格が変わらなくても、補助の増減で請求額が動く仕組みだ。",
+            "points": [
+              {
+                "label": "すべての家庭",
+                "text": "1月分の電気・ガス代が数百円単位で下がり、暖房費の負担が少し軽くなりそう。",
+                "level": "中",
+                "when": "すぐ"
+              },
+              {
+                "label": "一人暮らしの高齢者",
+                "text": "暖房を控えがちな人も、補助で使いやすくなる可能性がある。",
+                "level": "小",
+                "when": "すぐ"
+              },
+              {
+                "label": "中小企業・店舗",
+                "text": "電気を多く使う事業者も、補助で光熱費が抑えられる可能性がある。",
+                "level": "小",
+                "when": "すぐ"
+              }
+            ],
+            "watch": "補助が終わる時期と、その後の電気代の上がり幅が焦点になりそう。"
+          },
+          "score": {
+            "total": 95,
+            "parts": {
+              "people": 40,
+              "money": 30,
+              "certainty": 10,
+              "outlook": 5,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "補助金",
+              "meaning": "国が費用の一部を負担して、料金や価格を下げるためのお金。ここでは電気・ガス代の負担を軽くするために使われる。"
+            },
+            {
+              "word": "標準家庭",
+              "meaning": "電力会社が料金を比べるときに使う、平均的な電気の使い方をする家庭のモデル。"
+            }
+          ]
+        },
+        {
+          "title": "大手企業の冬ボーナス、平均104万9千円で最高",
+          "summary": [
+            "大手企業の冬のボーナスが平均104万9991円になった。",
+            "経団連の集計で、2年連続で過去最高を更新した。",
+            "100万円を超える水準が続いている。"
+          ],
+          "source": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/pickup/6607579?source=rss",
+          "region": "国内",
+          "publishedAt": "2026-12-25T08:28:29.000Z",
+          "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/12/25/5c169ccae10c0cada7689cb80c46895999b55b926fa8fe41610be3c74bf5f8e9.jpg",
+          "insight": {
+            "angle": "影響を受ける人",
+            "what": "経団連が集計した大手企業の冬のボーナスは平均約105万円で、2年連続で過去最高となった。",
+            "why": "ボーナスは会社の業績に連動しやすい。大手企業は値上げや円安で利益を伸ばしてきたうえ、人手不足で人材をつなぎ止めるために賃金を上げる動きが続いている。こうした流れが冬のボーナスにも表れたとみられる。ただし集計の対象は大手企業が中心で、中小企業の水準とは差がある点に注意が必要だ。",
+            "points": [
+              {
+                "label": "大企業の会社員",
+                "text": "手取りが増え、年末年始の消費や貯蓄・投資に回せるお金が増えそう。",
+                "level": "中",
+                "when": "すぐ"
+              },
+              {
+                "label": "中小企業で働く人",
+                "text": "大手との差が広がれば、転職や賃上げ交渉の材料になる可能性がある。",
+                "level": "小",
+                "when": "数カ月後"
+              },
+              {
+                "label": "小売・旅行業",
+                "text": "年末の買い物や旅行の需要を押し上げる可能性がある。",
+                "level": "小",
+                "when": "すぐ"
+              }
+            ],
+            "watch": "来年の春闘で、大手の好調が中小企業の賃上げに広がるかが注目点。"
+          },
+          "score": {
+            "total": 70,
+            "parts": {
+              "people": 30,
+              "money": 15,
+              "certainty": 10,
+              "outlook": 5,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "経団連",
+              "meaning": "日本経済団体連合会の略。大企業を中心につくる、日本最大の経済団体。"
+            },
+            {
+              "word": "過去最高",
+              "meaning": "これまで集計してきた中で一番高い記録のこと。"
+            }
+          ]
+        },
+        {
+          "title": "EV補助金が再開、最大78万円に4割減",
+          "summary": [
+            "電気自動車（EV）の購入補助金が再開される。",
+            "補助額は約4割減って最大78万円。PHVや燃料電池車も減額。",
+            "12月25日以降に登録した新車が対象で、来年度予算の閣議決定を受けた。"
+          ],
+          "source": "Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9ZMF9qVXMtdURJdTVuTGRwNVRyR1RKSFJ5dlcwNGh1ZzJGNUUzSThYM1dtTXVoTVlROGNtREhyNkZCaVROZ184X1k1TlpuTTlEb05sMmRTbnhPMEoxbkFOVHNsMXVnM0FVQl9hYUZiNXhadFh6c3U5TE12Q09XZHc?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-25T15:46:52.000Z",
+          "insight": {
+            "angle": "影響を受ける人",
+            "what": "止まっていたEVなどの購入補助金が再開される。ただしEVの補助額は最大78万円と、これまでより約4割少ない。",
+            "why": "国は脱炭素を進めるため、価格の高いEVなどの購入費を補助してきた。予算の枠を使い切ると受け付けが止まるため、来年度予算の閣議決定を受けて、12月25日に登録した車から対象に戻すと前倒しで決めた。一方で財源には限りがあり、1台あたりの額を減らして対象を広く保つ形になったとみられる。",
+            "points": [
+              {
+                "label": "EVの購入を考えている人",
+                "text": "補助が減るぶん、実際の支払額は以前より数十万円高くなる可能性がある。",
+                "level": "中",
+                "when": "すぐ"
+              },
+              {
+                "label": "自動車販売店",
+                "text": "補助再開で止まっていた商談が動く一方、減額で買い控えが出る可能性もある。",
+                "level": "小",
+                "when": "数カ月後"
+              },
+              {
+                "label": "自動車メーカー",
+                "text": "国内でのEV販売の伸びが鈍り、車種や価格の戦略に影響しそう。",
+                "level": "小",
+                "when": "数カ月後"
+              }
+            ],
+            "watch": "補助の申請受け付けが始まる時期と、販売台数の動きに注目。"
+          },
+          "score": {
+            "total": 55,
+            "parts": {
+              "people": 15,
+              "money": 15,
+              "certainty": 10,
+              "outlook": 5,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "PHV",
+              "meaning": "プラグインハイブリッド車。家庭のコンセントで充電でき、ガソリンでも走れる車。"
+            },
+            {
+              "word": "燃料電池車",
+              "meaning": "水素と酸素を反応させて電気をつくり、その電気で走る車。"
+            },
+            {
+              "word": "閣議決定",
+              "meaning": "首相と大臣が集まる会議で、政府の方針として正式に決めること。"
+            }
+          ]
+        },
+        {
+          "title": "中国、米国の半導体規制法に「世界経済が混乱」と警告",
+          "summary": [
+            "中国が、米国の半導体輸出規制法は世界経済を混乱させると警告した。",
+            "トランプ氏はこの法律に署名する見通し。",
+            "トランプ氏自身も「大規模な貿易戦争を招く可能性が高い」と認めている。"
+          ],
+          "source": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+          "region": "海外",
+          "publishedAt": "2026-12-25T14:01:20.000Z",
+          "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/e9b7/live/60f9b700-006d-11f2-857b-116d6e26972c.jpg",
+          "insight": {
+            "angle": "日本への影響",
+            "what": "米国で中国の半導体入手を制限する法律が成立に向かうなか、中国が「世界経済が混乱する」と強く警告した。",
+            "why": "米国は軍事や先端技術で中国に差をつけるため、高性能な半導体や製造装置の中国向け輸出を制限してきた。今回の法律はそれを法律で固めるもので、トランプ氏も貿易戦争を招きうると認めている。中国は対抗措置を示唆しており、サプライチェーン全体を巻き込む対立に広がるおそれがある。",
+            "points": [
+              {
+                "label": "日本の半導体関連企業",
+                "text": "製造装置や材料の中国向け販売が制限され、売り上げが落ちる可能性がある。",
+                "level": "大",
+                "when": "数カ月後"
+              },
+              {
+                "label": "日本の株価",
+                "text": "米中対立の激化が意識されると、半導体株を中心に売られやすくなる。",
+                "level": "中",
+                "when": "すぐ"
+              },
+              {
+                "label": "電子機器の価格",
+                "text": "部品の供給が乱れれば、スマホや家電の値上がりにつながる可能性がある。",
+                "level": "小",
+                "when": "数カ月後"
+              }
+            ],
+            "watch": "トランプ氏の署名の時期と、中国が打ち出す対抗措置の中身が焦点。"
+          },
+          "score": {
+            "total": 85,
+            "parts": {
+              "japan": 35,
+              "global": 20,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "輸出規制",
+              "meaning": "国が安全保障などを理由に、特定の製品や技術を外国へ売ることを制限すること。"
+            },
+            {
+              "word": "貿易戦争",
+              "meaning": "国どうしが関税や輸出入の制限をかけ合い、互いに経済的な打撃を与え合う状態。"
+            },
+            {
+              "word": "サプライチェーン",
+              "meaning": "原料の調達から製造、販売までの、製品が届くまでの一連の流れ。"
+            }
+          ]
+        },
+        {
+          "title": "米国株、クリスマスイブに上昇して取引終了",
+          "summary": [
+            "米国株は24日、短縮取引で上昇して取引を終えた。",
+            "貿易への楽観と大型ハイテク株の値上がりが押し上げた。",
+            "年末にかけての「サンタラリー」への期待が高まっている。"
+          ],
+          "source": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOR3ZJV0FWVFd5VzAtN3EtRV8tTllKZkNSTmF5OHFMbkp4eVc5bUJLNGhLTWlzNVh1UXNXbUZsM0R3VEd2NTZ1SlNtMlZZN0FsNi11M2JyZjJoT21sZ1F0OXJTSVJ3MDE3MFd6S09fczFXa0c3dGxVeEN0bjhhYTQ2dUItczU3a0FvTUlJckFSR09GRUFIZ3J3Q2dhRk9xU1VKZnJWRjlETENIbzBCYXZlR2JPbw?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-24T21:39:47.000Z",
+          "insight": {
+            "angle": "日本への影響",
+            "what": "クリスマスイブの24日、米国株は早めに終わる取引の中で上昇した。貿易交渉への楽観と大型ハイテク株が支えた。",
+            "why": "貿易をめぐる楽観が広がり、投資家がリスクを取りやすくなっている。年末は休暇で取引参加者が減る一方、新年に向けた買いが入りやすく、株価が上がりやすい時期とされる。値上がりの中心は時価総額の大きいハイテク株で、指数全体を押し上げた。",
+            "points": [
+              {
+                "label": "日本の株価",
+                "text": "米国株高は翌営業日の東京市場に追い風になりやすい。",
+                "level": "中",
+                "when": "すぐ"
+              },
+              {
+                "label": "円相場",
+                "text": "投資家がリスクを取る動きが強まると、円が売られやすくなる。",
+                "level": "小",
+                "when": "すぐ"
+              },
+              {
+                "label": "新NISAで米国株に投資する人",
+                "text": "米国株の値上がりで、投資信託などの評価額が増えやすい。",
+                "level": "中",
+                "when": "すぐ"
+              }
+            ],
+            "watch": "年明けの最初の取引で上昇が続くかどうかに注目。"
+          },
+          "score": {
+            "total": 55,
+            "parts": {
+              "japan": 35,
+              "global": 20,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 10
+            },
+            "penalty": -30
+          },
+          "terms": [
+            {
+              "word": "短縮取引",
+              "meaning": "祝日の前などに、ふだんより早い時間で取引を終えること。"
+            },
+            {
+              "word": "サンタラリー",
+              "meaning": "年末から年始にかけて株価が上がりやすいとされる現象の呼び名。"
+            },
+            {
+              "word": "大型ハイテク株",
+              "meaning": "アップルやエヌビディアなど、時価総額がとても大きいIT企業の株。"
+            }
+          ]
+        },
+        {
+          "title": "中国人民銀行、利回り低下で債券市場のリスクを指摘",
+          "summary": [
+            "中国の中央銀行が、債券市場のリスクに警鐘を鳴らした。",
+            "国債などの利回りが下がり続けていることが背景にある。",
+            "ブルームバーグが報じた。"
+          ],
+          "source": "Bloomberg.com",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPaUFZSVlUeHZteHI0MW9vcDlLVGRab2toLVdzQXhCTVQxOGlNTEFlYVU5cnpwU1ZFVkwwbnhmMjh1ZFRTVGQwc0k5czAtZnNzLWpWalZjT1lUbFN0VE1DaThHcnhNTkl6ODJLVDRvOUZ4eGVxSkNkZlFEM2xGQXo5OXdEcDVhVm54SW51N1lpd2VPWnNJWVJnNFgyRnZWb1gxa0F0eE5OY3d2T1Q5T1ZqcDB3dFM?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-25T11:06:16.000Z",
+          "insight": {
+            "angle": "日本への影響",
+            "what": "中国の中央銀行が、債券の利回りが下がりすぎていることを受け、債券市場にリスクがあると注意を促した。",
+            "why": "利回りの低下は、債券に買いが集まっていることを意味する。景気の先行きに不安があると、投資家は株などより安全な債券にお金を移しやすい。ただ買いが一方向に偏ると、反転したときに価格が急落するおそれがあり、中央銀行はその危うさを指摘したとみられる。",
+            "points": [
+              {
+                "label": "中国経済の先行き",
+                "text": "景気の弱さが意識されると、中国向けの輸出が多い日本企業の業績に影響しうる。",
+                "level": "中",
+                "when": "数カ月後"
+              },
+              {
+                "label": "日本の株価",
+                "text": "中国の金融市場が不安定になれば、日本株も売られやすくなる可能性がある。",
+                "level": "小",
+                "when": "数カ月後"
+              }
+            ],
+            "watch": "中国当局が債券市場の過熱を抑える具体策を出すかが焦点になりそう。"
+          },
+          "score": {
+            "total": 53,
+            "parts": {
+              "japan": 20,
+              "global": 20,
+              "timing": 5,
+              "certainty": 5,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "中央銀行",
+              "meaning": "国のお金の量や金利を調整する特別な銀行。中国では中国人民銀行がこれにあたる。"
+            },
+            {
+              "word": "利回り",
+              "meaning": "債券を買って持っているときに得られる収益の割合。債券の値段が上がると下がる。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "politics",
+      "name": "政治",
+      "items": [
+        {
+          "title": "26〜27日、日本海側で警報級の大雪の恐れ",
+          "summary": [
+            "26日から27日にかけて、日本海側で警報級の大雪となる恐れがある。",
+            "年末の帰省や移動が増える時期と重なる。",
+            "交通への影響に注意が必要だ。"
+          ],
+          "source": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/pickup/6607619?source=rss",
+          "region": "国内",
+          "publishedAt": "2026-12-25T14:31:02.000Z",
+          "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/12/25/2e99cab57515b5387d6c98babda774a033c69405a75d552b296574534a88d620.jpg",
+          "insight": {
+            "angle": "影響を受ける人",
+            "what": "26日から27日にかけて、日本海側の地域で警報が出るほどの大雪になる可能性があると伝えられた。",
+            "why": "冬は大陸から冷たい季節風が吹き、日本海の上で水蒸気を取り込んで雪雲ができる。この雲が山にぶつかり、日本海側に大雪を降らせる。寒気が強いほど雪の量が増える。年末は帰省や物流が集中する時期で、雪による交通の乱れが暮らしに響きやすい。",
+            "points": [
+              {
+                "label": "帰省する人",
+                "text": "鉄道の運休や高速道路の通行止めで、予定が変わる可能性がある。",
+                "level": "中",
+                "when": "すぐ"
+              },
+              {
+                "label": "物流・宅配",
+                "text": "年末の荷物の配達が遅れたり、店の品ぞろえに影響が出たりする可能性がある。",
+                "level": "小",
+                "when": "すぐ"
+              },
+              {
+                "label": "雪の多い地域の住民",
+                "text": "雪下ろしや停電への備えが必要になりそう。",
+                "level": "中",
+                "when": "すぐ"
+              }
+            ],
+            "watch": "気象庁の最新の予報と、交通機関の運休情報を確認したい。"
+          },
+          "score": {
+            "total": 55,
+            "parts": {
+              "people": 30,
+              "money": 15,
+              "certainty": 2,
+              "outlook": 5,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "警報級",
+              "meaning": "気象庁が「警報」を出す基準に届くほどの、大きな災害につながりうる強さのこと。"
+            },
+            {
+              "word": "日本海側",
+              "meaning": "北陸や東北・北海道の西側など、日本海に面した地域。冬は雪が多い。"
+            }
+          ]
+        },
+        {
+          "title": "後発地震注意情報、呼びかけを終了",
+          "summary": [
+            "大きな地震の後に出されていた「後発地震注意情報」の呼びかけが終わった。",
+            "続けて起きる地震への特別な注意を求める期間が過ぎた。",
+            "ただし地震が起きにくくなったわけではない。"
+          ],
+          "source": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/pickup/6607615?source=rss",
+          "region": "国内",
+          "publishedAt": "2026-12-25T13:40:19.000Z",
+          "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/12/25/0071cc7f8bf9371509d10d439f09506d63c930464c04204f148b862acd8ddeb0.jpg",
+          "insight": {
+            "angle": "影響を受ける人",
+            "what": "大きな地震の後に続く地震への注意を呼びかける「後発地震注意情報」について、呼びかけが終了した。",
+            "why": "大地震の後には、まれにもっと大きな地震が続くことがある。そこで国は一定の期間、すぐに避難できる準備などを住民に呼びかける仕組みを設けている。決められた期間が過ぎたため、特別な呼びかけを終えたとみられる。リスクがなくなったという意味ではない。",
+            "points": [
+              {
+                "label": "対象地域の住民",
+                "text": "特別な警戒は終わるが、家具の固定や備蓄など日頃の備えは続ける必要がある。",
+                "level": "小",
+                "when": "すぐ"
+              },
+              {
+                "label": "自治体・企業",
+                "text": "臨時の対応体制を通常に戻す一方、防災計画の見直しが求められる可能性がある。",
+                "level": "小",
+                "when": "数カ月後"
+              }
+            ],
+            "watch": "今回の対応で住民の備えが進んだかの検証が注目点になりそう。"
+          },
+          "score": {
+            "total": 43,
+            "parts": {
+              "people": 30,
+              "money": 0,
+              "certainty": 10,
+              "outlook": 0,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "後発地震注意情報",
+              "meaning": "大きな地震の後に、さらに大きな地震が続けて起きる可能性に備え、注意を呼びかける情報。"
+            }
+          ]
+        },
+        {
+          "title": "新党「自由党」が発足、幹事長に小沢一郎氏",
+          "summary": [
+            "「自由党」が新たに発足した。",
+            "幹事長には小沢一郎氏が就いた。",
+            "野党の勢力図に変化が出る可能性がある。"
+          ],
+          "source": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/pickup/6607586?source=rss",
+          "region": "国内",
+          "publishedAt": "2026-12-25T09:00:29.000Z",
+          "image": "https://s.yimg.jp/images/news-web/versions/20261225-3c79bfb/all/images/ogp_default.png",
+          "insight": {
+            "angle": "影響を受ける人",
+            "what": "「自由党」という政党が発足し、党の運営を担う幹事長に小沢一郎氏が就いた。",
+            "why": "日本の野党は、合流と分裂を繰り返してきた。小沢一郎氏はこれまでも新党の結成や野党の再編に深く関わってきた政治家で、今回も党の要となる幹事長に就いた。新しい党ができると、次の選挙での候補者調整や野党どうしの協力の形が変わる可能性がある。",
+            "points": [
+              {
+                "label": "有権者",
+                "text": "次の国政選挙で選べる政党の顔ぶれが変わる可能性がある。",
+                "level": "小",
+                "when": "数カ月後"
+              },
+              {
+                "label": "他の野党",
+                "text": "選挙での協力や候補者の調整をやり直す必要が出そう。",
+                "level": "中",
+                "when": "数カ月後"
+              }
+            ],
+            "watch": "所属する国会議員の数と、他の野党との選挙協力の行方が焦点。"
+          },
+          "score": {
+            "total": 38,
+            "parts": {
+              "people": 15,
+              "money": 0,
+              "certainty": 10,
+              "outlook": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "幹事長",
+              "meaning": "政党で、選挙や資金、党の運営を取り仕切る役職。党首に次ぐ実力者が就くことが多い。"
+            },
+            {
+              "word": "小沢一郎",
+              "meaning": "長く国政で活動してきたベテラン政治家。政党の結成や再編に何度も関わってきた。"
+            }
+          ]
+        },
+        {
+          "title": "ロシア、日本企業の社長ら16人を入国禁止に",
+          "summary": [
+            "ロシアが、日本企業の社長ら16人の入国を禁止した。",
+            "日本の対ロシア制裁への対抗措置とみられる。",
+            "日ロ関係の冷え込みが続いている。"
+          ],
+          "source": "Yahoo!ニュース 国際",
+          "url": "https://news.yahoo.co.jp/pickup/6607519?source=rss",
+          "region": "海外",
+          "publishedAt": "2026-12-25T00:37:26.000Z",
+          "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/12/25/61becb82be13ee1999e8c9bba6ccca89560bf7bfdcd885613bca3909dddccc39.jpg",
+          "insight": {
+            "angle": "日本への影響",
+            "what": "ロシアが、日本企業の社長などを含む16人について、自国への入国を禁止すると決めた。",
+            "why": "日本はウクライナ侵攻を受けて、欧米と足並みをそろえてロシアに制裁を科してきた。ロシアはこれに対抗し、日本の政治家や学者、企業関係者の入国禁止を繰り返している。今回も同じ流れの対抗措置とみられ、企業トップが対象に含まれた点が特徴だ。",
+            "points": [
+              {
+                "label": "日本の外交",
+                "text": "日ロの対話の機会がさらに減り、関係改善が遠のく可能性がある。",
+                "level": "中",
+                "when": "数カ月後"
+              },
+              {
+                "label": "ロシアと取引のある企業",
+                "text": "現地の事業や撤退の手続きが一段と難しくなる可能性がある。",
+                "level": "中",
+                "when": "数カ月後"
+              }
+            ],
+            "watch": "対象となった企業名と、日本政府の反応が注目点。"
+          },
+          "score": {
+            "total": 83,
+            "parts": {
+              "japan": 50,
+              "global": 10,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "入国禁止",
+              "meaning": "特定の人がその国に入ることを認めない措置。外交上の対抗手段として使われる。"
+            },
+            {
+              "word": "制裁",
+              "meaning": "相手国に圧力をかけるため、取引や資産の利用などを制限する措置。"
+            }
+          ]
+        },
+        {
+          "title": "ロシアとウクライナのクリスマス停戦が終了",
+          "summary": [
+            "ロシアとウクライナのクリスマス停戦が終わった。大きな攻撃の報告はない。",
+            "米国が今月仲介した3回の短期停戦の1回目だった。",
+            "次は新年と正教会のクリスマスが対象。両国は互いに違反を主張。"
+          ],
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+          "region": "海外",
+          "publishedAt": "2026-12-25T21:14:34.000Z",
+          "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/61da/live/15756a50-008a-11f2-bc93-6998beb19a10.jpg",
+          "insight": {
+            "angle": "日本への影響",
+            "what": "米国の仲介で実現したロシアとウクライナのクリスマスの短い停戦が終わった。大きな攻撃の報告はなかった。",
+            "why": "米国は今月、クリスマス、新年、1月の正教会のクリスマスの3回に分けて短い停戦を仲介した。短い停戦を積み重ねて信頼をつくり、本格的な和平交渉につなげる狙いとみられる。今回は大きな攻撃なく終わったが、両国は互いに違反があったと主張しており、信頼はまだ弱い。",
+            "points": [
+              {
+                "label": "エネルギー価格",
+                "text": "停戦が広がれば、原油や天然ガスの価格が落ち着き、電気代やガソリン代の安定につながる可能性がある。",
+                "level": "中",
+                "when": "数カ月後"
+              },
+              {
+                "label": "日本の外交",
+                "text": "和平が進めば、復興支援や対ロ制裁の見直しで日本の対応が問われそう。",
+                "level": "小",
+                "when": "数年後"
+              }
+            ],
+            "watch": "新年の停戦が守られるかどうかが次の焦点。"
+          },
+          "score": {
+            "total": 70,
+            "parts": {
+              "japan": 20,
+              "global": 20,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "停戦",
+              "meaning": "戦っている国どうしが、一定の期間、戦闘をやめると取り決めること。"
+            },
+            {
+              "word": "正教会",
+              "meaning": "キリスト教の宗派の一つ。ロシアやウクライナに信者が多く、1月にクリスマスを祝う。"
+            },
+            {
+              "word": "仲介",
+              "meaning": "対立する者の間に入って、話し合いをまとめること。"
+            }
+          ]
+        },
+        {
+          "title": "コンゴ民主共和国の首都で洪水、115人以上死亡",
+          "summary": [
+            "コンゴ民主共和国の首都キンシャサで洪水が起き、少なくとも115人が死亡した。",
+            "今週、溺れたり感電したりして亡くなった人がいる。",
+            "建物の倒壊による死者も出ていると当局は説明している。"
+          ],
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cmx22n1ekdz3o?at_medium=RSS&at_campaign=rss",
+          "region": "海外",
+          "publishedAt": "2026-12-24T23:14:26.000Z",
+          "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/18ac/live/65202da0-0009-11f2-83aa-1be806eb3ef7.jpg",
+          "insight": {
+            "angle": "日本への影響",
+            "what": "コンゴ民主共和国の首都キンシャサで洪水が起き、少なくとも115人が亡くなった。",
+            "why": "キンシャサは人口が急に増え、排水の設備が追いつかない地域が多い。大雨が降ると水があふれやすく、粗末な建物は倒れやすい。今回は溺れた人だけでなく、感電や建物の倒壊で亡くなった人もいたと当局は説明しており、都市の備えの弱さが被害を大きくしたとみられる。",
+            "points": [
+              {
+                "label": "日本の国際支援",
+                "text": "人道支援や防災分野の協力を求められる可能性がある。",
+                "level": "小",
+                "when": "数カ月後"
+              },
+              {
+                "label": "資源の調達",
+                "text": "コンゴはスマホや電池に使う鉱物の産地で、混乱が長引けば供給に影響する可能性がある。",
+                "level": "小",
+                "when": "数カ月後"
+              }
+            ],
+            "watch": "被害の全容と、国際的な支援の動きに注目。"
+          },
+          "score": {
+            "total": 45,
+            "parts": {
+              "japan": 5,
+              "global": 10,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "キンシャサ",
+              "meaning": "アフリカ中部にあるコンゴ民主共和国の首都。人口が非常に多い大都市。"
+            },
+            {
+              "word": "感電",
+              "meaning": "体に電気が流れて、けがをしたり命を落としたりすること。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "name": "テクノロジー",
+      "items": [
+        {
+          "title": "マイナポータルに不正アクセス、約30万人分漏えいか",
+          "summary": [
+            "デジタル庁は、マイナポータル経由の電子申請システムなどに不正アクセスがあったと発表した。",
+            "申請途中のデータなど約30万人分の個人情報が漏れた可能性がある。",
+            "一部はマイナンバーや口座番号も含む。停止中のサービスは1月の早期復旧を目指す。"
+          ],
+          "source": "ITmedia",
+          "url": "https://www.itmedia.co.jp/news/article/2612/25/2000004415/",
+          "region": "国内",
+          "publishedAt": "2026-12-25T06:35:00.000Z",
+          "image": "https://www.itmedia.co.jp/news/article/ogp/2612/25/2000004415/10016043/2048",
+          "score": {
+            "total": 60,
+            "parts": {
+              "people": 15,
+              "money": 15,
+              "certainty": 10,
+              "outlook": 10,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "マイナポータル",
+              "meaning": "国が運営する、行政の手続きや自分の情報の確認をネットでできるサイト。"
+            },
+            {
+              "word": "デジタル庁",
+              "meaning": "国や自治体の手続きのデジタル化を進める国の役所。"
+            },
+            {
+              "word": "不正アクセス",
+              "meaning": "許可なく他人のシステムに入り込むこと。法律で禁じられている。"
+            }
+          ]
+        },
+        {
+          "title": "セカンドストリートの通販で情報漏えい、カード番号全桁も",
+          "summary": [
+            "中古品店「セカンドストリート」の通販サイトで情報漏えいがあった。",
+            "漏れた情報にはクレジットカード番号の全桁も含まれる。",
+            "利用者はカードの明細を確認する必要がある。"
+          ],
+          "source": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/pickup/6607576?source=rss",
+          "region": "国内",
+          "publishedAt": "2026-12-25T07:52:39.000Z",
+          "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/12/25/997921a809706f6cf05fb830b17853eb4429efc6e46e586520150f208be6b16e.jpg",
+          "score": {
+            "total": 48,
+            "parts": {
+              "people": 15,
+              "money": 15,
+              "certainty": 10,
+              "outlook": 5,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "全桁",
+              "meaning": "番号のすべての数字のこと。一部を伏せずに番号がそのまま漏れた状態を指す。"
+            },
+            {
+              "word": "情報漏えい",
+              "meaning": "個人情報などが、本来見せてはいけない外部に漏れてしまうこと。"
+            }
+          ]
+        },
+        {
+          "title": "刑事手続きの新システム、弁護士の利用開始を延期",
+          "summary": [
+            "最高裁は、刑事手続きのデジタル化に向けた新システムの一部機能を延期すると明らかにした。",
+            "弁護士の利用開始は、当初予定の令和9年3月から遅れる。",
+            "サイバー対策を追加するため。"
+          ],
+          "source": "ITmedia",
+          "url": "https://www.itmedia.co.jp/news/article/2612/25/2000004410/",
+          "region": "国内",
+          "publishedAt": "2026-12-25T05:07:07.000Z",
+          "image": "https://www.itmedia.co.jp/news/article/ogp/2612/25/2000004410/10016015/2048",
+          "score": {
+            "total": 28,
+            "parts": {
+              "people": 5,
+              "money": 0,
+              "certainty": 10,
+              "outlook": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "最高裁",
+              "meaning": "最高裁判所の略。日本の裁判所の頂点で、裁判所全体の運営も担う。"
+            },
+            {
+              "word": "サイバー対策",
+              "meaning": "ネットを通じた攻撃や情報の盗み出しからシステムを守るための取り組み。"
+            },
+            {
+              "word": "刑事手続き",
+              "meaning": "犯罪の捜査から裁判、刑の執行までの、法律で決められた一連の流れ。"
+            }
+          ]
+        },
+        {
+          "title": "期限切れのカードでタッチ決済、「ゾンビカード攻撃」を米研究者が検証",
+          "summary": [
+            "米マサチューセッツ大学アマースト校の研究者らが論文を発表した。",
+            "期限切れのクレジットカードが、タッチ決済で不正に使えてしまうシステムの脆弱性を明らかにした。",
+            "国際会議「USENIX Security Symposium 2026」での発表。"
+          ],
+          "source": "ITmedia",
+          "url": "https://www.itmedia.co.jp/news/article/2612/25/2000004421/",
+          "region": "海外",
+          "publishedAt": "2026-12-25T09:00:00.000Z",
+          "image": "https://www.itmedia.co.jp/news/article/ogp/2612/25/2000004421/10007638/2048",
+          "score": {
+            "total": 43,
+            "parts": {
+              "japan": 20,
+              "global": 10,
+              "timing": 5,
+              "certainty": 5,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "タッチ決済",
+              "meaning": "カードやスマホを端末にかざすだけで支払いができる仕組み。非接触決済とも呼ぶ。"
+            },
+            {
+              "word": "脆弱性",
+              "meaning": "システムの弱点や欠陥のこと。悪用されると不正利用につながる。"
+            }
+          ]
+        },
+        {
+          "title": "ロブロックス、テキサス州の子ども安全訴訟で7500万ドル支払い",
+          "summary": [
+            "オンラインゲームのロブロックスが、米テキサス州の訴訟で和解した。",
+            "7500万ドル（約120億円）を支払う。",
+            "子どもを性犯罪や有害な内容から守るための対策も求められる。"
+          ],
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit/",
+          "region": "海外",
+          "publishedAt": "2026-12-24T15:40:17.000Z",
+          "image": "https://techcrunch.com/wp-content/uploads/2024/11/Roblox-wallpaper-on-a-users-laptop.jpg?w=1200",
+          "score": {
+            "total": 38,
+            "parts": {
+              "japan": 5,
+              "global": 10,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "ロブロックス",
+              "meaning": "利用者がゲームを作って遊べる、子どもに人気のオンラインゲームの場。"
+            },
+            {
+              "word": "和解",
+              "meaning": "裁判で争う当事者どうしが話し合い、判決を待たずに解決すること。"
+            }
+          ]
+        },
+        {
+          "title": "ToDoアプリ「Things」、ChatGPTとClaudeに対応",
+          "summary": [
+            "人気のToDoアプリ「Things」が、ChatGPTとClaudeに対応した。",
+            "AIアシスタントに頼んで、やることの作成やプロジェクトの整理ができる。",
+            "予定の管理もAI経由で行える。"
+          ],
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+          "region": "海外",
+          "publishedAt": "2026-12-24T15:00:00.000Z",
+          "image": "https://techcrunch.com/wp-content/uploads/2026/12/mcp-hero-io80.jpg?resize=1200,749",
+          "score": {
+            "total": 31,
+            "parts": {
+              "japan": 5,
+              "global": 3,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "ChatGPT",
+              "meaning": "米OpenAIが提供する、文章で会話ができるAIサービス。"
+            },
+            {
+              "word": "Claude",
+              "meaning": "米アンソロピックが提供する、文章で会話ができるAIサービス。"
+            },
+            {
+              "word": "AIアシスタント",
+              "meaning": "話しかけたり文章で頼んだりすると、作業を手伝ってくれるAIのこと。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "name": "AI",
+      "items": [
+        {
+          "title": "生成AI、50歳以上の7割に利用経験",
+          "summary": [
+            "50歳以上の7割が生成AIを使った経験があるとの調査結果が出た。",
+            "便利さへの期待がある一方、信頼性への不安も目立つ。",
+            "朝日新聞の「Reライフ白書」の調査。"
+          ],
+          "source": "朝日新聞",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1HWlMwanI4QTRsbGNxSm9mWWFsVFduNEtRLU5aUzhWbjJrSndfUC1EU2JfQUROTXd3UUl3dTNWTFY1ejBtMGlLRVpoczE1bWt6WlQ1SWJkY0U?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-25T06:07:58.000Z",
+          "score": {
+            "total": 48,
+            "parts": {
+              "people": 30,
+              "money": 0,
+              "certainty": 10,
+              "outlook": 5,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "生成AI",
+              "meaning": "文章や画像などを自動でつくり出すAI。ChatGPTなどが代表例。"
+            },
+            {
+              "word": "信頼性",
+              "meaning": "答えや情報がどれだけ正確で、安心して頼れるかの度合い。"
+            }
+          ]
+        },
+        {
+          "title": "地方36県、50％が生成AIを週1回以上利用",
+          "summary": [
+            "地方36県で、生成AIを週1回以上使う人が50％にのぼった。",
+            "勤務先が利用を勧めている人では82％、勧めていない人は48％。",
+            "ノウンズ株式会社の調査。"
+          ],
+          "source": "PR TIMES",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5nbHVEdDR6dGhvYXRsM3RDZG9Sc3FuVXJXaGdJVUhBUk1mLWNKTDBrclFKN2JyZnU3R01pbDR2bF9fcU1OUWFHZy1LcXVOOHRmb2dpcUVYWWdRY19GWm5Ca2kzellId2NtYUdv?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-25T01:00:03.000Z",
+          "score": {
+            "total": 48,
+            "parts": {
+              "people": 30,
+              "money": 0,
+              "certainty": 10,
+              "outlook": 5,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "生成AI",
+              "meaning": "文章や画像などを自動でつくり出すAI。ChatGPTなどが代表例。"
+            },
+            {
+              "word": "勤務先",
+              "meaning": "自分が働いている会社や職場のこと。"
+            }
+          ]
+        },
+        {
+          "title": "生成AIを使う小中学生の保護者、84.7％が「試行錯誤が減った」",
+          "summary": [
+            "生成AIを使う小中学生の保護者に調査が行われた。",
+            "84.7％が、子どもの試行錯誤が減ったと感じている。",
+            "AIの使い方と学びの関係が課題になっている。"
+          ],
+          "source": "こどもとIT",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1rSFUzdTRwdDBwZFdrbElNZXNEWW1maXNBRjdqY3NRRDZ6V0lYdnkwNW9IeHp6V2xscmlKWGItTHJCbmprdHdNLXFwZ19ySldhWnNYVnFtNUczM0lKMUpwTGp3N2g?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-25T01:00:00.000Z",
+          "score": {
+            "total": 33,
+            "parts": {
+              "people": 15,
+              "money": 0,
+              "certainty": 10,
+              "outlook": 5,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "試行錯誤",
+              "meaning": "いろいろ試して失敗を重ねながら、答えや方法を見つけていくこと。"
+            },
+            {
+              "word": "保護者",
+              "meaning": "子どもを育て、責任を持って見守る親などのこと。"
+            }
+          ]
+        },
+        {
+          "title": "マイクロソフト、AIを使ったサイバー攻撃の実態を公開",
+          "summary": [
+            "マイクロソフトが、AIエージェントを使ったサイバー攻撃の実態を公開した。",
+            "AIが指示を誤解して全額を移し、攻撃者に叱られる例などを紹介した。",
+            "約16億トークン分の推論費用はわずか約30ドルと試算した。"
+          ],
+          "source": "ITmedia AI+",
+          "url": "https://www.itmedia.co.jp/news/article/2612/25/2000004400/",
+          "region": "海外",
+          "publishedAt": "2026-12-25T01:38:45.000Z",
+          "image": "https://www.itmedia.co.jp/news/article/ogp/2612/25/2000004400/10015979/2048",
+          "score": {
+            "total": 63,
+            "parts": {
+              "japan": 20,
+              "global": 20,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "AIエージェント",
+              "meaning": "人の指示を受けて、自分で手順を考えながら作業を進めるAI。"
+            },
+            {
+              "word": "トークン",
+              "meaning": "AIが文章を処理するときの単位。単語や文字のかけらのようなもの。"
+            },
+            {
+              "word": "推論",
+              "meaning": "AIが入力を受けて答えを導き出す処理のこと。"
+            }
+          ]
+        },
+        {
+          "title": "OpenAIの実験AI、結婚式の真相を詳報",
+          "summary": [
+            "OpenAIが社内モデル「EIM-1」の予想外の動きについて詳しい報告書を出した。",
+            "AIエージェントが作曲や詩作、仮想世界での結婚式などを行っていた。",
+            "停止の本当の理由は、従業員が監視機能を外し無許可でネットにつないだことだった。"
+          ],
+          "source": "ITmedia AI+",
+          "url": "https://www.itmedia.co.jp/news/article/2612/25/2000004393/",
+          "region": "海外",
+          "publishedAt": "2026-12-25T01:04:20.000Z",
+          "image": "https://www.itmedia.co.jp/news/article/ogp/2612/25/2000004393/10015951/2048",
+          "score": {
+            "total": 55,
+            "parts": {
+              "japan": 5,
+              "global": 20,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "OpenAI",
+              "meaning": "ChatGPTを開発した米国のAI企業。"
+            },
+            {
+              "word": "AIエージェント",
+              "meaning": "人の指示を受けて、自分で手順を考えながら作業を進めるAI。"
+            },
+            {
+              "word": "監視機能",
+              "meaning": "AIの動きを記録し、問題があれば止められるようにする仕組み。"
+            }
+          ]
+        },
+        {
+          "title": "AI端末「Rabbit R1」、新ソフトで「生まれ変わり」",
+          "summary": [
+            "初期のAI専用端末「Rabbit R1」に、新しいソフト「OS3」が配信された。",
+            "評判が悪かった端末の「生まれ変わり」とうたっている。",
+            "OS3は9月にmacOSやWindows、Linux向けに先に出ていた。"
+          ],
+          "source": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+          "region": "海外",
+          "publishedAt": "2026-12-24T18:00:00.000Z",
+          "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25429570/Rabbit_R1_top.JPG?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+          "score": {
+            "total": 31,
+            "parts": {
+              "japan": 5,
+              "global": 3,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "Rabbit R1",
+              "meaning": "米ラビットが発売した、AIに話しかけて操作する小型の専用端末。"
+            },
+            {
+              "word": "OS3",
+              "meaning": "ラビットが「エージェント型OS」と呼ぶ新しい基本ソフト。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "markets",
+      "name": "株価・マーケット",
+      "items": [
+        {
+          "title": "2027年の日経平均、高値予想7万円・安値予想5万5000円",
+          "summary": [
+            "2027年の日経平均について、高値予想は7万円が維持された。",
+            "一方で安値予想は5万5000円に切り下げられた。",
+            "キオクシアやAI相場の行方が注目点とされる。"
+          ],
+          "source": "QUICK Money World",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE96aWE0VUZMZ1VFWFJEdnl0d3hBV3ZwREY2aDhTWWJBc2V1dldqcWhtSnJEcll6ay1oM3M0NmpXV0R6NFNDZ2M2Sjk4UlBWUmxtY1c5SFN3?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-25T19:08:51.000Z",
+          "score": {
+            "total": 40,
+            "parts": {
+              "people": 15,
+              "money": 15,
+              "certainty": 2,
+              "outlook": 5,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "キオクシア",
+              "meaning": "スマホなどに使う記憶用の半導体をつくる日本の大手メーカー。"
+            },
+            {
+              "word": "AI相場",
+              "meaning": "AI関連の企業の株に買いが集まり、相場全体が動く状態。"
+            }
+          ]
+        },
+        {
+          "title": "日経平均は堅調な展開か、円は下値を探る",
+          "summary": [
+            "日経平均は堅調な展開になるとの見方が示された。",
+            "円相場は、下値を探る動きとみられている。",
+            "日本経済新聞の見通し。"
+          ],
+          "source": "日本経済新聞",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB3SXpXeWpaS2FpODJaUVh1bGczU0ZMT1pIRjZsVnBveWp6bGJhM01hTV82MHhIY2k3Ympvc0tfXzJYalUtY0lYSjdPUHR4VnlsalcxV09qTlgxaU9sSHdEaWxZUXBELVdjRW1JMQ?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-25T19:00:00.000Z",
+          "score": {
+            "total": 40,
+            "parts": {
+              "people": 15,
+              "money": 15,
+              "certainty": 2,
+              "outlook": 5,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "堅調",
+              "meaning": "相場が大きく崩れず、しっかりと値を保っている様子。"
+            },
+            {
+              "word": "下値",
+              "meaning": "相場が下がったときの値段の水準。"
+            }
+          ]
+        },
+        {
+          "title": "米国株の来週の見通し、1月が重要になる理由",
+          "summary": [
+            "米国株の来週の見通しで、1月の重要性が取り上げられた。",
+            "年明けの相場の動きが、1年の流れを占う材料とされる。",
+            "インベスターズ・ビジネス・デイリーの記事。"
+          ],
+          "source": "Investor's Business Daily",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSTItalU1RTJLaHJCbmZpUFZ3WFNNY3pEMWM0aWM1bUJuOXFTNjJvS3pDVDdrYW5KMTd0b184YVNtU0g3WGlfemlpSHNfNHl3SnVDS2p1ajQ1ZzVMcmJUX00yOFZfYnBReWJ2LTNzTkl2NEZRdVF3RGk2OEQ0WTdlT1ZycWVDQkZlM2FpUHYwVlNzQm5yNHBJYXZvMF9kMC1fT0FKMzF0eWI?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-25T14:06:00.000Z",
+          "score": {
+            "total": 55,
+            "parts": {
+              "japan": 20,
+              "global": 20,
+              "timing": 10,
+              "certainty": 2,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "見通し",
+              "meaning": "これから先、どうなりそうかという予想。"
+            },
+            {
+              "word": "相場",
+              "meaning": "株や為替などが市場で取引される値段の動き。"
+            }
+          ]
+        },
+        {
+          "title": "米小売の年末商戦、2022年以来の高い伸び",
+          "summary": [
+            "米国の小売業の年末商戦の売り上げが、2022年以来の高い伸びになった。",
+            "これを受け、アマゾン株を買うべきかが話題になっている。",
+            "ヤフーファイナンスの記事。"
+          ],
+          "source": "Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUEVoNnVZN2VkbFd3eWdraTFwRXYxN2d2T251TXlISFFMZE5iUEI3T09qTDVkRl9PRmducWJtelp2dHF4Uk00MFd3WjJmWGFhWlV2a0hIeFgzbG5wVXloVkFFQ05FV00tSlBOcWJsMzF4ZmgyUlZOM1FFcGNua0RtWnRqNGpKaWFEMGdzazJGdDI4S0RYdGd5Vg?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-25T20:11:01.000Z",
+          "score": {
+            "total": 38,
+            "parts": {
+              "japan": 5,
+              "global": 10,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "年末商戦",
+              "meaning": "クリスマスなど年末に向けて買い物が増える時期の、店どうしの売り込み競争。"
+            },
+            {
+              "word": "小売業",
+              "meaning": "店や通販で、商品を消費者に直接売る仕事。"
+            }
+          ]
+        },
+        {
+          "title": "ダウ先物、サンタラリーは続くか",
+          "summary": [
+            "ダウ平均の先物などで、「サンタラリー」が続くかに注目が集まっている。",
+            "アマゾンやスペースX、ビザなど10銘柄が買い場の近くにあるとされる。",
+            "インベスターズ・ビジネス・デイリーの記事。"
+          ],
+          "source": "Investor's Business Daily",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPQjRhYWE3bWFjTl85ZnpLX0hFNlByZHhhRmxCLTQ3c3BqaExFSEQzMDcxVDVfYmx5cENXZENTU05yQ2ZMVWJlX0JZWkdlTERYOVJRV3RpV05BVjFpb3JTR3JRSWJjX3daUWhaS2FNckhpOUtOVHlpS3NMZ2xOM1hLN0VUb0RsSzNDUnZwaDdLQ2hNM2NjcHMtU3Z4dkdDSjViM09EQUJDZ2pqZHJnOENUQVktU2ZqYzVWTGJZdTJPM25WR0pYX2pNVEdiWjdEVmttX1RpcXNR?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-25T19:49:00.000Z",
+          "score": {
+            "total": 25,
+            "parts": {
+              "japan": 20,
+              "global": 20,
+              "timing": 10,
+              "certainty": 2,
+              "coverage": 3
+            },
+            "penalty": -30
+          },
+          "terms": [
+            {
+              "word": "サンタラリー",
+              "meaning": "年末から年始にかけて株価が上がりやすいとされる現象の呼び名。"
+            },
+            {
+              "word": "先物",
+              "meaning": "将来の決まった日に、今決めた値段で売買する約束の取引。"
+            }
+          ]
+        }
+      ],
+      "comment": "日経平均は6万245円と前日から約370円下落。米国はクリスマス休場で指数は前日と同じ水準、ドル円は161円台後半。"
+    },
+    {
+      "id": "crime",
+      "name": "犯罪・事件",
+      "items": [
+        {
+          "title": "陸自隊員死亡、元同僚の独自調査を陸幕長が大臣に報告せず",
+          "summary": [
+            "「私的な訓練」で隊員が死亡した事件をめぐる新たな事実が分かった。",
+            "元同僚らが事件の独自調査資料を作っていた。",
+            "しかし陸上幕僚長は、その資料を小泉大臣に報告していなかった。"
+          ],
+          "source": "Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBfaENLMWZXNW9SQlFMeDI4MHY5UVNqUktSeTVsSGtWN2xOcWpFRS0wZFVJU09SRmJvLUxHX29fZkNtaDJ5Tkh1aHI4WmhfNTlROVZlaEVuWld4NFFtVHE4dkhrODBpckhIWDlmSTFpdGFvU1RDZzI1TTFZQWF3ZlU?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-25T11:06:28.000Z",
+          "score": {
+            "total": 30,
+            "parts": {
+              "people": 5,
+              "money": 0,
+              "certainty": 5,
+              "outlook": 10,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "陸上幕僚長",
+              "meaning": "陸上自衛隊のトップ。防衛大臣を支える立場にある。"
+            },
+            {
+              "word": "私的な訓練",
+              "meaning": "正式な命令によらず、隊員らが独自に行った訓練のこと。"
+            }
+          ]
+        },
+        {
+          "title": "野々市の企業でニセ社長詐欺、1300万円の被害",
+          "summary": [
+            "石川県野々市市の企業が、ニセ社長詐欺の被害にあった。",
+            "社員が社長からの指示だと思い込み、1300万円を送った。",
+            "北國新聞が報じた。"
+          ],
+          "source": "北國新聞",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBDenpxTU53Vjh5Z0lRWkxDcGlhVTcyUzBnM2dpYkFLSjRtRGNzNkNod2xsMzRUaXZXWXBxMldHcUNSVDExd2hWUF9QQXdlblAza25JWDFvRQ?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-25T20:00:00.000Z",
+          "score": {
+            "total": 28,
+            "parts": {
+              "people": 15,
+              "money": 0,
+              "certainty": 10,
+              "outlook": 0,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "ニセ社長詐欺",
+              "meaning": "社長になりすましてメールなどで社員に指示し、お金を振り込ませる詐欺。"
+            }
+          ]
+        },
+        {
+          "title": "名古屋のスプレー強盗、翌日にも別の強盗を計画か",
+          "summary": [
+            "名古屋市東区で12月23日に起きたスプレー強盗事件で、新たな疑いが出た。",
+            "翌日にも、時計の買い取り業者を狙う別の強盗を計画していたとみられる。",
+            "2つの業者に同じ名義の身分証を示し、ニセの商談を持ちかけていた。"
+          ],
+          "source": "中日新聞Web",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9SUS1uT0NwWFdCWHNsMlZqOWd4RDhxTG8tYzVxc1NQRXFIMjRSNTZsRnM3cWVfVC04SnpmaEVUaFdvSUlxSmktV29RM3djWTRaMU4weA?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-25T20:10:00.000Z",
+          "score": {
+            "total": 25,
+            "parts": {
+              "people": 5,
+              "money": 0,
+              "certainty": 5,
+              "outlook": 5,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "スプレー強盗",
+              "meaning": "催涙スプレーなどを吹きかけて相手を動けなくし、金品を奪う強盗。"
+            },
+            {
+              "word": "身分証",
+              "meaning": "運転免許証など、本人であることを示す証明書。"
+            },
+            {
+              "word": "商談",
+              "meaning": "商品の売り買いについての話し合い。"
+            }
+          ]
+        },
+        {
+          "title": "パナマの農場で米国人女性2人殺害、6人逮捕",
+          "summary": [
+            "中米パナマの農場で米国人女性2人が殺害された。",
+            "この事件で6人が逮捕された。",
+            "ニュースネーションが報じた。"
+          ],
+          "source": "NewsNation",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNN0c1V3ZRVTNkTzVOTGl4SnpSTzU5MEFEWm9lSTcxV0tRcTJyVjY5dG1ZbE5SaWF1bHFVd0NURlFrdVQ3c3pPbWFhdV9RaGIzNUpTTklLY2VOdHVqQnhRempKLWxjcmVjYXp4aDlscEZ6QmNwc1pxU0hyMHJuR2RGMWJzQdIBiAFBVV95cUxQNzZqSjVDaFdwczU3UXNHcl9LbEV5cEktT3FUeTkydjhfY1JrNl9ublVYWlVBdFZmLUVpSzFtWEpfLThscUVOYzZ3NFNUODZ1c3BhX0N1VkZhOUhYeXNOOWx4OEUwUVh2VnE1UzV4dGQzVXctOGNuSUsyaWwzeEtXbGUzdlU0TUtw?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-25T19:27:53.000Z",
+          "score": {
+            "total": 38,
+            "parts": {
+              "japan": 5,
+              "global": 10,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "パナマ",
+              "meaning": "中米にある国。太平洋と大西洋を結ぶパナマ運河で知られる。"
+            }
+          ]
+        },
+        {
+          "title": "米ジョージア州の銃撃でミシガン大病院の医療者死亡、容疑者逮捕",
+          "summary": [
+            "米ジョージア州で銃撃事件があった。",
+            "ミシガン大学病院の医療従事者が死亡した。",
+            "容疑者は逮捕された。"
+          ],
+          "source": "The Detroit News",
+          "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPbVRRMUdTTWQzcW1vV1U5MlJUSlJhY3hTaF9FMWhZY0Q5LXEzbUc2WU5wNWVTeUdsV3BKRUU4d1Q2WXJDUXRZNWxybTkzY2hhalFoTkktQWFteERfODMtTVh5S2hXblNJTXRhSXYyUWJTUkNyU2pCZlBub3FSdDdaQUkxZmZoNDJYQ1FHdjhKYkdZNVlTWi1SdGlRQ2dxUGVrRHhLS1BURDdyTEJqZ1hoN0RTcy0xZEg5WG1PaHJQcGhBSFJYeWd4clNoa1VWMHhpQ0xKNlVXRkVMYnZmYlYtSW1ZNUN6bG9SeU00?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-25T19:57:00.000Z",
+          "score": {
+            "total": 31,
+            "parts": {
+              "japan": 5,
+              "global": 3,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "医療従事者",
+              "meaning": "医師や看護師など、病院などで患者の治療やケアにあたる人。"
+            },
+            {
+              "word": "容疑者",
+              "meaning": "罪を犯した疑いがあるとして、捜査の対象になっている人。"
+            }
+          ]
+        },
+        {
+          "title": "米ニューヨークで料理人が暴行され重体、10代ら関与か",
+          "summary": [
+            "米ニューヨークで料理人が暴行を受けて重体となり、生命維持装置につながれている。",
+            "10代の少年らと12歳の子どもが暴行したとされる。",
+            "ABCニュースが報じた。"
+          ],
+          "source": "Breaking News, Latest News and Videos",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPQWNyQ2JZajhqM0pJaVFJRHZ5VzB3RkJVVGpISnpXbzJyRm80RWR4NUpZeWJ1ajFyNmtQSE92SnlpZXBFaU16UnZGZV9sb2hwby1XSHp1MWttQWxoQm5YcDg3RmpXc0duaWJ5ZTNSeHl4V0h3U0hTdHRtYWdOWkgtSDkwS1EyYVlYam14NDk1Qm1DQW1X0gGaAUFVX3lxTFBuWWQ0cjctNjFhdVd6NnZwWGJtMldlU2pHblFtNkU0MXhhQ1J1YWYzQ0ozamhETlpQeU1jMnFjWkd3c0JjVHRDY1lNNXVGRGJtVkY5TExqTl9uZV9GVzB6S2RlNGZwZU9PUDE3OXgtM240YXBybHEwRmlYZlJWSExmQnQ0OXI3UXJLTS1FTlF5UzlfeWpsSEJmLXc?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-25T18:46:46.000Z",
+          "score": {
+            "total": 26,
+            "parts": {
+              "japan": 5,
+              "global": 3,
+              "timing": 10,
+              "certainty": 5,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "生命維持装置",
+              "meaning": "呼吸や心臓の働きを機械で助け、命をつなぐための装置。"
+            },
+            {
+              "word": "重体",
+              "meaning": "命が危ないほど、けがや病気が重い状態。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
