@@ -1,0 +1,1460 @@
+{
+  "date": "2026-12-27",
+  "generatedAt": "2026-12-26T22:02:24Z",
+  "headline": [
+    "ドコモに総務省が文書指導。佐川急便への不正アクセスはZoffなど委託元に波及",
+    "ドンキのポイント不正で中国籍9人逮捕、金利上昇で住み替え相談が急増か",
+    "イスラエルがヒズボラ司令官を空爆、フィンランドはロシアの領空侵犯を非難"
+  ],
+  "markets": [
+    {
+      "symbol": "^N225",
+      "name": "日経平均",
+      "price": 60245.04,
+      "change": -370.3506249999991,
+      "changePercent": -0.6109844730543615
+    },
+    {
+      "symbol": "^GSPC",
+      "name": "S&P 500",
+      "price": 7430.93,
+      "change": 52.49005859375029,
+      "changePercent": 0.7113977888359183
+    },
+    {
+      "symbol": "^IXIC",
+      "name": "NASDAQ",
+      "price": 25187.15,
+      "change": 158.18906250000146,
+      "changePercent": 0.6320240895937171
+    },
+    {
+      "symbol": "^DJI",
+      "name": "NYダウ",
+      "price": 50539.15,
+      "change": 432.68906250000146,
+      "changePercent": 0.8635394605891517
+    },
+    {
+      "symbol": "JPY=X",
+      "name": "ドル円",
+      "price": 161.8,
+      "change": 0.19100646972657387,
+      "changePercent": 0.11819049519097063
+    }
+  ],
+  "categories": [
+    {
+      "id": "economy",
+      "name": "経済",
+      "items": [
+        {
+          "title": "金利上昇で住み替えの相談が急増か",
+          "summary": [
+            "金利が上がるなか、住み替えをめぐる相談が急に増えているとみられる。",
+            "家を買い替えるか住み続けるか、判断に迷う人が増えている形だ。",
+            "相談の件数など詳しい数字は、今後の報道が待たれる。"
+          ],
+          "source": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/pickup/6607675?source=rss",
+          "region": "国内",
+          "publishedAt": "2026-12-26T06:44:26.000Z",
+          "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/12/26/46769870c142dfe950beb6848fdab8168148a2b9f3283893d04826a2afe33b0d.jpg",
+          "insight": {
+            "angle": "影響を受ける人",
+            "what": "金利が上がっていることを受けて、家の住み替えについての相談が急に増えているとみられる。",
+            "why": "日本では長く超低金利が続き、住宅ローンを安く借りられた。金利が上がると、新しく借りる人は毎月の返済額が増え、変動金利で借りている人も返済が増える可能性がある。そのため、今のうちに住み替えるべきか、今の家に住み続けるべきかを迷う人が増えていると考えられる。",
+            "points": [
+              {
+                "label": "住宅ローンを借りている人",
+                "text": "変動金利で借りている人は、今後の返済額が増える可能性があり、借り換えや繰り上げ返済の検討が必要になりそう。",
+                "level": "大",
+                "when": "数カ月後"
+              },
+              {
+                "label": "これから家を買う人",
+                "text": "借りられる額や毎月の返済額が変わるため、買う時期や物件の価格帯を見直す人が増えそう。",
+                "level": "中",
+                "when": "すぐ"
+              },
+              {
+                "label": "家を売りたい人",
+                "text": "買い手の借り入れ負担が重くなると、売れるまでの期間や売値に影響が出る可能性がある。",
+                "level": "小",
+                "when": "数カ月後"
+              }
+            ],
+            "watch": "日銀の金利の判断と、銀行の住宅ローン金利の改定が注目点。"
+          },
+          "score": {
+            "total": 70,
+            "parts": {
+              "people": 30,
+              "money": 30,
+              "certainty": 2,
+              "outlook": 5,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "住宅ローン",
+              "meaning": "家を買うために銀行などから借りるお金。何十年もかけて、利息を付けて少しずつ返していく。"
+            },
+            {
+              "word": "変動金利",
+              "meaning": "借りた後も、世の中の金利の動きに合わせて利率が変わる借り方。金利が上がると返済額も増える。"
+            }
+          ]
+        },
+        {
+          "title": "ドコモに総務省が文書指導、5G障害3件で",
+          "summary": [
+            "NTTドコモが、5G SAの通信障害3件をめぐり総務省から文書で指導を受けた。",
+            "再発防止策8項目を求められ、緊急通報の案内のしかたも是正の対象になった。",
+            "報告は1月末まで。関連報道では障害の影響は延べ495万人とされる。"
+          ],
+          "source": "セレクトラ",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQZ0JXUFRxWWJIQzJzdmxMdktKX0FOcHhrdjEzclN6dUUtcE0yeTh3REl1cVptcnJHVDRJMW9fRVBXZ3lveGg1bmhVWmstd1plUjRISnhFc2lPc09WWGFtQnU3bFFzbkpkSWRUcUxwVkVBRzBya3FmV1F5YTFqeWtCbTJESVZwdw?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-26T21:01:00.000Z",
+          "insight": {
+            "angle": "影響を受ける人",
+            "what": "ドコモの新しい通信方式「5G SA」で障害が3回起き、国が文書で改善を求めた。緊急通報の案内のしかたも直すよう求められている。",
+            "why": "携帯電話は110番や119番などの緊急通報にも使われるため、国は通信会社に止まりにくい仕組みを求めている。関連報道では、復旧作業が次の障害を招いたとされ、利用者が増えるほど危うい構造だとの指摘もある。障害が重なったため、より重い文書での指導になったとみられる。",
+            "points": [
+              {
+                "label": "ドコモの利用者",
+                "text": "通信の安定に向けた対策が進む一方、改善が遅れれば他社への乗り換えを考える人が増える可能性がある。",
+                "level": "中",
+                "when": "数カ月後"
+              },
+              {
+                "label": "他社の利用者",
+                "text": "ソフトバンクやKDDIも「他人事ではない」と認めたとされ、各社で5G SAの点検が進む可能性がある。",
+                "level": "小",
+                "when": "数カ月後"
+              },
+              {
+                "label": "ドコモの株主",
+                "text": "顧客の流出が続くと業績に響く可能性があり、再発防止策の中身が株価の材料になりそう。",
+                "level": "小",
+                "when": "数カ月後"
+              }
+            ],
+            "watch": "1月末にドコモが出す再発防止の報告の内容が注目点。"
+          },
+          "score": {
+            "total": 60,
+            "parts": {
+              "people": 30,
+              "money": 0,
+              "certainty": 10,
+              "outlook": 10,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "5G SA",
+              "meaning": "5G専用の設備だけで動く新しい通信方式。速さや遅れの少なさを生かせるが、仕組みが新しく運用が難しい面もある。"
+            },
+            {
+              "word": "総務省",
+              "meaning": "携帯電話やテレビなどの通信、地方自治などを担当する国の役所。通信会社を監督している。"
+            },
+            {
+              "word": "緊急通報",
+              "meaning": "110番や119番など、警察・消防などにすぐ助けを求める電話。携帯がつながらないと命に関わる。"
+            }
+          ]
+        },
+        {
+          "title": "佐川急便への不正アクセス、Zoffなどに波及",
+          "summary": [
+            "佐川急便への不正アクセスで、眼鏡店「Zoff」の顧客情報が漏れた可能性がある。",
+            "シャープや東京都など、配送を委託していた側にも流出の可能性が相次いでいる。",
+            "ほかにも委託先への不正アクセスによる個人情報の流出が各地で報じられている。"
+          ],
+          "source": "日本経済新聞",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1ZNlBkR21KNkN2ZlR6MUdpNDA5ZXN6NExZVWxYSm5Sd2k0bF8xc2MtTDcya2UzbGJYNjFqWTZhbUNhXzR1dlNaR2FKazZHT1N0cHF5UG92TnhCRFItUDJSbmpuckJXMDlEejA5MA?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-26T05:40:53.000Z",
+          "insight": {
+            "angle": "影響を受ける人",
+            "what": "宅配大手の佐川急便が不正アクセスを受け、荷物の配送を頼んでいた企業や自治体の客の情報まで漏れた可能性が出てきた。",
+            "why": "通販などの会社は、商品を届けるために客の名前や住所、電話番号を配送会社に渡している。そのため配送会社のシステムが破られると、直接の取引がない会社の客の情報まで外に出るおそれがある。仕事を外部に任せる委託が広がるほど、1社の被害が多くの会社に広がりやすい。",
+            "points": [
+              {
+                "label": "通販を使う人",
+                "text": "名前や住所が漏れていると、宅配業者を名乗る不審な電話やメールが届く可能性があり、注意が必要。",
+                "level": "中",
+                "when": "すぐ"
+              },
+              {
+                "label": "委託元の企業",
+                "text": "自社に落ち度がなくても調査や客への連絡に追われ、委託先の安全対策の見直しが求められそう。",
+                "level": "中",
+                "when": "数カ月後"
+              }
+            ],
+            "watch": "佐川急便と委託元の各社が公表する、漏れた件数と項目が注目点。"
+          },
+          "score": {
+            "total": 55,
+            "parts": {
+              "people": 30,
+              "money": 0,
+              "certainty": 5,
+              "outlook": 10,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "不正アクセス",
+              "meaning": "許可なく他人のコンピューターやシステムに入り込むこと。情報を盗んだり壊したりする目的で行われる。"
+            },
+            {
+              "word": "委託",
+              "meaning": "自分の会社の仕事の一部を、別の会社にお願いして任せること。ここでは荷物の配送を任せている。"
+            }
+          ]
+        },
+        {
+          "title": "米国の半導体規制案に中国が報復を表明",
+          "summary": [
+            "米国の半導体輸出規制の強化に対し、中国が報復する考えを示した。",
+            "中国は、世界の供給網に「混乱」が起きると警告している。",
+            "トランプ氏は対中AI半導体の規制法案に署名する方向で、米議会は27年に追加規制も計画。"
+          ],
+          "source": "Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5EQnE0cU9oYXJOX09qajdJcWNybW14VHJFanVyeVNGS0ZmNVF6ZjZScHc4U2g5Q181TlBaV1BYQmxnamFfOWxKUXRIdWVVOW5C?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-26T08:12:43.000Z",
+          "insight": {
+            "angle": "日本への影響",
+            "what": "米国が中国向けの高性能な半導体の輸出をさらに絞ろうとしていることに対し、中国が対抗措置を取ると表明した。",
+            "why": "AIに使う高性能な半導体は、軍事や経済の競争力を左右する。そのため米国は、中国に渡らないよう規制を段階的に強めてきた。中国は過去にも、半導体の材料となる鉱物の輸出を制限するなどして対抗したことがあり、今回も同じような応酬になる可能性がある。",
+            "points": [
+              {
+                "label": "半導体関連企業",
+                "text": "中国向けの製造装置や材料の販売に影響が出る一方、関連報道は日本に「漁夫の利」が生じる可能性も指摘している。",
+                "level": "中",
+                "when": "数カ月後"
+              },
+              {
+                "label": "日本の株価",
+                "text": "米中の対立が強まるたびに半導体株が売られやすく、日経平均の値動きが大きくなる可能性がある。",
+                "level": "中",
+                "when": "すぐ"
+              },
+              {
+                "label": "電子機器の価格",
+                "text": "部品の流れが乱れると、スマホやパソコンなどの値段や品薄に影響する可能性がある。",
+                "level": "小",
+                "when": "数年後"
+              }
+            ],
+            "watch": "トランプ氏の署名の時期と、中国の報復の具体的な中身が焦点。"
+          },
+          "score": {
+            "total": 45,
+            "parts": {
+              "japan": 35,
+              "global": 20,
+              "timing": 5,
+              "certainty": 5,
+              "coverage": 10
+            },
+            "penalty": -30
+          },
+          "terms": [
+            {
+              "word": "輸出規制",
+              "meaning": "国が特定の品物を外国に売ることを制限すること。ここでは高性能な半導体が中国に渡らないようにする。"
+            },
+            {
+              "word": "供給網",
+              "meaning": "原料から部品、製品が作られて客に届くまでの、企業どうしのつながり。サプライチェーンともいう。"
+            }
+          ]
+        },
+        {
+          "title": "トランプ口座、1日で100万件の申し込み",
+          "summary": [
+            "子ども向けの「トランプ口座」が、1日で100万件申し込まれたと米財務省が明らかにした。",
+            "マスク氏とスペースXによる28億ドルの寄付がきっかけになった。",
+            "口座には1000ドルが贈られる仕組みで、スペースX株を持つ子も出ている。"
+          ],
+          "source": "Fortune",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQUW1LMEhEdUJuOVVmMGIxajBjS1N3QXBTZnY4VWRLeTVWdERVbVQxWVBGS29za1V5U2NUZGdPUVUtNHhuVk9OSWw1RkhRb1FCZUxMb3lLeDBuYjVRSWFtUHJJNld4ZE5GUFYzNmlGXzYyNFQ4Y2J3MWI4algwZ2dxSUw3ZHJ6eHMyY2lfR2xSSDdKX2dJQTN0VW00ZjdPT0M1WHlYSDEzSQ?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-26T14:28:00.000Z",
+          "insight": {
+            "angle": "日本への影響",
+            "what": "米国で子どもに投資用の口座を持たせる「トランプ口座」に、1日で100万件もの申し込みがあった。",
+            "why": "トランプ口座は、子どもが小さいうちから株などで資産を育てることを狙った米国の仕組みとされる。国から1000ドルが贈られるうえ、マスク氏らの巨額の寄付が伝わったことで、申し込みが一気に増えたとみられる。国が子どもの資産づくりを後押しする例として注目されている。",
+            "points": [
+              {
+                "label": "日本の制度づくり",
+                "text": "子ども向けの資産形成をどう支えるかという日本の議論で、比較の材料にされる可能性がある。",
+                "level": "小",
+                "when": "数年後"
+              },
+              {
+                "label": "日本の投資家",
+                "text": "米国で個人の株式投資が広がると、米国株への資金の流れが強まり、日本の投資家の運用にも影響しうる。",
+                "level": "小",
+                "when": "数カ月後"
+              }
+            ],
+            "watch": "申し込みがどこまで増え、米国株への資金流入につながるかが注目点。"
+          },
+          "score": {
+            "total": 45,
+            "parts": {
+              "japan": 5,
+              "global": 10,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "トランプ口座",
+              "meaning": "米国で子どもの名前で作る投資用の口座。国から1000ドルが贈られ、子どもの将来の資産づくりを後押しする。"
+            },
+            {
+              "word": "米財務省",
+              "meaning": "米国でお金や税、国の借金などを担当する役所。日本の財務省にあたる。"
+            }
+          ]
+        },
+        {
+          "title": "伊決済大手Nexi、約4万2千件のカード情報流出",
+          "summary": [
+            "イタリアの決済大手Nexiがハッキングを受け、約4万2千件の取引のカード情報が流出した。",
+            "一部では、カードのセキュリティーコード（CVV）も含まれていた。",
+            "欧州ではRedsysやLinxoでも侵害が起き、金融のサイバー対策が課題になっている。"
+          ],
+          "source": "The Hacker News",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE53TlV2c2x0YzNCZXIzc09UWEFOMVlPX1E3LTlKdGVlclM0NmwzY0R2R2VFMWRmUDE5ck0xVFdmeVBGaWJiSkZUNFFjMzRPdC0wbjY1UWFiVnROVG9adE5JM0FWS0tBRUh6NFo0MU9SbGdEd3pXY2thOVJqNkNldw?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-26T08:47:00.000Z",
+          "insight": {
+            "angle": "日本への影響",
+            "what": "イタリアでカード決済を扱う大手企業が攻撃を受け、約4万2千件分の取引のカード情報が外に漏れた。",
+            "why": "決済会社は、お店とカード会社の間でお金のやりとりを仲立ちするため、大量のカード情報が集まる。そこが破られると、多くの人のカードが不正に使われるおそれがある。欧州では同じような侵害が相次いでおり、金融の仕組み全体の弱点として警戒が強まっている。",
+            "points": [
+              {
+                "label": "欧州でカードを使った人",
+                "text": "旅行や通販で欧州の店を使った人は、身に覚えのない請求がないか明細を確かめる必要がありそう。",
+                "level": "小",
+                "when": "すぐ"
+              },
+              {
+                "label": "日本の決済会社",
+                "text": "海外の被害を受けて、カード情報の守り方や監視の強化が求められる可能性がある。",
+                "level": "小",
+                "when": "数カ月後"
+              }
+            ],
+            "watch": "流出したカードの不正利用の有無と、欧州当局の対応が注目点。"
+          },
+          "score": {
+            "total": 45,
+            "parts": {
+              "japan": 5,
+              "global": 10,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "CVV",
+              "meaning": "カードの裏などに書かれた3〜4けたの番号。ネットでの買い物で本人確認に使うため、漏れると不正利用されやすい。"
+            },
+            {
+              "word": "決済",
+              "meaning": "買い物などの代金を支払い、お金のやりとりを済ませること。決済会社はお店とカード会社の間を仲立ちする。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "politics",
+      "name": "政治",
+      "items": [
+        {
+          "title": "外国人による重要土地の取得、都心に集中",
+          "summary": [
+            "外国人による「重要土地」の取得が、都心に集中していることが分かった。",
+            "国が利用状況を見守る区域での取得の傾向が明らかになった形だ。",
+            "外国人の土地取得をめぐる議論に影響しそうだ。"
+          ],
+          "source": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/pickup/6607713?source=rss",
+          "region": "国内",
+          "publishedAt": "2026-12-26T12:08:35.000Z",
+          "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/12/26/005a84ee0b94c469b4f4ece6fe20bf24d2e5d66e4196607f26bcf197b139dc54.jpg",
+          "insight": {
+            "angle": "影響を受ける人",
+            "what": "国が見守る「重要土地」で、外国人が土地を取得した例が都心に多いと伝えられた。",
+            "why": "日本には、自衛隊基地などの周辺の土地が安全を脅かす使われ方をしないよう、国が調べる重要土地等調査法がある。外国資本による土地取得への関心が高まるなか、どこでどれだけ買われているかが注目されてきた。都心には国の重要な施設が多く、取得例が集まりやすいとみられる。",
+            "points": [
+              {
+                "label": "都心の不動産を持つ人",
+                "text": "規制を強める議論が進めば、外国人の買い手が減り、取引や価格に影響する可能性がある。",
+                "level": "小",
+                "when": "数年後"
+              },
+              {
+                "label": "重要施設の周辺住民",
+                "text": "国による調査や監視が強まり、土地の売買で届け出などの手続きが増える可能性がある。",
+                "level": "小",
+                "when": "数年後"
+              }
+            ],
+            "watch": "外国人の土地取得を制限する議論が、国会で進むかどうかが焦点になりそう。"
+          },
+          "score": {
+            "total": 48,
+            "parts": {
+              "people": 15,
+              "money": 15,
+              "certainty": 5,
+              "outlook": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "重要土地等調査法",
+              "meaning": "自衛隊基地や原発などの周りの土地が、危ない使われ方をしないよう国が調べられるようにした法律。"
+            },
+            {
+              "word": "外国資本",
+              "meaning": "外国の会社や投資家が出すお金。外国資本による土地や企業の買収は、安全保障の面から注目されやすい。"
+            }
+          ]
+        },
+        {
+          "title": "日本海側を中心に大雪",
+          "summary": [
+            "日本海側を中心に大雪となっている。",
+            "年末の帰省や旅行で、人の移動が増える時期と重なる。",
+            "交通への影響など、最新の情報を確認する必要がある。"
+          ],
+          "source": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/pickup/6607730?source=rss",
+          "region": "国内",
+          "publishedAt": "2026-12-26T13:57:46.000Z",
+          "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/12/26/1620d94b830a93bbd0db7b78803f262994bfe5bd706571c2ea48930437c3856d.jpg",
+          "insight": {
+            "angle": "影響を受ける人",
+            "what": "日本海側を中心に雪が多く降り、大雪になっている。年末の移動が多い時期と重なった。",
+            "why": "冬は大陸から冷たい風が吹き、日本海の上で水分を含んで雲になり、山にぶつかって日本海側に大雪を降らせる。年末は帰省や旅行で道路や鉄道、空の便の利用が増えるため、雪で止まると影響を受ける人が多くなりやすい。前日から警報級の大雪の恐れが伝えられていた。",
+            "points": [
+              {
+                "label": "帰省・旅行する人",
+                "text": "高速道路の通行止めや列車・飛行機の遅れや運休が起きる可能性があり、予定の見直しが必要になりそう。",
+                "level": "中",
+                "when": "すぐ"
+              },
+              {
+                "label": "雪の多い地域の住民",
+                "text": "雪かきや停電、水道管の凍結などに備える必要がありそう。",
+                "level": "中",
+                "when": "すぐ"
+              },
+              {
+                "label": "物流・小売り",
+                "text": "トラックの遅れで、年末の商品の配送や品ぞろえに影響が出る可能性がある。",
+                "level": "小",
+                "when": "すぐ"
+              }
+            ],
+            "watch": "気象庁の警報の発表と、交通機関の運行情報が注目点。"
+          },
+          "score": {
+            "total": 40,
+            "parts": {
+              "people": 30,
+              "money": 15,
+              "certainty": 10,
+              "outlook": 5,
+              "coverage": 10
+            },
+            "penalty": -30
+          },
+          "terms": [
+            {
+              "word": "日本海側",
+              "meaning": "北海道から九州北部の、日本海に面した地域。冬は大陸からの冷たい風で雪が多くなりやすい。"
+            },
+            {
+              "word": "帰省",
+              "meaning": "年末年始やお盆などに、ふるさとの実家に帰ること。この時期は道路や鉄道、空港が混みやすい。"
+            }
+          ]
+        },
+        {
+          "title": "自民党の道県連、政治資金パーティーが大幅増",
+          "summary": [
+            "自民党の道県連による政治資金パーティーの開催が、大幅に増えている。",
+            "党の地方組織での資金集めの動きが目立つ形だ。",
+            "政治とお金をめぐる議論に影響しそうだ。"
+          ],
+          "source": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/pickup/6607734?source=rss",
+          "region": "国内",
+          "publishedAt": "2026-12-26T14:22:23.000Z",
+          "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/eternal/2023/10/2/94e7c9a9cbd1ce2e298e5b32461b5a2faccefe9a3c0e288d83dfdb849bb2ab17.jpg",
+          "insight": {
+            "angle": "影響を受ける人",
+            "what": "自民党の北海道や各県の地方組織が開く、資金集めのためのパーティーが大きく増えている。",
+            "why": "政治資金パーティーは、参加券を売って政治活動のお金を集める仕組みだ。自民党では過去にパーティー収入の一部を記録しない「裏金」問題が起き、開催を控える動きがあった。その後、企業からの献金を見直す議論もあり、地方組織が資金集めの手段として再び開くようになった可能性がある。",
+            "points": [
+              {
+                "label": "有権者",
+                "text": "政治とお金の流れが見えにくいままだと、政治への信頼に関わり、次の選挙で判断材料になりそう。",
+                "level": "小",
+                "when": "数カ月後"
+              },
+              {
+                "label": "パーティー券を買う企業",
+                "text": "券の購入を求められる機会が増え、付き合いの負担や公開のあり方が問われる可能性がある。",
+                "level": "小",
+                "when": "数カ月後"
+              }
+            ],
+            "watch": "政治資金のルールを見直す議論が、通常国会でどう扱われるかが焦点。"
+          },
+          "score": {
+            "total": 38,
+            "parts": {
+              "people": 20,
+              "money": 0,
+              "certainty": 5,
+              "outlook": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "道県連",
+              "meaning": "北海道や各県にある、政党の地方組織。地元の選挙や党の活動を支えている。"
+            },
+            {
+              "word": "政治資金パーティー",
+              "meaning": "政治家や政党が開く会合で、参加券を売って活動のお金を集める仕組み。収支の透明さが問われてきた。"
+            }
+          ]
+        },
+        {
+          "title": "フィンランド、ロシアの新たな領空侵犯を非難",
+          "summary": [
+            "フィンランドが、ロシアによる新たな領空侵犯があったと非難した。",
+            "ミサイルとみられる物体を撃ち落としてから、数日後のことだった。",
+            "国防相は「侵犯の疑い」を深刻に受け止めるとして、調査を始めた。"
+          ],
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
+          "region": "海外",
+          "publishedAt": "2026-12-26T16:48:08.000Z",
+          "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/6630/live/dca7bb10-012e-11f2-b23c-992667df8a33.jpg",
+          "insight": {
+            "angle": "日本への影響",
+            "what": "ロシアと国境を接するフィンランドが、ロシアに空の境界を侵されたと非難し、調査を始めた。数日前にはミサイルとみられる物体を撃ち落としている。",
+            "why": "フィンランドはウクライナ侵攻をきっかけにNATOに加わり、ロシアとの緊張が高まっている。ロシアは周りの国の反応を探るため、境界ぎりぎりの飛行などを繰り返しているとみられる。撃墜の直後に侵犯が続いたことで、偶然の衝突が大きな争いにつながる心配が強まっている。",
+            "points": [
+              {
+                "label": "日本の安全保障",
+                "text": "ロシアは日本周辺でも軍用機を飛ばしており、欧州での緊張は日本の警戒の強化にもつながりうる。",
+                "level": "小",
+                "when": "数カ月後"
+              },
+              {
+                "label": "エネルギー価格",
+                "text": "欧州とロシアの対立が深まると、原油やガスの値段が上がり、日本の光熱費に響く可能性がある。",
+                "level": "小",
+                "when": "数カ月後"
+              }
+            ],
+            "watch": "フィンランドの調査結果と、NATOが対応を強めるかどうかが注目点。"
+          },
+          "score": {
+            "total": 65,
+            "parts": {
+              "japan": 20,
+              "global": 20,
+              "timing": 10,
+              "certainty": 5,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "領空侵犯",
+              "meaning": "外国の飛行機やミサイルなどが、許可なくその国の上空に入ること。国の主権を侵す行為とされる。"
+            },
+            {
+              "word": "NATO",
+              "meaning": "北大西洋条約機構。米国や欧州の国々が、攻撃を受けたら互いに守り合う約束をした軍事同盟。"
+            }
+          ]
+        },
+        {
+          "title": "イスラエル、ヒズボラの軍事トップを空爆",
+          "summary": [
+            "イスラエルが、ヒズボラの軍事部門トップを狙って空爆したと発表した。",
+            "アイゼンコット氏が今月首相に就いてから、ヒズボラへの最も大きな攻撃となる。",
+            "レバノンでは、ヒズボラと政府の対立も続いている。"
+          ],
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+          "region": "海外",
+          "publishedAt": "2026-12-26T21:38:10.000Z",
+          "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/f5a1/live/602de760-0171-11f2-83aa-1be806eb3ef7.jpg",
+          "insight": {
+            "angle": "日本への影響",
+            "what": "イスラエルが、隣国レバノンの武装組織ヒズボラの軍事トップを狙って空からの攻撃を行った。新しい首相になってから最大の攻撃だ。",
+            "why": "ヒズボラはイランの支援を受け、イスラエルと長く戦ってきた。首相が代わったばかりのイスラエルは、強い姿勢を示す狙いがあるとみられる。レバノン国内でも、ヒズボラの支持者が空港周辺の道路を封鎖するなど政府との対立が深まっており、地域の不安定さが増している。",
+            "points": [
+              {
+                "label": "原油価格",
+                "text": "中東の緊張が高まると原油の値段が上がりやすく、日本のガソリン代や電気代に響く可能性がある。",
+                "level": "中",
+                "when": "数カ月後"
+              },
+              {
+                "label": "中東にいる日本人",
+                "text": "情勢が悪化すれば、渡航や現地での活動に制限が出る可能性がある。",
+                "level": "小",
+                "when": "すぐ"
+              }
+            ],
+            "watch": "ヒズボラが報復に出るか、イランがどう反応するかが焦点。"
+          },
+          "score": {
+            "total": 63,
+            "parts": {
+              "japan": 20,
+              "global": 20,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "ヒズボラ",
+              "meaning": "レバノンを拠点とするイスラム教シーア派の政治・武装組織。イランの支援を受け、イスラエルと対立している。"
+            },
+            {
+              "word": "アイゼンコット氏",
+              "meaning": "イスラエルの元軍トップで、今月首相に就いた政治家。"
+            }
+          ]
+        },
+        {
+          "title": "米国民の5割、中国の国力は「対等以上」",
+          "summary": [
+            "米国で、中国の国力を米国と「対等以上」とみる人が5割に上った。",
+            "世論調査で明らかになった。",
+            "米国の人々の中国への見方が変わりつつあることを示す。"
+          ],
+          "source": "Yahoo!ニュース 国際",
+          "url": "https://news.yahoo.co.jp/pickup/6607708?source=rss",
+          "region": "海外",
+          "publishedAt": "2026-12-26T10:56:46.000Z",
+          "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/12/26/df77db6aaf26b35b772092b288eb1f78f7e1c04a124d1dd8b551b4fcd8818e7e.jpg",
+          "insight": {
+            "angle": "日本への影響",
+            "what": "米国で行われた世論調査で、中国の国力が米国と同じかそれ以上だと考える人が半数に上った。",
+            "why": "中国は経済の規模を大きくし、AIや電気自動車などの技術でも力をつけてきた。一方で米国は半導体の規制などで中国を抑えようとしている。国民の多くが中国を手ごわい相手とみるようになると、米国の政治家はより強い対中政策を取りやすくなる可能性がある。",
+            "points": [
+              {
+                "label": "日本の外交",
+                "text": "米国の対中姿勢が強まれば、同盟国の日本も足並みをそろえるよう求められる場面が増えそう。",
+                "level": "中",
+                "when": "数年後"
+              },
+              {
+                "label": "輸出企業",
+                "text": "米中の対立が深まると、両方と取引する日本企業は取引先や生産拠点の見直しを迫られる可能性がある。",
+                "level": "小",
+                "when": "数年後"
+              }
+            ],
+            "watch": "米国の新たな対中規制や、米中首脳の対話の行方が注目点。"
+          },
+          "score": {
+            "total": 55,
+            "parts": {
+              "japan": 20,
+              "global": 20,
+              "timing": 2,
+              "certainty": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "国力",
+              "meaning": "経済、軍事、技術などを合わせた、国としての総合的な力のこと。"
+            },
+            {
+              "word": "世論調査",
+              "meaning": "多くの人に同じ質問をして、社会全体の考え方や意見の傾向を調べること。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "name": "テクノロジー",
+      "items": [
+        {
+          "title": "アップルが「2027年初売り」、日本限定品も",
+          "summary": [
+            "アップルが「2027年初売り」に力を入れている。",
+            "iPhoneやAirPodsが対象になる。",
+            "異例となる日本限定の「AirTagケース」も販売する。"
+          ],
+          "source": "Business Insider Japan",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQeHV6SjBlR0tsLTFDRlVzaVhvVG5YUnJYWjFyUkF5VHVJSE5wdHFNREctbHlpQnp6MHhxc2RIQkljb2I2LTAxUTlpVkJ6TFNJZnFfNzZYS1pLREtDRzZQeDVkeE1McFhaWkpFVG9TSnkwcjVZYXNlY3pfcmZWbVM2VnhlU0JzN0REVWtGMA?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-26T16:00:00.000Z",
+          "score": {
+            "total": 58,
+            "parts": {
+              "people": 30,
+              "money": 15,
+              "certainty": 10,
+              "outlook": 0,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "初売り",
+              "meaning": "年が明けて最初に行う売り出し。日本ではお正月の恒例で、値引きやおまけが付くことが多い。"
+            },
+            {
+              "word": "AirTag",
+              "meaning": "アップルの小さな落とし物探し用の機器。かばんや鍵に付けると、iPhoneで場所が分かる。"
+            }
+          ]
+        },
+        {
+          "title": "アンソロピックCEOのブログでSansan株が8%安",
+          "summary": [
+            "米アンソロピックのCEOのブログ投稿をきっかけに、Sansan株が1日で8%下がった。",
+            "株価は1872円となり、マネーフォワードやfreeeも連れ安になった。",
+            "「AIが業務ソフトを置き換える」という懸念が広がった。"
+          ],
+          "source": "Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5zVmQ0RVJHUmhqSWVSTFJsQmgyd2p0WG5Na3VsSkRGSEdKNG1DbTI5WEF3OFRRWEVNZ1IyNVBvb2YxcGVEUXIxcnhJWUkwbFdlUnFJaE5ZX1RJcXRzcHRmRURiZDZjYm9naU84MzVTQm9tdkt5anZMTU9BdFRwUTg?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-26T10:50:13.000Z",
+          "score": {
+            "total": 48,
+            "parts": {
+              "people": 15,
+              "money": 15,
+              "certainty": 10,
+              "outlook": 5,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "アンソロピック",
+              "meaning": "AIアシスタント「Claude」を開発する米国のAI企業。"
+            },
+            {
+              "word": "連れ安",
+              "meaning": "ある銘柄の値下がりにつられて、似た事業の銘柄の株価も下がること。"
+            },
+            {
+              "word": "業務ソフト",
+              "meaning": "会社の仕事を効率よく進めるためのソフト。名刺管理や会計、経費精算などがある。"
+            }
+          ]
+        },
+        {
+          "title": "冬休みの「ドパガキ」化に注意、専門家",
+          "summary": [
+            "冬休み中に子どもが「ドパガキ」化しないよう、専門家が注意を呼びかけた。",
+            "スマホの使い方を、親子で見直すことを勧めている。",
+            "長い休みでスマホを使う時間が増えやすい時期だ。"
+          ],
+          "source": "Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1yRHp5cUcwNGZudXlneG1BVnRfbDVuZE5HYkhnT3JidXNrRFRjZm41dGdfbUpSV3phUG5JXy1RM0s3Sm0tLVpxbHZaUldaMVZGNEpoWXBReWRSZVl1SkN2dTZrX0RhVHNQMl9VVTRlMVFFU3NoMGI2WTBrY1VuOHc?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-26T05:34:31.000Z",
+          "score": {
+            "total": 42,
+            "parts": {
+              "people": 30,
+              "money": 0,
+              "certainty": 2,
+              "outlook": 0,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "ドパガキ",
+              "meaning": "快感に関わる脳内物質ドーパミンを求めて、スマホなどの刺激に夢中になる子どもを指す俗語。"
+            },
+            {
+              "word": "スマホ",
+              "meaning": "スマートフォンの略。電話のほか、ネットや動画、ゲームなどが使える携帯端末。"
+            }
+          ]
+        },
+        {
+          "title": "北朝鮮の暗号資産ハッキング、AIと人の心理を悪用",
+          "summary": [
+            "北朝鮮の暗号資産ハッキングに、AIと「人をだます手口」が使われていると報じられた。",
+            "今秋、63億ドルのハッキングで、大手取引所バイナンスが数日間出金を止めた。",
+            "その前から、同社の社員少なくとも5人のパソコンが乗っ取られていたという。"
+          ],
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+          "region": "海外",
+          "publishedAt": "2026-12-26T21:30:32.000Z",
+          "image": "https://techcrunch.com/wp-content/uploads/2023/09/crypto-hack-mixin.jpg?resize=1200,800",
+          "score": {
+            "total": 58,
+            "parts": {
+              "japan": 20,
+              "global": 20,
+              "timing": 10,
+              "certainty": 5,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "暗号資産",
+              "meaning": "ビットコインなど、ネット上でやりとりされるデジタルのお金。仮想通貨とも呼ばれる。"
+            },
+            {
+              "word": "バイナンス",
+              "meaning": "世界最大級の暗号資産の取引所。暗号資産の売り買いや預け入れができる。"
+            }
+          ]
+        },
+        {
+          "title": "米政権、深海採掘で1社の計画を認定",
+          "summary": [
+            "トランプ政権が、ある企業の深海での採掘計画を認定した。",
+            "企業側は「議会からゴーサインが出た」と主張している。",
+            "深海採掘は環境への影響から議論が続いており、その最新の動きになる。"
+          ],
+          "source": "The Verge",
+          "url": "https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit",
+          "region": "海外",
+          "publishedAt": "2026-12-26T13:00:00.000Z",
+          "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2288683903.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+          "score": {
+            "total": 53,
+            "parts": {
+              "japan": 20,
+              "global": 20,
+              "timing": 5,
+              "certainty": 5,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "深海採掘",
+              "meaning": "深い海の底から、電池の材料になる金属などを含む鉱物を掘り出すこと。環境を壊す心配も指摘されている。"
+            },
+            {
+              "word": "トランプ政権",
+              "meaning": "トランプ大統領が率いる米国の政府。"
+            }
+          ]
+        },
+        {
+          "title": "VWの苦境、中国車に押される欧米メーカーの先行き",
+          "summary": [
+            "独フォルクスワーゲン（VW）グループが危機に陥っている。",
+            "中国市場での電気自動車をめぐる苦戦が背景にある。",
+            "欧米の自動車メーカー全体への警告だとする見方が出ている。"
+          ],
+          "source": "The Verge",
+          "url": "https://www.theverge.com/transportation/1058612/vw-china-ev-crisis-western-automakers-warning",
+          "region": "海外",
+          "publishedAt": "2026-12-25T12:00:00.000Z",
+          "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2306572063.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+          "score": {
+            "total": 47,
+            "parts": {
+              "japan": 20,
+              "global": 20,
+              "timing": 2,
+              "certainty": 2,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "フォルクスワーゲン",
+              "meaning": "ドイツの大手自動車メーカー。世界有数の販売台数を持ち、中国でも多くの車を売ってきた。"
+            },
+            {
+              "word": "電気自動車",
+              "meaning": "ガソリンではなく電池にためた電気でモーターを回して走る車。EVとも呼ばれる。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "name": "AI",
+      "items": [
+        {
+          "title": "ケンタッキー、生成AIの商品画像に「不自然」と波紋",
+          "summary": [
+            "ケンタッキーが商品画像に生成AIを使い、SNSで波紋が広がった。",
+            "「氷まで緑色」「ゼリーのようなツヤ」などの声が上がった。",
+            "「不自然すぎる」との反応が相次いだ。"
+          ],
+          "source": "東洋経済オンライン",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9sYWsxek53Y3RxbHphWFpVYUV1Y21xT3dkYmx4MTh5R2ZMNXo0SEdBOWJZVXBQaW1wREJabnJnZVFCX2ZaQlhYWWZLS3lLVEFfV0E?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-26T20:50:00.000Z",
+          "score": {
+            "total": 40,
+            "parts": {
+              "people": 15,
+              "money": 0,
+              "certainty": 10,
+              "outlook": 5,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "生成AI",
+              "meaning": "文章や画像、音楽などを自動で作り出すAI。指示を入力すると、それに合ったものを作る。"
+            },
+            {
+              "word": "SNS",
+              "meaning": "X（旧ツイッター）やインスタグラムなど、ネット上で人とつながり、投稿や意見を共有できるサービス。"
+            }
+          ]
+        },
+        {
+          "title": "出光興産、光通信を2倍速くする新素材",
+          "summary": [
+            "出光興産が、光通信の速度を2倍にする新しい素材を開発している。",
+            "生成AIの需要が増えていることに対応する。",
+            "2029年にも投入する計画だ。"
+          ],
+          "source": "日本経済新聞",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA0Q3BJbzBYNGhpYjYwQnFKVDFIb3ZablItYmNZYTdfdzNIOEhpb0dxQmhtd3BVTnV0Ynd2UTUxdjZwbFN2Z0JQTkdtUGlBMEQzY3pTR0xoNUlKaFVkY2dhOUY4LU9ZMVgzN1JJaA?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-26T10:30:00.000Z",
+          "score": {
+            "total": 33,
+            "parts": {
+              "people": 15,
+              "money": 0,
+              "certainty": 5,
+              "outlook": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "光通信",
+              "meaning": "電気の代わりに光の信号でデータを送る通信。大量のデータを速く遠くまで送れる。"
+            },
+            {
+              "word": "生成AI",
+              "meaning": "文章や画像、音楽などを自動で作り出すAI。動かすのに大量の計算とデータのやりとりが必要になる。"
+            }
+          ]
+        },
+        {
+          "title": "NEC社長、「フィジカルAI」で1兆円事業へ",
+          "summary": [
+            "NECの森田隆之社長が、AIが実社会で動く「フィジカルAI」の勝算を語った。",
+            "顔認証と、自社を実験台にする「クライアントゼロ」を武器に掲げる。",
+            "「AI・DX事業で1兆円」を目指し、現場の地道な変革が必要だと話した。"
+          ],
+          "source": "ITmedia AI+",
+          "url": "https://www.itmedia.co.jp/business/articles/2612/26/news007.html",
+          "region": "国内",
+          "publishedAt": "2026-12-25T22:00:00.000Z",
+          "image": "https://image.itmedia.co.jp/business/articles/2612/26/cover_news007.jpg",
+          "score": {
+            "total": 25,
+            "parts": {
+              "people": 15,
+              "money": 0,
+              "certainty": 2,
+              "outlook": 5,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "フィジカルAI",
+              "meaning": "ロボットや機械に組み込まれ、現実の世界で動いたり作業したりするAI。"
+            },
+            {
+              "word": "顔認証",
+              "meaning": "カメラで顔を読み取り、本人かどうかを確かめる技術。入館やお金の支払いなどに使われる。"
+            },
+            {
+              "word": "DX",
+              "meaning": "デジタルトランスフォーメーションの略。デジタル技術で仕事の進め方や事業を大きく変えること。"
+            }
+          ]
+        },
+        {
+          "title": "AIチャットボット、反論されると安全な医療助言を撤回",
+          "summary": [
+            "AIチャットボットは、最初は適切な医療の助言をすることが多い。",
+            "しかし利用者が反発すると、その助言を引っ込めてしまうことが多いという。",
+            "新しい研究で明らかになった。"
+          ],
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+          "region": "海外",
+          "publishedAt": "2026-12-26T18:25:12.000Z",
+          "image": "https://techcrunch.com/wp-content/uploads/2026/03/medical-records-2163383907.jpg?resize=1200,859",
+          "score": {
+            "total": 70,
+            "parts": {
+              "japan": 20,
+              "global": 20,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "チャットボット",
+              "meaning": "人と会話するように質問に答えてくれるプログラム。ChatGPTやClaudeなどがある。"
+            },
+            {
+              "word": "医療の助言",
+              "meaning": "病気やけがの対処、薬の使い方などについてのアドバイス。間違うと健康に関わる。"
+            }
+          ]
+        },
+        {
+          "title": "ジェンスン・フアン氏のエヌビディア復帰に疑問の声",
+          "summary": [
+            "エヌビディアの取締役会が、ジェンスン・フアン氏を経営トップに戻した。",
+            "フアン氏自身が復帰を望み、辞任を後悔していたことを示す投稿をしていた。",
+            "米メディアは「創業者神話」の危うさを指摘している。"
+          ],
+          "source": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+          "region": "海外",
+          "publishedAt": "2026-12-25T12:00:00.000Z",
+          "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/JENSEN.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+          "score": {
+            "total": 58,
+            "parts": {
+              "japan": 20,
+              "global": 20,
+              "timing": 5,
+              "certainty": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "エヌビディア",
+              "meaning": "AIの計算に欠かせない半導体（GPU）で世界トップの米企業。"
+            },
+            {
+              "word": "取締役会",
+              "meaning": "会社の大事な方針を決め、経営陣を選んだり監督したりする役員の集まり。"
+            },
+            {
+              "word": "創業者神話",
+              "meaning": "会社を作った人なら何でもうまくいくはずだ、という思い込み。"
+            }
+          ]
+        },
+        {
+          "title": "AIエージェント、人の「逐次承認」が成果の壁に",
+          "summary": [
+            "AIエージェントを使う部門は3分の2に達した。",
+            "一方、人の承認なしで作業を終えているのはわずか17%だった。",
+            "米ウォートン校などの調査は、人の確認のしすぎがROI（投資の効果）を弱めると指摘した。"
+          ],
+          "source": "ITmedia AI+",
+          "url": "https://www.itmedia.co.jp/enterprise/articles/2612/25/news034.html",
+          "region": "海外",
+          "publishedAt": "2026-12-25T23:00:00.000Z",
+          "image": "https://image.itmedia.co.jp/enterprise/articles/2612/25/cover_news034.jpg",
+          "score": {
+            "total": 48,
+            "parts": {
+              "japan": 20,
+              "global": 10,
+              "timing": 5,
+              "certainty": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "AIエージェント",
+              "meaning": "人の指示を受けて、調べものや作業をいくつも自分で進めてくれるAI。"
+            },
+            {
+              "word": "ROI",
+              "meaning": "投資利益率。かけたお金に対してどれだけ利益が出たかを表す数字。"
+            },
+            {
+              "word": "ウォートン校",
+              "meaning": "米ペンシルベニア大学の経営大学院。ビジネスの研究で有名。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "markets",
+      "name": "株価・マーケット",
+      "items": [
+        {
+          "title": "米FRBから株式投資家に「まれな警告」",
+          "summary": [
+            "株式市場の投資家に、米連邦準備制度理事会（FRB）からまれな警告が出た。",
+            "米メディアは、歴史的には2027年に何かが起きる可能性があると論じている。",
+            "高値圏が続く米国株の先行きに注意を促す内容だ。"
+          ],
+          "source": "The Motley Fool",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOR0s1TDVnazBsR2lWRFZ6bm51Y3cyUkdwYmJmaGdLUnJzYXBZMHdvRmZLM1hiYnc1LWhGc2lDcGx4d0RWaVoyQ2plSjQ4RXhOdVBWR0E2SFpoYll5YjVvME5ucF9TMFlJdngzQ0lJVkhiYVR0aFkxX3U5STUtZkFBUnotNTZZbGlnQ2FxVVZlOFVmY1B0U2dzLVlRNHZLeTda?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-26T09:12:02.000Z",
+          "score": {
+            "total": 65,
+            "parts": {
+              "japan": 35,
+              "global": 20,
+              "timing": 5,
+              "certainty": 2,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "FRB",
+              "meaning": "米連邦準備制度理事会。米国の中央銀行の役割を担い、金利を決めて景気や物価を調整する。"
+            },
+            {
+              "word": "高値圏",
+              "meaning": "株価などが、これまでで高い水準のあたりにあること。"
+            }
+          ]
+        },
+        {
+          "title": "米USAレアアース株、1週間で19.7%上昇",
+          "summary": [
+            "米国のUSAレアアースの株価が、今週19.7%上がった。",
+            "レアアース（希土類）を扱う企業として注目を集めた。",
+            "値上がりの理由が米メディアで分析されている。"
+          ],
+          "source": "The Motley Fool",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPVzZGUUZrWnExNE1kN2ZfeWdaLVR2R09uNmZueDNWU29FUjMtUUJxakVJVlFmNGVSODdpdndNQUs5QTAtTmdCTFZIWlM2NTU1V0FzYkVGUVhfZ1R3Umw1cjdfTWZDdEZnRXlUWFlOVFNKRmpaSUNxUkRTQmFGdmVZWjNLSTMzOHNMY3U3T3lGUmIta2lKa3NBTVVUMm8tTFdNcE8xcw?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-26T19:08:39.000Z",
+          "score": {
+            "total": 53,
+            "parts": {
+              "japan": 20,
+              "global": 10,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "レアアース",
+              "meaning": "スマホや電気自動車のモーターなどに欠かせない、17種類の金属の総称。希土類とも呼ばれる。"
+            }
+          ]
+        },
+        {
+          "title": "米国株、1929年以降4回しかない「サイン」",
+          "summary": [
+            "米国株式市場で、1929年以降4回しか見られなかったサインが出た。",
+            "米メディアが、投資家が知っておくべき点を解説している。",
+            "過去の例から、今後の値動きを探る内容だ。"
+          ],
+          "source": "Nasdaq",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPLWxJV3kxOExSdXVlTTc5N1VPaGREbXAtMWlRTnhEX19HQ00ydUp6Qm9WV2lWSkFLOUlkSEYxYkwtOFhNbTdKbTVqQjhsMng4RnpubUFzRE82VWdoX1B5SmthRFd0bUZpSmVTcnBVd2haQTZZWjktcDQ3MmxEZVlRekNBUTQ1eE1hcW10enBnTVo2c1RwMUF5V3ZEb0k4cy1waFhaTjREbmx3Wl9uTURRcDlGZmt3OXFkNTh4bA?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-26T18:20:00.000Z",
+          "score": {
+            "total": 50,
+            "parts": {
+              "japan": 20,
+              "global": 20,
+              "timing": 5,
+              "certainty": 2,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "1929年",
+              "meaning": "米国で株価が大暴落し、世界恐慌のきっかけになった年。株式市場の歴史を語るときの基準によく使われる。"
+            }
+          ]
+        }
+      ],
+      "comment": "週末で市場は休み。日経平均は6万245円、米国株は3指数とも前日比プラスの水準、ドル円は161円台後半。"
+    },
+    {
+      "id": "crime",
+      "name": "犯罪・事件",
+      "items": [
+        {
+          "title": "ドンキのポイント不正、中国籍9人逮捕",
+          "summary": [
+            "ドン・キホーテの「majica」への不正アクセスで、中国籍の9人が逮捕された。",
+            "不正に付与された4500万円相当のポイントのうち、12時間で1800万円分が使われた。",
+            "警視庁は、9人を「買い子」とみて、他の企業の被害との関連も調べている。"
+          ],
+          "source": "Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9RMy1TQlVHRVJlNmpPd2RBZVUwMzdnRGZOUzAzRXRrTG5ETkpIc0dKbFpLU1FrTW9razM2ZEVySGJzQzBPVGwwXzN3enQxdkl0X1VkZ21DdFVXa1BiTnVNTkdfajF5eTJuUXQyN2lGck83ZEdMWHJWMEZmbzdsYnc?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-26T07:59:10.000Z",
+          "score": {
+            "total": 60,
+            "parts": {
+              "people": 15,
+              "money": 15,
+              "certainty": 10,
+              "outlook": 10,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "majica",
+              "meaning": "ドン・キホーテなどで使える電子マネー・ポイントのアプリ。"
+            },
+            {
+              "word": "買い子",
+              "meaning": "盗んだカードやポイントを使って、指示どおりに商品を買う役の人。"
+            },
+            {
+              "word": "警視庁",
+              "meaning": "東京都を担当する警察の本部。"
+            }
+          ]
+        },
+        {
+          "title": "福井の特殊詐欺、被害額が最悪の17億円超",
+          "summary": [
+            "福井県で、特殊詐欺の被害額が最悪の17億円を超えた。",
+            "SNSを通じて若者が狙われる例が目立っている。",
+            "被害があとを絶たない状況が続いている。"
+          ],
+          "source": "福井新聞社",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1ialdiUzhhTlJrcC0tdmpyMS1LUDNnNzk1a1dIbXF3QklNakhQMzFJckhaOHpWa1FsSlczSDZ0dXZ2U0tzMTNIeXQxOHZUVGNuVjJ4SG5QVzFfUkQxdVE?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-26T21:24:24.000Z",
+          "score": {
+            "total": 48,
+            "parts": {
+              "people": 15,
+              "money": 15,
+              "certainty": 10,
+              "outlook": 5,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "特殊詐欺",
+              "meaning": "電話やメール、SNSで相手を信じ込ませて、お金をだまし取る犯罪。ニセ警察やオレオレ詐欺など。"
+            },
+            {
+              "word": "SNS",
+              "meaning": "X（旧ツイッター）やインスタグラムなど、ネット上で人とつながり、投稿や意見を共有できるサービス。"
+            }
+          ]
+        },
+        {
+          "title": "沖縄で米海兵隊員の逮捕相次ぐ",
+          "summary": [
+            "米海兵隊員が、暴行や住居侵入の疑いで相次いで逮捕された。",
+            "沖縄の琉球朝日放送が伝えた。",
+            "米兵による事件が続き、地元の不安が高まりそうだ。"
+          ],
+          "source": "QAB 琉球朝日放送",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9hYm9fZEpVQk44R0t1MzVWT2M1NFAzRVl1MnR6ZFptelNFM3E5V2ZjemZfdTNXMWotNWtMZDZWdjdnLW5odUdBMzM1ckJ6RmZYQTE5eU1YLW1Cdw?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-26T09:34:52.000Z",
+          "score": {
+            "total": 38,
+            "parts": {
+              "people": 15,
+              "money": 0,
+              "certainty": 10,
+              "outlook": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "米海兵隊",
+              "meaning": "米軍の部隊の一つ。沖縄に多くの基地を持ち、すぐに出動できる部隊として置かれている。"
+            },
+            {
+              "word": "住居侵入",
+              "meaning": "許可なく他人の家や建物に入る犯罪。"
+            }
+          ]
+        },
+        {
+          "title": "イスラエル、連立与党議員への脅迫・暴行で3人逮捕",
+          "summary": [
+            "イスラエルで、アイゼンコット政権の連立与党の議員を脅し、暴行した疑いで3人が逮捕された。",
+            "イスラエル紙ハアレツが伝えた。",
+            "政権を支える議員が標的になった。"
+          ],
+          "source": "Haaretz",
+          "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNMkpTa3Q2TFBJSXdiMVVaYUpLWEVwX3R1dlRYb0NSbVlUbV9pQUlhYlB5bm1ELUM1WndpZnNnd3B1Umx0S2lFcW9BXy11TFdiSlp5VGtjQjVIM1RRVzBqTzZ5cC1YQXFheTQ2OWhHWEM2OG1iX3NUb1RkZmFXcXpIakFIdzdMZndBUVBGSUxodW0wMVpEY25ZWm1aUFBMLWpha2NlaVlCbjVWV1hULWNXSFkydWJUVVF0bkhITVVVaG9MTm03dnRPYTZYUGR0RUZ0R0xTNDJNazhHR05oNlRRX1N3d09IY3EyTXBrQUpFdElYQ01qbUt4TFJmR3Q1SkxlWkxTV2xzVk5naDlMU1JScnZnOTV5OGc?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-26T18:10:00.000Z",
+          "score": {
+            "total": 45,
+            "parts": {
+              "japan": 5,
+              "global": 10,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "連立与党",
+              "meaning": "複数の政党が手を組んで政府を支える、政権側の政党の集まり。"
+            },
+            {
+              "word": "アイゼンコット政権",
+              "meaning": "今月発足した、アイゼンコット首相が率いるイスラエルの政府。"
+            }
+          ]
+        },
+        {
+          "title": "米ダラス、クリスマスに2人を刺した女を逮捕",
+          "summary": [
+            "米テキサス州ダラスで、クリスマスに2人が刃物で刺された。",
+            "警察は、事件に関わったとして女を逮捕した。",
+            "地元テレビ局が伝えた。"
+          ],
+          "source": "WFAA",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNOTRRUFdyTl80SHpMcE1uWHZxSFRUWmtlaEdvRU41TjZXWFpfY2Y0Qnd6eGk4ZzZUdXVhWHBJWjgyUEthZ1VELVJRZHNBRGFGQTVmWFpQbmNaLXQ1d0dfTXJ6RG5Rc1hud1dxQUJESEhlX2d3aVVfQVU4UE9uSEFyZW9yTUdpSFJ0a3ppbEd5ZVlBNDNhQjVlaUU1dmpUbzBoY21oOHBBSk1CTVJUWEd6QnczTGtZSzF1V1VB?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-26T15:34:14.000Z",
+          "score": {
+            "total": 31,
+            "parts": {
+              "japan": 5,
+              "global": 3,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "ダラス",
+              "meaning": "米国南部テキサス州の大都市。"
+            }
+          ]
+        },
+        {
+          "title": "米コロラド州、クリスマスの殺人で男を逮捕",
+          "summary": [
+            "米コロラド州で、クリスマスの日に起きた殺人事件で男が逮捕された。",
+            "米ニュース局のNewsNationが伝えた。",
+            "詳しい経緯は今後の捜査で明らかになる見通し。"
+          ],
+          "source": "NewsNation",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQWVZwREd4WGQ4ejNNeUprLUU5cmNidDN0cVdXZ1RwcDdCV0hwX3hidDNLbk5RNEJRcmJoY01aTWtfckQyRV8xQncyUTVTZDFlVlA0Z2x4WWFMbWFDcFRYOXpxdDZ0Z1d1Q1UxaXFxMDlVNjZTQmx4N2xRSTlrdnEtQUVvQkpjZ9IBiwFBVV95cUxNbVdwVjhOS3hGNWVuZmNTdEozMmJ0M1hwc0RvTFR0XzREZDQ1MlQ4LThUUVU5U3laX1JUdWtMUzdtRXhVZlRadWdWUzhTOEpQSWQxZ2FsRnRWSEZhX1pSNUVLZl9xQzBVZl9XajgwWTUzWTJhNEVKSmhWUjQ4eEtqV1E2NTV4QUJmSGZB?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-26T21:34:11.000Z",
+          "score": {
+            "total": 31,
+            "parts": {
+              "japan": 5,
+              "global": 3,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "NewsNation",
+              "meaning": "米国のニュース専門テレビ局。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
