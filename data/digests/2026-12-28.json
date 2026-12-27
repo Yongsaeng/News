@@ -1,0 +1,1514 @@
+{
+  "date": "2026-12-28",
+  "generatedAt": "2026-12-27T22:00:55.000Z",
+  "headline": [
+    "政府が「ゼロ国債」1兆円で、27年度春の公共事業の落ち込みに備える。",
+    "三井住友FGがインドの大手銀行の買収を検討、海外で成長を探る動き。",
+    "特殊詐欺の被害が各地で過去最悪、漏えいした個人情報の悪用も広がる。"
+  ],
+  "markets": [
+    {
+      "symbol": "^N225",
+      "name": "日経平均",
+      "price": 60245.04,
+      "change": -370.3506249999991,
+      "changePercent": -0.6109844730543615
+    },
+    {
+      "symbol": "^GSPC",
+      "name": "S&P 500",
+      "price": 7430.93,
+      "change": 52.49005859375029,
+      "changePercent": 0.7113977888359183
+    },
+    {
+      "symbol": "^IXIC",
+      "name": "NASDAQ",
+      "price": 25187.15,
+      "change": 158.18906250000146,
+      "changePercent": 0.6320240895937171
+    },
+    {
+      "symbol": "^DJI",
+      "name": "NYダウ",
+      "price": 50539.15,
+      "change": 432.68906250000146,
+      "changePercent": 0.8635394605891517
+    },
+    {
+      "symbol": "JPY=X",
+      "name": "ドル円",
+      "price": 161.8,
+      "change": 0.19100646972657387,
+      "changePercent": 0.11819049519097063
+    }
+  ],
+  "categories": [
+    {
+      "id": "economy",
+      "name": "経済",
+      "items": [
+        {
+          "title": "公共事業の発注へ「ゼロ国債」1兆円",
+          "summary": [
+            "政府は「ゼロ国債」を1兆円分使う方針を固めた。",
+            "2027年度の春に公共事業が減るのに備える狙い。",
+            "補正予算に頼らない予算づくりへの対応でもある。"
+          ],
+          "source": "日本経済新聞",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5ESTlFZXdZUWN0TGdvT0s2STFUaTNzMmEyWU8wMUx0and1aHdRdzNSN2lUVkthXzlxOXpReVR2NlJsTTBXT2FSeUUwM2hCdG1sUkNKUXJVUUJlWUswTkxiS3Q5U1NVM1VRN2RWRw?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-27T09:03:02.000Z",
+          "insight": {
+            "angle": "影響を受ける人",
+            "what": "政府が、支払いは翌年度にする約束で今のうちに工事を発注できる「ゼロ国債」を1兆円分使う方針を決めた。2027年度の春に公共事業が減るのを防ぐためだ。",
+            "why": "これまで公共事業の多くは、年度の途中で組む補正予算で上乗せされてきた。その補正予算に頼らない「脱補正予算」を進めると、年度の初めに工事の発注が少なくなり、建設会社の仕事が途切れるおそれがある。そこで、支払いを先に延ばせる「ゼロ国債」を使い、春の仕事の空白を埋めようとしている。関連報道では、27年度予算案の公共事業費は8.4兆円とされ、豪雨への備えも強めるという。",
+            "points": [
+              {
+                "label": "建設業で働く人",
+                "text": "春先に工事が途切れにくくなれば、仕事や収入が安定しやすくなりそう。",
+                "level": "中",
+                "when": "数カ月後"
+              },
+              {
+                "label": "地方の中小建設会社",
+                "text": "公共工事への依存が大きい会社ほど、受注の見通しが立てやすくなる可能性がある。",
+                "level": "中",
+                "when": "数カ月後"
+              },
+              {
+                "label": "豪雨の多い地域の住民",
+                "text": "堤防や道路などの備えが進めば、災害時の被害を減らすことにつながりそう。",
+                "level": "小",
+                "when": "数年後"
+              }
+            ],
+            "watch": "2027年度予算案の国会審議と、春の工事の発注状況が注目点。"
+          },
+          "score": {
+            "total": 75,
+            "parts": {
+              "people": 30,
+              "money": 15,
+              "certainty": 10,
+              "outlook": 10,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "ゼロ国債",
+              "meaning": "その年度には支払いがなく、翌年度にお金を払う約束で工事を発注できる仕組み。工事の空白期間を防ぐのに使われる。"
+            },
+            {
+              "word": "補正予算",
+              "meaning": "年度の途中で、当初の予算に追加や修正をするために組む予算。経済対策などに使われることが多い。"
+            },
+            {
+              "word": "公共事業",
+              "meaning": "国や自治体が税金で行う道路、橋、堤防などの建設や修理の仕事。"
+            }
+          ]
+        },
+        {
+          "title": "秋田県産米、来年も「コメ余り」の恐れ",
+          "summary": [
+            "秋田県産米の来年の生産見通しは41万8000トン。",
+            "このままでは来年もコメが余るおそれがある。",
+            "県のJAグループは27年度は価格の安定に努めたいとしている。"
+          ],
+          "source": "Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBTdG1mTmJBcW5tdjVaTWJ5WkVtdGk1YU9xSEtTN0p4WV9RbDJ6eldhTTFVRnhGY3VCLTRhazk4b21wcjhlSmcwV0wtQjhvZ2hWMmItU1FnUVlHTVBLRDVwdEtyVFhldHY4bk1Zd0E2NTBPcHpIV282VkNtUHVnbnc?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-27T09:24:07.000Z",
+          "insight": {
+            "angle": "影響を受ける人",
+            "what": "秋田県産米の来年の生産見通しが41万8000トンとなり、このままでは来年もコメが余るおそれがあることが分かった。",
+            "why": "コメは作りすぎると値段が下がる。関連報道によると、今年はコメの価格が大きく下がり、農家にとって厳しい年だったという。生産見通しは販売計画をもとにした数字で、売れる量より多く作ると在庫が残り、さらに値下がりにつながる。県のJAグループは、コメ余りを2年がかりで解消し、2027年度は価格の安定に努めたいとしている。",
+            "points": [
+              {
+                "label": "コメ農家",
+                "text": "値段が下がったままだと収入が減り、作付けを減らすかどうかの判断を迫られそう。",
+                "level": "大",
+                "when": "数カ月後"
+              },
+              {
+                "label": "家計（コメを買う人）",
+                "text": "コメが余る状態が続けば、店頭の値段は落ち着きやすい可能性がある。",
+                "level": "小",
+                "when": "数カ月後"
+              },
+              {
+                "label": "秋田県の地域経済",
+                "text": "コメは主要な産業の一つで、農家の収入減は地元の消費にも響く可能性がある。",
+                "level": "中",
+                "when": "数カ月後"
+              }
+            ],
+            "watch": "来年の作付け計画と、JAが農家に示すコメの買い取り価格が注目点。"
+          },
+          "score": {
+            "total": 60,
+            "parts": {
+              "people": 20,
+              "money": 15,
+              "certainty": 5,
+              "outlook": 10,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "JAグループ",
+              "meaning": "農家が集まってつくる協同組合のグループ。コメの集荷や販売、肥料の供給などを担う。"
+            },
+            {
+              "word": "生産見通し",
+              "meaning": "その年にどれくらいの量を作る予定かという見込みの数字。"
+            }
+          ]
+        },
+        {
+          "title": "三井住友FG、インドの大手銀行の買収を検討",
+          "summary": [
+            "三井住友フィナンシャルグループが、インドの大手銀行の買収を検討している。",
+            "日本の大手銀行による海外での大型の動きとなる。",
+            "買収の規模や時期など詳しい内容は、今後の発表が待たれる。"
+          ],
+          "source": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/pickup/6607844?source=rss",
+          "region": "国内",
+          "publishedAt": "2026-12-27T13:41:55.000Z",
+          "image": "https://s.yimg.jp/images/news-web/versions/20261225-3c79bfb/all/images/ogp_default.png",
+          "insight": {
+            "angle": "影響を受ける人",
+            "what": "日本の3大銀行グループの一つ、三井住友フィナンシャルグループが、インドの大手銀行を買収するか検討している。",
+            "why": "日本は人口が減り、国内でお金を貸す先が増えにくい。一方、インドは人口が多く経済の伸びも大きいため、銀行にとっては将来の稼ぎどころになる。日本の大手銀行は、国内で稼ぎにくい分を海外の成長する国で補おうとしており、今回の検討もその流れの一つとみられる。ただ、まだ検討の段階で、決まったわけではない。",
+            "points": [
+              {
+                "label": "三井住友FGの株主",
+                "text": "買収で将来の利益が増えると期待される一方、多額の資金を使うため株価が揺れる可能性がある。",
+                "level": "中",
+                "when": "数カ月後"
+              },
+              {
+                "label": "三井住友銀行の利用者",
+                "text": "すぐに国内の預金や手数料が変わる話ではなく、影響は限られそう。",
+                "level": "小",
+                "when": "数年後"
+              }
+            ],
+            "watch": "正式な発表があるか、買収額と出資の割合がどうなるかが注目点。"
+          },
+          "score": {
+            "total": 48,
+            "parts": {
+              "people": 15,
+              "money": 15,
+              "certainty": 5,
+              "outlook": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "三井住友フィナンシャルグループ",
+              "meaning": "三井住友銀行などを傘下に持つ、日本の3大銀行グループの一つ。"
+            },
+            {
+              "word": "買収",
+              "meaning": "ほかの会社の株を買って、その会社を自分たちのものにすること。"
+            }
+          ]
+        },
+        {
+          "title": "米国株の上昇の裏に2027年の「落とし穴」か",
+          "summary": [
+            "S&P500の上昇の裏に、2027年の大きな落とし穴が隠れている可能性があるとの分析が出た。",
+            "ウォール街の2027年の見通しは強気すぎないかとの議論もある。",
+            "相場の波乱が続いた1年を受け、来年の見方は割れている。"
+          ],
+          "source": "Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNLUwwWTFYY25GV01nTzJ3OFViN0JGaHB4VjNTaFAyNGttcE5xcURDdWI1MjROcjhvNkVNSkZsaXJGTHZfTVh3UG9DMHZRWkVtYzFwbUtObFFnNV9LVjBDV2I1ZFlydVN6UmJiMUxUc2JNSEZLTVhRb1ZjcnBhOWRMa0xqeDBjaGlZaFp3VC14R2k1M3U0MlpzVUZFN2VQamhhUDg2Um1NT0dFWE9iQUFNQVYyYnFjTExBNGF6WUVmV3VHVEZVYjQxbW56X2Q?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-27T12:00:00.000Z",
+          "insight": {
+            "angle": "日本への影響",
+            "what": "米国の株価指数S&P500が上がるなかで、2027年に大きな落とし穴があるかもしれないという分析が出ている。ウォール街の来年の見通しは割れている。",
+            "why": "米国株は今年、何度も大きく揺れながら上がってきた。上がり続けると、多くの人が楽観的になり、悪い材料が見落とされやすくなる。来年に向けては、強気すぎるのではという声と、まだ上がるという声が分かれている。米国株は世界の株価の中心なので、その見方の変化は日本の市場にも伝わりやすい。",
+            "points": [
+              {
+                "label": "日本の株価",
+                "text": "米国株が下がると、翌日の日経平均も下がりやすい。",
+                "level": "中",
+                "when": "数カ月後"
+              },
+              {
+                "label": "米国株に投資する人",
+                "text": "米国株の投資信託を持つ人は、値動きが大きくなる可能性に注意が必要になりそう。",
+                "level": "中",
+                "when": "数カ月後"
+              },
+              {
+                "label": "円相場",
+                "text": "株が大きく下がる局面では、円が買われて円高に動くことがある。",
+                "level": "小",
+                "when": "数カ月後"
+              }
+            ],
+            "watch": "年明けの米国株の動きと、米国の金利の行方が注目点。"
+          },
+          "score": {
+            "total": 72,
+            "parts": {
+              "japan": 35,
+              "global": 20,
+              "timing": 5,
+              "certainty": 2,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "S&P500",
+              "meaning": "米国を代表する500社の株価をもとにした指数。米国株全体の動きを示す目安になる。"
+            },
+            {
+              "word": "ウォール街",
+              "meaning": "ニューヨークにある金融の中心地。米国の証券会社や投資家全体を指す言葉としても使われる。"
+            }
+          ]
+        },
+        {
+          "title": "パリの老舗百貨店BHV、170年の歴史に幕",
+          "summary": [
+            "パリの有名な百貨店BHVが閉店した。",
+            "1856年に開業した老舗で、170年の歴史に幕を下ろした。",
+            "長年の経営難と、最近の買収の失敗を受けたもの。"
+          ],
+          "source": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss",
+          "region": "海外",
+          "publishedAt": "2026-12-27T16:09:39.000Z",
+          "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/797d/live/de2d4030-020b-11f2-8513-c3d68b3d46ba.jpg",
+          "insight": {
+            "angle": "日本への影響",
+            "what": "1856年に開業したパリの有名な百貨店BHVが閉店した。長年の経営難が続き、最近の買収の話もまとまらなかった。",
+            "why": "世界的に、ネット通販や大型のショッピングモールが広がり、都市の中心にある百貨店は客を集めにくくなっている。建物の維持や人件費も重い。BHVはこれまでも苦しい状況が続き、ほかの会社に買い取ってもらって立て直す話もあったが、うまくいかず閉店に至った。",
+            "points": [
+              {
+                "label": "日本の百貨店",
+                "text": "海外の老舗の閉店は、日本の百貨店にとっても客離れへの対策を急ぐ必要を示す例になりそう。",
+                "level": "小",
+                "when": "数年後"
+              },
+              {
+                "label": "パリを訪れる日本人観光客",
+                "text": "観光で立ち寄る定番の店が一つ減ることになる。",
+                "level": "小",
+                "when": "すぐ"
+              }
+            ],
+            "watch": "閉店後の建物の使い道と、ほかの欧州の百貨店の動きが注目点。"
+          },
+          "score": {
+            "total": 45,
+            "parts": {
+              "japan": 5,
+              "global": 10,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "百貨店",
+              "meaning": "衣料品や化粧品、食品など多くの種類の商品を一つの建物で売る大型の店。デパート。"
+            },
+            {
+              "word": "経営難",
+              "meaning": "会社の売り上げや利益が落ち込み、事業を続けるのが難しくなっている状態。"
+            }
+          ]
+        },
+        {
+          "title": "ディズニー、従業員の配偶者を保険の対象外に",
+          "summary": [
+            "ディズニーが、約20万人の従業員の配偶者向けの医療保険を見直す。",
+            "配偶者が自分の職場で保険に入れる場合は対象外になる。",
+            "スーパー大手アルバートソンズも同じ見直しをしている。"
+          ],
+          "source": "New York Post",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOVWFYcTYzQ2dUamRHSlFWTDcyZTU5cV9HRndweUZoMDFwRHNvQ2lZVUIwaGFvT2pVQVZEY3Jta01hYm9oQ1o2dDVRYXdBVHVFaGV2aUhtSnlKVnA2YlhuMzV6WmlfNGJYNnFBWFRQVE9nanpadThXQWVDSHdvUjRxTmFWNEpoQVdXa0lpTDhBOW9GOWFjVUUyT29YTm1QRlRHZmg2X1VVRlQ?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-27T16:42:00.000Z",
+          "insight": {
+            "angle": "日本への影響",
+            "what": "米ディズニーが2027年から、従業員の配偶者が自分の職場で医療保険に入れる場合、ディズニーの保険の対象から外す。対象の従業員は約20万人。",
+            "why": "米国には日本のような全員加入の公的な医療保険がなく、多くの人が会社を通じて民間の医療保険に入る。医療費が上がると会社の保険料の負担も重くなるため、会社は対象を絞って費用を抑えようとする。配偶者が自分の勤め先で保険に入れるなら、そちらに入ってもらうという考え方だ。ほかの大企業にも同じ動きが広がっている。",
+            "points": [
+              {
+                "label": "米国で働く日本人の家族",
+                "text": "米国企業で働く人の家族は、保険の入り方を見直す必要が出る可能性がある。",
+                "level": "小",
+                "when": "数カ月後"
+              },
+              {
+                "label": "日本企業の米国拠点",
+                "text": "米国の医療費の上昇は、現地で人を雇う日本企業の負担増にもつながりそう。",
+                "level": "小",
+                "when": "数年後"
+              }
+            ],
+            "watch": "ほかの米国の大企業が同じ見直しに続くかが注目点。"
+          },
+          "score": {
+            "total": 40,
+            "parts": {
+              "japan": 5,
+              "global": 10,
+              "timing": 5,
+              "certainty": 10,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "配偶者",
+              "meaning": "夫から見た妻、妻から見た夫のこと。"
+            },
+            {
+              "word": "医療保険",
+              "meaning": "病気やけがの治療費の一部を払ってくれる保険。米国では会社を通じて入る人が多い。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "politics",
+      "name": "政治",
+      "items": [
+        {
+          "title": "先進的な医薬品、国内での開発・製造を支援へ",
+          "summary": [
+            "政府が、先進的な医薬品を国内で開発・製造できるよう支援する。",
+            "日本で新しい薬を作る力を高める狙いがある。",
+            "支援の規模や中身など詳しい内容は今後の報道が待たれる。"
+          ],
+          "source": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/pickup/6607783?source=rss",
+          "region": "国内",
+          "publishedAt": "2026-12-27T05:06:58.000Z",
+          "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/12/27/7471d93935de7d0c122ae10bd8e340681e6b5022abe841a408b0162cabf09848.jpg",
+          "insight": {
+            "angle": "影響を受ける人",
+            "what": "政府が、先進的な医薬品を日本国内で開発したり製造したりできるよう、支援に乗り出す。",
+            "why": "近年、海外で使われている新しい薬が日本では使えなかったり、使えるまでに時間がかかったりする「ドラッグロス」が問題になっている。薬の開発や製造を海外に頼りすぎると、感染症の流行などで薬が手に入りにくくなるおそれもある。国内で作る力を高めることで、新しい薬を早く届け、供給も安定させる狙いがあるとみられる。",
+            "points": [
+              {
+                "label": "病気の治療を受ける人",
+                "text": "新しい薬が日本でも早く使えるようになれば、治療の選択肢が増える可能性がある。",
+                "level": "中",
+                "when": "数年後"
+              },
+              {
+                "label": "製薬会社",
+                "text": "国の支援を受けて国内の研究や工場への投資を増やしやすくなりそう。",
+                "level": "中",
+                "when": "数年後"
+              },
+              {
+                "label": "納税者",
+                "text": "支援には税金が使われるため、効果が出るかどうかが問われる。",
+                "level": "小",
+                "when": "数年後"
+              }
+            ],
+            "watch": "支援の金額や対象となる薬の種類がいつ示されるかが注目点。"
+          },
+          "score": {
+            "total": 73,
+            "parts": {
+              "people": 40,
+              "money": 15,
+              "certainty": 5,
+              "outlook": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "医薬品",
+              "meaning": "病気の治療や予防に使う薬のこと。"
+            },
+            {
+              "word": "ドラッグロス",
+              "meaning": "海外で使われている新しい薬が、日本では開発されず使えない状態のこと。"
+            }
+          ]
+        },
+        {
+          "title": "出生率の目標値、13県が取り下げ",
+          "summary": [
+            "都道府県が掲げていた出生率の目標値について、13県が取り下げた。",
+            "少子化対策の目標の立て方に変化が出ている。",
+            "取り下げの理由など詳しい内容は今後の報道が待たれる。"
+          ],
+          "source": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/pickup/6607741?source=rss",
+          "region": "国内",
+          "publishedAt": "2026-12-26T22:37:19.000Z",
+          "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/eternal/2023/10/3/bb12724cb4c35f4ad0a57e9190222be7ec828299c980e753580e1fa36a61abef.jpg",
+          "insight": {
+            "angle": "影響を受ける人",
+            "what": "各県が少子化対策の目標として掲げていた出生率の数値について、13の県が目標を取り下げた。",
+            "why": "多くの自治体は、少子化対策の効果を測るために出生率の目標を立ててきた。しかし実際の出生率は下がり続け、目標との差が大きくなっている。また、子どもを産むかどうかは個人が決めることで、行政が数値の目標を掲げることに疑問の声もある。こうした事情から、数値目標をやめて、別の方法で対策の効果をみる県が出てきたとみられる。",
+            "points": [
+              {
+                "label": "子育て世帯",
+                "text": "目標の見直しに合わせて、県の子育て支援の中身や重点が変わる可能性がある。",
+                "level": "小",
+                "when": "数年後"
+              },
+              {
+                "label": "これから子どもを考える若い世代",
+                "text": "数値よりも暮らしの支援を重視する方向になれば、住まいや働き方の支援が増えるかもしれない。",
+                "level": "小",
+                "when": "数年後"
+              }
+            ],
+            "watch": "取り下げた県が代わりにどんな目標や支援策を示すかが注目点。"
+          },
+          "score": {
+            "total": 63,
+            "parts": {
+              "people": 30,
+              "money": 15,
+              "certainty": 10,
+              "outlook": 5,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "出生率",
+              "meaning": "女性1人が一生のうちに産む子どもの数の平均。2.07ほどないと人口は減っていくとされる。"
+            },
+            {
+              "word": "少子化対策",
+              "meaning": "子どもを産み育てやすくするために、国や自治体が行う支援や制度づくり。"
+            }
+          ]
+        },
+        {
+          "title": "維新、不同意性交罪の見直しに着手",
+          "summary": [
+            "日本維新の会が、不同意性交罪の見直しに取りかかった。",
+            "2023年にできた性犯罪の規定が対象になる。",
+            "見直しの中身など詳しい内容は今後の報道が待たれる。"
+          ],
+          "source": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/pickup/6607801?source=rss",
+          "region": "国内",
+          "publishedAt": "2026-12-27T08:04:52.000Z",
+          "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/12/27/ddb20c0bb34cb99802e90600ab007191e2021d2dcdf145d7c0c720c2a7c66d94.jpg",
+          "insight": {
+            "angle": "影響を受ける人",
+            "what": "日本維新の会が、2023年にできた不同意性交罪のあり方について、見直す作業を始めた。",
+            "why": "不同意性交罪は2023年の刑法改正で、暴力や脅しがなくても、相手が同意していない性行為を罰せるようにしたもの。被害者を守る範囲が広がった一方で、どこまでが「同意がない」状態なのかの判断について、さまざまな意見がある。施行から一定の時間がたち、実際の運用をふまえて見直すべきかが議論になっているとみられる。",
+            "points": [
+              {
+                "label": "性犯罪の被害者",
+                "text": "見直しの方向によっては、守られる範囲が変わる可能性があり、慎重な議論が求められそう。",
+                "level": "中",
+                "when": "数年後"
+              },
+              {
+                "label": "一般の市民",
+                "text": "刑法の規定は誰にでも関わるため、何が罪になるかの線引きが変わる可能性がある。",
+                "level": "小",
+                "when": "数年後"
+              }
+            ],
+            "watch": "維新がどんな改正案をまとめ、ほかの党がどう反応するかが注目点。"
+          },
+          "score": {
+            "total": 48,
+            "parts": {
+              "people": 30,
+              "money": 0,
+              "certainty": 5,
+              "outlook": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "不同意性交罪",
+              "meaning": "相手が同意していない性行為を罰する罪。2023年の刑法改正で、それまでの強制性交罪などから改められた。"
+            },
+            {
+              "word": "日本維新の会",
+              "meaning": "大阪を地盤に生まれた政党。身を切る改革などを掲げている。"
+            }
+          ]
+        },
+        {
+          "title": "サウジの首都に迎撃ミサイルの破片、女性2人死亡",
+          "summary": [
+            "サウジアラビアの首都リヤドで、迎撃したフーシ派のミサイルの破片で女性2人が死亡した。",
+            "10月以降の戦闘で、首都で死者が出たのは初めて。",
+            "フーシ派はイランが支援する武装組織。"
+          ],
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cmrllk3glgp1o?at_medium=RSS&at_campaign=rss",
+          "region": "海外",
+          "publishedAt": "2026-12-27T12:01:12.000Z",
+          "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/4a14/live/40acc630-01e5-11f2-b488-ff1f5519e1dd.jpg",
+          "insight": {
+            "angle": "日本への影響",
+            "what": "サウジアラビアの首都リヤドで、撃ち落としたミサイルの破片が落ち、女性2人が亡くなった。フーシ派との戦闘で首都に死者が出たのは初めて。",
+            "why": "フーシ派はイエメンの武装組織で、イランの支援を受けている。10月以降サウジアラビアとの戦闘が続いており、ミサイルを撃ち込んでいる。迎撃に成功しても、破片が街に落ちて被害が出ることがある。サウジアラビアは世界有数の産油国で、日本は原油の多くを中東から輸入しているため、戦闘が激しくなると日本のエネルギーにも影響しうる。",
+            "points": [
+              {
+                "label": "ガソリン・灯油価格",
+                "text": "産油国の首都が攻撃を受ける状況が続けば、原油価格が上がる可能性がある。",
+                "level": "中",
+                "when": "すぐ"
+              },
+              {
+                "label": "エネルギーの安定供給",
+                "text": "中東からの輸入が多い日本は、供給の不安が高まると備蓄や調達先の見直しが課題になる。",
+                "level": "中",
+                "when": "数カ月後"
+              }
+            ],
+            "watch": "戦闘が収まるのか、サウジの石油施設に被害が広がるかが注目点。"
+          },
+          "score": {
+            "total": 73,
+            "parts": {
+              "japan": 35,
+              "global": 20,
+              "timing": 5,
+              "certainty": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "フーシ派",
+              "meaning": "イエメンの反政府武装組織。イランの支援を受け、サウジアラビアなどと対立している。"
+            },
+            {
+              "word": "迎撃",
+              "meaning": "飛んできたミサイルなどを、空中で撃ち落とすこと。"
+            },
+            {
+              "word": "リヤド",
+              "meaning": "サウジアラビアの首都。"
+            }
+          ]
+        },
+        {
+          "title": "イスラエル、ネタニヤフ氏支持派が警察と衝突",
+          "summary": [
+            "イスラエルのテルアビブで、ネタニヤフ前首相の支持派が警察と衝突し、多数がけがをした。",
+            "警察は音響閃光弾や放水車を使った。",
+            "ネタニヤフ氏はアイゼンコット新政権が倒れるまで集会を続けるとしている。"
+          ],
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
+          "region": "海外",
+          "publishedAt": "2026-12-27T09:13:58.000Z",
+          "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/bbca/live/6a21fa70-01a5-11f2-a80c-658aed1e6a74.jpg",
+          "insight": {
+            "angle": "日本への影響",
+            "what": "イスラエルのテルアビブで、ネタニヤフ前首相を支持する人たちが警察と衝突し、多数がけがをした。ネタニヤフ氏は、アイゼンコット新政権が倒れるまで集会を続けるとしている。",
+            "why": "イスラエルでは今月、長く首相を務めたネタニヤフ氏に代わり、アイゼンコット氏が首相になった。支持者の一部は政権交代に強く反発しており、数百人がバリケードを越えて主要道路に入り込んだ。国内が大きく割れると、周辺国との緊張にも影響しやすい。中東が不安定になると、原油の値段が上がりやすく、日本にも影響が及ぶ。",
+            "points": [
+              {
+                "label": "ガソリン・電気代",
+                "text": "中東の混乱が広がると原油の値段が上がり、日本の燃料費が上がる可能性がある。",
+                "level": "小",
+                "when": "数カ月後"
+              },
+              {
+                "label": "日本の外交",
+                "text": "新政権との関係づくりや、中東の安定に向けた対応が求められそう。",
+                "level": "小",
+                "when": "数カ月後"
+              }
+            ],
+            "watch": "抗議の広がりと、新政権が安定して政治を進められるかが注目点。"
+          },
+          "score": {
+            "total": 65,
+            "parts": {
+              "japan": 20,
+              "global": 20,
+              "timing": 5,
+              "certainty": 10,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "ネタニヤフ",
+              "meaning": "イスラエルの前首相。長く首相を務めた右派の政治家。"
+            },
+            {
+              "word": "音響閃光弾",
+              "meaning": "大きな音と強い光で人をひるませる道具。暴動の鎮圧などに使われる。"
+            },
+            {
+              "word": "アイゼンコット",
+              "meaning": "今月イスラエルの首相になった政治家。元軍の参謀総長。"
+            }
+          ]
+        },
+        {
+          "title": "セルビア大統領選、学生主体の運動が勝利宣言",
+          "summary": [
+            "セルビアの大統領選挙で、学生が主体の運動が勝利を宣言した。",
+            "学生側の候補、サイチッチ氏が83.7％を得票した。",
+            "世論調査機関CRTAの暫定データによるもの。"
+          ],
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
+          "region": "海外",
+          "publishedAt": "2026-12-27T21:08:48.000Z",
+          "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/1e69/live/55fcc310-0234-11f2-83aa-1be806eb3ef7.jpg",
+          "insight": {
+            "angle": "日本への影響",
+            "what": "セルビアの大統領選挙で、学生が中心の運動の候補サイチッチ氏が83.7％の票を得たとされ、運動側が勝利を宣言した。",
+            "why": "セルビアでは、学生が中心となった市民運動が政治の変化を求めて活動してきた。その運動が支える候補が大差で勝ったとされることは、有権者が既存の政治に強い不満を持っていたことをうかがわせる。ただ数字は世論調査機関の暫定データで、正式な結果を待つ必要がある。",
+            "points": [
+              {
+                "label": "日本の外交",
+                "text": "欧州の周辺国で政治の担い手が変わると、日本との関係の進め方にも見直しが必要になる可能性がある。",
+                "level": "小",
+                "when": "数年後"
+              },
+              {
+                "label": "日本企業",
+                "text": "セルビアに工場などを持つ企業は、新政権の政策の変化を見極める必要がありそう。",
+                "level": "小",
+                "when": "数年後"
+              }
+            ],
+            "watch": "正式な開票結果と、新しい大統領が打ち出す政策が注目点。"
+          },
+          "score": {
+            "total": 28,
+            "parts": {
+              "japan": 5,
+              "global": 10,
+              "timing": 5,
+              "certainty": 5,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "暫定データ",
+              "meaning": "正式な結果が出る前に示される、途中段階の集計の数字。"
+            },
+            {
+              "word": "大統領選挙",
+              "meaning": "国の代表である大統領を選ぶ選挙。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "name": "テクノロジー",
+      "items": [
+        {
+          "title": "漏えいした個人情報、闇市場で売買される実態",
+          "summary": [
+            "サイバー攻撃で漏えいした個人情報が闇市場で売買されている。",
+            "複数の情報を組み合わせると、個人が「丸裸」になるという。",
+            "「自分より詐欺師の方が自分のことを知っている」との声もある。"
+          ],
+          "source": "Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9VWjNMOUxndzUtdXJ0TVpOS00yRlpCbXlSVDJvaVF4cDZkc29qMU1yZTRhOGZUeHNxaklBZFN5QmRBaktPdlNWWE9vSTBQd0RKRTAyTDR4VE51MnJnbnQwUm9nem5DM2FGUXk3aGVBcENnNzhOM3pKdkVDWFlpcm8?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-27T01:00:01.000Z",
+          "score": {
+            "total": 72,
+            "parts": {
+              "people": 40,
+              "money": 15,
+              "certainty": 2,
+              "outlook": 5,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "闇市場",
+              "meaning": "法律に反するものが売り買いされる、隠れた市場。ネット上にあることが多い。"
+            },
+            {
+              "word": "個人情報",
+              "meaning": "名前、住所、電話番号など、特定の人が誰かが分かる情報。"
+            },
+            {
+              "word": "サイバー攻撃",
+              "meaning": "インターネットを通じて、他人のコンピューターに入り込み、情報を盗んだり壊したりすること。"
+            }
+          ]
+        },
+        {
+          "title": "時価総額、住友電工がフジクラを抜く",
+          "summary": [
+            "時価総額で業種のトップが入れ替わる動きが6業種で起きた。",
+            "住友電工がフジクラを抜いた。",
+            "AI関連以外の銘柄にも注目が集まっている。"
+          ],
+          "source": "日本経済新聞",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5EUHVGcmNQMkItM1Y0ZktKdUZ2LTEwVXg0VDd1OXhXejh1enVCMFlaRXBiUGFjRkZQbUJVRFlHT0xLZVRGS2VoSmpsa25nc3FzMjJ1OFVFMkhHbGtvY2ItSFRPc2FkdEY4SmFaWg?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-27T20:00:00.000Z",
+          "score": {
+            "total": 48,
+            "parts": {
+              "people": 15,
+              "money": 15,
+              "certainty": 10,
+              "outlook": 5,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "時価総額",
+              "meaning": "株価に発行した株の数をかけた金額。市場がその会社をいくらと評価しているかを表す。"
+            },
+            {
+              "word": "住友電工",
+              "meaning": "電線や光ファイバー、自動車部品などを作る大手メーカー。"
+            }
+          ]
+        },
+        {
+          "title": "任天堂、28日からSwitch 2ソフトのセール",
+          "summary": [
+            "任天堂が12月28日から、Switch 2向けソフトのセールを始める。",
+            "年末年始の時期に合わせたセールとなる。",
+            "対象ソフトなどの詳細は任天堂の発表で確認が必要。"
+          ],
+          "source": "Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0yNWNNMnNFU3Rldk1KQ3VjWkJXVndOTjlYZ0dxUWVYOUUxSEcyM2g0QWwwSnBkQ3lnNm1hZGpCNjNpMFdvTEFyQUV0SWd2Z0ZQY0xmZ3lsYVM2LUEwdFBnV1RNOGFoYW5uajV2TjJwbms0NHVzV3NLSUN3NFBhMDg?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-27T06:21:00.000Z",
+          "score": {
+            "total": 43,
+            "parts": {
+              "people": 30,
+              "money": 0,
+              "certainty": 10,
+              "outlook": 0,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "Switch 2",
+              "meaning": "任天堂の家庭用ゲーム機「ニンテンドースイッチ」の後継機。"
+            },
+            {
+              "word": "セール",
+              "meaning": "期間を決めて、商品を通常より安く売ること。"
+            }
+          ]
+        },
+        {
+          "title": "中国のEV、米国の自動車産業の脅威に",
+          "summary": [
+            "中国の電気自動車（EV）が米国にとって大きな脅威になった経緯を探る記事。",
+            "BYDの運搬船が中国の港で輸出向けの車を積み込んでいる。",
+            "世界の自動車産業の変化を間近で見てきた専門家に話を聞いた。"
+          ],
+          "source": "The Verge",
+          "url": "https://www.theverge.com/policy/1060125/michael-dunne-car-wars-china-ev-tsunami-detroit",
+          "region": "海外",
+          "publishedAt": "2026-12-27T12:00:00.000Z",
+          "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2311011656.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+          "score": {
+            "total": 62,
+            "parts": {
+              "japan": 35,
+              "global": 20,
+              "timing": 2,
+              "certainty": 2,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "電気自動車（EV）",
+              "meaning": "ガソリンではなく、電池にためた電気でモーターを回して走る車。"
+            },
+            {
+              "word": "BYD",
+              "meaning": "中国の大手電気自動車メーカー。世界でEVの販売台数を大きく伸ばしている。"
+            }
+          ]
+        },
+        {
+          "title": "アジア太平洋、サイバー警戒が高まったまま年末へ",
+          "summary": [
+            "アジアは高いサイバー警戒のまま2026年を終える。",
+            "中国の決済業界ではAIを使ったとみられる攻撃が起きた。",
+            "各地で情報流出が相次ぎ、数百万人の個人情報が危険にさらされている。"
+          ],
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+          "region": "海外",
+          "publishedAt": "2026-12-27T17:00:00.000Z",
+          "image": "https://techcrunch.com/wp-content/uploads/2023/10/GettyImages-1310129244.jpg?resize=1200,646",
+          "score": {
+            "total": 55,
+            "parts": {
+              "japan": 20,
+              "global": 10,
+              "timing": 10,
+              "certainty": 5,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "決済",
+              "meaning": "買い物などのお金の支払いを済ませること。カードやスマホでの支払いを扱う会社を決済企業という。"
+            },
+            {
+              "word": "情報流出",
+              "meaning": "会社などが持っている個人情報が、外部に漏れてしまうこと。"
+            }
+          ]
+        },
+        {
+          "title": "英ボーダフォン、サイバー攻撃で顧客情報の一部流出",
+          "summary": [
+            "携帯電話大手ボーダフォンがサイバー攻撃を受けたと発表した。",
+            "12月22日の攻撃で、一部の顧客の限られた情報が流出した。",
+            "流出した情報の種類など詳しい内容は明らかにしていない。"
+          ],
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers/",
+          "region": "海外",
+          "publishedAt": "2026-12-27T17:18:49.000Z",
+          "image": "https://techcrunch.com/wp-content/uploads/2019/01/GettyImages-960174266.jpg?resize=1200,800",
+          "score": {
+            "total": 38,
+            "parts": {
+              "japan": 5,
+              "global": 10,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "ボーダフォン",
+              "meaning": "英国に本社を置く世界的な携帯電話会社。"
+            },
+            {
+              "word": "サイバー攻撃",
+              "meaning": "インターネットを通じて、他人のコンピューターに入り込み、情報を盗んだり壊したりすること。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "name": "AI",
+      "items": [
+        {
+          "title": "文科省、生成AIのガイドライン改定素案を公表",
+          "summary": [
+            "文部科学省が、学校での生成AIの使い方を示すガイドラインの改定素案を公表した。",
+            "事業者向けの留意点も新たに盛り込んだ。",
+            "教科ごとの注意点も明記している。"
+          ],
+          "source": "Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB3VWpLZURmV2tlYWJaR3dNLTNFVkloR1FRc1FoNEk4RGJJUzNhdzZEbndqeDN6ZVVqd2pnNWZkX2RuR2NLeXhQTVg2dmtfVklDZzhtU2EyRFdOUGFHRzF3QS1YdXgtV1FUZXo4R0NrR2tfMkdZU1NXT2Z4b21Lelk?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-27T21:39:38.000Z",
+          "score": {
+            "total": 48,
+            "parts": {
+              "people": 30,
+              "money": 0,
+              "certainty": 5,
+              "outlook": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "文部科学省",
+              "meaning": "教育や科学技術、スポーツ、文化などを担当する国の役所。"
+            },
+            {
+              "word": "生成AI",
+              "meaning": "文章や画像などを自動で作り出すAI。ChatGPTなどが代表例。"
+            },
+            {
+              "word": "ガイドライン",
+              "meaning": "守るべき考え方や手順をまとめた指針。法律のような強制力はない。"
+            }
+          ]
+        },
+        {
+          "title": "電通、社内問い合わせをTeamsに一本化しAIが対応",
+          "summary": [
+            "電通がAIを使って社内の問い合わせ窓口を一本化した。",
+            "IT、経理、法務、総務の相談を「Microsoft Teams」で受け付け、AIが一次対応する。",
+            "ITの窓口だけで月約3000件の問い合わせがあり、費用が増えていた。"
+          ],
+          "source": "ITmedia AI+",
+          "url": "https://www.itmedia.co.jp/enterprise/articles/2612/25/news035.html",
+          "region": "国内",
+          "publishedAt": "2026-12-26T23:00:00.000Z",
+          "image": "https://image.itmedia.co.jp/enterprise/articles/2612/25/cover_news035.jpg",
+          "score": {
+            "total": 33,
+            "parts": {
+              "people": 15,
+              "money": 0,
+              "certainty": 10,
+              "outlook": 5,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "Microsoft Teams",
+              "meaning": "マイクロソフトの仕事用のチャット・会議アプリ。社内の連絡によく使われる。"
+            },
+            {
+              "word": "一次対応",
+              "meaning": "問い合わせに最初に応じること。難しい内容は人の担当者に引き継ぐ。"
+            }
+          ]
+        },
+        {
+          "title": "ヒロアカ展の告知に生成AI加工画像、中京テレビが謝罪",
+          "summary": [
+            "「ヒロアカ」原画展の告知で、公式の版権イラストを生成AIで加工した画像がSNSに投稿された。",
+            "監修を受けておらず、絵が崩れていると指摘された。",
+            "主催側の中京テレビが謝罪した。"
+          ],
+          "source": "オタク総研",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5rajhIQVViaFhBNW15TE90c29KeUJCbEQ2UE5MWGJUcGV4WEJ3dFA5ckNMMDQ2ZXRvR3dhamxTOEpMVHhWaHJlaTZCbw?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-27T21:20:08.000Z",
+          "score": {
+            "total": 28,
+            "parts": {
+              "people": 15,
+              "money": 0,
+              "certainty": 10,
+              "outlook": 0,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "生成AI",
+              "meaning": "文章や画像などを自動で作り出すAI。ChatGPTなどが代表例。"
+            },
+            {
+              "word": "監修",
+              "meaning": "作品の内容が正しいか、作者や権利者が確認すること。"
+            },
+            {
+              "word": "版権",
+              "meaning": "作品の権利のこと。キャラクターの絵などを使うには権利者の許可が必要になる。"
+            }
+          ]
+        },
+        {
+          "title": "グーグル、Geminiが暗号を弱めないよう制限",
+          "summary": [
+            "グーグルが、AI「Gemini」が暗号の安全性を弱めるのを防ぐ制限を加えると明らかにした。",
+            "安全のためにAIの能力を制限するのは、IT企業にとって難しい判断だ。",
+            "AIの便利さと安全のバランスが問われている。"
+          ],
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+          "region": "海外",
+          "publishedAt": "2026-12-27T19:32:22.000Z",
+          "image": "https://techcrunch.com/wp-content/uploads/2026/08/broken-lock.jpg?resize=1200,823",
+          "score": {
+            "total": 63,
+            "parts": {
+              "japan": 20,
+              "global": 20,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "Gemini",
+              "meaning": "グーグルが開発した対話型のAI。"
+            },
+            {
+              "word": "暗号",
+              "meaning": "情報を第三者に読まれないように変換する技術。ネットの買い物や銀行のやりとりを守っている。"
+            }
+          ]
+        },
+        {
+          "title": "履歴書の100通に1通に「AIだけが読める文字」",
+          "summary": [
+            "米国の大学の研究者らが、AIをだます隠し文字入りの履歴書の広がりを調べた。",
+            "20万件の調査で、100通に1通に「AIだけが読める文字」があった。",
+            "AIで履歴書を選ぶ採用の仕組みの弱点を突く手口だ。"
+          ],
+          "source": "ITmedia AI+",
+          "url": "https://www.itmedia.co.jp/news/article/2612/27/2000004423/",
+          "region": "海外",
+          "publishedAt": "2026-12-27T03:00:00.000Z",
+          "image": "https://www.itmedia.co.jp/news/article/ogp/2612/27/2000004423/10008744/2048",
+          "score": {
+            "total": 53,
+            "parts": {
+              "japan": 20,
+              "global": 10,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "隠し文字",
+              "meaning": "人の目には見えないが、AIなどの機械には読める文字。白い背景に白い字で書くなどの方法がある。"
+            },
+            {
+              "word": "履歴書",
+              "meaning": "就職のときに会社に出す、学歴や職歴をまとめた書類。"
+            }
+          ]
+        },
+        {
+          "title": "北朝鮮の暗号資産ハッキング、AIと心理の悪用か",
+          "summary": [
+            "北朝鮮のハッカーによる暗号資産の攻撃は、AIと人をだます手口を使っていると報じられた。",
+            "秋にはバイナンスで63億ドルが盗まれ、数日間出金が止まった。",
+            "その前から、少なくとも5人の社員のパソコンが乗っ取られていたという。"
+          ],
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+          "region": "海外",
+          "publishedAt": "2026-12-26T21:30:32.000Z",
+          "image": "https://techcrunch.com/wp-content/uploads/2023/09/crypto-hack-mixin.jpg?resize=1200,800",
+          "score": {
+            "total": 32,
+            "parts": {
+              "japan": 20,
+              "global": 20,
+              "timing": 10,
+              "certainty": 2,
+              "coverage": 10
+            },
+            "penalty": -30
+          },
+          "terms": [
+            {
+              "word": "暗号資産",
+              "meaning": "ビットコインなど、インターネット上でやりとりされるデジタルのお金。"
+            },
+            {
+              "word": "バイナンス",
+              "meaning": "世界最大級の暗号資産の取引所。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "markets",
+      "name": "株価・マーケット",
+      "items": [
+        {
+          "title": "年末年始の日経平均、予想は5万9000〜6万2000円",
+          "summary": [
+            "年末年始（12月28日〜1月8日）の日経平均の予想レンジは5万9000〜6万2000円。",
+            "2027年の成長テーマとして、フィジカルAI、宇宙ビジネス、レアアースを挙げた。",
+            "ダイヤモンド・オンラインが伝えた。"
+          ],
+          "source": "ダイヤモンド・オンライン",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1yQnItWGdSU0lzNFNEbEw2MW1ERlpJZno5d1RPOTZqWXI0R3lLYlNnMFhjRWRaLUZDd1l2aUduQ0QyblkwbEl0MTJIdURUTmJIM01V?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-27T15:47:20.000Z",
+          "score": {
+            "total": 55,
+            "parts": {
+              "people": 30,
+              "money": 15,
+              "certainty": 2,
+              "outlook": 5,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "予想レンジ",
+              "meaning": "株価がこの期間に動きそうな、下の値から上の値までの幅。"
+            },
+            {
+              "word": "フィジカルAI",
+              "meaning": "ロボットや機械に組み込まれ、現実の世界で体を動かして作業するAI。"
+            },
+            {
+              "word": "レアアース",
+              "meaning": "電気自動車のモーターなどに欠かせない、産出量の少ない金属の仲間。"
+            }
+          ]
+        },
+        {
+          "title": "2027年の米国株のリスク、AIバブルなど",
+          "summary": [
+            "2027年の米国株の主なリスクを挙げた記事。",
+            "AIバブル、債券市場の「自警団」、サイバーセキュリティを挙げた。",
+            "来年の相場に向けた注意点をまとめている。"
+          ],
+          "source": "Benzinga",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPekYyYi10M3B4TmRtd2paTnVkWFlJYkVuNUFDMlNLWVdyc2lUVFZQaHo0SUNUVHJrYzBJYTJJRDVONDBseE03clRBOTN1VjVNeFN5VlBsWGoyMmhEZ1ZERHhvOWluMllWUVpqaDBONUhDMk5WVm1MSjZYak9wVVhlb25CWDR0U3dUWHBVaHAzeEpINThUWXZIRTdXeWRTWUpUeTVhaWt2VnZYVVg4dkdoS0RLYnMteGhCYWZXanhqNzk1M1NleFNxUjV3?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-27T19:20:04.000Z",
+          "score": {
+            "total": 65,
+            "parts": {
+              "japan": 35,
+              "global": 20,
+              "timing": 5,
+              "certainty": 2,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "AIバブル",
+              "meaning": "AIへの期待が高まりすぎて、関連の株価が実力以上に上がっている状態。"
+            },
+            {
+              "word": "債券市場",
+              "meaning": "国や会社が借金のために出す証書（債券）を売り買いする市場。金利の動きを左右する。"
+            }
+          ]
+        },
+        {
+          "title": "米国株、2027年も上がる確率は74.1％",
+          "summary": [
+            "過去の歴史から、米国株が2027年も上がる確率は74.1％との分析が出た。",
+            "過去のデータをもとにした見方だ。",
+            "マーケットウォッチが伝えた。"
+          ],
+          "source": "MarketWatch",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPNUs5a1R0cjQxTEI5ZERKTEhNb21YZXF2M1daRFAxSWdaaHNWUHV6VTFkU0F6bXVwNlEzMzhOdDR3bjFIaW5HQ3A3NFZSNE9lRG9tTElrdnJhU1V3TFFMSUVfWl9ZYndCcjdRUzdNbHdSQnRPRS1DNk9TZWlPZEg4VTl4REtrQTBERlVSNTc4SFVYUHg4Z211Uk9URzVFc3oyX1B4T09UQWtsZXhMREhLandJWnZBZw?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-27T15:25:00.000Z",
+          "score": {
+            "total": 65,
+            "parts": {
+              "japan": 35,
+              "global": 20,
+              "timing": 5,
+              "certainty": 2,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "マーケットウォッチ",
+              "meaning": "米国の金融ニュースサイト。"
+            },
+            {
+              "word": "米国株",
+              "meaning": "米国の会社の株。日本でも投資信託などを通じて買う人が多い。"
+            }
+          ]
+        },
+        {
+          "title": "シュワブ、2027年の株式投資の見通しは「控えめに」",
+          "summary": [
+            "米証券大手チャールズ・シュワブが、投資家に警告した。",
+            "2027年は株式のリターンが今より小さくなると見込むよう呼びかけた。",
+            "強気の見方が多いなかでの慎重な見方となる。"
+          ],
+          "source": "BeInCrypto",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9scV91MUF4XzFLZ0NMVFVmdGZJQzNjWVRQNHQ4cVhKQkhFbmo3eEh4Yko5bHgycUJoRWZlQUxCNkc5RVlXUGJQMWUybUh0bEJiaHRqVHB1V1dZeFRQa2dnbGhmVFVjMXg0?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-27T13:46:52.000Z",
+          "score": {
+            "total": 65,
+            "parts": {
+              "japan": 35,
+              "global": 20,
+              "timing": 5,
+              "certainty": 2,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "チャールズ・シュワブ",
+              "meaning": "米国の大手証券会社。個人投資家向けのサービスで知られる。"
+            },
+            {
+              "word": "リターン",
+              "meaning": "投資で得られる利益のこと。"
+            }
+          ]
+        }
+      ],
+      "comment": "週明け前で指数は先週末と同じ。日経平均は6万245円、米国株は3指数とも前日比プラス、ドル円は161円台後半。"
+    },
+    {
+      "id": "crime",
+      "name": "犯罪・事件",
+      "items": [
+        {
+          "title": "ニセ電話詐欺の被害額、年間約100億円",
+          "summary": [
+            "ニセ電話詐欺の年間の被害額が約100億円にのぼる。",
+            "多いのは「SNS型投資詐欺」だという。",
+            "RKB毎日放送などが伝えた。"
+          ],
+          "source": "Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8ybkNyX1pFWUhSS2V1V25waHc5d3JMMEZDZy1ZQTEyOWotSjhUUXRaeWx6eDZZbjNQN0hoTkZZZElkT3p6UVU0alM2LUxTV2RtT19TODNqZVNJVkpsTEktUGozZVdvNHJ3eFRoMkpCaFQ4SndCY2hLc0Z4SGRPb0E?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-27T21:38:36.000Z",
+          "score": {
+            "total": 70,
+            "parts": {
+              "people": 30,
+              "money": 15,
+              "certainty": 10,
+              "outlook": 5,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "SNS型投資詐欺",
+              "meaning": "SNSで知り合った相手が、もうかる投資話を持ちかけてお金をだまし取る詐欺。"
+            },
+            {
+              "word": "ニセ電話詐欺",
+              "meaning": "電話で家族や役所などになりすまし、お金をだまし取る詐欺。"
+            }
+          ]
+        },
+        {
+          "title": "富山の特殊詐欺被害、18億円超で過去最悪",
+          "summary": [
+            "富山県内の特殊詐欺の被害額が18億円を超え、過去最悪になった。",
+            "SNS型の詐欺が目立つ。",
+            "警察官を名乗る「ニセ警察」の詐欺が9割を占める。"
+          ],
+          "source": "北國新聞",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1TU29PZkVSdE44RVc5clcxVkFEeElmVDA0VE0zUTM4eWJyRjltXzJOdVV6M3FXdXh4VzZKY29jMWxtclVMZ0IxTTlVMU1PampLNFU0X3M0MA?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-27T20:00:00.000Z",
+          "score": {
+            "total": 63,
+            "parts": {
+              "people": 30,
+              "money": 15,
+              "certainty": 10,
+              "outlook": 5,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "特殊詐欺",
+              "meaning": "電話やメールで相手をだまし、お金をだまし取る犯罪。オレオレ詐欺などが代表例。"
+            },
+            {
+              "word": "ニセ警察",
+              "meaning": "警察官を名乗って電話し、捜査を口実にお金をだまし取る詐欺の手口。"
+            }
+          ]
+        },
+        {
+          "title": "流出情報を悪用した詐欺メール、27年はインフラ攻撃の懸念も",
+          "summary": [
+            "流出した個人情報を悪用した詐欺メールが出回っている。",
+            "ホテルや大手通販を装う手口がある。",
+            "2027年はインフラへの攻撃も懸念されている。"
+          ],
+          "source": "西日本新聞me",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9LZEV5bjFZRzlRQVdzN3BES1VDbFRoN0JoLXQ3cUVkXzRGY3VxRURNZjZwclpldGhzWEVuU0I4aVRQS0NhYTQtSGRxbWl4SXNjc3F1SkxB?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-27T21:00:00.000Z",
+          "score": {
+            "total": 55,
+            "parts": {
+              "people": 30,
+              "money": 15,
+              "certainty": 2,
+              "outlook": 5,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "インフラ",
+              "meaning": "電気、水道、通信、交通など、暮らしや経済を支える基本的な設備。"
+            },
+            {
+              "word": "詐欺メール",
+              "meaning": "実在する会社などを装い、偽のサイトに誘導してお金や情報をだまし取るメール。"
+            }
+          ]
+        },
+        {
+          "title": "特殊詐欺の拠点になったカンボジアの繁華街",
+          "summary": [
+            "親日国カンボジアの繁華街が、特殊詐欺の拠点になっていた。",
+            "その繁華街から「太客」が消えたという。",
+            "現地の様子からその正体に迫る記事。"
+          ],
+          "source": "Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5QeDEwNWdDZlQzZkNWRmxmNDBYQU9PRTRsMC1RdzdvWU5DWW5GV1lUN0ZFY1ZRTVBoZ3BUNmFCTUYweFcwQWZRdjNQTTk1SUNCRzBqMjlTNnV0OE5PQjNIQTIyTUhMRGNaeXk4Sy02RU8ycURjZDRUYTVmZVlQU0k?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-27T20:54:37.000Z",
+          "score": {
+            "total": 75,
+            "parts": {
+              "japan": 50,
+              "global": 10,
+              "timing": 10,
+              "certainty": 2,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "特殊詐欺",
+              "meaning": "電話やメールで相手をだまし、お金をだまし取る犯罪。オレオレ詐欺などが代表例。"
+            },
+            {
+              "word": "太客",
+              "meaning": "たくさんお金を使ってくれる、店にとって大事な客のこと。"
+            }
+          ]
+        },
+        {
+          "title": "NY地下鉄の犯罪で逮捕された人の多くに逮捕歴3回以上",
+          "summary": [
+            "ニューヨークの地下鉄で犯罪により逮捕された人の多くに、3回以上の逮捕歴があった。",
+            "ニューヨーク市警察が明らかにした。",
+            "くり返し犯罪をする人への対策が課題になっている。"
+          ],
+          "source": "Bushwick Daily",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQSTRIRnpHazhjOGdLSVVVRllBTnFLRkw3cFZtYUFVc29JN19tcXFSYmdTd19hQ1NsZlFiRW0zNFJ0V1RueWpIc0pNN3lVZVN3bmVrYVFOaEZZWmxGeGd3Q1U3VWpNZUhWZ3RSME9DRkcya3VtQ2NucG5tc2dOYy1DbFN5bEJyVzdkTGRQY3BTSGwtS2k3ZURiWWRR?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-27T21:50:59.000Z",
+          "score": {
+            "total": 31,
+            "parts": {
+              "japan": 5,
+              "global": 3,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "ニューヨーク市警察",
+              "meaning": "米ニューヨーク市の警察組織。NYPDと呼ばれる。"
+            },
+            {
+              "word": "逮捕歴",
+              "meaning": "過去に警察に逮捕されたことがあるという記録。"
+            }
+          ]
+        },
+        {
+          "title": "米ジャクソンビル、18歳殺害で3人逮捕",
+          "summary": [
+            "米国ジャクソンビルの警察が、18歳が殺害された事件で3人を逮捕した。",
+            "3人は事件に関わった容疑者とされる。",
+            "詳しい経緯は明らかになっていない。"
+          ],
+          "source": "KATV",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZjN0UU5TOTlwRnBkbnRUSXBKcXE2ZnNXeFpJczFib3R1WGM4ME9qbmxVekRhLVBQQWRza3NrcTEwdzZPQ0lFNzFILXhDY2tzSUxmUlltd2dIMl9sR3BxQnc3eU0ycjVpR0RTNTdOMHQ5b1prNVY3YkJFMG4yWnlQUFVzOEp4R1ZOZ1NhUlJzVjZxSEQyNFVWSFU3Skk3X1EydmZEeF9JVGJVMUt1VGp0Qg?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-27T17:03:25.000Z",
+          "score": {
+            "total": 31,
+            "parts": {
+              "japan": 5,
+              "global": 3,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "ジャクソンビル",
+              "meaning": "米国にある都市の名前。同じ名前の都市が複数の州にある。"
+            },
+            {
+              "word": "容疑者",
+              "meaning": "罪を犯した疑いがあるとして、警察が調べている人。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
