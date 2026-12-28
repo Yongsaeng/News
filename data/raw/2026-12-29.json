@@ -1,0 +1,968 @@
+{
+  "date": "2026-12-29",
+  "collectedAt": "2026-12-28T21:54:45.821Z",
+  "markets": [
+    {
+      "symbol": "^N225",
+      "name": "日経平均",
+      "price": 59947.27,
+      "change": -668.1206250000032,
+      "changePercent": -1.1022293482085488
+    },
+    {
+      "symbol": "^GSPC",
+      "name": "S&P 500",
+      "price": 7418.97,
+      "change": -11.960175781249745,
+      "changePercent": -0.16095126045229344
+    },
+    {
+      "symbol": "^IXIC",
+      "name": "NASDAQ",
+      "price": 25090.63,
+      "change": -96.52039062499898,
+      "changePercent": -0.38321282530208417
+    },
+    {
+      "symbol": "^DJI",
+      "name": "NYダウ",
+      "price": 50481.92,
+      "change": -57.228437500001746,
+      "changePercent": -0.11323585630013959
+    },
+    {
+      "symbol": "JPY=X",
+      "name": "ドル円",
+      "price": 162.762,
+      "change": 0.952994262695313,
+      "changePercent": 0.5889624365175877
+    }
+  ],
+  "categories": [
+    {
+      "id": "economy",
+      "name": "経済",
+      "candidates": [
+        {
+          "title": "たかた創業者 息子に経営託した訳",
+          "snippet": "",
+          "source": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/pickup/6607990?source=rss",
+          "region": "国内",
+          "publishedAt": "2026-12-28T15:05:33.000Z",
+          "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/12/28/e5ca172f762fee6d74b8c8904782400b33ce197f7b49840c23c1b48e0cfcb04a.jpg"
+        },
+        {
+          "title": "'I'm not a size 10!' - Your rights to return Christmas presents",
+          "snippet": "Consumers have various rights for returns, exchanges or refunds - but shops often go the extra mile at this time of year.",
+          "source": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cj5y1z6kzzxro?at_medium=RSS&at_campaign=rss",
+          "region": "海外",
+          "publishedAt": "2026-12-28T09:25:52.000Z",
+          "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/3a3c/live/01c56390-f48f-11f1-95e4-7551c3b45a6e.jpg"
+        },
+        {
+          "title": "円下落 一時1ドル162円台後半に",
+          "snippet": "",
+          "source": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/pickup/6607971?source=rss",
+          "region": "国内",
+          "publishedAt": "2026-12-28T12:22:01.000Z",
+          "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/12/28/60cade710ea11d4f29a66dcab289e5c80e4851bc89a2cc9e420f4350bd12f745.jpg"
+        },
+        {
+          "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+          "snippet": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
+          "source": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+          "region": "海外",
+          "publishedAt": "2026-12-28T08:29:23.000Z",
+          "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/200f/live/e2ddc060-0241-11f2-8b00-e3013bf1b2ff.jpg"
+        },
+        {
+          "title": "宇宙での建築事業始動 竹中工務店",
+          "snippet": "",
+          "source": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/pickup/6607968?source=rss",
+          "region": "国内",
+          "publishedAt": "2026-12-28T11:53:24.000Z",
+          "image": "https://s.yimg.jp/images/news-web/versions/20261225-3c79bfb/all/images/ogp_default.png"
+        },
+        {
+          "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+          "snippet": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
+          "source": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
+          "region": "海外",
+          "publishedAt": "2026-12-28T03:37:58.000Z",
+          "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/c1ff/live/6ce91760-026e-11f2-a70b-6d17543dc6e0.jpg"
+        },
+        {
+          "title": "ハウステンボス 2年ぶり値上げへ",
+          "snippet": "",
+          "source": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/pickup/6607936?source=rss",
+          "region": "国内",
+          "publishedAt": "2026-12-28T08:03:01.000Z",
+          "image": "https://s.yimg.jp/images/news-web/versions/20261225-3c79bfb/all/images/ogp_default.png"
+        },
+        {
+          "title": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
+          "snippet": "Rail authorities have warned of \"severe disruption\" on popular routes in northern England and into Scotland.",
+          "source": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss",
+          "region": "海外",
+          "publishedAt": "2026-12-27T19:16:26.000Z",
+          "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/669c/live/833696e0-01e8-11f2-b488-ff1f5519e1dd.jpg"
+        },
+        {
+          "title": "麻生コンクリ 福岡市が排除措置",
+          "snippet": "",
+          "source": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/pickup/6607929?source=rss",
+          "region": "国内",
+          "publishedAt": "2026-12-28T06:48:03.000Z",
+          "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/12/28/91392f7877a615d9e62c33c406db2f72dcfba9232d86c8fb7f2e306bb1ef82fe.jpg"
+        },
+        {
+          "title": "Historic Paris BHV department store closes after 170 years",
+          "snippet": "The closure of the famous store, which opened in 1856, follows years of difficulties and recent failed takeover bids.",
+          "source": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss",
+          "region": "海外",
+          "publishedAt": "2026-12-27T16:09:39.000Z",
+          "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/797d/live/de2d4030-020b-11f2-8513-c3d68b3d46ba.jpg"
+        },
+        {
+          "title": "おにぎり店「ぼんご」女将の半生",
+          "snippet": "",
+          "source": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/pickup/6607926?source=rss",
+          "region": "国内",
+          "publishedAt": "2026-12-28T06:25:29.000Z",
+          "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/12/28/0af1d6a0a8c06dece8575efafc050a3ee8b0a6b09f03c600e8aea0c9b564ced7.jpg"
+        },
+        {
+          "title": "LNG船の国内建造再開へ 国が支援",
+          "snippet": "",
+          "source": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/pickup/6607919?source=rss",
+          "region": "国内",
+          "publishedAt": "2026-12-28T06:18:35.000Z",
+          "image": "https://s.yimg.jp/images/news-web/versions/20261225-3c79bfb/all/images/ogp_default.png"
+        },
+        {
+          "title": "松屋 年末年始期間のみ値上げ",
+          "snippet": "",
+          "source": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/pickup/6607915?source=rss",
+          "region": "国内",
+          "publishedAt": "2026-12-28T05:29:55.000Z",
+          "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/12/28/f3c2c986c4d029e1e2fc3fcdbd0f7e58aaaac1eaaf455537b3d7f8f5afc6acd9.jpg"
+        }
+      ]
+    },
+    {
+      "id": "politics",
+      "name": "政治",
+      "candidates": [
+        {
+          "title": "植松死刑囚の刑執行 遺族らの願い",
+          "snippet": "",
+          "source": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/pickup/6607977?source=rss",
+          "region": "国内",
+          "publishedAt": "2026-12-28T13:36:45.000Z",
+          "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/12/28/3799f86dd949b8729b41edae752ba6bced0a6926e6fd622cdbd0fb18fbc8f732.jpg"
+        },
+        {
+          "title": "Why has the US struck Cuba and what do we know so far?",
+          "snippet": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
+          "region": "海外",
+          "publishedAt": "2026-12-28T20:28:25.000Z",
+          "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/de1f/live/50b622b0-02d5-11f2-abcf-c1c05d62fe1b.jpg"
+        },
+        {
+          "title": "死刑執行の西山省三死刑囚とは",
+          "snippet": "",
+          "source": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/pickup/6607975?source=rss",
+          "region": "国内",
+          "publishedAt": "2026-12-28T12:58:16.000Z",
+          "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/12/28/ced8710ecb43f55d129bd89ce5e74af1408c272e71f29806a19dc9099b9dbdb5.jpg"
+        },
+        {
+          "title": "米大統領会見 キューバ攻撃正当化",
+          "snippet": "",
+          "source": "Yahoo!ニュース 国際",
+          "url": "https://news.yahoo.co.jp/pickup/6607991?source=rss",
+          "region": "海外",
+          "publishedAt": "2026-12-28T15:20:58.000Z",
+          "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/12/29/e8cff879975aa93516167830dff3cef2b6d4091d61521ac6691fb4c37653d28d.jpg"
+        },
+        {
+          "title": "文科相辞任 野党側から批判の声",
+          "snippet": "",
+          "source": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/pickup/6607969?source=rss",
+          "region": "国内",
+          "publishedAt": "2026-12-28T12:16:22.000Z",
+          "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/12/28/532507eb6bc5103264f807c41dd3363ddbe197b55793f2d2dff7bf06f33e43c9.jpg"
+        },
+        {
+          "title": "Cuban drone pictures shared by US 'underwhelming' - analyst",
+          "snippet": "The Economist's Washington Bureau chief says there's a gap between the threat portrayed by the US and the photos shared.",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/videos/cm3vvp4225w6o?at_medium=RSS&at_campaign=rss",
+          "region": "海外",
+          "publishedAt": "2026-12-28T14:47:15.000Z",
+          "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/b108/live/aa94a1e0-02cf-11f2-857b-116d6e26972c.jpg"
+        },
+        {
+          "title": "元日は全国的に冬の嵐に 注意",
+          "snippet": "",
+          "source": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/pickup/6607967?source=rss",
+          "region": "国内",
+          "publishedAt": "2026-12-28T11:47:44.000Z",
+          "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/12/28/4cb1b5e09dd03e040fd4ba3ffc5a948ceb5bf298660977e386b54d18539c03c7.jpg"
+        },
+        {
+          "title": "キューバ外相 米との外交断絶表明",
+          "snippet": "",
+          "source": "Yahoo!ニュース 国際",
+          "url": "https://news.yahoo.co.jp/pickup/6607989?source=rss",
+          "region": "海外",
+          "publishedAt": "2026-12-28T14:36:37.000Z",
+          "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/12/28/1eebbae87394c516ff7eb38d9c1eebcb10ef0435734e32c1ffa9d886e5279fbd.jpg"
+        },
+        {
+          "title": "高市首相 邦人の安全確保を最優先",
+          "snippet": "",
+          "source": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/pickup/6607954?source=rss",
+          "region": "国内",
+          "publishedAt": "2026-12-28T10:11:54.000Z",
+          "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/12/28/745c06408b42e15c0a181af7a2fccedcf0d353777feb4f0f0384e423b874c358.jpg"
+        },
+        {
+          "title": "Why has the US launched an attack on Cuba?",
+          "snippet": "BBC security correspondent Frank Gardner analyses why the US attacked Cuba and what comes next.",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/videos/ckr553070prvo?at_medium=RSS&at_campaign=rss",
+          "region": "海外",
+          "publishedAt": "2026-12-28T14:19:07.000Z",
+          "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/c124/live/67ca5480-02c6-11f2-b462-6bbda1ac84cb.jpg"
+        },
+        {
+          "title": "植松聖死刑囚 最期まで持論曲げず",
+          "snippet": "",
+          "source": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/pickup/6607917?source=rss",
+          "region": "国内",
+          "publishedAt": "2026-12-28T06:11:03.000Z",
+          "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/12/28/f6489dbc39529289153291519bdebf901fcaff7ba78dc086e362240a196672f4.jpg"
+        },
+        {
+          "title": "中国・ロシア キューバ攻撃を非難",
+          "snippet": "",
+          "source": "Yahoo!ニュース 国際",
+          "url": "https://news.yahoo.co.jp/pickup/6607981?source=rss",
+          "region": "海外",
+          "publishedAt": "2026-12-28T13:25:24.000Z",
+          "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/12/28/d4490714d685a682bcf0819e32b2779ce9e141e1b112e4e1fce4045721752e58.jpg"
+        },
+        {
+          "title": "関文科相辞任 後任に高階恵美子氏",
+          "snippet": "",
+          "source": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/pickup/6607894?source=rss",
+          "region": "国内",
+          "publishedAt": "2026-12-28T02:54:49.000Z",
+          "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/12/28/a4c5b24b78a9fe3ce25131d50354ec205247d089ad9f5cb5ab62090ede6b56c5.jpg"
+        },
+        {
+          "title": "キューバ大統領 米の攻撃受け訴え",
+          "snippet": "",
+          "source": "Yahoo!ニュース 国際",
+          "url": "https://news.yahoo.co.jp/pickup/6607976?source=rss",
+          "region": "海外",
+          "publishedAt": "2026-12-28T12:59:55.000Z",
+          "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/12/28/3fd579deddddc6d7ab683b3563e1e1f98bf1e1292c11865564b05567c5eeaf33.jpg"
+        },
+        {
+          "title": "植松聖死刑囚含む2人の死刑執行",
+          "snippet": "",
+          "source": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/pickup/6607885?source=rss",
+          "region": "国内",
+          "publishedAt": "2026-12-28T00:50:37.000Z",
+          "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/12/28/6e2fd99f218c52a2d763d589c50e4949bd7be2fc43c173d751385c86a03e2ebd.jpg"
+        },
+        {
+          "title": "キューバ攻撃 なぜこのタイミング",
+          "snippet": "",
+          "source": "Yahoo!ニュース 国際",
+          "url": "https://news.yahoo.co.jp/pickup/6607970?source=rss",
+          "region": "海外",
+          "publishedAt": "2026-12-28T12:16:40.000Z",
+          "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/12/28/80a80859d563e4fdfc5ee3c6aae9a769d720fa54822e162eef89a5c5043f166b.jpg"
+        },
+        {
+          "title": "'Everyone woke up': Witnesses in Havana say they saw drones and felt explosions",
+          "snippet": "Two witnesses describe hearing drones and impacts from Havana after Donald Trump said the US had carried out a 'precision strike' on the country.",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/videos/c6evvem420gro?at_medium=RSS&at_campaign=rss",
+          "region": "海外",
+          "publishedAt": "2026-12-28T12:07:00.000Z",
+          "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/4b68/live/50c85150-02b8-11f2-83aa-1be806eb3ef7.jpg"
+        },
+        {
+          "title": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
+          "snippet": "Despite facing a death sentence, the 79-year-old leader has said she wants to return from exile.",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&at_campaign=rss",
+          "region": "海外",
+          "publishedAt": "2026-12-28T10:58:53.000Z",
+          "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/c338/live/5db2aeb0-02a4-11f2-842d-97e6dbca8917.jpg"
+        },
+        {
+          "title": "Frank Gardner: Cuba strike 'hasn't come out of nowhere'",
+          "snippet": "In the hours before the attack, Cuba had accused the US of \"dangerously\" presenting the country as a security threat.",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/videos/cm0llzyw4p6wo?at_medium=RSS&at_campaign=rss",
+          "region": "海外",
+          "publishedAt": "2026-12-28T09:35:35.000Z",
+          "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/af13/live/d16a2300-02a5-11f2-857b-116d6e26972c.jpg"
+        },
+        {
+          "title": "キューバ指導者に亡命圧力 米報道",
+          "snippet": "",
+          "source": "Yahoo!ニュース 国際",
+          "url": "https://news.yahoo.co.jp/pickup/6607948?source=rss",
+          "region": "海外",
+          "publishedAt": "2026-12-28T09:31:41.000Z",
+          "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/12/28/93197a5fb99fcae86b58d8604298e3986650168a4b8d952d7bb1951759eee994.jpg"
+        },
+        {
+          "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+          "snippet": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+          "region": "海外",
+          "publishedAt": "2026-12-28T08:29:23.000Z",
+          "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/200f/live/e2ddc060-0241-11f2-8b00-e3013bf1b2ff.jpg"
+        },
+        {
+          "title": "ハワイで住民流出 住宅価格が高騰",
+          "snippet": "",
+          "source": "Yahoo!ニュース 国際",
+          "url": "https://news.yahoo.co.jp/pickup/6607935?source=rss",
+          "region": "海外",
+          "publishedAt": "2026-12-28T08:18:43.000Z",
+          "image": "https://s.yimg.jp/images/news-web/versions/20261225-3c79bfb/all/images/ogp_default.png"
+        },
+        {
+          "title": "米軍がキューバに精密攻撃を実施",
+          "snippet": "",
+          "source": "Yahoo!ニュース 国際",
+          "url": "https://news.yahoo.co.jp/pickup/6607939?source=rss",
+          "region": "海外",
+          "publishedAt": "2026-12-28T07:46:20.000Z",
+          "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/12/28/80fb9968085b4be6a4337039c69fc89f2009f505a71cfd860069d3fcf8e46834.jpg"
+        },
+        {
+          "title": "Japan executes man who stabbed 19 people in a care home",
+          "snippet": "Japan has executed two men, one of whom was jailed for one of the country's deadliest mass killings.",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cv5yyewknr3go?at_medium=RSS&at_campaign=rss",
+          "region": "海外",
+          "publishedAt": "2026-12-28T07:15:27.000Z",
+          "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/0355/live/ddbfed10-0287-11f2-a653-03741b38f2e3.jpg"
+        },
+        {
+          "title": "Public sector workers can't afford pay cuts, TUC leader warns",
+          "snippet": "Paul Nowak told the BBC that the PM would fail to give employees promised \"breathing space\", unless he \"put more money on the pockets of working people\".",
+          "source": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/c9n77mk86jr7o?at_medium=RSS&at_campaign=rss",
+          "region": "海外",
+          "publishedAt": "2026-12-28T04:29:56.000Z",
+          "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/b16d/live/7e8f4170-b100-11f1-a451-6b1ff10ed362.jpg"
+        },
+        {
+          "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+          "snippet": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
+          "region": "海外",
+          "publishedAt": "2026-12-28T03:37:58.000Z",
+          "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/c1ff/live/6ce91760-026e-11f2-a70b-6d17543dc6e0.jpg"
+        },
+        {
+          "title": "Serbia's student-led movement declares victory in presidential election",
+          "snippet": "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
+          "region": "海外",
+          "publishedAt": "2026-12-28T03:10:33.000Z",
+          "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/1e69/live/55fcc310-0234-11f2-83aa-1be806eb3ef7.jpg"
+        },
+        {
+          "title": "Organisers detained after 21 die at Tiakola concert crush in Cameroon",
+          "snippet": "Far more concertgoers arrived at the Ngoa-Ekelle military stadium than the venue had capacity for, a government minister says.",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c3n0019vj08do?at_medium=RSS&at_campaign=rss",
+          "region": "海外",
+          "publishedAt": "2026-12-28T01:13:42.000Z",
+          "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/98f8/live/600bcfa0-0251-11f2-857b-116d6e26972c.jpg"
+        },
+        {
+          "title": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
+          "snippet": "Ukraine's leader says the country has achieved its goal of putting its home-made ballistic missiles into operational use before the end of the year.",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss",
+          "region": "海外",
+          "publishedAt": "2026-12-27T23:05:52.000Z",
+          "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/4425/live/dcbd5350-0249-11f2-986a-536e62c96b00.jpg"
+        },
+        {
+          "title": "Record Himalayan snow and rain raises threat of avalanches and landslides",
+          "snippet": "At least 12 people have died in the region in the past 48 hours, with experts linking El Niño to the heavier precipitation.",
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
+          "region": "海外",
+          "publishedAt": "2026-12-27T22:37:54.000Z",
+          "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/2d6d/live/b359e8e0-0206-11f2-83aa-1be806eb3ef7.jpg"
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "name": "テクノロジー",
+      "candidates": [
+        {
+          "title": "政府 資料や個人情報6万件流出か",
+          "snippet": "",
+          "source": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/pickup/6607959?source=rss",
+          "region": "国内",
+          "publishedAt": "2026-12-28T10:56:10.000Z",
+          "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/12/28/015c52821318d2fad8cb9853926d1a0730c8ce3891df9a1dbe4abb7280546e5f.jpg"
+        },
+        {
+          "title": "Can a word-guessing game keep AI under control?",
+          "snippet": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+          "region": "海外",
+          "publishedAt": "2026-12-28T21:27:00.000Z",
+          "image": "https://techcrunch.com/wp-content/uploads/2025/10/getty-perplexity.jpg?resize=1200,800"
+        },
+        {
+          "title": "AI性暴力 18歳未満時に3.7%被害",
+          "snippet": "",
+          "source": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/pickup/6607953?source=rss",
+          "region": "国内",
+          "publishedAt": "2026-12-28T10:20:33.000Z",
+          "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/eternal/2026/5/29/e8eac8cbae83d51e14509358139639e09855f11a44f5621f30bc5c8937f217c0.jpg"
+        },
+        {
+          "title": "Megaspeed now faces criminal charges in Singapore",
+          "snippet": "Singapore has charged Megaspeed, the company tied to the Nvidia scandal, over the alleged illegal transfer of about $162 million in servers containing Nvidia chips. The case is separate from the U.S. export investigation, and the company is due back in court in late February.",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/",
+          "region": "海外",
+          "publishedAt": "2026-12-28T21:24:37.000Z",
+          "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2303987004.jpg?w=1024"
+        },
+        {
+          "title": "「広告を見ただけ」でiPhoneを乗っ取られる？ 古いiOS狙う攻撃、なぜ急増 専門家に聞く",
+          "snippet": "三菱UFJ銀行などが、広告の表示やクリックでiPhoneが不正プログラムに感染する可能性に注意を促している。見ただけで乗っ取りは本当に起こり得るのか、どう備えればよいのかを、セキュリティ企業ラックの専門家に聞いた。",
+          "source": "ITmedia",
+          "url": "https://www.itmedia.co.jp/news/article/2612/28/2000004469/",
+          "region": "国内",
+          "publishedAt": "2026-12-28T10:04:15.000Z",
+          "image": "https://www.itmedia.co.jp/news/article/ogp/2612/28/2000004469/10016169/2048"
+        },
+        {
+          "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+          "snippet": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+          "region": "海外",
+          "publishedAt": "2026-12-28T20:33:01.000Z",
+          "image": "https://techcrunch.com/wp-content/uploads/2026/12/when-openai-ships-roadmap-disrupt.jpg?resize=1200,800"
+        },
+        {
+          "title": "「AI台頭」加速で「将来仕事を奪われる」不安、20代4割 離職には繋がらず 民間調査",
+          "snippet": "「AIに仕事を代替されそう」を最大の不安に挙げた20代ホワイトカラー職のうち、今の職種を10年後には「続けていない」とした人は17.0％にとどまることが、ツナグバの調査で分かった。",
+          "source": "ITmedia",
+          "url": "https://www.itmedia.co.jp/news/article/2612/28/2000004458/",
+          "region": "国内",
+          "publishedAt": "2026-12-28T08:45:00.000Z",
+          "image": "https://www.itmedia.co.jp/news/article/ogp/2612/28/2000004458/10016134/2048"
+        },
+        {
+          "title": "Talk softly and carry a smart ring? Six dictation gadgets for the new year",
+          "snippet": "Dictation gadgets are coming in different form factors, like rings, keypads, and earbuds.",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/28/talk-softly-and-carry-a-smart-ring-six-dictation-gadgets-for-the-new-year/",
+          "region": "海外",
+          "publishedAt": "2026-12-28T19:41:10.000Z",
+          "image": "https://techcrunch.com/wp-content/uploads/2025/11/Sandbar_stream_ring-feat.jpg?resize=1200,675"
+        },
+        {
+          "title": "イオンネットスーパーに不正アクセス、サービスを一時停止 影響範囲は調査中",
+          "snippet": "イオンリテールは12月28日、イオンネットスーパーへの不正アクセスを確認したと発表した。サービスの提供を一時停止し、影響範囲を調査している。クレジットカード情報は今回の不正アクセスの対象外という。",
+          "source": "ITmedia",
+          "url": "https://www.itmedia.co.jp/news/article/2612/28/2000004466/",
+          "region": "国内",
+          "publishedAt": "2026-12-28T07:53:46.000Z",
+          "image": "https://www.itmedia.co.jp/news/article/ogp/2612/28/2000004466/10016159/2048"
+        },
+        {
+          "title": "How Hinge is courting an AI-wary Gen Z",
+          "snippet": "Hinge is still growing while the dating app business struggles, and CEO Jackie Jantos says that comes from focusing on what users want, which includes going easy on AI for a wary Gen Z, beefing up safety in India, and keeping the free version of the app front and center.",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/28/how-hinge-is-courting-an-ai-wary-gen-z/",
+          "region": "海外",
+          "publishedAt": "2026-12-28T19:08:14.000Z",
+          "image": "https://techcrunch.com/wp-content/uploads/2025/06/GettyImages-2218237573-e1748973248871.jpg?resize=1200,1035"
+        },
+        {
+          "title": "SNSやAI追い風 一人旅じわり人気",
+          "snippet": "",
+          "source": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/pickup/6607934?source=rss",
+          "region": "国内",
+          "publishedAt": "2026-12-28T07:43:04.000Z",
+          "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/12/28/d3aa364cd8d81e6366f2e692967f9f869b7034dce875bc58c68cd7f38e248eb7.jpg"
+        },
+        {
+          "title": "The Apple Watch Series 12 is back to its best price ahead of the new year",
+          "snippet": "The Apple Watch Series 12 is on sale in multiple colors and sizes. | Image: The Verge If you didn’t get the Apple Watch you were hoping for this Christmas, you can still treat yourself to one for considerably less ahead of the new year. Right now, Amazon, Best Buy, and Target are once again selling ",
+          "source": "The Verge",
+          "url": "https://www.theverge.com/gadgets/1062901/apple-watch-series-12-crunchyroll-deal-sale",
+          "region": "海外",
+          "publishedAt": "2026-12-28T17:16:06.000Z",
+          "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/applewatchseries12deals.webp?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+        },
+        {
+          "title": "イオンネットスーパー 利用停止",
+          "snippet": "",
+          "source": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/pickup/6607925?source=rss",
+          "region": "国内",
+          "publishedAt": "2026-12-28T06:34:09.000Z",
+          "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/12/28/288a674b1bfad3a78d3561c44a7c4616b399a58c483bb87227a419acaec466b6.jpg"
+        },
+        {
+          "title": "The 16 top e-commerce, retail, marketing, advertising, entertainment, and media startups from Disrupt Startup Battlefield",
+          "snippet": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the e-commerce, retail, ad, and entertainment Startup Battlefield 200 selectees, along with a note on what makes them special.",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/28/the-16-top-e-commerce-retail-marketing-advertising-entertainment-and-media-startups-from-disrupt-startup-battlefield/",
+          "region": "海外",
+          "publishedAt": "2026-12-28T16:00:00.000Z",
+          "image": "https://techcrunch.com/wp-content/uploads/2026/12/startup-ideas.png?resize=1200,600"
+        },
+        {
+          "title": "“期限切れクレカ”を蘇らせ、不正にタッチ決済する「ゾンビカード攻撃」 米研究チームが検証",
+          "snippet": "米マサチューセッツ大学アマースト校に所属する研究者らがセキュリティ分野の国際会議「USENIX Security Symposium 2026」で発表した論文「Zombie Cards Back Online: Reviving Expired Credit Cards for Contactless Payments」は、期限切れのクレジットカードが非接触決済（タッチ決済）で不正利用できてしまうシステムの脆弱性を明らかにした研究報告だ。",
+          "source": "ITmedia",
+          "url": "https://www.itmedia.co.jp/news/article/2612/25/2000004421/",
+          "region": "国内",
+          "publishedAt": "2026-12-28T05:06:29.000Z",
+          "image": "https://www.itmedia.co.jp/news/article/ogp/2612/25/2000004421/10007638/2048"
+        },
+        {
+          "title": "Springer Nature’s websites have been offline for days after a cyberattack",
+          "snippet": "Nature, BioMed Central, and other websites from Springer Nature have been unavailable for three days after the publisher detected a cyberattack on December 24th, Bleeping Computer reports. Springer Nature said in a LinkedIn post on Friday that it had \"proactively suspended some systems\" while it inv",
+          "source": "The Verge",
+          "url": "https://www.theverge.com/tech/1062898/springer-nature-outage-cyberattack",
+          "region": "海外",
+          "publishedAt": "2026-12-28T15:46:39.000Z",
+          "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/23318433/akrales_220309_4977_0182.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+        },
+        {
+          "title": "履歴書100通に1通「AIだけが読める文字」 20万件調査でわかった“就活ハック”の手口 米研究",
+          "snippet": "米ノースカロライナ大学チャペルヒル校、米デューク大学、米UCバークレーなどに所属する研究者らがセキュリティ分野の国際会議「USENIX Security Symposium 2026」で発表した論文「Measuring Real-World Prompt Injection Attacks in LLM-based Resume Screening」は、AIをだます隠し文字入りの履歴書が現実の就職活動でどれほどまん延しているかを調査した研究報告だ。",
+          "source": "ITmedia",
+          "url": "https://www.itmedia.co.jp/news/article/2612/27/2000004423/",
+          "region": "国内",
+          "publishedAt": "2026-12-28T05:05:51.000Z",
+          "image": "https://www.itmedia.co.jp/news/article/ogp/2612/27/2000004423/10008744/2048"
+        },
+        {
+          "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+          "snippet": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on Sunday, Trump writes that the new legislation is \"misguided\" and will do \"serious damage to our relat",
+          "source": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+          "region": "海外",
+          "publishedAt": "2026-12-28T15:13:10.000Z",
+          "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2310719563.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+        },
+        {
+          "title": "「ギュられる」AI世代の考え方",
+          "snippet": "",
+          "source": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/pickup/6607909?source=rss",
+          "region": "国内",
+          "publishedAt": "2026-12-28T04:59:55.000Z",
+          "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/12/28/d0da469facf186c9a99457f2cdc76f369510c6f8cd42a203ec6358ca52cf265c.jpg"
+        },
+        {
+          "title": "The 20 top cybersecurity, government, legal, and regulatory startups from Disrupt Startup Battlefield",
+          "snippet": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the cybersecurity, legal, and regulatory Startup Battlefield 200 selectees, along with a note on what makes them special.",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/28/the-20-top-cybersecurity-government-legal-and-regulatory-startups-from-disrupt-startup-battlefield/",
+          "region": "海外",
+          "publishedAt": "2026-12-28T15:00:00.000Z",
+          "image": "https://techcrunch.com/wp-content/uploads/2026/12/startup-ideas.png?resize=1200,600"
+        },
+        {
+          "title": "海南の家庭用品76社、AIで新分野へ 国のクラスター計画承認 ペット・介護用品に挑む",
+          "snippet": "和歌山県の家庭用品製造業76社を対象とする「地域産業クラスター計画」が国に承認され、県は海南市などと連携して、AIを活用した生産性向上や設備投資への補助、人材確保を進める。",
+          "source": "ITmedia",
+          "url": "https://www.itmedia.co.jp/news/article/2612/28/2000004457/",
+          "region": "国内",
+          "publishedAt": "2026-12-28T04:31:46.000Z",
+          "image": "https://www.itmedia.co.jp/news/article/ogp/2612/28/2000004457/10016133/2048"
+        },
+        {
+          "title": "Energy storage had a big 2026. Its future looks even brighter.",
+          "snippet": "Lithium-ion batteries have rewritten the rules of the grid, but a fresh crop of energy-storage technologies could take the changes even further.",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/28/energy-storage-had-a-big-2026-its-future-looks-even-brighter/",
+          "region": "海外",
+          "publishedAt": "2026-12-28T14:04:00.000Z",
+          "image": "https://techcrunch.com/wp-content/uploads/2026/03/Form-Energy-iron-air-battery-systems-built-at-Form-Factory-1.jpg?resize=1200,675"
+        },
+        {
+          "title": "クレディセゾン、不正アクセスで顧客情報が一部漏えいか 「組み込みIDの無効化が完全ではなかった」",
+          "snippet": "システムの組み込みIDの無効化が完全ではなかったため、第三者がこのIDを利用し、初期アクセスを得たものと推定している。",
+          "source": "ITmedia",
+          "url": "https://www.itmedia.co.jp/news/article/2612/28/2000004453/",
+          "region": "国内",
+          "publishedAt": "2026-12-28T02:22:32.000Z",
+          "image": "https://www.itmedia.co.jp/news/article/ogp/2612/28/2000004453/10016122/2048"
+        },
+        {
+          "title": "With the Echo Show 16, Amazon finally put a computer in my kitchen",
+          "snippet": "The Echo Show 16 is now more tablet than smart display. Amazon's new Echo Show 16 shows just what you can do with a family computer in your kitchen. The newest smart display is better at helping keep my family organized, serving as a smart home control panel, showing my photos, and giving me access ",
+          "source": "The Verge",
+          "url": "https://www.theverge.com/tech/1062769/echo-show-16-review-amazon-alexa-plus-smart-display",
+          "region": "海外",
+          "publishedAt": "2026-12-28T14:00:00.000Z",
+          "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/LR6B7300.jpeg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+        },
+        {
+          "title": "イケア、約288万人の会員情報漏えいの可能性 委託先に不正アクセス",
+          "snippet": "「IKEA Family」の会員で、レビューの依頼をメールを受け取った顧客の一部が対象。",
+          "source": "ITmedia",
+          "url": "https://www.itmedia.co.jp/news/article/2612/28/2000004451/",
+          "region": "国内",
+          "publishedAt": "2026-12-28T00:35:10.000Z",
+          "image": "https://www.itmedia.co.jp/news/article/ogp/2612/28/2000004451/10016115/2048"
+        },
+        {
+          "title": "I’m ready to hand my inbox over to AI",
+          "snippet": "If we can’t abolish email, then let’s just leave it to the robots. | Image: Cath Virginia / The Verge I never want to look directly into my email inbox ever again. I delete the emails, then they come right back the next day. I unsubscribe from a list, and then somehow I'm signed right back up. Manag",
+          "source": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+          "region": "海外",
+          "publishedAt": "2026-12-28T13:00:00.000Z",
+          "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STK_414_AI_CHATBOT_R2_CVirginia_C.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+        },
+        {
+          "title": "漏えい 問われるデータ「持ち方」",
+          "snippet": "",
+          "source": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/pickup/6607879?source=rss",
+          "region": "国内",
+          "publishedAt": "2026-12-28T00:28:36.000Z",
+          "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/eternal/2023/10/2/2fc1aa0791de6de31bdb3bb72fab0438e4265ce20054dafdc7832a6262b14449.jpg"
+        },
+        {
+          "title": "The year AI broke our faith in the written world",
+          "snippet": "AI writing is everywhere: on fanfiction websites and the opinion pages of major newspapers, in small literary journals you've never heard of, and magazines you have. Publishers are pulling books whose authors have been credibly accused of using AI; literary prizes are being awarded to stories likely",
+          "source": "The Verge",
+          "url": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
+          "region": "海外",
+          "publishedAt": "2026-12-28T12:30:00.000Z",
+          "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/BOOKS.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+        },
+        {
+          "title": "「冬休みの宿題ができない」――ベネッセ、不正アクセス検知で全デジタルサービス停止 小学校の宿題も「メンテ中」",
+          "snippet": "冬休みに入ったタイミングでの停止となり、「子どもが勉強できない」と保護者を中心に困惑や不満の声が上がっている。",
+          "source": "ITmedia",
+          "url": "https://www.itmedia.co.jp/news/article/2612/28/2000004450/",
+          "region": "国内",
+          "publishedAt": "2026-12-27T23:29:47.000Z",
+          "image": "https://www.itmedia.co.jp/news/article/ogp/2612/28/2000004450/10016113/2048"
+        },
+        {
+          "title": "The Pixel Tag is almost the best Android tracker around",
+          "snippet": "The Pixel Tag is pretty, sleek, and only available in gray. Google has always been late to smart trackers. It didn't launch its tracking network, now called Find Hub, until April 2024 - three years after Apple released the AirTag, and over a decade after the first Tile. It took it another two and a ",
+          "source": "The Verge",
+          "url": "https://www.theverge.com/tech/1059189/google-pixel-tag-review",
+          "region": "海外",
+          "publishedAt": "2026-12-28T12:00:00.000Z",
+          "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/google-pixel-tag-7.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "name": "AI",
+      "candidates": [
+        {
+          "title": "履歴書100通に1通「AIだけが読める文字」 20万件調査でわかった“就活ハック”の手口 米研究",
+          "snippet": "米ノースカロライナ大学チャペルヒル校、米デューク大学、米UCバークレーなどに所属する研究者らがセキュリティ分野の国際会議「USENIX Security Symposium 2026」で発表した論文「Measuring Real-World Prompt Injection Attacks in LLM-based Resume Screening」は、AIをだます隠し文字入りの履歴書が現実の就職活動でどれほどまん延しているかを調査した研究報告だ。",
+          "source": "ITmedia AI+",
+          "url": "https://www.itmedia.co.jp/news/article/2612/27/2000004423/",
+          "region": "国内",
+          "publishedAt": "2026-12-28T05:05:51.000Z",
+          "image": "https://www.itmedia.co.jp/news/article/ogp/2612/27/2000004423/10008744/2048"
+        },
+        {
+          "title": "Can a word-guessing game keep AI under control?",
+          "snippet": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+          "region": "海外",
+          "publishedAt": "2026-12-28T21:27:00.000Z",
+          "image": "https://techcrunch.com/wp-content/uploads/2025/10/getty-perplexity.jpg?resize=1200,800"
+        },
+        {
+          "title": "“官僚の徹夜”はなくなるか？ 政府職員が使う「国会答弁AI」の実力",
+          "snippet": "2027年1月の通常国会で、政府職員向けの「国会答弁作成支援AIアプリ」の本格提供が始まる。NTTドコモビジネスが開発に携わったこのAIアプリケーションは、負担が掛かりがちな答弁作成業務をどう省力化するのか。",
+          "source": "ITmedia AI+",
+          "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/28/news036.html",
+          "region": "国内",
+          "publishedAt": "2026-12-28T02:00:00.000Z",
+          "image": "https://image.itmedia.co.jp/ait/articles/2612/28/cover_news036.jpg"
+        },
+        {
+          "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+          "snippet": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+          "region": "海外",
+          "publishedAt": "2026-12-28T20:33:01.000Z",
+          "image": "https://techcrunch.com/wp-content/uploads/2026/12/when-openai-ships-roadmap-disrupt.jpg?resize=1200,800"
+        },
+        {
+          "title": "「Claude 3D Builds」β版公開 自然言語で3D設計から動作検証まで",
+          "snippet": "Anthropicは、生成AI「Claude」との対話を通じて3Dモデルを生成／編集できる「Claude 3D Builds」のβ版を公開した。CADの操作経験がなくても利用でき、物理シミュレーションによる動作確認や簡易的な強度評価、3Dプリンタなどを用いた実物の製作までを支援する。",
+          "source": "ITmedia AI+",
+          "url": "https://monoist.itmedia.co.jp/mn/articles/2612/28/news031.html",
+          "region": "国内",
+          "publishedAt": "2026-12-28T02:00:00.000Z",
+          "image": "https://image.itmedia.co.jp/mn/articles/2612/28/cover_news031.jpg"
+        },
+        {
+          "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+          "snippet": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on Sunday, Trump writes that the new legislation is \"misguided\" and will do \"serious damage to our relat",
+          "source": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+          "region": "海外",
+          "publishedAt": "2026-12-28T15:13:10.000Z",
+          "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2310719563.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+        },
+        {
+          "title": "私のMuseが勝手に“恥ずかしいメモ”まで漏らした……Muse同士の“公式SNS”「Network」、Metaの狙いはどこに",
+          "snippet": "「これは、AIエージェント同士の“ダダ漏れ”Facebookだ」",
+          "source": "ITmedia AI+",
+          "url": "https://www.itmedia.co.jp/aiplus/article/2612/28/2000004452/",
+          "region": "国内",
+          "publishedAt": "2026-12-28T01:26:55.000Z",
+          "image": "https://www.itmedia.co.jp/aiplus/article/ogp/2612/28/2000004452/10016119/2048"
+        },
+        {
+          "title": "I’m ready to hand my inbox over to AI",
+          "snippet": "If we can’t abolish email, then let’s just leave it to the robots. | Image: Cath Virginia / The Verge I never want to look directly into my email inbox ever again. I delete the emails, then they come right back the next day. I unsubscribe from a list, and then somehow I'm signed right back up. Manag",
+          "source": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+          "region": "海外",
+          "publishedAt": "2026-12-28T13:00:00.000Z",
+          "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STK_414_AI_CHATBOT_R2_CVirginia_C.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+        },
+        {
+          "title": "「SIerは衰退する」「富士通でCopilot利用率9割超え」――AIが変えるエンジニア・IT担当者の仕事とキャリア",
+          "snippet": "2026年に公開された記事の中から、「AI」分野で特に注目された10本をランキング形式で紹介します。何が読者の関心を引いたのでしょうか。",
+          "source": "ITmedia AI+",
+          "url": "https://atmarkit.itmedia.co.jp/ait/articles/2612/28/news019.html",
+          "region": "国内",
+          "publishedAt": "2026-12-27T23:00:00.000Z",
+          "image": "https://image.itmedia.co.jp/ait/articles/2612/28/cover_news019.jpg"
+        },
+        {
+          "title": "The year AI broke our faith in the written world",
+          "snippet": "AI writing is everywhere: on fanfiction websites and the opinion pages of major newspapers, in small literary journals you've never heard of, and magazines you have. Publishers are pulling books whose authors have been credibly accused of using AI; literary prizes are being awarded to stories likely",
+          "source": "The Verge",
+          "url": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
+          "region": "海外",
+          "publishedAt": "2026-12-28T12:30:00.000Z",
+          "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/BOOKS.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+        },
+        {
+          "title": "日立はなぜSakana AIと組んだのか？ フィジカルAIの「停止リスク」に備えるセキュリティ戦略",
+          "snippet": "工場や鉄道の設備をAIが動かすようになると、サイバー攻撃の被害は情報漏えいにとどまらず、設備の停止に及ぶ。日立製作所は重要インフラをどう守ろうとしているのか。Sakana AIとの提携の狙いと併せて紹介する。",
+          "source": "ITmedia AI+",
+          "url": "https://www.itmedia.co.jp/enterprise/articles/2612/24/news105.html",
+          "region": "国内",
+          "publishedAt": "2026-12-27T23:00:00.000Z",
+          "image": "https://image.itmedia.co.jp/enterprise/articles/2612/24/cover_news105.jpg"
+        },
+        {
+          "title": "The AI race to where?",
+          "snippet": "Whatever it is we're trying to achieve with AI, it feels like we're not doing it fast enough. We hear so much about the great AI race - the wonderfully versatile excuse for everything from spending extraordinary sums of money on compute and unleashing torrents of slop to relaxing safety standards an",
+          "source": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
+          "region": "海外",
+          "publishedAt": "2026-12-28T12:00:00.000Z",
+          "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-RACE.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100"
+        },
+        {
+          "title": "九州電力、1.6万人が使うM365管理を自動化 作業時間を75％削減した手法は？",
+          "snippet": "Microsoft 365の利用拡大に伴い、申請や台帳管理の負荷が増していた九州電力。約1万6000人が使う環境の管理を自動化し、利用申請への対応にかかる管理者の作業時間を月80時間から20時間に減らした。どの作業を、どのように自動化したのか。",
+          "source": "ITmedia AI+",
+          "url": "https://www.itmedia.co.jp/enterprise/articles/2612/28/news030.html",
+          "region": "国内",
+          "publishedAt": "2026-12-27T23:00:00.000Z",
+          "image": "https://image.itmedia.co.jp/enterprise/articles/2612/28/cover_news030.jpg"
+        },
+        {
+          "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+          "snippet": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+          "region": "海外",
+          "publishedAt": "2026-12-27T22:15:00.000Z",
+          "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2309447015.jpg?w=1024"
+        },
+        {
+          "title": "年末年始にAIの勉強はいかが？ 無料の資料・教材まとめ【2026年版】",
+          "snippet": "2026年にITmedia AI＋で取り上げた記事の中から、企業・団体が無料で公開したAI関連の資料や動画など12点を紹介する。",
+          "source": "ITmedia AI+",
+          "url": "https://www.itmedia.co.jp/aiplus/article/2612/28/2000004409/",
+          "region": "国内",
+          "publishedAt": "2026-12-27T23:00:00.000Z",
+          "image": "https://www.itmedia.co.jp/aiplus/article/ogp/2612/28/2000004409/10016025/2048"
+        },
+        {
+          "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+          "snippet": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+          "region": "海外",
+          "publishedAt": "2026-12-27T19:32:22.000Z",
+          "image": "https://techcrunch.com/wp-content/uploads/2026/08/broken-lock.jpg?resize=1200,823"
+        },
+        {
+          "title": "Google、「Gemini」の暗号解読への利用を制限 最新モデルに専用の安全対策",
+          "snippet": "Google DeepMindは、広く使われている暗号技術の安全性を低下させる目的での「Gemini」利用を明示的に禁止する方針を発表した。最新モデル「Carbon」「Neon」には専用の安全対策を導入済みだ。耐量子暗号（PQC）への移行や学習など正当な利用は維持しつつ、誤拒否の低減に向け精度向上を続ける。",
+          "source": "ITmedia AI+",
+          "url": "https://www.itmedia.co.jp/news/article/2612/28/2000004449/",
+          "region": "国内",
+          "publishedAt": "2026-12-27T22:58:56.000Z",
+          "image": "https://www.itmedia.co.jp/news/article/ogp/2612/28/2000004449/10016108/2048"
+        },
+        {
+          "title": "Asia-Pacific ends 2026 on high cyber alert",
+          "snippet": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+          "region": "海外",
+          "publishedAt": "2026-12-27T17:00:00.000Z",
+          "image": "https://techcrunch.com/wp-content/uploads/2023/10/GettyImages-1310129244.jpg?resize=1200,646"
+        },
+        {
+          "title": "Claude Enterpriseのモデル設定が1月5日に自動変更、情シスが確認すべきAI更新まとめ",
+          "snippet": "ChatGPTの会議文字起こしやClaude Enterpriseの設定変更、Microsoft Copilotへの新モデル追加など、情シスやIT担当者が押さえるべき2026年12月18?24日のニュースをピックアップ。重要度順に要点を整理する。",
+          "source": "ITmedia AI+",
+          "url": "https://kn.itmedia.co.jp/kn/article/2612/28/2000004416/",
+          "region": "国内",
+          "publishedAt": "2026-12-27T22:00:00.000Z",
+          "image": "https://kn.itmedia.co.jp/kn/article/ogp/2612/28/2000004416/10016048/2048"
+        },
+        {
+          "title": "キリンビール、“SQL頼み”の購買分析を転換 商談中にAIが答える仕組みへ",
+          "snippet": "データはあっても、商談中に使えなければ提案には生かしにくい。キリンビールは、専門担当者への分析依頼に頼っていた営業現場を変え、AIを使った即時分析を可能にした。",
+          "source": "ITmedia AI+",
+          "url": "https://kn.itmedia.co.jp/kn/article/2612/28/2000004434/",
+          "region": "国内",
+          "publishedAt": "2026-12-27T22:00:00.000Z",
+          "image": "https://kn.itmedia.co.jp/kn/article/ogp/2612/28/2000004434/10016080/2048"
+        },
+        {
+          "title": "ふるさと納税も「サイト離れ」に備える 電算がMCP対応を進めた理由",
+          "snippet": "後納型ふるさと納税サービス「あとふる」を手掛ける電算は、MCPに対応し、外部のAIアシスタントから機能を呼び出せるようにした。",
+          "source": "ITmedia AI+",
+          "url": "https://kn.itmedia.co.jp/kn/article/2612/28/2000004433/",
+          "region": "国内",
+          "publishedAt": "2026-12-27T22:00:00.000Z",
+          "image": "https://kn.itmedia.co.jp/kn/article/ogp/2612/28/2000004433/10016078/2048"
+        },
+        {
+          "title": "電通、2万2600人の問い合わせ先をTeamsに集約 「窓口一本化」だけではない運用とは",
+          "snippet": "社内問い合わせの窓口が部門ごとに分かれていると、従業員は相談先を探すだけでも手間がかかる。電通グループは約2万2600人の問い合わせ先をMicrosoft Teamsに集約した。いわゆる“窓口一元化”とは何が違うのか。",
+          "source": "ITmedia AI+",
+          "url": "https://kn.itmedia.co.jp/kn/article/2612/28/2000004435/",
+          "region": "国内",
+          "publishedAt": "2026-12-27T22:00:00.000Z",
+          "image": "https://kn.itmedia.co.jp/kn/article/ogp/2612/28/2000004435/10016082/2048"
+        },
+        {
+          "title": "管理工数75％減 九州電力、Microsoft 365の“管理疲れ”にどう対処？",
+          "snippet": "Microsoft 365の利用拡大に伴い、TeamsやSharePointの申請、承認、アクセス権管理に追われるIT管理者。九州電力もExcelによる台帳管理や手作業に課題を抱えていた。",
+          "source": "ITmedia AI+",
+          "url": "https://kn.itmedia.co.jp/kn/article/2612/28/2000004431/",
+          "region": "国内",
+          "publishedAt": "2026-12-27T22:00:00.000Z",
+          "image": "https://kn.itmedia.co.jp/kn/article/ogp/2612/28/2000004431/10016074/2048"
+        },
+        {
+          "title": "日本には「AIのヒーローが必要だ」――AMD元幹部がつくった新興AI企業のトップを直撃 “主権AI”どう実現する？",
+          "snippet": "AMDの元幹部が立ち上げたAI新興企業が、日本が主権を持つ「ソブリンAI」に挑んでいる。創業者のデビット・ベネットCEOは「日本にはAIのヒーローが必要だ」と語る。同社の戦略を取材した。",
+          "source": "ITmedia AI+",
+          "url": "https://www.itmedia.co.jp/business/articles/2612/28/news026.html",
+          "region": "国内",
+          "publishedAt": "2026-12-27T22:00:00.000Z",
+          "image": "https://image.itmedia.co.jp/business/articles/2612/28/cover_news026.jpg"
+        },
+        {
+          "title": "AI主要3社が2026年に発表したモデルを振り返る 「Mythos発表」「Fable提供停止」「Gemini巻き返し」など話題の尽きない1年",
+          "snippet": "OpenAI、Anthropic、Googleは2026年、主要なAIモデルを計40回発表した。「Fable 5」の提供停止、開発減速を巡る騒動、Geminiの巻き返しなど、話題の尽きなかった1年を振り返り、2027年を展望する。",
+          "source": "ITmedia AI+",
+          "url": "https://www.itmedia.co.jp/aiplus/article/2612/28/2000004429/",
+          "region": "国内",
+          "publishedAt": "2026-12-27T22:00:00.000Z",
+          "image": "https://www.itmedia.co.jp/aiplus/article/ogp/2612/28/2000004429/10016069/2048"
+        },
+        {
+          "title": "その技術、実は問題だらけ？ 情シス、エンジニアを騒がせた2026年のIT論争",
+          "snippet": "AIがコードを書く時代になっても、悩みは尽きない。長年の定番技術にもツッコミが入り、昔のCPUが再び話題になるなど、2026年のIT業界は何かと騒がしかった。今回は「金曜Black★ピット」の人気記事10本で、そんな1年を振り返ってみよう。",
+          "source": "ITmedia AI+",
+          "url": "https://kn.itmedia.co.jp/kn/article/2612/28/2000004357/",
+          "region": "国内",
+          "publishedAt": "2026-12-27T22:00:00.000Z",
+          "image": "https://kn.itmedia.co.jp/kn/article/ogp/2612/28/2000004357/10006894/2048"
+        }
+      ]
+    },
+    {
+      "id": "markets",
+      "name": "株価・マーケット",
+      "candidates": []
+    },
+    {
+      "id": "crime",
+      "name": "犯罪・事件",
+      "candidates": []
+    }
+  ]
+}
