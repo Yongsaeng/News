@@ -1,0 +1,1475 @@
+{
+  "date": "2026-12-30",
+  "generatedAt": "2026-12-29T22:03:32Z",
+  "headline": [
+    "日経平均は808円高の6万755円で高値引け。米国株は金利上昇で続落。",
+    "米国のキューバ攻撃に国連で中ロが批判。外務省は危険情報を引き上げ。",
+    "マイナポータルや小学館で情報漏えい。グーグルのGeminiのコードも流出。"
+  ],
+  "markets": [
+    {
+      "symbol": "^N225",
+      "name": "日経平均",
+      "price": 60755.81,
+      "change": 510.7709374999977,
+      "changePercent": 0.8478224023891969
+    },
+    {
+      "symbol": "^GSPC",
+      "name": "S&P 500",
+      "price": 7393.4,
+      "change": -25.570214843750364,
+      "changePercent": -0.3446598935333358
+    },
+    {
+      "symbol": "^IXIC",
+      "name": "NASDAQ",
+      "price": 24936.332,
+      "change": -154.29885937500148,
+      "changePercent": -0.614966041467022
+    },
+    {
+      "symbol": "^DJI",
+      "name": "NYダウ",
+      "price": 50455.94,
+      "change": -25.98187499999767,
+      "changePercent": -0.05146768196411435
+    },
+    {
+      "symbol": "JPY=X",
+      "name": "ドル円",
+      "price": 162.752,
+      "change": 0.845002319335947,
+      "changePercent": 0.5219059901305689
+    }
+  ],
+  "categories": [
+    {
+      "id": "economy",
+      "name": "経済",
+      "items": [
+        {
+          "title": "円買い介入、当面は見送りの公算大か",
+          "summary": [
+            "ストラテジストらは、政府の円買い介入は当面見送られる公算が大きいとみる。",
+            "一段と円安が進むまでは動かないとの見方で、Bloombergが伝えた。",
+            "過去最大の介入や3度の利上げを経ても円安が続き、打つ手が問われている。"
+          ],
+          "source": "Bloomberg.com",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5GSWpaTE1ac21GWlctZ3hMNmtwQW9MVzFXQm14NEx0Z1hFUjUtN3VZcXgwZE5NdVdCOUd3bUJSVXN1clFmemc5ZXlMd2hoS0ItbV9DWUNXRU9lU1FnZXZ3ZzE1OU1fZ3hMX3prbWVRZVRGajluMjJN?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-29T10:22:46.000Z",
+          "insight": {
+            "angle": "影響を受ける人",
+            "what": "円安が続いているが、市場の専門家は「政府がすぐに円を買い支える（介入する）ことはなさそうだ」とみている。",
+            "why": "円安は輸入品の値上がりを通じて物価高につながるため、政府はこれまで過去最大の円買い介入を行い、日銀も3度利上げしてきた。それでも円安が止まらず、介入をしても効き目が長続きしない状況になっている。介入に使えるドルには限りがあるため、政府は「ここぞ」という場面まで温存するとの見方が出ている。",
+            "points": [
+              {
+                "label": "食品・日用品を買う家計",
+                "text": "円安が続く間は、輸入に頼る食品や電気・ガスなどの値上がりが収まりにくい可能性がある。",
+                "level": "大",
+                "when": "数カ月後"
+              },
+              {
+                "label": "海外旅行や留学を考える人",
+                "text": "両替で受け取れる外貨が少ない状態が続き、費用がかさみやすい。",
+                "level": "中",
+                "when": "すぐ"
+              },
+              {
+                "label": "外貨で資産を持つ投資家",
+                "text": "介入があれば急に円高に振れることがあり、相場が大きく動く場面に注意が要る。",
+                "level": "中",
+                "when": "すぐ"
+              }
+            ],
+            "watch": "円相場がさらに下がったときに政府が介入に動くかどうかが焦点になりそう。"
+          },
+          "score": {
+            "total": 62,
+            "parts": {
+              "people": 40,
+              "money": 30,
+              "certainty": 2,
+              "outlook": 10,
+              "coverage": 10
+            },
+            "penalty": -30
+          },
+          "terms": [
+            {
+              "word": "円買い介入",
+              "meaning": "政府・日銀が手持ちのドルを売って円を買い、円安を止めようとすること。"
+            },
+            {
+              "word": "利上げ",
+              "meaning": "日銀がお金を借りるときの金利を引き上げること。一般に円高の方向に働きやすい。"
+            },
+            {
+              "word": "ストラテジスト",
+              "meaning": "金融機関などで、相場の先行きや投資の作戦を分析・予想する専門家。"
+            }
+          ]
+        },
+        {
+          "title": "イトーヨーカ堂、中国事業を売却へ",
+          "summary": [
+            "イトーヨーカ堂は中国法人の株式の9割を中国企業に譲渡する。",
+            "中国では消費の低迷が続いており、国内のスーパー事業に力を注ぐ。",
+            "中国の店舗は通常どおり営業を続けるという。"
+          ],
+          "source": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/pickup/6608085?source=rss",
+          "region": "国内",
+          "publishedAt": "2026-12-29T11:40:44.000Z",
+          "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/12/29/554c8ca8659eb23b1cf6963ff07cc310f16a745201c832ca6f4a3695377878b8.jpg",
+          "insight": {
+            "angle": "影響を受ける人",
+            "what": "イトーヨーカ堂が、中国で運営してきた会社の株の9割を中国の企業に売り、中国の事業から手を引く。",
+            "why": "中国では景気の先行きへの不安から人々が財布のひもを締め、消費の低迷が続いている。売り上げが伸びにくい海外事業を手放し、その分のお金や人手を日本国内のスーパーに振り向けて立て直す狙いとみられる。日本の小売企業が海外事業を見直す動きの一つといえる。",
+            "points": [
+              {
+                "label": "イトーヨーカ堂の利用者",
+                "text": "国内の店舗への投資を強めるとしており、店づくりやサービスの見直しにつながる可能性がある。",
+                "level": "小",
+                "when": "数カ月後"
+              },
+              {
+                "label": "親会社グループの株主",
+                "text": "不採算になりやすい事業を整理することで、経営の立て直しが進むかが注目される。",
+                "level": "中",
+                "when": "数カ月後"
+              }
+            ],
+            "watch": "売却の時期や金額、国内のスーパーにどう投資するのかの発表が焦点になりそう。"
+          },
+          "score": {
+            "total": 55,
+            "parts": {
+              "people": 15,
+              "money": 15,
+              "certainty": 10,
+              "outlook": 5,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "中国法人",
+              "meaning": "日本の会社が中国で事業をするために現地につくった会社。"
+            },
+            {
+              "word": "消費の低迷",
+              "meaning": "人々が買い物を控え、お店の売り上げが伸びない状態。"
+            }
+          ]
+        },
+        {
+          "title": "ワタミへのTOBが成立、上場廃止へ",
+          "summary": [
+            "居酒屋チェーンなどのワタミに対するTOB（株式の公開買い付け）が成立した。",
+            "経営陣が自社を買い取るMBOの一環で、応募は下限の約1.6倍だった。",
+            "ワタミは上場廃止に向かう。"
+          ],
+          "source": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/pickup/6608093?source=rss",
+          "region": "国内",
+          "publishedAt": "2026-12-29T13:00:10.000Z",
+          "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/eternal/2023/10/4/4fece8d401783f49f753bedf1beca89da437a2f20f863b93e9d5c63414841076.jpg",
+          "insight": {
+            "angle": "影響を受ける人",
+            "what": "ワタミの経営陣側が株を買い集める手続きが、目標を上回る応募で成立した。ワタミは株式市場から退くことになる。",
+            "why": "MBOは、株主の声や短期の株価を気にせずに、経営陣が思い切った改革を進めたいときに使われる手法。上場をやめると、株主への説明や開示にかかる手間も減る。今回は応募が成立に必要な下限の約1.6倍集まり、多くの株主が買い取り価格に応じたことになる。",
+            "points": [
+              {
+                "label": "ワタミの株主",
+                "text": "応募しなかった株も、今後の手続きで買い取られるのが一般的で、株を持ち続けることは難しくなる。",
+                "level": "中",
+                "when": "数カ月後"
+              },
+              {
+                "label": "ワタミの店舗や宅食の利用者",
+                "text": "経営の自由度が上がることで、事業の見直しが進む可能性がある。",
+                "level": "小",
+                "when": "数年後"
+              }
+            ],
+            "watch": "上場廃止の日程と、非上場となった後の経営方針の発表が焦点になりそう。"
+          },
+          "score": {
+            "total": 55,
+            "parts": {
+              "people": 15,
+              "money": 15,
+              "certainty": 10,
+              "outlook": 5,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "TOB",
+              "meaning": "株式を買い取る価格や期間を公表し、市場の外で株主から一斉に株を買い集める方法。"
+            },
+            {
+              "word": "MBO",
+              "meaning": "会社の経営陣が、自分たちの会社の株を買い取って経営権を持つこと。"
+            },
+            {
+              "word": "上場廃止",
+              "meaning": "証券取引所で株の売り買いができなくなること。一般の投資家は株を自由に売買できなくなる。"
+            }
+          ]
+        },
+        {
+          "title": "米議会、AI安全性でマスク氏らに証言要請",
+          "summary": [
+            "米議会でAIの安全性をめぐり、IT企業のトップらが証言する見通しになった。",
+            "下院の民主党はマスク氏、アモデイ氏、アルトマン氏、ザッカーバーグ氏らに2月の証言を求めた。",
+            "AIをめぐる安全への懸念が高まっていることが背景にある。"
+          ],
+          "source": "The New York Times",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQRF9JZHV3Y3lSTk00dlU0ZllXUDRYT2czSnRjaVhKeHJacHFMVFlpLU4tUVdxVUxJV1dQdmIyTFBaYWVYM1RNMmlQOGtUcHlJOTNGZ01TMWZXdEJxYzZwMUdha0VRUEZDZkVYX204endNZHBzRnJ6YVoydnVYLW1wbVF0UkJaVVlLSXpPaGFVV3lFeFUtR3Nj?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-29T21:31:26.000Z",
+          "insight": {
+            "angle": "日本への影響",
+            "what": "米国の議会が、AIを開発する大手企業のトップを呼んで、AIの安全性について話を聞くことになった。",
+            "why": "AIの性能が急速に上がる一方で、サイバー攻撃への悪用や情報の扱いなど、安全面の不安が強まっている。来年1月から議会で発言力を増す民主党は、大手IT企業への監視を強める姿勢を見せており、公の場でトップに説明を求めることで、規制づくりへの足がかりにする狙いがあるとみられる。",
+            "points": [
+              {
+                "label": "日本のAI関連企業",
+                "text": "米国で規制の議論が進めば、米国のAIサービスを使う日本企業のルールや費用にも波及する可能性がある。",
+                "level": "中",
+                "when": "数カ月後"
+              },
+              {
+                "label": "日本の株価",
+                "text": "AI関連株は日本でも相場の中心になっており、規制強化の観測が株価の重荷になる場面がありそう。",
+                "level": "中",
+                "when": "数カ月後"
+              },
+              {
+                "label": "日本のAI政策",
+                "text": "米国の議論は日本のAIルールづくりの参考にされやすい。",
+                "level": "小",
+                "when": "数年後"
+              }
+            ],
+            "watch": "2月に予定される公聴会で、各社のトップがどんな約束や説明をするかが注目点。"
+          },
+          "score": {
+            "total": 60,
+            "parts": {
+              "japan": 20,
+              "global": 20,
+              "timing": 5,
+              "certainty": 5,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "下院",
+              "meaning": "米国の議会を構成する2つの院の一つ。人口に応じて議員が選ばれる。"
+            },
+            {
+              "word": "民主党",
+              "meaning": "米国の二大政党の一つ。トランプ大統領の共和党と対立している。"
+            },
+            {
+              "word": "アルトマン氏",
+              "meaning": "ChatGPTを開発したOpenAIのトップ、サム・アルトマン氏。"
+            }
+          ]
+        },
+        {
+          "title": "中国が米国産大豆を大量購入、目標に迫る",
+          "summary": [
+            "中国が米国産の大豆を買い進め、2500万トンの購入目標に近づいていると報じられた。",
+            "一方、米国の半導体規制に中国が貿易で報復する懸念から、穀物相場は急落した。",
+            "米中の貿易をめぐる駆け引きが農産物市場を揺らしている。"
+          ],
+          "source": "CNBC",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcXZDaDBKQ2pDS3JRZFN6QkpQUEN0dHBKN0hEOGY2VE9hcFdNUzJDNllXWVRpajBvY19pZ1U0aVVjaXRQUTFHWldkMFNVMl9HR2E4SUVZTDVoRnpVc0JwUVNCdWpRZm9sLXpNdDk4eEN5alJjYkhTejRDdkhhcERHbVR1amV0Y21FWTRpRXA2NS1QN1ZBVXRJV1Q5TXdGOEpuNkxOTVdsZ0JwalRIYXdVaWJR0gG3AUFVX3lxTE5YQWtiZW5vNHJUY0otTjRRMkhSR0hHWEtMQXdOeGpsWW5oeW9aLTNjRUZpZHkxMVc0RGtBMTFrdi1rNzFTTTV0d3pQQkdTTUxSS1RTSTFvQnRqQkRycFlsbE1VMTNkMmRzbmJDS09jWTcxczNkc3hwNlFmZVNlU0ZwRG14M3FZUUQ4bGxFSmxzZGRycFZmTGMwZWZWdm1lc0JjVlNSLUh5M1A5eVZIQUEwbmRoOFZ6bw?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-29T12:53:48.000Z",
+          "insight": {
+            "angle": "日本への影響",
+            "what": "中国が米国から大豆を大量に買い、約束した購入量に近づいている。一方で、米中の対立が強まるとの見方から、穀物の値段は大きく下がった。",
+            "why": "米国と中国は貿易摩擦を和らげる取り決めの中で、中国が米国の農産物を買う約束をしてきた。ところが米国が中国向けの半導体の輸出規制を強めたことで、中国がその仕返しとして米国産の農産物を買い控えるのではないかとの不安が広がり、穀物の値段が下がった。",
+            "points": [
+              {
+                "label": "ガソリン・食品価格",
+                "text": "穀物の値段は輸入する食用油や飼料の価格に影響するため、日本の食品価格の動きにもつながる可能性がある。",
+                "level": "小",
+                "when": "数カ月後"
+              },
+              {
+                "label": "日本の外交",
+                "text": "米中の対立が貿易に広がれば、両国と取引の多い日本企業も影響を受けやすい。",
+                "level": "中",
+                "when": "数カ月後"
+              }
+            ],
+            "watch": "中国が購入目標を達成するか、半導体規制への対抗措置を打ち出すかが焦点になりそう。"
+          },
+          "score": {
+            "total": 57,
+            "parts": {
+              "japan": 20,
+              "global": 20,
+              "timing": 5,
+              "certainty": 2,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "大豆",
+              "meaning": "豆腐やみそ、食用油の原料になる豆。家畜のえさにも使われる。"
+            },
+            {
+              "word": "穀物相場",
+              "meaning": "小麦・とうもろこし・大豆などの取引価格。世界の需要や天候、貿易で大きく動く。"
+            },
+            {
+              "word": "半導体規制",
+              "meaning": "先端の半導体やその技術を特定の国に渡さないよう、国が輸出を制限すること。"
+            }
+          ]
+        },
+        {
+          "title": "米当局、テスラ車370万台を調査",
+          "summary": [
+            "米当局が、テスラ車の電動ドアハンドルの不具合をめぐる調査を拡大した。",
+            "対象は約370万台で、米国で販売された車の大半にあたる。",
+            "日本の主要メディアも相次いで報じている。"
+          ],
+          "source": "Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5DUFJ5T3BpZnUwR3Q2d1NnZWIzOVNIMlVDX3lnUF80eUN3RHFhdWx5VERxWTJDdnc1b0JnUXlTNjRTajZXRGpWckZ6RE5PT2lTMW9NU0xweHd0ang0S0tIM1UtM0ZrU3hkTXpiVm9EdEJvVHIxZWhCdG9SMGJwZU0?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-29T13:14:27.000Z",
+          "insight": {
+            "angle": "日本への影響",
+            "what": "テスラの車のドアの取っ手に不具合がある疑いで、米国の当局が調べる車の数を約370万台に増やした。",
+            "why": "電動のドアハンドルは見た目がすっきりする一方、故障したり電気が止まったりしたときに開けにくくなる心配が指摘されてきた。調査の範囲が広がったことは、当局が問題を重く見ていることを示す。調査の結果によっては、リコール（無料の回収・修理）につながる可能性がある。",
+            "points": [
+              {
+                "label": "日本のテスラ利用者",
+                "text": "日本で販売された車にも同じ仕組みが使われていれば、点検や修理の対象になる可能性がある。",
+                "level": "小",
+                "when": "数カ月後"
+              },
+              {
+                "label": "輸出企業",
+                "text": "電動ドアの安全基準が厳しくなれば、日本の自動車メーカーや部品メーカーの設計にも影響し得る。",
+                "level": "小",
+                "when": "数年後"
+              }
+            ],
+            "watch": "調査の結論と、リコールに発展するかどうかが注目点。"
+          },
+          "score": {
+            "total": 55,
+            "parts": {
+              "japan": 20,
+              "global": 10,
+              "timing": 10,
+              "certainty": 5,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "電動ドアハンドル",
+              "meaning": "ボタンや電気の力でドアを開ける取っ手。電気が止まると開けにくくなる心配がある。"
+            },
+            {
+              "word": "米当局",
+              "meaning": "ここでは米国で車の安全を監督する政府機関のこと。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "politics",
+      "name": "政治",
+      "items": [
+        {
+          "title": "外務省、キューバの危険情報を引き上げ",
+          "summary": [
+            "米国のキューバ攻撃を受けて、外務省がキューバの危険情報を引き上げた。",
+            "茂木外相は、キューバをめぐって緊張を和らげることが重要だと述べた。",
+            "現地の情勢は先行きが見通しにくい状況が続いている。"
+          ],
+          "source": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/pickup/6608099?source=rss",
+          "region": "国内",
+          "publishedAt": "2026-12-29T13:31:15.000Z",
+          "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/12/29/e7c932426549130fa2b625ae01f20757fb21bbc5d87465c42ae9a0a7bcea3dcb.jpg",
+          "insight": {
+            "angle": "影響を受ける人",
+            "what": "外務省が、キューバへの渡航の安全度を示す「危険情報」を引き上げ、茂木外相は緊張を和らげることが重要だとの考えを示した。",
+            "why": "米国がキューバの施設を攻撃し、キューバは米国との外交断絶を表明するなど、両国の関係が急に悪化している。外務省は、現地の日本人や渡航を予定する人の安全を守るため、危険情報のレベルを見直す。日本は米国の同盟国だが、武力の行使そのものには慎重な立場をとることが多く、外相の発言もその姿勢を示したものとみられる。",
+            "points": [
+              {
+                "label": "キューバへの渡航を予定する人",
+                "text": "危険情報のレベルが上がったため、旅行や出張の延期や中止を検討する必要が出てきそう。",
+                "level": "中",
+                "when": "すぐ"
+              },
+              {
+                "label": "現地に住む日本人",
+                "text": "大使館からの連絡に注意し、退避の準備などを求められる可能性がある。",
+                "level": "大",
+                "when": "すぐ"
+              }
+            ],
+            "watch": "米国とキューバの対立がさらに広がるか、外務省が危険情報を再び見直すかが注目点。"
+          },
+          "score": {
+            "total": 45,
+            "parts": {
+              "people": 15,
+              "money": 0,
+              "certainty": 10,
+              "outlook": 10,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "危険情報",
+              "meaning": "外務省が国や地域ごとに出す安全の目安。レベルが上がるほど渡航を控えるよう求める。"
+            },
+            {
+              "word": "茂木外相",
+              "meaning": "日本の外務大臣、茂木敏充氏。外国との交渉や在外の日本人の保護を担う。"
+            },
+            {
+              "word": "緊張を和らげる",
+              "meaning": "対立する国どうしの争いがこれ以上ひどくならないよう落ち着かせること。"
+            }
+          ]
+        },
+        {
+          "title": "維新の与党入りから1年、「次の一手」は",
+          "summary": [
+            "日本維新の会が与党に加わってから1年がたった。",
+            "党の幹部が、今後に向けた「次の一手」について語った。",
+            "与党として何を実現するかが問われる。"
+          ],
+          "source": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/pickup/6608086?source=rss",
+          "region": "国内",
+          "publishedAt": "2026-12-29T11:45:21.000Z",
+          "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/12/29/d1f1356af20bc03e2c5dd372f39a199c438a79048b427407f8d2a00deeebf40c.jpg",
+          "insight": {
+            "angle": "影響を受ける人",
+            "what": "日本維新の会が政権側に入ってから1年を迎え、今後どんな政策に取り組むかが語られた。",
+            "why": "与党になると、政府の予算や法律づくりに直接関われる一方、政権の失敗の責任も負うことになる。維新は改革を掲げてきた政党で、政権の中でその主張をどこまで実現できるかが、支持を保てるかどうかを左右する。来年の国会で何を優先するかが、党の存在感を示す場になりそう。",
+            "points": [
+              {
+                "label": "有権者",
+                "text": "維新の主張が政策にどこまで反映されるかで、次の選挙での選択肢の見え方が変わる可能性がある。",
+                "level": "小",
+                "when": "数カ月後"
+              },
+              {
+                "label": "大阪など維新が強い地域の住民",
+                "text": "地域が求める政策が国の予算や制度に反映されやすくなるかが注目される。",
+                "level": "小",
+                "when": "数カ月後"
+              }
+            ],
+            "watch": "年明けの通常国会で、維新がどの政策を前面に出すかが焦点になりそう。"
+          },
+          "score": {
+            "total": 40,
+            "parts": {
+              "people": 30,
+              "money": 0,
+              "certainty": 2,
+              "outlook": 5,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "与党",
+              "meaning": "内閣をつくり政権を担う政党。法律や予算を進める力を持つ。"
+            },
+            {
+              "word": "日本維新の会",
+              "meaning": "大阪を地盤とする政党。改革を掲げ、1年前に与党に加わった。"
+            }
+          ]
+        },
+        {
+          "title": "学校がPTA会費を流用、保護者が憤り",
+          "summary": [
+            "学校がPTAの会費を流用していたことが分かった。",
+            "会費を納めてきた保護者からは憤りの声が上がっている。",
+            "PTA会費の扱い方があらためて問われている。"
+          ],
+          "source": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/pickup/6608011?source=rss",
+          "region": "国内",
+          "publishedAt": "2026-12-29T00:31:40.000Z",
+          "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/12/29/226d9b81b1ba4236f8c156feb06767d3e889b16591c6b6b84fbc070ceb30e673.jpg",
+          "insight": {
+            "angle": "影響を受ける人",
+            "what": "保護者が払ったPTAの会費を、学校が本来の目的とは別のことに使っていた。",
+            "why": "PTAは保護者と先生が自主的に運営する団体で、会費は本来、その団体のために使われる。ところが学校の運営費が足りない場合などに、学校の経費をPTA会費で穴埋めする例があると指摘されてきた。お金の出入りが保護者から見えにくいことが、こうした問題の背景にあるとみられる。",
+            "points": [
+              {
+                "label": "子育て世帯",
+                "text": "PTA会費の使い道を確かめたり、会計の公開を求めたりする動きが広がる可能性がある。",
+                "level": "小",
+                "when": "数カ月後"
+              },
+              {
+                "label": "学校・教育委員会",
+                "text": "会計の管理方法を見直すよう求められそう。",
+                "level": "中",
+                "when": "数カ月後"
+              }
+            ],
+            "watch": "流用の経緯や金額の調査結果、再発防止策が示されるかが注目点。"
+          },
+          "score": {
+            "total": 33,
+            "parts": {
+              "people": 15,
+              "money": 0,
+              "certainty": 10,
+              "outlook": 5,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "PTA",
+              "meaning": "保護者と先生でつくる団体。会費を集めて学校行事や子どもの活動を支える。"
+            },
+            {
+              "word": "流用",
+              "meaning": "決められた目的とは別のことにお金を使うこと。"
+            }
+          ]
+        },
+        {
+          "title": "米国のキューバ攻撃、国連で中ロが強く批判",
+          "summary": [
+            "国連の緊急会合で中国とロシアが米国のキューバ攻撃を強く批判し、米国は攻撃を正当化した。",
+            "グテレス国連事務総長は、米国が国際法に違反したと非難した。",
+            "英国も攻撃を「支持できない」とし、米議会の民主党も戦争権限の制限を求めている。"
+          ],
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+          "region": "海外",
+          "publishedAt": "2026-12-29T20:40:58.000Z",
+          "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/1e62/live/4c3a4000-03b0-11f2-83aa-1be806eb3ef7.jpg",
+          "insight": {
+            "angle": "日本への影響",
+            "what": "米国のキューバ攻撃について、国連の緊急会合で中国とロシアが強く批判し、国連のトップも国際法違反だと非難した。英国や米議会の民主党からも批判が出ている。",
+            "why": "米国は攻撃の正当性を主張しているが、英国の首相は攻撃を正当化する証拠を見ていないとしている。米国内でも民主党が政権の説明に納得せず、軍事費の制限までちらつかせている。米国の同盟国からも支持が広がらないことで、米国が国際的に孤立する構図になりつつある。",
+            "points": [
+              {
+                "label": "日本の外交",
+                "text": "日本は米国の同盟国として、国際法を重んじる立場との間で難しい対応を迫られる可能性がある。",
+                "level": "中",
+                "when": "すぐ"
+              },
+              {
+                "label": "円相場",
+                "text": "地政学的な緊張が高まると、為替や株価が大きく動きやすくなる。",
+                "level": "小",
+                "when": "すぐ"
+              },
+              {
+                "label": "ガソリン・食品価格",
+                "text": "中南米で緊張が長引けば、エネルギーや物流への不安から価格に影響が出る可能性がある。",
+                "level": "小",
+                "when": "数カ月後"
+              }
+            ],
+            "watch": "米議会で戦争権限を制限する動きが進むか、米国が追加の攻撃に踏み切るかが注目点。"
+          },
+          "score": {
+            "total": 70,
+            "parts": {
+              "japan": 20,
+              "global": 20,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "国際法",
+              "meaning": "国どうしが守るべきルール。武力で他国を攻撃することは原則として禁じられている。"
+            },
+            {
+              "word": "グテレス国連事務総長",
+              "meaning": "国連のトップを務めるアントニオ・グテレス氏。"
+            },
+            {
+              "word": "戦争権限",
+              "meaning": "軍を動かして戦う権限。米国では議会が大統領の軍事行動に歯止めをかける仕組みがある。"
+            }
+          ]
+        },
+        {
+          "title": "ハシナ氏の帰国失敗、インドの賭けが揺らぐ",
+          "summary": [
+            "バングラデシュのハシナ元首相の帰国が失敗に終わった。",
+            "インドはハシナ氏のアワミ連盟を支えてきたが、その危うさが表面化した。",
+            "インドとバングラデシュの関係もぎくしゃくしている。"
+          ],
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss",
+          "region": "海外",
+          "publishedAt": "2026-12-29T00:02:30.000Z",
+          "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/1268/live/8bb72370-0332-11f2-8a55-734c9608dc39.jpg",
+          "insight": {
+            "angle": "日本への影響",
+            "what": "バングラデシュを追われたハシナ元首相の帰国が実現せず、彼女の政党を支えてきたインドの外交が行き詰まりを見せた。",
+            "why": "インドは隣国バングラデシュで、ハシナ氏のアワミ連盟と深い関係を築いてきた。政権が倒れた後も同氏を支えてきたが、帰国が失敗したことで、特定の勢力に肩入れしてきたインドの外交が裏目に出た形になった。バングラデシュ側ではインドへの反発も強まっている。",
+            "points": [
+              {
+                "label": "日本の外交",
+                "text": "日本はインド、バングラデシュの両国と経済協力を進めており、両国関係の冷え込みは地域の安定に関わる。",
+                "level": "小",
+                "when": "数カ月後"
+              },
+              {
+                "label": "輸出企業",
+                "text": "バングラデシュは衣料品の生産拠点で、政情不安が続けば日本企業の調達に影響する可能性がある。",
+                "level": "小",
+                "when": "数カ月後"
+              }
+            ],
+            "watch": "バングラデシュの政情と、インドがどう関係を立て直すかが注目点。"
+          },
+          "score": {
+            "total": 33,
+            "parts": {
+              "japan": 5,
+              "global": 10,
+              "timing": 5,
+              "certainty": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "ハシナ元首相",
+              "meaning": "バングラデシュで長く首相を務め、2024年に政権を追われたシェイク・ハシナ氏。"
+            },
+            {
+              "word": "アワミ連盟",
+              "meaning": "ハシナ氏が率いてきたバングラデシュの政党。インドと近い関係にある。"
+            }
+          ]
+        },
+        {
+          "title": "スーダンから「憂慮すべき」報告、国連が警告",
+          "summary": [
+            "国連の人道支援のトップが、スーダンでの戦闘について警告した。",
+            "エチオピアとの国境付近で死傷者が出て、数千人が避難している。",
+            "戦闘が国境を越えて広がることへの懸念が高まっている。"
+          ],
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss",
+          "region": "海外",
+          "publishedAt": "2026-12-29T11:22:35.000Z",
+          "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/57cc/live/e36e0c40-036f-11f2-b462-6bbda1ac84cb.png",
+          "insight": {
+            "angle": "日本への影響",
+            "what": "内戦が続くスーダンで、エチオピアとの国境近くの戦闘により死傷者や避難する人が出ており、国連が強く警告した。",
+            "why": "スーダンでは軍どうしの権力争いから内戦が長引き、多くの人が家を追われている。戦闘が国境近くに広がると、隣の国に避難する人が増え、周辺国を巻き込んだ争いになる恐れがある。国連は国際社会に注意と支援を呼びかけている。",
+            "points": [
+              {
+                "label": "日本の外交",
+                "text": "日本は人道支援の資金を出す立場にあり、追加の支援を求められる可能性がある。",
+                "level": "小",
+                "when": "数カ月後"
+              },
+              {
+                "label": "安全保障",
+                "text": "紅海に近い地域が不安定になれば、海上輸送の安全にも関わり得る。",
+                "level": "小",
+                "when": "数年後"
+              }
+            ],
+            "watch": "戦闘が隣国に広がるか、国連の支援がどこまで届くかが注目点。"
+          },
+          "score": {
+            "total": 30,
+            "parts": {
+              "japan": 5,
+              "global": 10,
+              "timing": 10,
+              "certainty": 2,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "人道支援",
+              "meaning": "戦争や災害で困っている人に、食料・水・医療などを届けること。"
+            },
+            {
+              "word": "スーダン",
+              "meaning": "アフリカ北東部の国。2023年から軍と準軍事組織の内戦が続いている。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "name": "テクノロジー",
+      "items": [
+        {
+          "title": "主要企業の3割、AIで「社員を減らす」",
+          "summary": [
+            "日経の調査で、主要企業の3割がAIの活用で社員を減らすと答えた。",
+            "AIを経営改革に使う動きが広がっている。",
+            "働き方や雇用のあり方が変わり始めている。"
+          ],
+          "source": "日本経済新聞",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBUaHhYTDJlUm04aHlWM0xQbU4zVjhNSG1wa0JOSDZLcDdYd05teDJLMFRJNmxrQ0tyWXpvb0p3R3c0cndWU1d3Z1FpRzE1R2t2WFhVdHpvSUtxVTBJWlljSmR5TmdBRmVQcXVibQ?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-29T09:00:00.000Z",
+          "score": {
+            "total": 78,
+            "parts": {
+              "people": 30,
+              "money": 30,
+              "certainty": 5,
+              "outlook": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "経営改革",
+              "meaning": "会社のしくみや仕事の進め方を大きく見直して、もうけやすくすること。"
+            },
+            {
+              "word": "AI",
+              "meaning": "人工知能。文章を書いたり、データを分析したりする仕事をコンピューターが代わりに行う技術。"
+            }
+          ]
+        },
+        {
+          "title": "マイナポータル経由の申請システムに不正アクセス",
+          "summary": [
+            "マイナポータルから使う申請システムが不正アクセスを受けた。",
+            "約30万人分の個人情報が漏えいした可能性がある。",
+            "侵入の手口は明らかにされておらず、マイナンバーカードの仕組みとは分けて考える必要がありそうだ。"
+          ],
+          "source": "ITmedia",
+          "url": "https://www.itmedia.co.jp/news/article/2612/29/2000004470/",
+          "region": "国内",
+          "publishedAt": "2026-12-29T08:12:13.000Z",
+          "image": "https://www.itmedia.co.jp/news/article/ogp/2612/29/2000004470/10016177/2048",
+          "score": {
+            "total": 68,
+            "parts": {
+              "people": 30,
+              "money": 15,
+              "certainty": 10,
+              "outlook": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "マイナポータル",
+              "meaning": "行政の手続きや自分の情報の確認ができる、国のオンラインサービス。"
+            },
+            {
+              "word": "不正アクセス",
+              "meaning": "権限のない人が、他人のシステムに勝手に入り込むこと。"
+            },
+            {
+              "word": "個人情報",
+              "meaning": "名前・住所・生年月日など、特定の人が誰かが分かる情報。"
+            }
+          ]
+        },
+        {
+          "title": "小学館、約228万人分の情報漏えいか",
+          "summary": [
+            "出版大手の小学館で、情報漏えいが起きた可能性がある。",
+            "対象は約228万人分にのぼるとみられる。",
+            "詳しい内容や原因は、今後の公表が待たれる。"
+          ],
+          "source": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/pickup/6608102?source=rss",
+          "region": "国内",
+          "publishedAt": "2026-12-29T13:45:38.000Z",
+          "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/12/29/11448421b5d388406391373ee4131f3646310d9df8bae4c27ceec677cd7d9baf.jpg",
+          "score": {
+            "total": 55,
+            "parts": {
+              "people": 30,
+              "money": 15,
+              "certainty": 2,
+              "outlook": 5,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "情報漏えい",
+              "meaning": "会社などが管理する情報が、外部にもれてしまうこと。"
+            },
+            {
+              "word": "小学館",
+              "meaning": "雑誌や漫画、学習誌などを出している大手の出版社。"
+            }
+          ]
+        },
+        {
+          "title": "ソニー、PSの個人データでAIを学習か",
+          "summary": [
+            "ソニーがPlayStationのアカウントから集めた個人データを、AIの学習に使っていた可能性がある。",
+            "数カ月前から使っていたとみられるが、利用者への通知は先週だった。",
+            "PlayStationの利用者に届いた通知で明らかになった。"
+          ],
+          "source": "The Verge",
+          "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+          "region": "海外",
+          "publishedAt": "2026-12-29T13:57:14.000Z",
+          "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/22509875/acastro_210511_1777_psRestock_0006.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+          "score": {
+            "total": 83,
+            "parts": {
+              "japan": 50,
+              "global": 10,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "個人データ",
+              "meaning": "利用者の名前や遊んだ記録など、その人に関する情報。"
+            },
+            {
+              "word": "AIの学習",
+              "meaning": "AIに大量のデータを読み込ませて、賢くしていくこと。"
+            },
+            {
+              "word": "アカウント",
+              "meaning": "サービスを使うために一人ひとりに用意される登録情報。"
+            }
+          ]
+        },
+        {
+          "title": "米議会、来年1月から大手IT規制に動くか",
+          "summary": [
+            "2026年の中間選挙で、民主党は大手IT企業とAIの規制を強く訴えた。",
+            "1月3日からの新しい議会で、その計画を実行に移す機会を得る。",
+            "選挙ではAIのデータセンターへの不安も争点になった。"
+          ],
+          "source": "The Verge",
+          "url": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
+          "region": "海外",
+          "publishedAt": "2026-12-29T13:00:00.000Z",
+          "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268915_What_will_Democrats_actually_do_about_AI_CVirginia.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+          "score": {
+            "total": 53,
+            "parts": {
+              "japan": 20,
+              "global": 20,
+              "timing": 5,
+              "certainty": 5,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "中間選挙",
+              "meaning": "米国で大統領の任期の折り返しに行われる議会の選挙。"
+            },
+            {
+              "word": "データセンター",
+              "meaning": "たくさんのコンピューターを置いてデータの処理や保存をする施設。AIでは大量の電力を使う。"
+            }
+          ]
+        },
+        {
+          "title": "エヌビディア、2023年以降の大型投資先",
+          "summary": [
+            "半導体大手のエヌビディアは、ここ数年で100社以上のAIスタートアップに投資してきた。",
+            "投資先はAIの研究開発企業からロボットまで幅広い。",
+            "TechCrunchがその主な投資先をまとめた。"
+          ],
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+          "region": "海外",
+          "publishedAt": "2026-12-29T16:05:00.000Z",
+          "image": "https://techcrunch.com/wp-content/uploads/2026/12/Jensen-Huang-AFP.jpg?w=1024",
+          "score": {
+            "total": 30,
+            "parts": {
+              "japan": 5,
+              "global": 10,
+              "timing": 2,
+              "certainty": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "エヌビディア",
+              "meaning": "AIに欠かせない半導体（GPU）で世界最大手の米国企業。"
+            },
+            {
+              "word": "スタートアップ",
+              "meaning": "新しい技術やアイデアで急成長をめざす若い企業。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "name": "AI",
+      "items": [
+        {
+          "title": "生成AIが買い物の決め手に、企業の利用には差",
+          "summary": [
+            "2026年は生成AIが急速に広がった1年だった。",
+            "消費者が買い物で何を選ぶかを決める場面でも、生成AIが使われるようになった。",
+            "一方で、企業による生成AIの利用には差がついている。"
+          ],
+          "source": "繊研新聞",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFB5TjF4NENIVG9pRHhJOHNiNkg2MUxvVGVQTmJhUlJZLU5Mc3BMSzhuem1Qb05aTEFxbUJKbG1qeElDUmEzUktYcVRSLXpEdw?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-29T21:30:00.000Z",
+          "score": {
+            "total": 55,
+            "parts": {
+              "people": 30,
+              "money": 15,
+              "certainty": 2,
+              "outlook": 5,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "生成AI",
+              "meaning": "文章や画像などを自動でつくり出すAI。質問に答えたり、商品を比べたりもできる。"
+            }
+          ]
+        },
+        {
+          "title": "読書感想文に生成AI、妙高市で一斉授業",
+          "summary": [
+            "新潟県妙高市の小中学校で、生成AIの使い方を学ぶ一斉授業が行われた。",
+            "テーマは読書感想文に生成AIをどう使うか。",
+            "考える力を損なわない使い方を探った。"
+          ],
+          "source": "新潟日報",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9pOXZWTkRJMF8tRzN3VVZWbjkwVlNrclZnLUtaYjFOWWtOWFk4eW5KeUJOWW9PUldKdGpHMlVIR2RKeExYQ0I0N3pnb3lXV3R2RVNqN2pRdk1PNDdEQXc?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-29T06:30:00.000Z",
+          "score": {
+            "total": 33,
+            "parts": {
+              "people": 15,
+              "money": 0,
+              "certainty": 10,
+              "outlook": 5,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "生成AI",
+              "meaning": "文章や画像などを自動でつくり出すAI。質問に答えたり、商品を比べたりもできる。"
+            },
+            {
+              "word": "一斉授業",
+              "meaning": "複数の学校やクラスで、同じテーマの授業をそろって行うこと。"
+            }
+          ]
+        },
+        {
+          "title": "瀬戸高1年、生成AIで苦手分野を分析するアプリ",
+          "summary": [
+            "岡山県の瀬戸高校の1年生が、生成AIを使ったアプリをつくった。",
+            "苦手な分野を生成AIで分析し、解決につなげる仕組み。",
+            "生徒自身がAIを学びに生かす取り組みだ。"
+          ],
+          "source": "山陽新聞",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5UZFNWQWJVSkltdEJ5djVMcGhacnBTQi1OQ214R1ZEc05LSzl0VFFJYWN1RllrNGJCTDlUMm1XSDZJTVVzamJuSVVDSEw0anNER19xWnJMWmFSSmI0Vlg4QlRQZw?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-29T09:22:36.000Z",
+          "score": {
+            "total": 33,
+            "parts": {
+              "people": 15,
+              "money": 0,
+              "certainty": 10,
+              "outlook": 5,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "生成AI",
+              "meaning": "文章や画像などを自動でつくり出すAI。質問に答えたり、商品を比べたりもできる。"
+            },
+            {
+              "word": "アプリ",
+              "meaning": "スマホやパソコンで使う、特定の目的のためのソフト。"
+            }
+          ]
+        },
+        {
+          "title": "グーグル「Gemini」2モデルのコードが流出",
+          "summary": [
+            "グーグルがサイバー攻撃を受け、生成AI「Gemini」の2つのモデルのコードが流出した。",
+            "不正侵入によって盗まれたもので、米連邦捜査局（FBI）が捜査している。",
+            "日本の主要メディアも相次いで報じている。"
+          ],
+          "source": "日本経済新聞",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE43SHRob1FtUVAzLUhRZVZ1TXlTaER1TndKVEVhaEFFYjJXRUtmXzcxVVlwbjlMeEVReDVhR1NLUGR5R19iMHN2d184eFpESVFRTGFIQ1ZvbnlJT0o4Nng0cUhfSDJiQ08wcDhQMQ?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-29T16:36:16.000Z",
+          "score": {
+            "total": 70,
+            "parts": {
+              "japan": 20,
+              "global": 20,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "サイバー攻撃",
+              "meaning": "インターネットを通じて他人のコンピューターに侵入し、情報を盗んだり壊したりすること。"
+            },
+            {
+              "word": "FBI",
+              "meaning": "米国の連邦捜査局。国をまたぐ犯罪やサイバー犯罪などを捜査する。"
+            },
+            {
+              "word": "モデル",
+              "meaning": "AIの頭脳にあたる部分。大量のデータで学習してつくられる。"
+            }
+          ]
+        },
+        {
+          "title": "Anthropic、Claudeの端末情報収集機能を削除",
+          "summary": [
+            "AnthropicがClaudeのデスクトップアプリから、利用者の端末情報をひそかに集める機能を削除した。",
+            "外部の開発者に見つかり、「スパイウェア」だとの批判が広がっていた。",
+            "対象は個人向けプランの利用者の10％未満で、同社は集めたデータの削除を進めている。"
+          ],
+          "source": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+          "region": "海外",
+          "publishedAt": "2026-12-29T11:11:29.000Z",
+          "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STKB364_CLAUDE_2_C_96d15c-3.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+          "score": {
+            "total": 70,
+            "parts": {
+              "japan": 20,
+              "global": 20,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "Anthropic",
+              "meaning": "米国のAI企業。AI「Claude」を開発している。"
+            },
+            {
+              "word": "スパイウェア",
+              "meaning": "持ち主に知られないように情報を集めて外部に送るソフト。"
+            },
+            {
+              "word": "デスクトップアプリ",
+              "meaning": "パソコンに入れて使うアプリ。ブラウザーで使うものとは別に提供される。"
+            }
+          ]
+        },
+        {
+          "title": "Claudeの文書作成機能、仕事の質に懸念も",
+          "summary": [
+            "AnthropicのClaudeに、文書などを作れるオフィス機能が加わった。",
+            "チャットのすぐ横で共有できる文書を作れる点は理にかなっている。",
+            "一方The Vergeは、職場に質の低い文書があふれかねないと論じた。"
+          ],
+          "source": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
+          "region": "海外",
+          "publishedAt": "2026-12-29T13:00:00.000Z",
+          "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-22-at-11.13.22-AM.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+          "score": {
+            "total": 38,
+            "parts": {
+              "japan": 5,
+              "global": 10,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "オフィス機能",
+              "meaning": "文書・表・スライドなど、仕事で使う資料を作るための機能。"
+            },
+            {
+              "word": "Anthropic",
+              "meaning": "米国のAI企業。AI「Claude」を開発している。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "markets",
+      "name": "株価・マーケット",
+      "items": [
+        {
+          "title": "米国株、S&P500とナスダックが下落",
+          "summary": [
+            "米国株はS&P500とナスダックが下げて取引を終えた。",
+            "AIへの懸念と長期金利の上昇が投資家を慎重にさせた。",
+            "NYダウも25ドル安と続落し、ハイテク株に売りが出た。"
+          ],
+          "source": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVzVIY2VFOGlvR29YLS1CTVRMMjhWNEFZS0dmQmU2OWZidGZEcTB3TDVLdUdJZUZnYnpRSE5sX01QRlVZWmM2SGoxMXBEZDd4VGhyeVJZYTF1bER0TmpBNnpLSzhHUUxCbFhqU05HWFdBWkdQV2pBa0lfTzN6aUR2RFkxbnFycGpORFh2RkNZZEc0elZJeWd5X3VkQkhfTzBMQndmUl9lLWlmOWF2?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-29T21:01:39.000Z",
+          "score": {
+            "total": 85,
+            "parts": {
+              "japan": 35,
+              "global": 20,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "S&P500",
+              "meaning": "米国の代表的な企業500社の株価をもとにした指数。米国株全体の動きを表す。"
+            },
+            {
+              "word": "ナスダック",
+              "meaning": "ハイテク企業が多く上場する米国の株式市場。その指数も同じ名前で呼ばれる。"
+            },
+            {
+              "word": "長期金利",
+              "meaning": "10年など長い期間お金を借りるときの金利。上がると株が売られやすい。"
+            }
+          ]
+        },
+        {
+          "title": "2027年、株式市場はついに暴落するか",
+          "summary": [
+            "英エコノミスト誌が、2027年に株式市場がついに暴落するかを論じた。",
+            "米国株の先行きへの警戒感を映した記事だ。",
+            "ほかの米メディアも2027年の暴落リスクを取り上げている。"
+          ],
+          "source": "The Economist",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPbXIyMEFoTzVMOTZWQzRMLUVqVGRZU3hKY18xZWJFQUhrenRKc0lIaUlmMnplUllCcTVDTUpGWE1oUVpLVlBmMnlHb3o3eFgtLVpMRTM0OW9QU3ZZSzM3d3YxTW5Ub2poRVZzZ1VNRFNSd2VYZktFUldtOHhLdFN5elhyb3BzMHhKNkMtNllWc0piQnpiY2hCbFFURGlPRGlGOXpzQg?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-29T17:53:05.000Z",
+          "score": {
+            "total": 54,
+            "parts": {
+              "japan": 20,
+              "global": 20,
+              "timing": 2,
+              "certainty": 2,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "暴落",
+              "meaning": "株価などが短い期間に大きく下がること。"
+            },
+            {
+              "word": "エコノミスト誌",
+              "meaning": "英国の経済週刊誌。世界の政治・経済を分析する記事で知られる。"
+            }
+          ]
+        },
+        {
+          "title": "AI関連株が米株式市場をのみ込む",
+          "summary": [
+            "AI関連株の取引が、米国の株式市場全体を動かすほど大きくなっている。",
+            "それでも投資家はまだ、その偏りにほとんど気づいていないという。",
+            "Yahoo Financeが市場の偏りに注意を促した。"
+          ],
+          "source": "Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOSkVMX0E3cEVxbnpkc0wtQlFYR1Q5N2pFVldOOElQSXliT3JMNHdsUTRjbmRzSGdvcjFkcE44Q2xraU1HRTg0c1NhZ0o3NTVsdmQ1RlhaX2VVbkM4dTdNSklRS3FQN2VSNnNiOTdoTDRWYkc5ajFDTGdJZWRNU2txcjNfcklnbmJ5MXNKdU81TDZBMVVwRmZvRXZfNkdKSWRwTWtXS21QSGs1dGxQVU1Pek9sQmk2RFJ6bUkyYnVCM0E2eEk1MW8tR2Z3TW9EZ09h?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-29T19:00:00.000Z",
+          "score": {
+            "total": 50,
+            "parts": {
+              "japan": 20,
+              "global": 20,
+              "timing": 5,
+              "certainty": 2,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "AI関連株",
+              "meaning": "AIの開発や半導体など、AIの広がりで利益を得るとみられる企業の株。"
+            }
+          ]
+        }
+      ],
+      "comment": "日経平均は前日比808円高の6万755円で高値引け。米国株は金利上昇で3指数とも下落し、ドル円は162円台後半。"
+    },
+    {
+      "id": "crime",
+      "name": "犯罪・事件",
+      "items": [
+        {
+          "title": "石巻のパチンコ店で強盗傷害、男が逃走",
+          "summary": [
+            "宮城県石巻市のパチンコ店で、強盗傷害事件が起きた。",
+            "犯人の男は逃走している。",
+            "警察が行方を追っている。"
+          ],
+          "source": "TBS NEWS DIG",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFA4YUhnenZiM0t3Ujk4QV9rc2QybklDbktoMWNEbzluV0FkTVM1dE5SakpvRTNJY0ZYU0pFWHRmLUtmYVp6NEo1SFZWR24xajc2ZHBESmJ5bw?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-29T17:49:00.000Z",
+          "score": {
+            "total": 33,
+            "parts": {
+              "people": 15,
+              "money": 0,
+              "certainty": 5,
+              "outlook": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "強盗傷害",
+              "meaning": "人を脅したり暴力をふるったりしてお金などを奪い、けがをさせる犯罪。"
+            },
+            {
+              "word": "逃走",
+              "meaning": "犯人が逃げて、まだ捕まっていないこと。"
+            }
+          ]
+        },
+        {
+          "title": "堺市夫婦殺害の江東恒死刑囚が死亡",
+          "summary": [
+            "堺市の夫婦殺害事件で死刑が確定していた江東恒死刑囚が死亡した。",
+            "84歳で、死因は慢性心不全だった。",
+            "関西テレビなどが伝えた。"
+          ],
+          "source": "www.ktv.jp",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBSU0U1SGhUMUVUSUdhR0xLaUh6UzBEZmd5aV9ZbGZwdjBsa2FrWHA0cVE4bHdBdDc1Ym9OZlhpc1c2TDZSdlkwdXpsS0pGLXdxeTNTYg?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-29T16:39:40.000Z",
+          "score": {
+            "total": 25,
+            "parts": {
+              "people": 5,
+              "money": 0,
+              "certainty": 10,
+              "outlook": 0,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "死刑囚",
+              "meaning": "裁判で死刑の判決が確定し、刑の執行を待っている人。"
+            },
+            {
+              "word": "慢性心不全",
+              "meaning": "心臓の働きが弱まり、体に十分な血液を送れない状態が続く病気。"
+            }
+          ]
+        },
+        {
+          "title": "愛知・小牧の強盗傷害、運転手役の勧誘で起訴",
+          "summary": [
+            "愛知県小牧市で起きた強盗傷害事件で、20歳の知人が起訴された。",
+            "犯行グループの運転手役を勧誘した疑いが持たれている。",
+            "NHKが伝えた。"
+          ],
+          "source": "NHKニュース",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5JOGNVb093WTZ1MjMwckxlXzE2azhuNEJzWkVNdXhONEhiTTMxelBsamZzTDBERlNfbkJ3THl4UU96VWpJSXdhRERidDlEQXJPN2VwR2x5d3VrRmdvckg4?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-29T08:44:00.000Z",
+          "score": {
+            "total": 23,
+            "parts": {
+              "people": 5,
+              "money": 0,
+              "certainty": 10,
+              "outlook": 5,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "起訴",
+              "meaning": "検察官が、罪を犯した疑いのある人を裁判にかけること。"
+            },
+            {
+              "word": "強盗傷害",
+              "meaning": "人を脅したり暴力をふるったりしてお金などを奪い、けがをさせる犯罪。"
+            }
+          ]
+        },
+        {
+          "title": "カストロ氏、米軍に捕まりそうなら「自分を殺せ」と指示",
+          "summary": [
+            "キューバのカストロ氏が、米軍による逮捕が迫った場合の指示を出していた。",
+            "その場合は「自身を殺害するように」と命じていたという。",
+            "日本経済新聞が伝えた。"
+          ],
+          "source": "日本経済新聞",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5IT3BRbnFBTGZSQWtUbFR6WWI5U0VkU01HdThoZUdNcTBaVUNJbkcwUDBLMC11QkI3NElpZUs0YUMweXNmZkx1X3BJQXVNbDdrMEZkV2t5ZlJUS2xMcURMWS15dFdrLWtERFFibg?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-29T17:01:25.000Z",
+          "score": {
+            "total": 40,
+            "parts": {
+              "japan": 5,
+              "global": 20,
+              "timing": 10,
+              "certainty": 2,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "米軍",
+              "meaning": "アメリカ合衆国の軍隊。"
+            },
+            {
+              "word": "キューバ",
+              "meaning": "カリブ海にある社会主義の国。米国と長く対立してきた。"
+            }
+          ]
+        },
+        {
+          "title": "米イリノイ州南部の一斉摘発、100人超逮捕",
+          "summary": [
+            "米イリノイ州南部で犯罪の一斉摘発があり、100人以上が逮捕された。",
+            "行方不明だった子ども2人も見つかった。",
+            "複数の米メディアが伝えている。"
+          ],
+          "source": "Spectrum News",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPdWlaZVN3Y3dWTFpjbTRwOU5Wd2ZwYjZSRXdBSHBnRGpHa0dSTFZ1TFJhWGE3cWtlemxPUF9KaEVmSDlWbWNOY3pCMHEybllKX1BibnVwT2hNYlE3aHlUdmpKc0Y4ZXNUb1ZfYnhQdHdYQUN6SkRFOEdvT3VKZkZIMjl2SDFiTXlZWTU3ZUJZRjM3OXc?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-29T20:58:00.000Z",
+          "score": {
+            "total": 38,
+            "parts": {
+              "japan": 5,
+              "global": 3,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "一斉摘発",
+              "meaning": "警察が日時を決めて、多くの容疑者を一度に取り締まること。"
+            }
+          ]
+        },
+        {
+          "title": "NYの教会でキリスト像を壊した男を逮捕",
+          "summary": [
+            "ニューヨークの教会の外で、幼子イエスの像を壊したとして男が逮捕された。",
+            "男はヘイトクライム（憎悪犯罪）の罪に問われている。",
+            "近くのセントラルパークでも別の像がなくなっている。"
+          ],
+          "source": "KSNV",
+          "url": "https://news.google.com/rss/articles/CBMioANBVV95cUxNY3hfUTNZUlV0cjRNQjBHajU1LWNKQjIwcDF6UWFUTWVsZFVvTHJfak5iUkFjazFEQ3BVTmEzQlJPSFN2RXpVaTltN2ltUnNTVGttR2dJdW5Hc05qSkdmcUdsOVVrd2wtaXNkYVJUYlNWU3g1M2ZMSF9INHZscUtPWE5zU0RqMms2MEN3bGxCeUJUQ1NuaFRseWRSS2swc1BJTHpaUlUteENhbVAxc2FQOG9WbUxsNGFBdXNmQkp3aHhuZkNqUVRyRm55Um5GOURLYTl1bFBvWEZ4S2ttaGNYMHV6RTJ5VjVsNUNDWnlLY0xnZmhIMDFLX3lUajZDbTlId3FBSlJjdEV6c1RTRWhOd2c1QnhoY2FTSFZVcTBCTlY3LU1nek1iOS1BVXBaeEZOUjc5Mk9IVnl5Ymc3V1ZjWDQtZEdKNFNNbFlabXFfQVpuR1FCWkZYQmlUc1QycUxnSTFGQ3dSZ0VhZWQ3SHlpVmZTVzBjMDljdFBvUF94TmcyYTNqMFhNbXZ1SEJJTHRkMkluYkxZT05LTlZXd0Z4Mg?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-29T14:50:18.000Z",
+          "score": {
+            "total": 38,
+            "parts": {
+              "japan": 5,
+              "global": 3,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "ヘイトクライム",
+              "meaning": "人種や宗教などへの偏見や憎しみから行われる犯罪。罪が重く扱われることがある。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
