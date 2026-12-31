@@ -1,0 +1,1438 @@
+{
+  "date": "2026-12-31",
+  "generatedAt": "2026-12-31T01:02:29Z",
+  "headline": [
+    "日経平均は6万1060円で年内の取引を終え、1年で1万円超の上昇。",
+    "ウクライナとロシアが2度目の48時間停戦。米下院はキューバ攻撃の制限を調整。",
+    "GMOへの攻撃に北朝鮮系の痕跡。ニセ警察詐欺の1億円超の被害は1.5倍に。"
+  ],
+  "markets": [
+    {
+      "symbol": "^N225",
+      "name": "日経平均",
+      "price": 61060.46,
+      "change": 1113.1904687499991,
+      "changePercent": 1.8569494114651919
+    },
+    {
+      "symbol": "^GSPC",
+      "name": "S&P 500",
+      "price": 7331.44,
+      "change": -61.9599023437504,
+      "changePercent": -0.8380434328205181
+    },
+    {
+      "symbol": "^IXIC",
+      "name": "NASDAQ",
+      "price": 24729.818,
+      "change": -206.5120781250007,
+      "changePercent": -0.8281574613345376
+    },
+    {
+      "symbol": "^DJI",
+      "name": "NYダウ",
+      "price": 49962.51,
+      "change": -493.43140624999796,
+      "changePercent": -0.9779450992244818
+    },
+    {
+      "symbol": "JPY=X",
+      "name": "ドル円",
+      "price": 162.423,
+      "change": -0.15999255371093568,
+      "changePercent": -0.09840669752593004
+    }
+  ],
+  "categories": [
+    {
+      "id": "economy",
+      "name": "経済",
+      "items": [
+        {
+          "title": "住宅ローン10年固定、3行が金利を下げ",
+          "summary": [
+            "3つの銀行が、住宅ローンの10年固定型の金利を引き下げる。",
+            "10年間は金利が変わらないタイプで、その金利が下がる。",
+            "どの銀行か、下げ幅がどれくらいかは見出しからは分からない。"
+          ],
+          "source": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/pickup/6608203?source=rss",
+          "region": "国内",
+          "publishedAt": "2026-12-30T09:21:30.000Z",
+          "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/eternal/2023/10/2/0ebed48cb54abc6110d02ab758eded1997bd72e43cc21e0088d13f0ab49dc9ac.jpg",
+          "insight": {
+            "angle": "影響を受ける人",
+            "what": "銀行3行が、10年間金利が変わらないタイプの住宅ローンの金利を下げることになった。",
+            "why": "固定型の住宅ローンの金利は、一般に長期金利の動きを目安に毎月見直される。長期金利が下がれば、銀行は固定型の金利を下げやすくなる。今回の引き下げも、市場の金利の動きや、銀行どうしの顧客の取り合いが背景にある可能性がある。ただし具体的な理由は見出しからは分からない。",
+            "points": [
+              {
+                "label": "これから家を買う人",
+                "text": "固定型を選ぶ場合、毎月の返済額がわずかに軽くなる可能性がある。",
+                "level": "中",
+                "when": "すぐ"
+              },
+              {
+                "label": "借り換えを考える人",
+                "text": "借り換えで今より低い金利に移れれば、残りの利息の負担を減らせるかもしれない。",
+                "level": "中",
+                "when": "すぐ"
+              },
+              {
+                "label": "変動金利で借りている人",
+                "text": "直接の影響はないが、固定型との金利差を比べて見直すきっかけになりそう。",
+                "level": "小",
+                "when": "数カ月後"
+              }
+            ],
+            "watch": "1月の各銀行の金利発表で、引き下げがほかの銀行にも広がるかが注目点。"
+          },
+          "score": {
+            "total": 78,
+            "parts": {
+              "people": 30,
+              "money": 30,
+              "certainty": 10,
+              "outlook": 5,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "10年固定",
+              "meaning": "住宅ローンのうち、借りてから10年間は金利が変わらないタイプ。10年後に金利を選び直す。"
+            },
+            {
+              "word": "長期金利",
+              "meaning": "10年など長い期間お金を貸し借りするときの金利。固定型ローンの金利の目安になる。"
+            },
+            {
+              "word": "借り換え",
+              "meaning": "今のローンを、金利の低い別のローンで返し直すこと。利息の負担を減らせることがある。"
+            }
+          ]
+        },
+        {
+          "title": "日経平均の年末終値は6万1060円",
+          "summary": [
+            "2026年最後の取引で、日経平均株価は6万1060円で取引を終えた。",
+            "1年間で1万円を超える値上がりとなった。",
+            "収集データでは、前日の終値（6万755円）から約305円上がった。"
+          ],
+          "source": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/pickup/6608178?source=rss",
+          "region": "国内",
+          "publishedAt": "2026-12-30T07:03:50.000Z",
+          "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/12/30/8170410693395519e166647cb2e640a22a4ceca6e22a7f203410b81c96ec0599.jpg",
+          "insight": {
+            "angle": "影響を受ける人",
+            "what": "日本の株価の代表的な指標である日経平均株価が、2026年の最終取引日を6万1060円で終えた。1年で1万円以上の上昇だった。",
+            "why": "株価は、企業がこれから稼ぐ利益への期待で動く。一般に円安は自動車など輸出企業の利益を押し上げやすく、株価の追い風になる。今年は円安が続いたことや、AI関連の企業への期待が株価を支えた可能性がある。ただ、上がった分だけ値下がりのリスクもある点には注意が要る。",
+            "points": [
+              {
+                "label": "新NISAなどで投資する人",
+                "text": "新NISAなどで日本株を運用している人は、資産が増えた可能性が高い。一方、高値からの下落にも備えが要る。",
+                "level": "中",
+                "when": "すぐ"
+              },
+              {
+                "label": "年金を受け取る人",
+                "text": "公的年金の積立金の一部は株で運用されており、運用成績の追い風になりそう。",
+                "level": "小",
+                "when": "数年後"
+              },
+              {
+                "label": "会社員",
+                "text": "企業の業績や株価が好調なら、賃上げの交渉で追い風になる可能性がある。",
+                "level": "小",
+                "when": "数カ月後"
+              }
+            ],
+            "watch": "年明け最初の取引（大発会）で、上昇の勢いが続くかが注目点。"
+          },
+          "score": {
+            "total": 63,
+            "parts": {
+              "people": 30,
+              "money": 15,
+              "certainty": 10,
+              "outlook": 5,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "終値",
+              "meaning": "その日（またはその年）の取引の最後についた株価。"
+            },
+            {
+              "word": "日経平均株価",
+              "meaning": "日本を代表する225社の株価をもとにした指数。日本の株式市場全体の調子を表す。"
+            },
+            {
+              "word": "新NISA",
+              "meaning": "株や投資信託の利益に税金がかからない国の制度。2024年に始まった。"
+            }
+          ]
+        },
+        {
+          "title": "三井住友FG、インドの大手銀行の買収を発表",
+          "summary": [
+            "三井住友フィナンシャルグループが、インドの大手銀行の買収を発表した。",
+            "28日の段階では検討中と伝えられていた話が、正式な発表になった。",
+            "買収の相手や金額は見出しからは分からない。"
+          ],
+          "source": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/pickup/6608224?source=rss",
+          "region": "国内",
+          "publishedAt": "2026-12-30T11:53:09.000Z",
+          "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/12/30/75e5ed2f88db7f0c144cb1a9b94921b69efd879bf2286452b11980ac9f48b952.jpg",
+          "insight": {
+            "angle": "影響を受ける人",
+            "what": "日本の大手銀行グループの三井住友フィナンシャルグループが、インドの大手銀行を買い取ると発表した。",
+            "why": "日本は人口が減り、国内でお金を貸す先が増えにくい。そのため、メガバンクは成長が続く海外で稼ぐ道を広げてきた。インドは人口が世界最大級で、経済の伸びも大きいため、銀行の取引が今後増えると期待されている。28日に検討が報じられていた話が、今回正式に決まった形だ。",
+            "points": [
+              {
+                "label": "三井住友FGの株主",
+                "text": "海外の利益が増える期待がある一方、多額の買収費用が重荷になる可能性もある。",
+                "level": "中",
+                "when": "数年後"
+              },
+              {
+                "label": "インドに進出する日本企業",
+                "text": "現地でお金を借りたり送金したりする手段が増え、事業を広げやすくなるかもしれない。",
+                "level": "中",
+                "when": "数年後"
+              },
+              {
+                "label": "三井住友銀行の利用者",
+                "text": "国内の預金や手数料などの暮らしに関わるサービスが、すぐに変わることはなさそうだ。",
+                "level": "小",
+                "when": "数年後"
+              }
+            ],
+            "watch": "買収の金額や相手の銀行名、インド当局の承認の行方が焦点になりそう。"
+          },
+          "score": {
+            "total": 53,
+            "parts": {
+              "people": 15,
+              "money": 15,
+              "certainty": 10,
+              "outlook": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "三井住友フィナンシャルグループ",
+              "meaning": "三井住友銀行などをまとめる日本の大手金融グループ。3大メガバンクの一つ。"
+            },
+            {
+              "word": "買収",
+              "meaning": "ほかの会社の株を買い取って、自分の会社のグループに入れること。"
+            },
+            {
+              "word": "メガバンク",
+              "meaning": "日本で特に規模の大きい3つの銀行グループ（三菱UFJ・三井住友・みずほ）のこと。"
+            }
+          ]
+        },
+        {
+          "title": "原油価格が3％下落、米国の在庫増で",
+          "summary": [
+            "米国の原油などの在庫が増えたことを受け、原油価格が約3％下がった。",
+            "中東での船への攻撃というリスクより、在庫の増加が重視された。",
+            "ただし1年を通して見ると、原油価格は大きく上がっている。"
+          ],
+          "source": "WSJ",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQa19sQUhwdjdkc0RNTVlETnFNM2g2UUhrT1RfekpsSjVDSzNFQ3hCajRlTFM1MEQ5NGt5RkZJZko2LWQyNXdRbUM2MFhwMnV5S09lYnQ5YmJwQUg4NEdEY21PNWNNX3lVVkt3N3RqMW9GcjM2YVFmQzhFLWFlWlk0VDQ5bDFEZXlHUGY1UjFkQ0JIdXhTZUg4cQ?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-30T20:56:00.000Z",
+          "insight": {
+            "angle": "日本への影響",
+            "what": "米国で原油などの在庫が増えたことで、原油の値段が約3％下がった。中東では船への攻撃も起きているが、市場は在庫の多さをより重く見た。",
+            "why": "原油の値段は、足りるかどうか（需給）で決まる。米国の在庫が増えると「当面は足りる」と受け止められ、値段が下がりやすい。一方、中東は原油の主な産地で、船が攻撃されると運べなくなる心配から値段が上がりやすい。今回は下げる力の方が強く働いたが、年間では大きく値上がりしている。",
+            "points": [
+              {
+                "label": "ガソリン・灯油価格",
+                "text": "原油安が続けば、数週間から数カ月遅れて店頭の価格が下がる可能性がある。",
+                "level": "中",
+                "when": "数カ月後"
+              },
+              {
+                "label": "電気・ガス料金",
+                "text": "燃料費の変化は時間差で料金に反映されるため、値上がりが和らぐかもしれない。",
+                "level": "小",
+                "when": "数カ月後"
+              },
+              {
+                "label": "円相場",
+                "text": "原油の輸入代金が減ると、円を売ってドルを買う動きが弱まり、円安が和らぐ要因になりうる。",
+                "level": "小",
+                "when": "数カ月後"
+              }
+            ],
+            "watch": "中東での船への攻撃が広がるかどうかと、米国の在庫の増減が注目点。"
+          },
+          "score": {
+            "total": 85,
+            "parts": {
+              "japan": 35,
+              "global": 20,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "原油",
+              "meaning": "地下からくみ上げたままの石油。ガソリンや灯油、プラスチックの原料になる。"
+            },
+            {
+              "word": "在庫",
+              "meaning": "すぐ使える形でためてある量。在庫が多いと品不足の心配が減り、値段は下がりやすい。"
+            },
+            {
+              "word": "中東",
+              "meaning": "サウジアラビアやイランなどがある地域。世界の原油の多くがここで生産される。"
+            }
+          ]
+        },
+        {
+          "title": "米国株、年末に下げ続く　FRBは利上げ路線",
+          "summary": [
+            "2026年最後の取引日を前に、米国株は年末にかけて下げが続いている。",
+            "市場は、FRBが会合の議事録を公表するのを前に様子見となった。",
+            "FRB当局者は「緩やかな」利上げを見込み、大幅な利上げも選択肢とされる。"
+          ],
+          "source": "WSJ",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQVDZVS3RzX2lnU2NSM09KSUN3Mmpka3YxZEg4cm9IQXJ5czJmVXRkUGxzLWQyWXVrQXpvYjNyUHN2TW9OOFVVMlkwdFFXOHpCYk5NQ1F2UmlnOTJQMnFhMU5WdE9zTjBzNWVOQjAxUC1iTGlSeGtOLW5oMTlZNWhsTzQxTnM5dE0?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-30T22:25:00.000Z",
+          "insight": {
+            "angle": "日本への影響",
+            "what": "米国株は年末にかけて値下がりが続いている。FRBは今後も金利を少しずつ上げる方針とみられ、2027年は大きな利上げもありうるとされる。",
+            "why": "物価の上昇が続くと、FRBは金利を上げてお金を借りにくくし、景気の過熱を抑えようとする。金利が上がると企業の借金の負担が増え、将来の利益の価値も低く見積もられるため、株価は下がりやすい。会合の中身が分かる議事録は、次の利上げの大きさを占う材料として注目されている。",
+            "points": [
+              {
+                "label": "円相場",
+                "text": "米国の金利が上がると、金利の高いドルが買われやすく、円安が進む要因になる。",
+                "level": "中",
+                "when": "数カ月後"
+              },
+              {
+                "label": "日本の株価",
+                "text": "米国株の下落は日本株にも波及しやすく、年明けの相場の重しになる可能性がある。",
+                "level": "中",
+                "when": "すぐ"
+              },
+              {
+                "label": "輸入品の価格",
+                "text": "円安が進めば、食品やエネルギーなど輸入品の値上がりにつながりやすい。",
+                "level": "中",
+                "when": "数カ月後"
+              }
+            ],
+            "watch": "FRBの議事録の内容と、2027年最初の会合で利上げの幅がどうなるかが焦点。"
+          },
+          "score": {
+            "total": 80,
+            "parts": {
+              "japan": 35,
+              "global": 20,
+              "timing": 10,
+              "certainty": 5,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "FRB",
+              "meaning": "米国の中央銀行（連邦準備制度理事会）。金利を上げ下げして景気や物価を調整する。"
+            },
+            {
+              "word": "議事録",
+              "meaning": "会議で誰が何を話したかの記録。FRBの議事録は今後の金利の手がかりとして注目される。"
+            },
+            {
+              "word": "利上げ",
+              "meaning": "中央銀行が金利を引き上げること。物価上昇を抑えるが、景気や株価には重しになりやすい。"
+            }
+          ]
+        },
+        {
+          "title": "ビットコイン、史上初の2年連続下落へ",
+          "summary": [
+            "ビットコインの価格が、史上初めて2年続けて年間で下がる見通しになった。",
+            "FTXの破綻以来で最も悪い1年になりそうだと報じられている。",
+            "一方で、2年連続の下落を買いの好機とみる意見も出ている。"
+          ],
+          "source": "Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNcHg4WU9OTnBvOVlGMWN2c0JkVGZldDhuZFJFY1lBeEZwMlR1dkNrSXRPdjBRNDQ3QmhMNkVmN3AzdENUOUg3N24yZkoxVTlPNVoxMjRnU0Z0c1V2WWZLYUs1U0VCRDQxem4xS0dwZ09naXdiQ3dGR2xHWVBqa0t1UnhYZjN3azhTNHpDVTNkUkdLOU1oZ0FFbTN1UlJhSXc0X3o5Ti1DdGtRamMxdUJPRzdHMzdNNnpjampnd2VITWh1SGgyQXpVLXRvTWlwck8yeXFrTnZqTlFiQQ?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-30T18:23:45.000Z",
+          "insight": {
+            "angle": "日本への影響",
+            "what": "代表的な暗号資産のビットコインが、2年続けて年間で値下がりする見通しになった。これは初めてのことだという。",
+            "why": "暗号資産は、金利が低くお金が余っているときに買われやすく、金利が上がると売られやすい傾向がある。米国で利上げが意識される中、値上がりへの期待がしぼんだ可能性がある。会社の利益のような裏付けがないため、人々の期待が変わると値段が大きく動きやすい。",
+            "points": [
+              {
+                "label": "暗号資産を持つ個人",
+                "text": "日本でも保有者は多く、評価額が減っている人が出ていそうだ。",
+                "level": "中",
+                "when": "すぐ"
+              },
+              {
+                "label": "暗号資産の交換業者",
+                "text": "取引が冷え込めば、手数料収入が減る可能性がある。",
+                "level": "小",
+                "when": "数カ月後"
+              },
+              {
+                "label": "日本の金融市場",
+                "text": "値動きが大きい資産の下落は、投資家の慎重な姿勢を通じて株価にも影響しうる。",
+                "level": "小",
+                "when": "数カ月後"
+              }
+            ],
+            "watch": "2027年に入って下げ止まるか、米国の金利の動きとあわせて注目される。"
+          },
+          "score": {
+            "total": 65,
+            "parts": {
+              "japan": 20,
+              "global": 20,
+              "timing": 10,
+              "certainty": 5,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "ビットコイン",
+              "meaning": "インターネット上でやり取りされる代表的な暗号資産。価格の上下が激しい。"
+            },
+            {
+              "word": "FTX",
+              "meaning": "かつての大手の暗号資産交換所。2022年に経営破綻し、暗号資産の価格が急落した。"
+            },
+            {
+              "word": "暗号資産",
+              "meaning": "ネット上で取引されるデジタルなお金のようなもの。仮想通貨とも呼ばれる。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "politics",
+      "name": "政治",
+      "items": [
+        {
+          "title": "能登の原発30km圏、全半壊が1.4万件",
+          "summary": [
+            "能登半島の原発30km圏で、住宅の全半壊が1.4万件にのぼる。",
+            "地震の被害が、原発の周りの地域に広く及んでいたことを示す数字だ。",
+            "詳しい集計の中身は見出しからは分からない。"
+          ],
+          "source": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/pickup/6608148?source=rss",
+          "region": "国内",
+          "publishedAt": "2026-12-30T03:01:49.000Z",
+          "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/12/30/789373576859cf9abcb534938f4d454a0c554616b06398b0b38aa4df6d19f2a2.jpg",
+          "insight": {
+            "angle": "影響を受ける人",
+            "what": "能登半島の地震で、原発から30km以内の地域の住宅が1万4000件ほど全壊または半壊していたことが分かった。",
+            "why": "原発の周り30kmの自治体は、事故に備えて避難計画を作ることになっている。多くの計画は、まず家の中にとどまる「屋内退避」を前提にしている。しかし家が壊れていれば屋内にいることは難しい。能登の地震では道路の寸断も起き、地震と原発事故が同時に起きたときの避難のあり方が問われている。",
+            "points": [
+              {
+                "label": "原発の近くに住む人",
+                "text": "今の避難計画で本当に安全に逃げられるのか、見直しを求める声が強まりそう。",
+                "level": "大",
+                "when": "数カ月後"
+              },
+              {
+                "label": "原発のある自治体",
+                "text": "地震と事故が重なる場合を想定した計画づくりを迫られる可能性がある。",
+                "level": "中",
+                "when": "数カ月後"
+              },
+              {
+                "label": "電気を使う全国の家庭",
+                "text": "原発の再稼働の議論に影響すれば、電気料金の見通しにも関わってくる。",
+                "level": "小",
+                "when": "数年後"
+              }
+            ],
+            "watch": "国や自治体が、地震を想定した避難計画をどう見直すかが焦点になりそう。"
+          },
+          "score": {
+            "total": 53,
+            "parts": {
+              "people": 15,
+              "money": 15,
+              "certainty": 10,
+              "outlook": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "原発30km圏",
+              "meaning": "原子力発電所から半径30km以内の地域。事故のときの避難計画を作ることになっている。"
+            },
+            {
+              "word": "全半壊",
+              "meaning": "建物が全部壊れた「全壊」と、半分ほど壊れた「半壊」を合わせた呼び方。"
+            },
+            {
+              "word": "避難計画",
+              "meaning": "原発事故などのとき、住民がどこへどう逃げるかを決めた計画。"
+            }
+          ]
+        },
+        {
+          "title": "空き巣の下見か、東京などで情報相次ぐ",
+          "summary": [
+            "東京などで、空き巣の下見とみられる動きの情報が相次いでいる。",
+            "警戒を呼びかける内容とみられる。",
+            "どのような手口かは見出しからは分からない。"
+          ],
+          "source": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/pickup/6608209?source=rss",
+          "region": "国内",
+          "publishedAt": "2026-12-30T10:01:19.000Z",
+          "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/12/30/38ab2e93a986b588f869f789f5d83e118c8b04f5df2b32d0885b3a754854efd6.jpg",
+          "insight": {
+            "angle": "影響を受ける人",
+            "what": "東京などで、空き巣が家を下見しているのではないかとみられる情報が続けて寄せられている。",
+            "why": "空き巣は、事前に家の様子や留守になる時間を調べてから入ることが多いとされる。年末年始は帰省や旅行で家を空ける人が増えるため、狙われやすい時期と言える。情報が相次いでいることから、地域で警戒を強める必要がありそうだ。",
+            "points": [
+              {
+                "label": "年末年始に家を空ける人",
+                "text": "戸締まりの確認や、郵便物をためないなど留守と分かりにくくする工夫が大切になる。",
+                "level": "中",
+                "when": "すぐ"
+              },
+              {
+                "label": "一人暮らしの高齢者",
+                "text": "見慣れない人の訪問や不審な電話に注意が要る。",
+                "level": "中",
+                "when": "すぐ"
+              },
+              {
+                "label": "地域の住民",
+                "text": "不審な人や車を見かけたら、警察に知らせることが防犯につながる。",
+                "level": "小",
+                "when": "すぐ"
+              }
+            ],
+            "watch": "警察から、具体的な手口や地域についての注意の呼びかけが出るかが注目点。"
+          },
+          "score": {
+            "total": 50,
+            "parts": {
+              "people": 30,
+              "money": 15,
+              "certainty": 2,
+              "outlook": 0,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "空き巣",
+              "meaning": "住人が留守の家に忍び込んで、お金や物を盗む犯罪。"
+            },
+            {
+              "word": "下見",
+              "meaning": "盗みに入る前に、家の様子や留守の時間を事前に調べること。"
+            }
+          ]
+        },
+        {
+          "title": "毎日24時間開く子ども食堂",
+          "summary": [
+            "毎日24時間開いている子ども食堂が取り上げられている。",
+            "運営する人たちの「決意」が伝えられている。",
+            "場所や運営の詳しい中身は見出しからは分からない。"
+          ],
+          "source": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/pickup/6608131?source=rss",
+          "region": "国内",
+          "publishedAt": "2026-12-30T00:25:35.000Z",
+          "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/12/30/214783b2060c7c2f7889c733e4d19b7f72fefe6794bc6d979c315d726919eaf7.jpg",
+          "insight": {
+            "angle": "影響を受ける人",
+            "what": "毎日、24時間いつでも開いている子ども食堂の取り組みが紹介された。",
+            "why": "子ども食堂は、食事に困る子や、家で一人で過ごす子の支えとして全国に広がってきた。多くは週に1回や月に数回の開催で、ボランティアや寄付で成り立っている。24時間いつでも開くのは珍しく、夜や休日にも行き場のない子どもがいるという課題を映している可能性がある。",
+            "points": [
+              {
+                "label": "子育て世帯",
+                "text": "困ったときに頼れる場所が地域にあることは、親の支えにもなる。",
+                "level": "小",
+                "when": "すぐ"
+              },
+              {
+                "label": "家庭に事情を抱える子ども",
+                "text": "夜や休日でも安心して過ごせる居場所になりうる。",
+                "level": "中",
+                "when": "すぐ"
+              },
+              {
+                "label": "自治体",
+                "text": "民間の善意だけに頼らず、行政の支援をどうするかが問われそうだ。",
+                "level": "小",
+                "when": "数年後"
+              }
+            ],
+            "watch": "こうした居場所づくりに、国や自治体の支援がどこまで広がるかが注目点。"
+          },
+          "score": {
+            "total": 43,
+            "parts": {
+              "people": 15,
+              "money": 15,
+              "certainty": 10,
+              "outlook": 0,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "子ども食堂",
+              "meaning": "地域の人などが、子どもに無料や安い値段で食事を出す場所。居場所づくりの役割もある。"
+            },
+            {
+              "word": "居場所",
+              "meaning": "家や学校以外で、安心して過ごせる場所のこと。"
+            }
+          ]
+        },
+        {
+          "title": "ウクライナとロシア、2度目の48時間停戦",
+          "summary": [
+            "ウクライナとロシアの間で、2度目となる48時間の停戦が始まった。",
+            "新年の停戦で、1月1日の夜まで続く予定だ。",
+            "停戦の前には、双方から死者が出る攻撃が続いていた。"
+          ],
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+          "region": "海外",
+          "publishedAt": "2026-12-30T21:03:27.000Z",
+          "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/d66c/live/0050c140-046f-11f2-bf77-69cfcc2b6d8b.jpg",
+          "insight": {
+            "angle": "日本への影響",
+            "what": "ウクライナとロシアが、新年に合わせて48時間の停戦に入った。今回で2度目で、1月1日の夜まで続く予定。",
+            "why": "戦争が長引く中、祝日などに合わせた短い停戦が行われることがある。ただし、直前まで双方が攻撃を続けていたように、短い停戦がそのまま戦争の終わりにつながるとは限らない。停戦が守られるかどうかは、今後の和平交渉に向けた信頼づくりの試金石になりそうだ。",
+            "points": [
+              {
+                "label": "エネルギー価格",
+                "text": "戦争が落ち着けば、ロシア産の資源をめぐる不安が和らぎ、燃料の値段が下がる要因になりうる。",
+                "level": "小",
+                "when": "数カ月後"
+              },
+              {
+                "label": "日本の外交",
+                "text": "日本はウクライナを支援しており、和平の動き次第で支援の形が変わる可能性がある。",
+                "level": "小",
+                "when": "数カ月後"
+              },
+              {
+                "label": "食品価格",
+                "text": "ウクライナは小麦などの産地で、輸出が安定すれば食品価格の安定につながりうる。",
+                "level": "小",
+                "when": "数カ月後"
+              }
+            ],
+            "watch": "1月1日の夜に停戦が終わった後、攻撃が再開するかどうかが注目点。"
+          },
+          "score": {
+            "total": 63,
+            "parts": {
+              "japan": 20,
+              "global": 20,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "停戦",
+              "meaning": "戦っている国どうしが、一時的に攻撃をやめること。戦争の終わり（終戦）とは違う。"
+            },
+            {
+              "word": "和平交渉",
+              "meaning": "戦争を終わらせるための話し合い。"
+            }
+          ]
+        },
+        {
+          "title": "米下院、キューバ攻撃の制限へ採決を調整",
+          "summary": [
+            "米国の下院で、キューバへの攻撃を制限するための採決が調整されている。",
+            "米軍によるキューバへの攻撃を受けた動きとみられる。",
+            "採決の日程や中身は見出しからは分からない。"
+          ],
+          "source": "Yahoo!ニュース 国際",
+          "url": "https://news.yahoo.co.jp/pickup/6608215?source=rss",
+          "region": "海外",
+          "publishedAt": "2026-12-30T10:52:03.000Z",
+          "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/eternal/2025/11/13/57dd03402a0fc353c565e0093dd899e008134ea0e32d763bef39476aa173a027.jpg",
+          "insight": {
+            "angle": "日本への影響",
+            "what": "米軍がキューバを攻撃したことを受け、米国の議会下院で、これ以上の攻撃を制限するための採決に向けた調整が進んでいる。",
+            "why": "米国では、戦争を始める権限は議会にあるとされ、大統領が議会の承認なしに軍事行動を続けることには歯止めをかける仕組みがある。大統領の判断で始まったキューバへの攻撃について、議会が歯止めをかけようとしている形だ。ただ、採決が通っても大統領が拒否する可能性があり、実際に効果を持つかは分からない。",
+            "points": [
+              {
+                "label": "日本の外交",
+                "text": "米国とキューバの対立が続けば、日本も中南米の国々との関係で難しい判断を迫られる可能性がある。",
+                "level": "小",
+                "when": "数カ月後"
+              },
+              {
+                "label": "エネルギー価格",
+                "text": "カリブ海周辺の緊張が続くと、原油やLNGを運ぶ航路の不安から燃料価格が上がる要因になりうる。",
+                "level": "中",
+                "when": "数カ月後"
+              },
+              {
+                "label": "在留邦人・渡航者",
+                "text": "外務省がすでに危険情報を引き上げており、渡航の予定がある人は注意が要る。",
+                "level": "小",
+                "when": "すぐ"
+              }
+            ],
+            "watch": "下院で採決が行われるか、可決された場合に大統領がどう対応するかが焦点。"
+          },
+          "score": {
+            "total": 53,
+            "parts": {
+              "japan": 20,
+              "global": 20,
+              "timing": 5,
+              "certainty": 5,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "下院",
+              "meaning": "米国の議会の二つのうちの一つ。法律づくりや、大統領の軍事行動のチェックに関わる。"
+            },
+            {
+              "word": "採決",
+              "meaning": "議会で、賛成か反対かを決めるための投票。"
+            }
+          ]
+        },
+        {
+          "title": "スナップチャット運営会社、子どもの安全で最大5億ドルの和解",
+          "summary": [
+            "スナップチャットの運営会社が、米国の子どもの安全をめぐる訴えで和解した。",
+            "支払う額は最大で5億ドルにのぼる。",
+            "一部の州で、10代の利用時間を1日ごとに制限する機能などを導入する。"
+          ],
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss",
+          "region": "海外",
+          "publishedAt": "2026-12-30T18:02:06.000Z",
+          "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/45e9/live/1750e620-0471-11f2-922a-7dfd0ce134df.jpg",
+          "insight": {
+            "angle": "日本への影響",
+            "what": "若者に人気のSNS「スナップチャット」の運営会社が、子どもの安全をめぐって米国の州などと和解し、最大5億ドルを支払うことになった。",
+            "why": "米国では、SNSが子どもの心の健康に悪い影響を与えているとして、州などがSNS企業を相次いで訴えている。利用を長く続けさせる仕組みが問題視されてきた。今回の和解では、お金の支払いに加え、10代の利用時間を制限する機能を取り入れることも約束した。",
+            "points": [
+              {
+                "label": "日本の子どものSNS対策",
+                "text": "米国の動きを受け、日本でも利用時間の制限など子ども向けの対策を求める声が強まる可能性がある。",
+                "level": "小",
+                "when": "数年後"
+              },
+              {
+                "label": "日本のSNS利用者",
+                "text": "企業が世界共通で機能を変えれば、日本の利用者の使い方にも影響するかもしれない。",
+                "level": "小",
+                "when": "数カ月後"
+              }
+            ],
+            "watch": "ほかのSNS企業も、同じような利用時間の制限を取り入れるかが注目点。"
+          },
+          "score": {
+            "total": 40,
+            "parts": {
+              "japan": 5,
+              "global": 10,
+              "timing": 5,
+              "certainty": 10,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "スナップチャット",
+              "meaning": "写真や動画を送り合う米国のSNS。若い人の利用が多い。"
+            },
+            {
+              "word": "和解",
+              "meaning": "裁判で判決を待たず、当事者どうしが話し合って争いを終わらせること。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "name": "テクノロジー",
+      "items": [
+        {
+          "title": "GMOへの攻撃、北朝鮮系の痕跡",
+          "summary": [
+            "GMOへのサイバー攻撃で、北朝鮮系の痕跡が確認された。",
+            "共同通信によると、朝鮮労働党系とみられる痕跡だという。",
+            "不審なXのアカウントを通じ、感染させるソフトが海外にも広がった。"
+          ],
+          "source": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/pickup/6608240?source=rss",
+          "region": "国内",
+          "publishedAt": "2026-12-30T14:05:28.000Z",
+          "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/eternal/2023/10/2/979f0e6916c8763690189f3f15a5e5533095db8f042d2464b08821dbc15116d9.jpg",
+          "score": {
+            "total": 70,
+            "parts": {
+              "people": 30,
+              "money": 15,
+              "certainty": 5,
+              "outlook": 10,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "サイバー攻撃",
+              "meaning": "インターネットを通じて、他人のコンピューターに侵入したり壊したりすること。"
+            },
+            {
+              "word": "朝鮮労働党",
+              "meaning": "北朝鮮を支配する政党。国のあらゆる組織を動かしている。"
+            },
+            {
+              "word": "感染",
+              "meaning": "コンピューターウイルスなどの悪いソフトが、パソコンやスマホに入り込むこと。"
+            }
+          ]
+        },
+        {
+          "title": "スマホの「旧プラン」、知らずに損していないか",
+          "summary": [
+            "スマホの料金プランを何年も見直していない人に注意を促す記事。",
+            "古い「旧プラン」のままだと、知らないうちに損をしていることがあるという。",
+            "＠DIMEが伝えている。"
+          ],
+          "source": "Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0tR2RkbUZoNk81UGlkMDNwY2IxZTVzNndPNnB2MWlJcHV1MzFnZmxzaEtqczJDa21PcjBTVGc1M0FnV2pVVWtQWDdzckJZYS01enoxcllRNTg5dWg5dDloYzVZX0xEaHNWd0NWS3Q4bl9QSFo3NVp2UENxVUJhT1U?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-30T11:50:57.000Z",
+          "score": {
+            "total": 50,
+            "parts": {
+              "people": 30,
+              "money": 15,
+              "certainty": 2,
+              "outlook": 0,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "料金プラン",
+              "meaning": "スマホの通信量や通話の条件と、毎月の料金を組み合わせた契約の種類。"
+            },
+            {
+              "word": "旧プラン",
+              "meaning": "今は新しく申し込めなくなった、以前の料金プラン。"
+            }
+          ]
+        },
+        {
+          "title": "EVで横浜⇔岡山を帰省、充電の課題を実感",
+          "summary": [
+            "テスラ「Model 3」で、横浜から岡山の実家まで往復約1300kmを走った体験記。",
+            "道中や帰省先での充電、ハイブリッド車とのエネルギー代を比べている。",
+            "EVで長い距離を移動するときの充電の考え方と、自宅で充電できる価値を伝える。"
+          ],
+          "source": "ITmedia",
+          "url": "https://www.itmedia.co.jp/news/article/2612/30/2000004476/",
+          "region": "国内",
+          "publishedAt": "2026-12-30T09:06:58.000Z",
+          "image": "https://www.itmedia.co.jp/news/article/ogp/2612/30/2000004476/10016205/2048",
+          "score": {
+            "total": 35,
+            "parts": {
+              "people": 15,
+              "money": 15,
+              "certainty": 2,
+              "outlook": 0,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "EV",
+              "meaning": "電気自動車。ガソリンではなく、電池にためた電気でモーターを回して走る。"
+            },
+            {
+              "word": "ハイブリッド車",
+              "meaning": "エンジンとモーターの両方を使って走る車。燃費がよい。"
+            }
+          ]
+        },
+        {
+          "title": "米国のキューバ攻撃、エネルギー輸送路に危険",
+          "summary": [
+            "トランプ政権によるキューバの軍事施設への攻撃で、石油・ガスの輸送路の安全が揺らいでいる。",
+            "主要な石油とガスの航路の安全性が、急に問われる事態になった。",
+            "石油やガスを運ぶ船の安全が、改めて問われる形になっている。"
+          ],
+          "source": "The Verge",
+          "url": "https://www.theverge.com/news/1063453/cuba-us-strikes-energy-gas-shipping-costs",
+          "region": "海外",
+          "publishedAt": "2026-12-29T23:24:45.000Z",
+          "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-1240122286.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+          "score": {
+            "total": 73,
+            "parts": {
+              "japan": 35,
+              "global": 20,
+              "timing": 10,
+              "certainty": 5,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "LNG",
+              "meaning": "液化天然ガス。天然ガスを冷やして液体にしたもので、船で運ばれる。"
+            },
+            {
+              "word": "航路",
+              "meaning": "船が通る決まった道筋のこと。"
+            }
+          ]
+        },
+        {
+          "title": "トランプ氏、戦争や死を対象にした予測市場の賭けを禁止",
+          "summary": [
+            "トランプ大統領が、予測市場で扱える取引の禁止範囲を広げる法律に署名した。",
+            "KalshiやPolymarketなど、CFTCに登録した予測市場が対象になる。",
+            "戦争や人の死に関わる賭けができなくなる。"
+          ],
+          "source": "The Verge",
+          "url": "https://www.theverge.com/news/1063637/death-bets-prediction-market-law",
+          "region": "海外",
+          "publishedAt": "2026-12-30T18:25:25.000Z",
+          "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/02/STKS527_PREDICTION_MARKETS_CVIRGINIA3_A.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+          "score": {
+            "total": 55,
+            "parts": {
+              "japan": 5,
+              "global": 20,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "予測市場",
+              "meaning": "選挙の結果など、将来の出来事が起きるかどうかにお金を賭けて取引する仕組み。"
+            },
+            {
+              "word": "CFTC",
+              "meaning": "米国の商品先物取引委員会。先物などの取引を監督する役所。"
+            },
+            {
+              "word": "Polymarket",
+              "meaning": "米国などで人気の予測市場のサービス。"
+            }
+          ]
+        },
+        {
+          "title": "エヌビディアが育てたAI企業、2027年は試練か",
+          "summary": [
+            "エヌビディアの半導体を買い、計算能力を貸し出す「ネオクラウド」が荒れ模様の2027年を迎えそうだ。",
+            "この業界はエヌビディアの大きな支援で築かれてきた。",
+            "同社はCoreWeaveやLambdaなどのネオクラウドに投資してきた。"
+          ],
+          "source": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+          "region": "海外",
+          "publishedAt": "2026-12-30T13:00:00.000Z",
+          "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/STKS521_AI_BUBBLE_2.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+          "score": {
+            "total": 50,
+            "parts": {
+              "japan": 20,
+              "global": 20,
+              "timing": 5,
+              "certainty": 2,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "ネオクラウド",
+              "meaning": "AI向けの半導体を大量に買い、その計算能力をAI企業に貸し出す新しいタイプの会社。"
+            },
+            {
+              "word": "エヌビディア",
+              "meaning": "AI向けの半導体で世界トップの米国企業。"
+            },
+            {
+              "word": "CoreWeave",
+              "meaning": "エヌビディアが出資する、AI向けの計算能力を貸し出す米国の企業。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "name": "AI",
+      "items": [
+        {
+          "title": "生成AIで『鬼滅の刃』の非公式アニメ、削除に",
+          "summary": [
+            "海外のクリエイターが、生成AIで103分もの『鬼滅の刃』の非公式アニメを作った。",
+            "ファンが作ったものだとうたっていた。",
+            "ソニーが著作権を理由に申し立て、動画は削除された。"
+          ],
+          "source": "Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5aTjBjYURYb3ZUUFNMaVhQTGhyZ2p0X2tldXg4VTA3ZmwwM3N2OUNGZXRJT01GSXZ3NkY2THR2TzZIMzZ3Nk54LThReWRVR2E1TG0wWEtqY2w1d1N6YVpLTkpneHZTcm9QOXkxamI2dnNJM1F4NjRCbW05SlBGLVk?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-30T20:20:25.000Z",
+          "score": {
+            "total": 38,
+            "parts": {
+              "people": 15,
+              "money": 0,
+              "certainty": 10,
+              "outlook": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "生成AI",
+              "meaning": "文章や画像、動画などを自動で作り出すAI。"
+            },
+            {
+              "word": "著作権",
+              "meaning": "作品を作った人が持つ、勝手にコピーや公開をされない権利。"
+            },
+            {
+              "word": "非公式",
+              "meaning": "作品の持ち主が認めていない、ということ。"
+            }
+          ]
+        },
+        {
+          "title": "九州国立博物館、ポスターの生成AI使用で訂正・謝罪",
+          "summary": [
+            "九州国立博物館が、“チャレンジング”なポスターについての説明を訂正し謝罪した。",
+            "当初は「生成AIは使っていない」と説明していた。",
+            "実際は「制作の過程で一部に生成AIを使った」と改めた。"
+          ],
+          "source": "山陽新聞",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE44ZndJX2ZDV2VlR2FJWC10X1l2QUpraml2bHp5SGpWS2tnNWJ6SmFyQ3ZIaTM5NEZPaXdyOUNob01XUjZCOG1LOTFhc2w1U0ZFMFd0U3dJNm1wZ2RXWEdlVjJnMkdmdHdIMGw0dU5HVE1CUXk3MDhJWg?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-30T11:08:18.000Z",
+          "score": {
+            "total": 33,
+            "parts": {
+              "people": 15,
+              "money": 0,
+              "certainty": 10,
+              "outlook": 5,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "生成AI",
+              "meaning": "文章や画像、動画などを自動で作り出すAI。"
+            },
+            {
+              "word": "訂正",
+              "meaning": "間違っていた説明や情報を、正しく直すこと。"
+            }
+          ]
+        },
+        {
+          "title": "川崎汽船、生成AI活用の「3つの100」を達成",
+          "summary": [
+            "川崎汽船が、生成AIの活用で掲げた「3つの100」を達成した。",
+            "会社全体で運用する力が厚みを増したという。",
+            "ニッキンONLINEが伝えている。"
+          ],
+          "source": "ニッキンONLINE",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4xVG1NeDNzaGFMYWIwb0FNd3ZNd1l6M1o3c213d3BacURHTVQ1UFpIQ1pPQV8talFJS3JXSFNxdWphd3RXNlRLNWp0bFAwM3dNQmk4MmF3?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-30T09:10:00.000Z",
+          "score": {
+            "total": 28,
+            "parts": {
+              "people": 15,
+              "money": 0,
+              "certainty": 10,
+              "outlook": 0,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "川崎汽船",
+              "meaning": "大型の船で荷物を運ぶ日本の大手海運会社。「ケイライン」とも呼ばれる。"
+            },
+            {
+              "word": "生成AI",
+              "meaning": "文章や画像、動画などを自動で作り出すAI。"
+            }
+          ]
+        },
+        {
+          "title": "メタのAI責任者、「人間は愚か」発言が波紋",
+          "summary": [
+            "メタの最高AI責任者アレクサンダー・ワン氏の、非公開の場での発言が明らかになった。",
+            "スタートアップの創業者らを前に、人間を「愚か」と呼んだという。",
+            "AIによって人が働かない社会が来るとも予想していた。"
+          ],
+          "source": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
+          "region": "海外",
+          "publishedAt": "2026-12-29T22:44:41.000Z",
+          "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2279132351.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+          "score": {
+            "total": 55,
+            "parts": {
+              "japan": 5,
+              "global": 20,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "最高AI責任者",
+              "meaning": "会社のAIの開発や戦略をまとめる、いちばん上の責任者。"
+            },
+            {
+              "word": "スタートアップ",
+              "meaning": "新しい技術やアイデアで急成長を目指す、できて間もない会社。"
+            },
+            {
+              "word": "メタ",
+              "meaning": "FacebookやInstagramを運営する米国の大手IT企業。"
+            }
+          ]
+        },
+        {
+          "title": "2027年のAI、使うのは安く・作るのは高く",
+          "summary": [
+            "AIの投資家や起業家は、2027年はAIを使うコストが下がると予想している。",
+            "一方で、AIの基盤づくりは費用がかさみ、業界の再編が進むとみる。",
+            "最先端のAI開発企業は、価格を決める力が弱まる圧力を受けそうだという。"
+          ],
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+          "region": "海外",
+          "publishedAt": "2026-12-29T15:45:00.000Z",
+          "image": "https://techcrunch.com/wp-content/uploads/2025/05/GettyImages-1366897838.jpg?resize=1200,800",
+          "score": {
+            "total": 47,
+            "parts": {
+              "japan": 20,
+              "global": 20,
+              "timing": 2,
+              "certainty": 2,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "基盤",
+              "meaning": "AIを動かすための計算設備やデータセンターなどの土台。"
+            },
+            {
+              "word": "再編",
+              "meaning": "会社どうしの合併や買収などで、業界の顔ぶれが組み変わること。"
+            }
+          ]
+        },
+        {
+          "title": "中国XPeng、人型ロボットが車より稼ぐと予想",
+          "summary": [
+            "中国のEVメーカーXPengのトップが、人型ロボット事業についての見通しを語った。",
+            "3〜4年のうちに、ロボット事業が自動車事業より大きな利益を生むとみている。",
+            "TechCrunchの取材に答えた。"
+          ],
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+          "region": "海外",
+          "publishedAt": "2026-12-29T20:15:00.000Z",
+          "image": "https://techcrunch.com/wp-content/uploads/2026/12/XPeng-images.jpeg?resize=1200,800",
+          "score": {
+            "total": 22,
+            "parts": {
+              "japan": 5,
+              "global": 10,
+              "timing": 2,
+              "certainty": 2,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "XPeng",
+              "meaning": "中国の電気自動車（EV）メーカー。小鵬汽車とも呼ばれる。"
+            },
+            {
+              "word": "人型ロボット",
+              "meaning": "人間のような体の形をして、二本足で歩いたり手で作業したりするロボット。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "markets",
+      "name": "株価・マーケット",
+      "items": [
+        {
+          "title": "2027年新春のおすすめ大型株にファナックとソニー",
+          "summary": [
+            "ダイヤモンド・オンラインが、2027年の新春におすすめの日本の大型株を2つ挙げた。",
+            "株価が下がって割安になったとする、フィジカルAIの本命株「ファナック」。",
+            "もう1つは、ゲーム事業が好調な「ソニーグループ」だ。"
+          ],
+          "source": "ダイヤモンド・オンライン",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9WOW1LQ3g5LU00Qlg4YmlpeGhhd3NqYjJzZDJtSUxKLWFhQzJKWUNkN0ZkSTlDRjQ3d3p4MFBsLTIzdFR6Nm1RSGhNNDFYeDJadEZr?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-30T18:32:31.000Z",
+          "score": {
+            "total": 35,
+            "parts": {
+              "people": 15,
+              "money": 15,
+              "certainty": 2,
+              "outlook": 0,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "大型株",
+              "meaning": "時価総額（会社の株の値段の合計）が大きい企業の株。"
+            },
+            {
+              "word": "フィジカルAI",
+              "meaning": "ロボットなど、現実の世界で体を動かして働くAI。"
+            },
+            {
+              "word": "割安",
+              "meaning": "会社の実力に比べて、株価が安いとみられる状態。"
+            }
+          ]
+        }
+      ],
+      "comment": "日経平均は305円高の6万1060円で年内の取引を終え、年間で1万円超上昇。米国株は3指数とも下落、ドル円は162円台前半。"
+    },
+    {
+      "id": "crime",
+      "name": "犯罪・事件",
+      "items": [
+        {
+          "title": "ニセ警察詐欺、1億円超の被害が1.5倍に",
+          "summary": [
+            "警察官を名乗るニセ警察詐欺で、1億円を超える被害が増えている。",
+            "11月までに130件あり、昨年の1.5倍になった。",
+            "朝日新聞が伝えている。"
+          ],
+          "source": "朝日新聞",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE95ZkRvZmljbjZseEZyZDNMUUtfTVRKN1pTUGUwRTBvVWpFMmtJWkVkdFRPYWdmc3FtdlpYWUI2a21fbFFHZzdPQ29tVl9NTnAzZ1pKbEI3RlIzWFpkWFVYdFB1a0wzbFE?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-30T23:30:00.000Z",
+          "score": {
+            "total": 88,
+            "parts": {
+              "people": 40,
+              "money": 30,
+              "certainty": 10,
+              "outlook": 5,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "ニセ警察詐欺",
+              "meaning": "警察官になりすまして電話をかけ、「捜査のため」などと言ってお金をだまし取る詐欺。"
+            }
+          ]
+        },
+        {
+          "title": "静岡県の特殊詐欺被害、72億円超で過去最悪",
+          "summary": [
+            "静岡県内の特殊詐欺の被害額が72億円を超えた。",
+            "過去最悪の記録を更新した。",
+            "「知らない番号からの電話は無視して」と呼びかけている。"
+          ],
+          "source": "静岡新聞DIGITAL",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1SbFlYNlN6NW4yNElvNDlpaFplWFlscEJmdVE4MlBrNVBhZkZSTjVvS3JzTUlieEZBc0NRM0NCeVVKVmVkcXFpNERTZktmZw?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-30T23:18:00.000Z",
+          "score": {
+            "total": 63,
+            "parts": {
+              "people": 15,
+              "money": 30,
+              "certainty": 10,
+              "outlook": 5,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "特殊詐欺",
+              "meaning": "電話などで相手を信じ込ませ、会わずにお金をだまし取る詐欺の総称。オレオレ詐欺など。"
+            }
+          ]
+        },
+        {
+          "title": "「親の遺体と同居」の事件が各地で相次ぐ",
+          "summary": [
+            "親の遺体と一緒に暮らしていた事件が、各地で相次いでいる。",
+            "その背景を探る記事だ。",
+            "就職氷河期世代との関係も指摘されている。"
+          ],
+          "source": "京都新聞デジタル",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9WMlVNaFRBTVRwVm9CUnlYRkd0dVhZbndoMk13SWh3ejF4WWo3N1d0RUoxMTJwMWhhRnRCT1h6THlzU0xMWlk3TTJ2VHZSbXQxRl9ZVXlqb0Q?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-30T20:49:00.000Z",
+          "score": {
+            "total": 55,
+            "parts": {
+              "people": 30,
+              "money": 15,
+              "certainty": 2,
+              "outlook": 5,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "就職氷河期世代",
+              "meaning": "1990年代半ば〜2000年代前半の、就職がとても難しかった時期に社会に出た世代。"
+            }
+          ]
+        },
+        {
+          "title": "香港の駅に不審なスーツケース、日本人留学生を逮捕",
+          "summary": [
+            "香港の地下鉄の駅に、不審なスーツケースが置かれていた。",
+            "爆発物を装った脅迫の疑いで、28歳の日本人留学生が逮捕された。",
+            "複数のメディアが伝えている。"
+          ],
+          "source": "テレ朝NEWS",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9NVnJQdVJqaTJ2MFppNENWSlJfTTJRUjUtMHJCYVRDS2FmQUNYTURON2Rxak0yazVDUzFFTGxfRV9aa1FNOFRPaGRyQWd6ZXJFMkcxQXRhMkJTc3ItZFhvOG9Dc3p3WlpGME9YWUZlY1pEdmZteV94XzVn?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-30T22:18:19.000Z",
+          "score": {
+            "total": 83,
+            "parts": {
+              "japan": 50,
+              "global": 3,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "脅迫",
+              "meaning": "相手を怖がらせるようなことを言ったりして、おどすこと。"
+            },
+            {
+              "word": "留学生",
+              "meaning": "勉強のために外国の学校に通っている学生。"
+            }
+          ]
+        },
+        {
+          "title": "殿堂入りのオルティス氏、詐欺事件への関与を否定",
+          "summary": [
+            "米大リーグで殿堂入りしたオルティス氏が、詐欺事件への関与を否定した。",
+            "「私も苦しんでいる」と話した。",
+            "東スポWEBが伝えている。"
+          ],
+          "source": "Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9TN2VpX1pmaGtTbWxTanNUS2ZJY3JZQklaMEExbEV6cVduci1zXzdMNS1RNkNBbHJyNVh1Z2J2WTRTVmVuR3MzSTRUNXQ2dHpfTnNiSm15cXZtdFBTeXN2T3FWbDJTb2lOQ2dVTnZhWG1wdDktZW16UXlWVTJqSzA?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-30T21:18:15.000Z",
+          "score": {
+            "total": 26,
+            "parts": {
+              "japan": 5,
+              "global": 3,
+              "timing": 10,
+              "certainty": 5,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "殿堂入り",
+              "meaning": "とても優れた成績を残した選手が、野球の殿堂に名前を刻まれて表彰されること。"
+            },
+            {
+              "word": "詐欺",
+              "meaning": "うそをついて、人からお金や物をだまし取ること。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
