@@ -1,0 +1,1534 @@
+{
+  "date": "2027-01-01",
+  "generatedAt": "2026-12-31T22:01:51Z",
+  "headline": [
+    "米国のイラン攻撃再開検討の報道で原油が急伸。米国株は4日続落、米10年債利回りは5%超で年越し。",
+    "トランプ氏が中国車を15年間締め出す法律に署名し、中国は対抗措置を示唆。精製銅にも15%関税。",
+    "首相が年頭所感で「不安を希望に変え」。最高検はAIでの非公表捜査情報の検索を禁止。"
+  ],
+  "markets": [
+    {
+      "symbol": "^N225",
+      "name": "日経平均",
+      "price": 61060.46,
+      "change": 304.6514062499991,
+      "changePercent": 0.5014358516517857
+    },
+    {
+      "symbol": "^GSPC",
+      "name": "S&P 500",
+      "price": 7265.61,
+      "change": -65.82994140625033,
+      "changePercent": -0.8979128511229872
+    },
+    {
+      "symbol": "^IXIC",
+      "name": "NASDAQ",
+      "price": 24493.168,
+      "change": -236.65231249999852,
+      "changePercent": -0.95695120105818
+    },
+    {
+      "symbol": "^DJI",
+      "name": "NYダウ",
+      "price": 49520.78,
+      "change": -441.73171875000116,
+      "changePercent": -0.884126325026665
+    },
+    {
+      "symbol": "JPY=X",
+      "name": "ドル円",
+      "price": 162.961,
+      "change": 0.22500756835938773,
+      "changePercent": 0.13826539845136293
+    }
+  ],
+  "categories": [
+    {
+      "id": "economy",
+      "name": "経済",
+      "items": [
+        {
+          "title": "経団連会長、消費税減税で4月以降の消費に期待",
+          "summary": [
+            "経済3団体の首脳が、新しい年の経済の見通しを語った。",
+            "経団連の筒井義信会長は消費税減税について発言した。",
+            "1〜3月は物価の上昇が高く、4月以降は消費に好影響と期待。"
+          ],
+          "source": "Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5JQWlkTkRaSnZFWEpLMkdZZGJSNVM3aV9RUUY2RTFDQXVvT3FHVHVIZ0JyeUFqaTNoVVRfZ00zUHlJclRNTlAyalk2WWs3NXdISjc0SkJtVGFkYTBFR0NRWU9HTGNfWTRrLW15dVJyVDBteEhtMGRLX0FXZ1NWNHM?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-31T15:07:07.000Z",
+          "insight": {
+            "angle": "影響を受ける人",
+            "what": "経団連の筒井会長が、消費税減税について「1〜3月は物価の上昇が高く、4月以降は消費行動に好影響を」と、新年の見通しを語った。",
+            "why": "消費税が下がると、同じ商品でも支払う額が減るため、買い物を増やす人が出やすくなる。一方で、減税が始まる前は「下がってから買おう」と買い控えが起きることもある。発言からは、減税が4月ごろから効き始め、それまでは物価高が続くと経済界が見ていることがうかがえる。減税の具体的な中身は記事からは分からない。",
+            "points": [
+              {
+                "label": "家計全体",
+                "text": "1〜3月は物価高が続く見通しで、食費などの負担感はしばらく残りそう。",
+                "level": "大",
+                "when": "すぐ"
+              },
+              {
+                "label": "大きな買い物を控える人",
+                "text": "減税後に買うほうが得になる品もあり、購入時期を考える人が増えるかもしれない。",
+                "level": "中",
+                "when": "数カ月後"
+              },
+              {
+                "label": "小売店・飲食店",
+                "text": "4月以降に客足や売り上げが戻るかどうかが焦点になりそう。",
+                "level": "中",
+                "when": "数カ月後"
+              }
+            ],
+            "watch": "4月以降の消費の数字と、物価の伸びが落ち着くかが注目点。"
+          },
+          "score": {
+            "total": 88,
+            "parts": {
+              "people": 40,
+              "money": 30,
+              "certainty": 5,
+              "outlook": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "経団連",
+              "meaning": "日本の大企業が集まる団体。正式名は日本経済団体連合会。経済界の代表として政府に意見を言う。"
+            },
+            {
+              "word": "消費税減税",
+              "meaning": "買い物のときに払う消費税の税率を下げること。同じ物を買っても支払う額が少なくなる。"
+            },
+            {
+              "word": "物価",
+              "meaning": "いろいろな物やサービスの値段をまとめた水準。物価が上がると同じお金で買える量が減る。"
+            }
+          ]
+        },
+        {
+          "title": "大阪IR、工事進捗は12％　人材1.5万人確保へ",
+          "summary": [
+            "大阪・夢洲で2030年秋の開業を目指すIRの工事進捗は12％。",
+            "運営会社は年内にも採用活動を始め、1万5000人の確保を目指す。",
+            "社長はカジノの初期投資は「もう膨らまない」と述べた。"
+          ],
+          "source": "Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNOERabkRncEV3YmJBcVJyM2otNm1WRWJBc1BQQlE2RExLZzRsejlBOFJpT0RnVlhKS1ctcTM5MjlfV21NcFhRMURmZlg0dUlUVWlORVAwQmRJTFQ2STFCa3ZMX3Y4bk45WnFlZ0V6RlY4aFdUdVNPVGNiWUc2SGZfR1B4RGlkZWhE?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-31T17:22:43.000Z",
+          "insight": {
+            "angle": "影響を受ける人",
+            "what": "大阪・夢洲で2030年秋の開業を目指すカジノを含む大型施設（IR）の工事は、まだ12％ほどの進み具合だ。運営会社は1万5000人の働き手を集める計画を示した。",
+            "why": "IRは観光客を呼び込み、地域にお金と仕事を生む狙いで国が認めた事業だ。ただ、大きな建設費がかかるうえ、ギャンブル依存症への心配もあり、反対の声もある。運営会社の社長が「初期投資はもう膨らまない」と強調したのは、建設費が増え続けるのではという不安に答える意味があるとみられる。",
+            "points": [
+              {
+                "label": "関西で仕事を探す人",
+                "text": "1万5000人規模の採用が始まり、接客やカジノの仕事の求人が増えそう。",
+                "level": "中",
+                "when": "数カ月後"
+              },
+              {
+                "label": "関西の大学生",
+                "text": "大学と連携した人材育成が進み、就職先の選択肢が広がる可能性がある。",
+                "level": "小",
+                "when": "数年後"
+              },
+              {
+                "label": "大阪の住民",
+                "text": "依存症対策や工事の遅れが、今後も議論になりそう。",
+                "level": "小",
+                "when": "数年後"
+              }
+            ],
+            "watch": "採用活動の開始時期と、工事が予定どおり進むかが注目点。"
+          },
+          "score": {
+            "total": 60,
+            "parts": {
+              "people": 15,
+              "money": 15,
+              "certainty": 10,
+              "outlook": 10,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "IR",
+              "meaning": "カジノのほか、ホテルや会議場、劇場などをまとめた大型の施設。統合型リゾートの略。"
+            },
+            {
+              "word": "夢洲",
+              "meaning": "大阪湾にある人工の島。大阪・関西万博の会場にもなった場所。"
+            },
+            {
+              "word": "初期投資",
+              "meaning": "事業を始めるときに最初にかかるお金。建物や設備をつくる費用など。"
+            }
+          ]
+        },
+        {
+          "title": "スバル、国内向けインプレッサの生産終了へ",
+          "summary": [
+            "スバルは「インプレッサ」日本仕様車の生産を終える。",
+            "時期は2027年夏ごろで、国内での販売も終わる見通し。",
+            "SUV人気で販売が伸び悩み、35年ほどの歴史に幕を下ろす。"
+          ],
+          "source": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/pickup/6608391?source=rss",
+          "region": "国内",
+          "publishedAt": "2026-12-31T15:32:18.000Z",
+          "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2027/1/1/89e3d8f31d156fa5ec17ed19ac7609eec877c54b1e3f4fa6f8e9866f3eee1d94.jpg",
+          "insight": {
+            "angle": "影響を受ける人",
+            "what": "スバルが、国内向けの「インプレッサ」の生産を2027年夏ごろに終える。長く続いた国内での販売が終わることになる。",
+            "why": "インプレッサは低い車体の乗用車で、かつてはスバルの看板車種だった。しかし近年は、車高が高く使い勝手のよいSUVに人気が移り、こうした車の販売が伸び悩んでいた。メーカーは売れる車種に工場や開発の力を集めたいため、販売の少ない車種を整理することがある。今回もその流れとみられる。",
+            "points": [
+              {
+                "label": "インプレッサの持ち主",
+                "text": "生産終了後も修理や部品の供給は続くのが一般的だが、下取り価格などが変わる可能性がある。",
+                "level": "小",
+                "when": "数年後"
+              },
+              {
+                "label": "車を買う予定の人",
+                "text": "同じクラスの乗用車の選択肢が減り、SUVを勧められる場面が増えそう。",
+                "level": "小",
+                "when": "数カ月後"
+              },
+              {
+                "label": "部品メーカー・販売店",
+                "text": "生産する車種が変わるため、仕事の中身が変わる可能性がある。",
+                "level": "小",
+                "when": "数カ月後"
+              }
+            ],
+            "watch": "夏の生産終了までに、後を継ぐ車種や特別仕様車が出るかが注目点。"
+          },
+          "score": {
+            "total": 55,
+            "parts": {
+              "people": 15,
+              "money": 15,
+              "certainty": 10,
+              "outlook": 5,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "日本仕様車",
+              "meaning": "日本の道路や法律、好みに合わせて作られた車。海外向けとは装備などが異なる。"
+            },
+            {
+              "word": "SUV",
+              "meaning": "車高が高く荷物も積みやすい、多目的に使える車の種類。近年世界的に人気が高い。"
+            }
+          ]
+        },
+        {
+          "title": "米10年債利回り、5％超で年越し",
+          "summary": [
+            "米国の10年国債の利回りが、5％を上回ったまま年を終えた。",
+            "イランに関する報道で原油が上がり、利回りは5.2％まで上昇した。",
+            "株や景気への「警告」だとする見方も出ている。"
+          ],
+          "source": "WSJ",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNcG5OdUM2SDdjVGp1M3lCMzVLN014TmFYQ3U1TmJaeTZlVjVTQmFwbXV6bzlrZlZWSURSbEIyTjBnVERfSURjRzZhR0NuX3I4ak5FaHNHQnVTbkpfSGkyd3l0cDRNNVNUNU02YzhFTktfNnFGUm1mQmhVVjdlVTlNS013?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-31T20:19:00.000Z",
+          "insight": {
+            "angle": "日本への影響",
+            "what": "米国の10年国債の利回り（長い期間の金利の目安）が5％を超えたまま、2026年を終えた。",
+            "why": "原油が上がると物価が上がりやすく、中央銀行が金利を下げにくくなる。そう考える投資家が国債を売ると、国債の値段が下がり、利回りは上がる。米国の金利が高いと、企業や家計がお金を借りる負担が重くなるため、株や景気に悪い影響が出るとの心配が出ている。",
+            "points": [
+              {
+                "label": "円相場",
+                "text": "米国の金利が日本より大きく高いと、ドルが買われて円安になりやすい。",
+                "level": "大",
+                "when": "すぐ"
+              },
+              {
+                "label": "日本の長期金利",
+                "text": "米国の金利上昇は日本の金利にも波及しやすく、住宅ローンの固定金利に影響する可能性がある。",
+                "level": "中",
+                "when": "数カ月後"
+              },
+              {
+                "label": "日本の株価",
+                "text": "金利の高さが世界の株の重荷になれば、日本株も下がりやすくなる。",
+                "level": "中",
+                "when": "すぐ"
+              }
+            ],
+            "watch": "1月のFRB（米国の中央銀行）の会合で、金利がどう判断されるかが注目点。"
+          },
+          "score": {
+            "total": 85,
+            "parts": {
+              "japan": 35,
+              "global": 20,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "利回り",
+              "meaning": "国債などを持っていると1年あたりにもらえる利息の割合。金利の目安になる。"
+            },
+            {
+              "word": "10年国債",
+              "meaning": "国が10年後に返す約束でお金を借りる債券。その利回りは長期金利とも呼ばれる。"
+            }
+          ]
+        },
+        {
+          "title": "米国のイラン攻撃再開検討の報道で原油が急伸",
+          "summary": [
+            "トランプ氏がイランへの攻撃再開を検討していると報じられた。",
+            "これを受けて原油先物が急伸し、北海ブレントは7％上がった。",
+            "米国の株と国債も下がり、ドルは上昇した。"
+          ],
+          "source": "Bloomberg.com",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5JTmg1MzR1VHR4am93UW0xMUpUYlI5elEwVHVxU3N6NHU0enNWZ0JET0ZOemN1OWdVMFpzYW5STkhvSktNMVBSZEFaRUZ2Zno4Vm1KbFRydVJvdzBLc0loUnFXMnI5UklIZUFGMW96WTdCdVRpQzVR?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-31T09:37:25.000Z",
+          "insight": {
+            "angle": "日本への影響",
+            "what": "米国がイランへの攻撃を再び始めることを検討していると報じられ、原油の価格が急に上がった。米国の株や国債も売られた。",
+            "why": "イランはペルシャ湾に面した産油国で、周辺では世界の原油の多くが船で運ばれている。戦闘が起きると原油の生産や輸送が止まる心配が出るため、先回りして原油が買われ、値段が上がりやすい。原油高は物価を押し上げるため、金利が下がりにくくなるとの見方から、株や国債も売られたとみられる。",
+            "points": [
+              {
+                "label": "ガソリン・電気代",
+                "text": "日本は原油のほとんどを輸入しているため、原油高が続けばガソリンや電気代が上がりやすい。",
+                "level": "大",
+                "when": "数カ月後"
+              },
+              {
+                "label": "円相場",
+                "text": "ドルが買われると円安になりやすく、輸入品の値段がさらに上がる可能性がある。",
+                "level": "中",
+                "when": "すぐ"
+              },
+              {
+                "label": "日本の株価",
+                "text": "米国株の下落や原油高が、年明けの日本株の重荷になる可能性がある。",
+                "level": "中",
+                "when": "すぐ"
+              }
+            ],
+            "watch": "米国が実際にイランを攻撃するかどうかと、原油価格の動きが注目点。"
+          },
+          "score": {
+            "total": 77,
+            "parts": {
+              "japan": 35,
+              "global": 20,
+              "timing": 10,
+              "certainty": 2,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "原油先物",
+              "meaning": "将来の決まった日に原油を売り買いする約束の取引。原油価格の目安として使われる。"
+            },
+            {
+              "word": "北海ブレント",
+              "meaning": "イギリス北海でとれる原油の価格。世界の原油価格の代表的な目安の一つ。"
+            },
+            {
+              "word": "国債",
+              "meaning": "国がお金を借りるために発行する債券。値段が下がると金利（利回り）は上がる。"
+            }
+          ]
+        },
+        {
+          "title": "米国が精製銅に関税、2027年は15％",
+          "summary": [
+            "トランプ氏が、精製銅に追加の関税をかけると決めた。",
+            "税率は2027年が15％、2028年は30％に上がる。",
+            "銅の価格が大きく上がり、銅鉱山の会社の株も買われた。"
+          ],
+          "source": "日本経済新聞",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBGQVltM3pwWmNTdTZwOE9BeDc4TlNWeVhJSUUxYUpRNWl3bm52bVFVaEh2LTI1MkhlejhjYzB1WmtSaTlQcFE5cnNvVDVLUGJHVWY0ZUpBVHZhWkhtYjg4a1NOU0pvS25oZ3Vibg?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-31T18:39:36.000Z",
+          "insight": {
+            "angle": "日本への影響",
+            "what": "米国が、外国から輸入する精製銅に関税をかける。税率は2027年に15％、2028年に30％と段階的に上がる。",
+            "why": "銅は電線や電気自動車、データセンターなどに欠かせない金属で、需要が増えている。米国は関税で輸入品を割高にし、自国での銅の生産を増やしたい考えとみられる。関税の発表で、米国内で銅を確保しようとする動きが出て、銅の価格が急に上がった。",
+            "points": [
+              {
+                "label": "電線・電機メーカー",
+                "text": "銅の国際価格が上がると、日本の電線や家電などの材料費が増える可能性がある。",
+                "level": "中",
+                "when": "数カ月後"
+              },
+              {
+                "label": "日本の非鉄金属会社",
+                "text": "銅を精錬する日本企業は、米国向けの輸出がしにくくなるかもしれない。",
+                "level": "小",
+                "when": "数カ月後"
+              },
+              {
+                "label": "物価",
+                "text": "建設や電気製品の値段に、じわじわ反映される可能性がある。",
+                "level": "小",
+                "when": "数年後"
+              }
+            ],
+            "watch": "米国の関税に対し、銅を輸出する国が対抗措置をとるかが注目点。"
+          },
+          "score": {
+            "total": 70,
+            "parts": {
+              "japan": 20,
+              "global": 20,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "精製銅",
+              "meaning": "鉱石から不純物を取り除いた純度の高い銅。電線や電子機器、建物の配管などに使われる。"
+            },
+            {
+              "word": "関税",
+              "meaning": "外国から輸入する品物にかける税金。国内の産業を守るためなどに使われる。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "politics",
+      "name": "政治",
+      "items": [
+        {
+          "title": "首相が年頭所感「不安を希望に変え」",
+          "summary": [
+            "首相が新年にあたり、年頭所感を発表した。",
+            "「不安を希望に変え」るという考えを示した。",
+            "具体的な政策の中身は、見出しからは分からない。"
+          ],
+          "source": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/pickup/6608389?source=rss",
+          "region": "国内",
+          "publishedAt": "2026-12-31T15:27:35.000Z",
+          "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2027/1/1/65d164cd69e08bb5331f96358212c2ad7d21ba583fcf1212211fd80fa2dca6b5.jpg",
+          "insight": {
+            "angle": "影響を受ける人",
+            "what": "首相が新しい年の始まりに考えを述べる「年頭所感」を出し、「不安を希望に変え」る姿勢を示した。",
+            "why": "年頭所感は、その年に政府が力を入れることを国民に伝えるものだ。物価高や国際情勢の緊張など、暮らしの不安が続く中で、前向きなメッセージを打ち出したとみられる。どの政策に重点を置くかは記事の見出しからは分からないため、通常国会での議論が手がかりになる。",
+            "points": [
+              {
+                "label": "物価高に悩む家計",
+                "text": "物価対策がどこまで重視されるかで、暮らしの負担が変わる可能性がある。",
+                "level": "中",
+                "when": "数カ月後"
+              },
+              {
+                "label": "働く人",
+                "text": "賃上げや雇用に関する政策が打ち出されるかが焦点になりそう。",
+                "level": "小",
+                "when": "数カ月後"
+              }
+            ],
+            "watch": "1月に始まる通常国会での首相の施政方針演説の中身が注目点。"
+          },
+          "score": {
+            "total": 73,
+            "parts": {
+              "people": 40,
+              "money": 15,
+              "certainty": 10,
+              "outlook": 5,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "年頭所感",
+              "meaning": "新しい年の始まりに、首相などが今年の考えや目標を述べる文章。"
+            }
+          ]
+        },
+        {
+          "title": "総裁選、対立候補が出るかが焦点",
+          "summary": [
+            "総裁選で、対立候補が現れるかが焦点になっている。",
+            "今の総裁のほかに立候補する人が出るかが注目されている。",
+            "立候補の動きなどの詳しい中身は、見出しからは分からない。"
+          ],
+          "source": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/pickup/6608382?source=rss",
+          "region": "国内",
+          "publishedAt": "2026-12-31T14:54:54.000Z",
+          "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/12/31/f5f0c0c2f3095d51537e8c5380a490b6a0c8098ca361f5922ef4e6dd3f217d17.jpg",
+          "insight": {
+            "angle": "影響を受ける人",
+            "what": "総裁選で、今の総裁に対抗して立候補する人が出るかどうかが焦点になっている。",
+            "why": "与党の総裁選であれば、選ばれた人が首相になるのが通例だ。対立候補が出なければ今の総裁がそのまま続く「無投票」になり、出れば政策を競う論戦になる。党内での支持の広がりや、政権への評価が、立候補の判断を左右するとみられる。",
+            "points": [
+              {
+                "label": "有権者全体",
+                "text": "総裁選の結果しだいで、首相や政府の方針が変わる可能性がある。",
+                "level": "中",
+                "when": "数カ月後"
+              },
+              {
+                "label": "投資家",
+                "text": "政権が安定するかどうかが、株価や円相場の材料になりそう。",
+                "level": "小",
+                "when": "数カ月後"
+              }
+            ],
+            "watch": "総裁選の日程と、立候補を表明する人が出るかが注目点。"
+          },
+          "score": {
+            "total": 63,
+            "parts": {
+              "people": 40,
+              "money": 5,
+              "certainty": 5,
+              "outlook": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "総裁選",
+              "meaning": "政党のトップ（総裁）を選ぶ選挙。与党の総裁選なら、選ばれた人が首相になることが多い。"
+            },
+            {
+              "word": "対立候補",
+              "meaning": "選挙で、今のトップなどと争って立候補する人。"
+            }
+          ]
+        },
+        {
+          "title": "海外首脳に高市氏を名乗る偽の連絡",
+          "summary": [
+            "海外の首脳に、高市氏を名乗る偽の連絡があった。",
+            "偽の連絡があったことが確認されたと報じられた。",
+            "誰に、どんな方法で届いたかは見出しからは分からない。"
+          ],
+          "source": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/pickup/6608364?source=rss",
+          "region": "国内",
+          "publishedAt": "2026-12-31T13:10:36.000Z",
+          "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/12/31/aa81216418ada3dd5c4064b8ecce9ec94ef1a581f910b4a28030f1953b703a14.jpg",
+          "insight": {
+            "angle": "影響を受ける人",
+            "what": "高市氏を名乗る偽の連絡が、海外の国のトップに届いていたことが確認された。",
+            "why": "政治家や有名人になりすまし、メールやメッセージ、音声などで相手をだます手口が世界で増えている。首脳どうしの連絡で偽物が混ざると、外交の判断を誤らせたり、情報を盗まれたりするおそれがある。生成AIで声や文章をまねしやすくなったことも背景にある可能性がある。",
+            "points": [
+              {
+                "label": "外交に関わる人",
+                "text": "本物の連絡かどうかを確かめる手順が、これまで以上に求められそう。",
+                "level": "中",
+                "when": "すぐ"
+              },
+              {
+                "label": "一般の人",
+                "text": "有名人を名乗る連絡が来ても、すぐに信じない意識が大切になる。",
+                "level": "小",
+                "when": "すぐ"
+              }
+            ],
+            "watch": "偽の連絡の手口と、政府がどんな対策を打つかが注目点。"
+          },
+          "score": {
+            "total": 33,
+            "parts": {
+              "people": 15,
+              "money": 0,
+              "certainty": 10,
+              "outlook": 5,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "首脳",
+              "meaning": "国のトップ。大統領や首相など、国を代表する立場の人。"
+            },
+            {
+              "word": "なりすまし",
+              "meaning": "他人のふりをして連絡したり行動したりすること。詐欺や情報を盗む手口に使われる。"
+            }
+          ]
+        },
+        {
+          "title": "米国、中国車を15年締め出す法律が成立",
+          "summary": [
+            "トランプ氏が、中国車を米国市場から締め出す法律に署名した。",
+            "安全保障と雇用への心配を理由にした、数十年で最大級の措置だ。",
+            "中国は「断固反対」と表明し、対抗措置を示唆した。"
+          ],
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+          "region": "海外",
+          "publishedAt": "2026-12-31T07:20:23.000Z",
+          "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/99bf/live/746fb2e0-04d1-11f2-955a-b9e0d271b841.jpg",
+          "insight": {
+            "angle": "日本への影響",
+            "what": "米国で、中国の車の輸入や販売を少なくとも15年間禁じる法律が成立した。中国は強く反発し、対抗措置をとる構えを見せている。",
+            "why": "中国の電気自動車は安くて性能もよいとされ、世界で販売を伸ばしている。米国は、自国の自動車産業の雇用を守りたいことに加え、車が集める位置情報などのデータが中国に渡る安全保障上の心配も理由に挙げている。関税だけでは中国メーカーの米国進出を防ぎきれないとして、より強い法律で締め出す形をとった。",
+            "points": [
+              {
+                "label": "日本の自動車メーカー",
+                "text": "米国市場で中国車と競わずにすむ一方、米中の対立が強まれば部品調達などに影響が出る可能性がある。",
+                "level": "中",
+                "when": "数カ月後"
+              },
+              {
+                "label": "日本の外交",
+                "text": "米中の対立が深まると、日本はどちらとの関係をどう保つか難しい判断を迫られそう。",
+                "level": "中",
+                "when": "数カ月後"
+              },
+              {
+                "label": "輸出企業",
+                "text": "中国の対抗措置が広がれば、日本企業も巻き込まれる可能性がある。",
+                "level": "小",
+                "when": "数カ月後"
+              }
+            ],
+            "watch": "中国がどんな対抗措置を打ち出すかが注目点。"
+          },
+          "score": {
+            "total": 85,
+            "parts": {
+              "japan": 35,
+              "global": 20,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "安全保障",
+              "meaning": "国を外からの攻撃や脅威から守ること。車のデータが外国に渡る心配なども含む。"
+            },
+            {
+              "word": "対抗措置",
+              "meaning": "相手の国の行動に対して、やり返す形でとる措置。関税や輸入の制限など。"
+            }
+          ]
+        },
+        {
+          "title": "イラン「準備は万全」、米国は大規模攻撃を検討か",
+          "summary": [
+            "トランプ米大統領が大規模な攻撃の再開を検討していると報じられた。",
+            "イランは「準備は万全だ」と警告し、緊張が高まっている。",
+            "この報道で、原油価格は6％を超えて上がった。"
+          ],
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
+          "region": "海外",
+          "publishedAt": "2026-12-31T12:33:17.000Z",
+          "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/b11e/live/8c8a9b50-053b-11f2-b462-6bbda1ac84cb.jpg",
+          "insight": {
+            "angle": "日本への影響",
+            "what": "トランプ米大統領が、イランへの大規模な戦闘作戦の再開を会議で話し合ったと報じられた。イランは「準備は万全だ」と応じている。",
+            "why": "米国とイランは以前から核開発などをめぐって対立し、戦闘が起きたこともある。米国が攻撃を再開すれば、イランが反撃し、中東全体に戦闘が広がるおそれがある。中東は世界の原油の重要な産地のため、報道だけで原油価格が大きく動いた。",
+            "points": [
+              {
+                "label": "ガソリン・電気代",
+                "text": "原油価格の上昇が続けば、日本のガソリンや電気代が上がる可能性がある。",
+                "level": "大",
+                "when": "数カ月後"
+              },
+              {
+                "label": "中東の日本人",
+                "text": "戦闘が広がれば、現地の日本人の安全や退避が課題になりそう。",
+                "level": "中",
+                "when": "すぐ"
+              },
+              {
+                "label": "円相場",
+                "text": "世界の不安が高まると、為替が大きく動く可能性がある。",
+                "level": "中",
+                "when": "すぐ"
+              }
+            ],
+            "watch": "米国が実際に攻撃に踏み切るかと、イランの反応が注目点。"
+          },
+          "score": {
+            "total": 77,
+            "parts": {
+              "japan": 35,
+              "global": 20,
+              "timing": 10,
+              "certainty": 2,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "戦闘作戦",
+              "meaning": "軍隊が実際に攻撃などを行う作戦。「再開」は一度止めていたものを再び始めること。"
+            },
+            {
+              "word": "原油価格",
+              "meaning": "石油のもとになる原油の値段。ガソリンや電気代、物の値段に広く影響する。"
+            }
+          ]
+        },
+        {
+          "title": "米ロ首脳、ウクライナ和平交渉の再開へ調整",
+          "summary": [
+            "米国とロシアの首脳が、ウクライナの和平交渉の再開に向けて調整している。",
+            "ウクライナでの戦争を終わらせるための話し合いだ。",
+            "日程や中身などの詳しいことは、見出しからは分からない。"
+          ],
+          "source": "Yahoo!ニュース 国際",
+          "url": "https://news.yahoo.co.jp/pickup/6608266?source=rss",
+          "region": "海外",
+          "publishedAt": "2026-12-31T00:21:27.000Z",
+          "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/12/31/cb1ceadc6ac00a609f6fde9f5af226ebd8821279a28b0f4cfd3afb9f6d9fd7cb.jpg",
+          "insight": {
+            "angle": "日本への影響",
+            "what": "米国とロシアのトップが、ウクライナでの戦争を終わらせるための話し合いを再び始めようと調整している。",
+            "why": "ロシアのウクライナ侵攻は長く続き、停戦に向けた話し合いは止まったり進んだりしてきた。年末年始には一時的な停戦も行われており、それをきっかけに交渉を立て直す動きとみられる。ただ、ウクライナや欧州の考えがどこまで反映されるかは分からない。",
+            "points": [
+              {
+                "label": "エネルギー価格",
+                "text": "和平が進めば、ロシア産の資源をめぐる不安が和らぎ、エネルギー価格が落ち着く可能性がある。",
+                "level": "小",
+                "when": "数カ月後"
+              },
+              {
+                "label": "日本の外交",
+                "text": "ロシアへの制裁をどうするか、日本も判断を迫られる可能性がある。",
+                "level": "小",
+                "when": "数カ月後"
+              }
+            ],
+            "watch": "米ロ首脳の会談の日程が決まるかが注目点。"
+          },
+          "score": {
+            "total": 53,
+            "parts": {
+              "japan": 20,
+              "global": 20,
+              "timing": 5,
+              "certainty": 5,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "和平交渉",
+              "meaning": "戦争をしている国どうしが、戦いをやめる条件などを話し合うこと。"
+            },
+            {
+              "word": "首脳",
+              "meaning": "国のトップ。大統領や首相など、国を代表する立場の人。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "name": "テクノロジー",
+      "items": [
+        {
+          "title": "細断した文書をAIが復元、対策は",
+          "summary": [
+            "シュレッダーで細かく切った文書を、AIが復元できるという。",
+            "切った紙を捨てるだけでは安全と言えなくなる可能性がある。",
+            "どんな対策が必要かが話題になっている。"
+          ],
+          "source": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/pickup/6608272?source=rss",
+          "region": "国内",
+          "publishedAt": "2026-12-31T01:21:22.000Z",
+          "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2026/12/31/fd44b5f2d726194bf34c3569585e5efa4c88944a9f12f305c4889c35dc7f8627.jpg",
+          "score": {
+            "total": 43,
+            "parts": {
+              "people": 30,
+              "money": 0,
+              "certainty": 5,
+              "outlook": 5,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "シュレッダー",
+              "meaning": "紙を細かく切って読めなくする機械。個人情報などを捨てるときに使う。"
+            },
+            {
+              "word": "AI",
+              "meaning": "人工知能。大量のデータから学び、人のように判断したり作業したりする仕組み。"
+            }
+          ]
+        },
+        {
+          "title": "ヨドバシ「夢のお年玉箱」、元日から店頭で",
+          "summary": [
+            "ヨドバシカメラが恒例の「夢のお年玉箱」を1月1日から店頭で売る。",
+            "パソコンやモバイル機器、スイッチ2などのゲーム機が入る。",
+            "カメラや家電などの箱もある。"
+          ],
+          "source": "AKIBA PC Hotline!",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1LTUR5Mmc2MEppcGsybVNidE8yY2hQa0NMeXpFb3V4UDdPT1RKX2pCYTdpRWVLbU1zMWE3ajJadXg0OXFhSW5MOVJ6RFByLV9LOWVlQXVVMk1qaTVEUU02Z091S2FYUDUxY19uU2h4dldudw?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-31T01:40:00.000Z",
+          "score": {
+            "total": 28,
+            "parts": {
+              "people": 15,
+              "money": 0,
+              "certainty": 10,
+              "outlook": 0,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "お年玉箱",
+              "meaning": "中身の一部が分からない状態で売られる福袋のような商品。ヨドバシカメラの正月の名物。"
+            },
+            {
+              "word": "スイッチ2",
+              "meaning": "任天堂の家庭用ゲーム機「ニンテンドースイッチ」の後継機。"
+            }
+          ]
+        },
+        {
+          "title": "ロボットが作る399円ラーメン、コンビニで行列",
+          "summary": [
+            "コンビニで、ロボットが作る399円のラーメンに行列ができている。",
+            "品切れになるほどの人気だという。",
+            "仕掛けたのは、大ヒットしたスイーツを手がけた人物だ。"
+          ],
+          "source": "Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5sWDFJNEJ6N3ZwSy1IZGVOZVlGcGgwc2otb09iNVhxdFFmVDUzcUdrdjZJUEVtampYbC1KdlRCWXRHSXlRcExXQloySVVpRHhWclZSS3hUUjVvTU91ajV5eHUxM0pjR3JuN2JLazJNbTdlNG1wS3VTQ1ZmYUp4dzQ?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-31T00:40:00.000Z",
+          "score": {
+            "total": 18,
+            "parts": {
+              "people": 5,
+              "money": 0,
+              "certainty": 10,
+              "outlook": 0,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "ロボット",
+              "meaning": "人に代わって決まった作業を自動でこなす機械。調理を自動化する店も増えている。"
+            }
+          ]
+        },
+        {
+          "title": "2026年の最悪のハッキング・情報漏えい",
+          "summary": [
+            "2026年に起きた被害の大きいサイバー攻撃や情報漏えいを振り返った。",
+            "DOGEの大規模なデータ漏えいや、重要インフラへの侵入が挙がった。",
+            "米国の政府機関へのハッキングも含まれている。"
+          ],
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/30/the-worst-hacks-breaches-and-cyberattacks-of-2026/",
+          "region": "海外",
+          "publishedAt": "2026-12-30T17:05:00.000Z",
+          "image": "https://techcrunch.com/wp-content/uploads/2026/12/woolworths-cyberattack-2310433944.jpg?resize=1200,712",
+          "score": {
+            "total": 63,
+            "parts": {
+              "japan": 20,
+              "global": 20,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "DOGE",
+              "meaning": "米国の「政府効率化省」の略称。政府の支出削減を進めるために作られた組織。"
+            },
+            {
+              "word": "重要インフラ",
+              "meaning": "電気・水道・通信・交通など、社会を動かすのに欠かせない設備やサービス。"
+            },
+            {
+              "word": "情報漏えい",
+              "meaning": "個人情報や機密が、外部に流出してしまうこと。"
+            }
+          ]
+        },
+        {
+          "title": "ChatGPTとGoogle検索、学習効果が高いのは",
+          "summary": [
+            "米国の大学の研究者が、ChatGPTのようなAIと検索の学習効果を比べた。",
+            "8日間の実験で、どちらで調べると身につくかを検証した。",
+            "生成AIが調べ物や学びに与える影響を探る研究だ。"
+          ],
+          "source": "ITmedia",
+          "url": "https://www.itmedia.co.jp/news/article/2612/31/2000004461/",
+          "region": "海外",
+          "publishedAt": "2026-12-31T03:00:00.000Z",
+          "image": "https://www.itmedia.co.jp/news/article/ogp/2612/31/2000004461/830627/2048",
+          "score": {
+            "total": 30,
+            "parts": {
+              "japan": 5,
+              "global": 10,
+              "timing": 2,
+              "certainty": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "ChatGPT",
+              "meaning": "米オープンAIの対話型AI。質問すると文章で答えてくれる。"
+            },
+            {
+              "word": "生成AI",
+              "meaning": "文章や画像などを新しく作り出すAI。ChatGPTなどが代表例。"
+            }
+          ]
+        },
+        {
+          "title": "2026年に誕生したユニコーン、約190社",
+          "summary": [
+            "2026年には、新たに約190社のユニコーンが生まれた。",
+            "AIをめぐって投資家の熱気が高まったためだ。",
+            "毎月のように多くの新興企業がユニコーンになった。"
+          ],
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/31/nearly-190-new-unicorns-were-minted-in-2026-here-they-are/",
+          "region": "海外",
+          "publishedAt": "2026-12-31T16:00:00.000Z",
+          "image": "https://techcrunch.com/wp-content/uploads/2025/01/GettyImages-1158546750-e1738235238998.jpg?resize=1200,801",
+          "score": {
+            "total": 30,
+            "parts": {
+              "japan": 5,
+              "global": 10,
+              "timing": 2,
+              "certainty": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "ユニコーン",
+              "meaning": "企業価値が10億ドル以上で、まだ株式を上場していない新興企業のこと。"
+            },
+            {
+              "word": "新興企業",
+              "meaning": "新しく立ち上がり、急成長を目指す若い企業。スタートアップとも呼ぶ。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "name": "AI",
+      "items": [
+        {
+          "title": "最高検、非公表の捜査情報をAIで検索しないよう通知",
+          "summary": [
+            "最高検察庁が、公表していない捜査情報をAIで検索しないよう通知した。",
+            "AIを通じて情報が外部に漏れるのを防ぐためだ。",
+            "山陽新聞が独自に報じた。"
+          ],
+          "source": "山陽新聞",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5URkpsTE4wRlE5di02TVZnNVQ2S0RwWGIySHZHQUo0ZEhHdFJUd3d6bGNMaV9xUU0zZVNuVjRvUUlTdkdlMmFKYk5JdmJ4X2FqTE9ZVWQ3WUhVa2dFR21uQ3F3QQ?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-31T19:50:46.000Z",
+          "score": {
+            "total": 33,
+            "parts": {
+              "people": 15,
+              "money": 0,
+              "certainty": 10,
+              "outlook": 5,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "最高検察庁",
+              "meaning": "全国の検察庁のトップの機関。検察官は事件を調べて裁判にかけるかを決める。"
+            },
+            {
+              "word": "捜査情報",
+              "meaning": "警察や検察が事件を調べる中で集めた情報。容疑者や証拠などが含まれる。"
+            }
+          ]
+        },
+        {
+          "title": "生成AIに払える額、約8割が「0円」",
+          "summary": [
+            "生成AIに毎月いくら払えるかを、ドコモが調べた。",
+            "約8割の人が「0円」と答えた。",
+            "有料のAIサービスが広がるかを考える材料になる。"
+          ],
+          "source": "Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1EZm1XVXlSWDMzRUktVllxeG12OS1tUF9UVl9LWHhpQThDeDQwRE5lVTlXY2t1dndtdnJXckRBNXlfbV90aU8xTXN5V1hyaVprQXE4bjRROU9MTTdsZXdQTUR3dXVndHBYRkMwWWhlanhHRkJrdzJnYjgtOWd1dlU?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-31T06:00:00.000Z",
+          "score": {
+            "total": 28,
+            "parts": {
+              "people": 15,
+              "money": 0,
+              "certainty": 10,
+              "outlook": 0,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "生成AI",
+              "meaning": "文章や画像などを新しく作り出すAI。ChatGPTなどが代表例。"
+            },
+            {
+              "word": "ドコモ",
+              "meaning": "NTTドコモ。日本最大の携帯電話会社。"
+            }
+          ]
+        },
+        {
+          "title": "小説の新人賞に応募殺到、前年比33％増",
+          "summary": [
+            "ある小説の新人賞への応募が、前年より33％増えた。",
+            "生成AIで文章を作りやすくなった時代の動きだ。",
+            "「人間が書いた」ことが価値になるのかが問われている。"
+          ],
+          "source": "Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxONnlhbnlDTDBhbkNfVzVseDRuaUVBMzQ4Ukk5RXFoWERWOHFVS2lGMDFBS2o0by1PRTlaNXBUdk1IRFNJUUNxYWxNdElsZklsZ3NuX2I5RzI3VkJmZFlqMERJN0txYURaanBkdmRFc1RKZHJYZWJvU3BMNDAwSFh4c2hpcjNQVlhwZ2c2NjRn?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-31T08:40:19.000Z",
+          "score": {
+            "total": 23,
+            "parts": {
+              "people": 5,
+              "money": 0,
+              "certainty": 10,
+              "outlook": 5,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "新人賞",
+              "meaning": "まだデビューしていない書き手の作品を募集し、すぐれたものを選ぶ賞。"
+            },
+            {
+              "word": "生成AI",
+              "meaning": "文章や画像などを新しく作り出すAI。ChatGPTなどが代表例。"
+            }
+          ]
+        },
+        {
+          "title": "グーグルのGeminiのコード流出、FBIが捜査",
+          "summary": [
+            "グーグルへのサイバー攻撃で、Geminiの2モデルのコードが盗まれた。",
+            "このハッキングについて、FBIが捜査していると報じられた。",
+            "英フィナンシャル・タイムズが関係者の話として伝えた。"
+          ],
+          "source": "The Verge",
+          "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+          "region": "海外",
+          "publishedAt": "2026-12-30T14:28:47.000Z",
+          "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STK255_Google_Gemini_B_474198.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+          "score": {
+            "total": 65,
+            "parts": {
+              "japan": 20,
+              "global": 20,
+              "timing": 10,
+              "certainty": 5,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "Gemini",
+              "meaning": "グーグルが開発したAI。質問への回答や文章作成などができる。"
+            },
+            {
+              "word": "FBI",
+              "meaning": "米連邦捜査局。米国全体にまたがる犯罪やサイバー攻撃などを捜査する機関。"
+            },
+            {
+              "word": "サイバー攻撃",
+              "meaning": "インターネットを通じてコンピューターに侵入し、情報を盗んだり壊したりすること。"
+            }
+          ]
+        },
+        {
+          "title": "グーグル、Pixelの「カメラコーチ」を廃止",
+          "summary": [
+            "グーグルが、Pixel 10で始めたAI機能「カメラコーチ」をやめる。",
+            "よりよい写真を撮れるよう手助けする機能だった。",
+            "発売時に宣伝したAI機能の取りやめが、また一つ増えた。"
+          ],
+          "source": "The Verge",
+          "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+          "region": "海外",
+          "publishedAt": "2026-12-30T11:00:48.000Z",
+          "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/257917_Google_Pixel_10_review_AJohnson_0005.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+          "score": {
+            "total": 38,
+            "parts": {
+              "japan": 5,
+              "global": 10,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "Pixel",
+              "meaning": "グーグルが自社で作っているスマートフォン。日本でも売られている。"
+            },
+            {
+              "word": "カメラコーチ",
+              "meaning": "カメラの構図や設定をAIが助言し、上手な写真を撮れるよう導く機能。"
+            }
+          ]
+        },
+        {
+          "title": "AIが専門家も驚く「奇妙な数学」を生み出す",
+          "summary": [
+            "AIが、自分なりのアイデアを生み出し始めているという。",
+            "その中には、専門家も奇妙に感じる新しい数学がある。",
+            "AIが新しい発想を生む力を持ち始めたのかが注目されている。"
+          ],
+          "source": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+          "region": "海外",
+          "publishedAt": "2026-12-31T19:27:58.000Z",
+          "image": "https://techcrunch.com/wp-content/uploads/2021/10/GettyImages-1194975129.jpg?resize=1200,900",
+          "score": {
+            "total": 35,
+            "parts": {
+              "japan": 5,
+              "global": 20,
+              "timing": 2,
+              "certainty": 5,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "AI",
+              "meaning": "人工知能。大量のデータから学び、人のように判断したり作業したりする仕組み。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "markets",
+      "name": "株価・マーケット",
+      "items": [
+        {
+          "title": "日経平均先物、シカゴで525円安の6万160円",
+          "summary": [
+            "シカゴの市場で、日経平均先物が525円安の6万160円になった。",
+            "31日の取引の動きをまとめたものだ。",
+            "年明けの日本株の動きを占う目安になる。"
+          ],
+          "source": "日本経済新聞",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9OdElNOGFpZGRHd3lYYjZObGtqLU43cFd6enVRbFJKTnc0T2NoelhrcGxuMnBtLUtQb0hMa1kxZFRkUGExOHZCVWlQdFBSdEtCLUhTWnViM0t1VmtuMWFOVS0tQURwd1pNSWt6cA?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-31T21:49:24.000Z",
+          "score": {
+            "total": 48,
+            "parts": {
+              "people": 15,
+              "money": 15,
+              "certainty": 10,
+              "outlook": 5,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "日経平均先物",
+              "meaning": "将来の日経平均の値段で売り買いする取引。日本の市場が休みの間の動きの目安になる。"
+            },
+            {
+              "word": "シカゴ",
+              "meaning": "米国の都市。日経平均の先物も取引される大きな市場がある。"
+            }
+          ]
+        },
+        {
+          "title": "経営者の65％、日経平均の最高値更新を予想",
+          "summary": [
+            "経営者の65％が、日経平均が最高値を更新すると予想した。",
+            "AIへの投資や賃上げが追い風になると期待している。",
+            "日本経済新聞が経営者を対象に調べた。"
+          ],
+          "source": "日本経済新聞",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9qTVdGYnJ5ODVKaDNrejV1SDZwYWdia294LUh2dXdpcmJ3LVowelhyNEdTSGJtaGpnWU5vSlN6aXVweHFhTVNFd0lzb2hUOHpjT19VMzJUeDB6cjhoamRWemx1ZlFqQWhuNFJoSg?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-31T17:00:00.000Z",
+          "score": {
+            "total": 40,
+            "parts": {
+              "people": 15,
+              "money": 15,
+              "certainty": 2,
+              "outlook": 5,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "最高値",
+              "meaning": "これまでで一番高い値段。最高値を更新するとは、それを上回ること。"
+            },
+            {
+              "word": "賃上げ",
+              "meaning": "働く人の給料を上げること。消費が増え、景気を良くすると期待される。"
+            }
+          ]
+        },
+        {
+          "title": "米国株、イラン攻撃の観測で下落",
+          "summary": [
+            "米国株が下落した。",
+            "イランへの攻撃の可能性が出て、原油と国債の利回りが上がった。",
+            "米国株は4日続けて下がり、2026年を終えた。"
+          ],
+          "source": "WSJ",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQRXFzWmVwRVotTUdaVDM0S1lveWVjZ1VWT1JsMmI3RWJxNDNnck85OG5ETWFjSHhFWGJOWTdvazd3eUQ5cVQyTG1mTEZHM3JqU0FlWnBGbEZmVnoxN1Utd1g1Q2hoQ1FPamNycndfb1ppV1p1RDhHeVpXeTBtb2o2eDNIOFhfYWRGUjV3S0JES1ZmNjlzZFprbi11RmtSNUZDVHBlaHZ4SlA4TFRkRENmVURFY3Nfb2JaQnNjOXBqczdYWXFNR1A1Q1Nlbw?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-31T20:09:00.000Z",
+          "score": {
+            "total": 80,
+            "parts": {
+              "japan": 35,
+              "global": 20,
+              "timing": 10,
+              "certainty": 5,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "利回り",
+              "meaning": "国債などを持っていると1年あたりにもらえる利息の割合。金利の目安になる。"
+            },
+            {
+              "word": "原油",
+              "meaning": "地下からとれる、精製する前の石油。値段はガソリンや電気代に影響する。"
+            }
+          ]
+        },
+        {
+          "title": "FRB、1月に再び利上げの可能性",
+          "summary": [
+            "FRBは1月に再び利上げする可能性があるという。",
+            "その後は株式市場に一息つかせる展開になるとの見方だ。",
+            "米国の金利の動きは株価に大きく影響する。"
+          ],
+          "source": "Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPWV9yQVJfeDlKVFdKdU8weXZwcTA4S1hkMmR5a0ZyazBBLXhmUU5ocmtpR1UxRGlYd0tXRkhYVlZyd05iNmoybjNjTE50SDJ4MW85LXNqRks0SkU2Y25sT0RGdnoyMTVFXzIzZ2lCRldEc1pDWnlwcVMwbnNjRlJMREdyTzdmdm9DVDk2VGoyX29vYmxyTXpQS3I0SzQ0Sk93aDVwVkN2bERkV1NScER6Sm9ONUdqQmFfdk1fWV96S3VBY19jdmgzUzdST0t0QQ?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-31T15:38:12.000Z",
+          "score": {
+            "total": 65,
+            "parts": {
+              "japan": 35,
+              "global": 20,
+              "timing": 5,
+              "certainty": 2,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "FRB",
+              "meaning": "米連邦準備制度理事会。米国の中央銀行の役割を持ち、金利を決める。"
+            },
+            {
+              "word": "利上げ",
+              "meaning": "中央銀行が金利を引き上げること。物価の上昇を抑える効果がある。"
+            }
+          ]
+        },
+        {
+          "title": "Gemini流出でサイバー株が急伸",
+          "summary": [
+            "米国株は下げて2026年を終えた。",
+            "グーグルのGeminiへのハッキングを受け、サイバーセキュリティ株は急伸した。",
+            "原油価格も大きく上がった。"
+          ],
+          "source": "Investor's Business Daily",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPVkJ5Mmg1ODg5QVphTzF4aEoxczZBWTVzYkgwOWhMeXp4TnZIakkxREJjRVdsZGNEUkxiUUNybHRmWkpDa2RxbEVzLXZvajBBQm9BWnhQSjFfS19YVlEyLTNRNEdjbUw3anh1UVNvYUFFWS01eWZJeVJDM2xsakVya09PRkVqM05wbTlCTnl6T3hpLTdCTk05d3owd2ctX0RlOE9QbA?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-31T16:21:00.000Z",
+          "score": {
+            "total": 38,
+            "parts": {
+              "japan": 5,
+              "global": 10,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "サイバーセキュリティ",
+              "meaning": "コンピューターやネットワークを攻撃から守る技術や仕事。"
+            },
+            {
+              "word": "ハッキング",
+              "meaning": "他人のコンピューターに不正に入り込み、情報を盗んだり操作したりすること。"
+            }
+          ]
+        }
+      ],
+      "comment": "米国株は原油高と金利上昇で3指数とも約1%下げ4日続落。日経平均は年末終値6万1060円、ドル円は162円台後半。"
+    },
+    {
+      "id": "crime",
+      "name": "犯罪・事件",
+      "items": [
+        {
+          "title": "「私的訓練」の陸自OB、隊員ら50人をグループ化",
+          "summary": [
+            "「私的訓練」で逮捕された陸上自衛隊のOBが、隊員ら50人をグループ化していた。",
+            "7年前から活動していたという。",
+            "「駐屯地で訓練した」という証言も出ている。"
+          ],
+          "source": "読売新聞",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1IYlF0bTM1SWNMNnotclkyV3FCWUNpaHBYUVZZbXFoRGtna0pUZDk1NzZvbzJTZXdNelI5Sm9YLTIwTmpWeWlISWNQU2hjQ3huYWlRYy1hTWo4QklWOVEyMk8wMFRZcmhLRktIbC1zYkNOQQ?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-31T20:00:00.000Z",
+          "score": {
+            "total": 45,
+            "parts": {
+              "people": 15,
+              "money": 0,
+              "certainty": 10,
+              "outlook": 10,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "陸上自衛隊",
+              "meaning": "陸で日本を守る役割の自衛隊。略して陸自と呼ばれる。"
+            },
+            {
+              "word": "駐屯地",
+              "meaning": "陸上自衛隊の部隊が置かれ、隊員が生活や訓練をする施設。"
+            }
+          ]
+        },
+        {
+          "title": "ATM休止に便乗した詐欺に注意、福銀と警察",
+          "summary": [
+            "福岡銀行と警察が「ATM休止に便乗した詐欺」への注意を呼びかけた。",
+            "新しいシステムへの移行作業で、年末年始はサービスが休止する。",
+            "休止を口実にお金をだまし取る手口が心配されている。"
+          ],
+          "source": "TBS NEWS DIG",
+          "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPS0dwb2NBZXVrR1RzQ0VHTkdYS1hzQ0VMQk5Td2xIbzBiaDVhTzRYdzVsM1R5VGtINjI4al85dXM5UlhVMXpYOWRYeUUtaDFKUFYzUDBJYW9ZWG1WRXNZdkdHYWhtajFITFgzSXlHcEVhcC1OY3BkLS15VFdVaVYwenY0TTc2LVZMa2p6cXNYX3NtOERyTWZYdC1fYmhUdUFWT0gzcTBodkk2NEladGNsWWpNdG1iQTVFSDhHZ3AzeF8wR0hXSVVCdzRQQnIwNnFrT2FyRmw2aHhwVHA1Y3RQMGwweURTcDBlOFVPZ3h2MkNUWm01S0E?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-31T16:16:52.000Z",
+          "score": {
+            "total": 43,
+            "parts": {
+              "people": 15,
+              "money": 15,
+              "certainty": 10,
+              "outlook": 0,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "ATM",
+              "meaning": "銀行のお金の出し入れや振り込みができる機械。現金自動預け払い機。"
+            },
+            {
+              "word": "便乗",
+              "meaning": "ある出来事をうまく利用して、自分の得になることをすること。"
+            }
+          ]
+        },
+        {
+          "title": "2歳の娘を殺害した疑いで母親を逮捕、静岡",
+          "summary": [
+            "静岡県菊川市で、2歳の娘を殺害した疑いで母親が逮捕された。",
+            "親族が「子どもの様子がおかしい」と110番して分かった。",
+            "警察は母親を緊急逮捕した。"
+          ],
+          "source": "読売新聞",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE53N0pFT3ZCeE9BeFZVUFlmQlFxZ2pIcTBVTFBmZXlxb1pJSVl2Z3V4U09LSWJmQXMzZ0V3NkN5c2RBTGVHVGFxUUJ4UEFaa1ZGWHJNdWxvd2pEYlJNbzVCSDJ0c2xJNzNaLXVuSDEtdW4wdw?oc=5",
+          "region": "国内",
+          "publishedAt": "2026-12-31T11:16:00.000Z",
+          "score": {
+            "total": 30,
+            "parts": {
+              "people": 5,
+              "money": 0,
+              "certainty": 10,
+              "outlook": 5,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "緊急逮捕",
+              "meaning": "重い罪の疑いが強く急ぐ必要があるとき、逮捕状を後で取る形で行う逮捕。"
+            }
+          ]
+        },
+        {
+          "title": "米国で「破壊的な装置」の疑い、男を逮捕",
+          "summary": [
+            "米国のブレッキンリッジ郡で男が逮捕された。",
+            "「破壊的な装置の疑いがあるもの」が見つかった。",
+            "詳しい経緯は見出しからは分からない。"
+          ],
+          "source": "WHAS11",
+          "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPRTVXZE1qVDN4bjU1TXJ1NWx6aWpFSXJ0cGhvNGxsQzM1dTdURC1ENFY4NGI3UXBOdUwtNXlxdHgxeVo3X1FrR2x0b1dmbkowcGoteHdTa2JwUDhsb3UxUTYtQ09nc2w3S19QRFZJc0ZhQ3pwTzFwN3hYV18yWEVYbWtldmtPZ1NjVHdfYk1mLWppelhuc0UxS19IdnhNS3RodkRCSTltc3l5Mm9kTGZPTllrYWZmazZuclFhWkk4R1p4Q2UxX0FFYTQzZ19Cc1lDX01wa245TmJiWS1hVFlhWjZIUG1zMTdBWEUzYzdGcEdDUQ?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-31T18:54:00.000Z",
+          "score": {
+            "total": 31,
+            "parts": {
+              "japan": 5,
+              "global": 3,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "破壊的な装置",
+              "meaning": "爆発物など、人や物に大きな被害を与えるおそれのある装置を指す言葉。"
+            }
+          ]
+        },
+        {
+          "title": "米サンタモニカなどのパイプ襲撃、44歳男を逮捕",
+          "summary": [
+            "米国のサンタモニカとウェストハリウッドで襲撃が起きた。",
+            "パイプを使った襲撃の疑いで、44歳の男が逮捕された。",
+            "被害の詳しい状況は見出しからは分からない。"
+          ],
+          "source": "Los Angeles Daily News",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQQzcyNDJtWDFmVlN5bnE4ZTNuZjUtUFFuNXFvWU91R3lsOW8yWmdjVk04TzIzUU82NGI5UVFVRUc2X1U0SXF1dFY3akFJamtfOTRCQ0toaUZzMldQTHBfZTZ5bUJzdkdfanJaRGx6MHlyVW1wcXEya3lLN0ExaEFLcFJCWEc2alRyenhoOHNvS1VrbDJMVnlvSHVaSjVydGJTa1E?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-31T21:23:52.000Z",
+          "score": {
+            "total": 31,
+            "parts": {
+              "japan": 5,
+              "global": 3,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "ウェストハリウッド",
+              "meaning": "米ロサンゼルス近くの市。サンタモニカと同じく観光客も多い地域。"
+            }
+          ]
+        },
+        {
+          "title": "米タンパで3人けがの銃撃、14歳を逮捕",
+          "summary": [
+            "米国のタンパで銃撃があり、3人がけがをした。",
+            "この事件で14歳の少年が逮捕された。",
+            "詳しい経緯は見出しからは分からない。"
+          ],
+          "source": "wtsp.com",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPM2NfZjVFMmltRjlIb2F1TnVSWm9LNDY0RDZnNVpFZWlSX29zR3Q3WHpoSlBRdzdhSnFacW9SeGR2SG9lWDV0TG50TnZldUhEdkhMWnZJTlotWXBaZEdGN0xMa1lTaVh2cmV2YXBGcHpxMk5mWWszcDlpWWpIU19oWE5HZkRwMy0zeTdIeHNwRTdQaWlmT1FEY2xMdmpSSWZWbXZoZjBrTFhQemR3YnBxSEs3SVJYMkF1Mm9QcWxxeTlYUTQ?oc=5",
+          "region": "海外",
+          "publishedAt": "2026-12-31T21:02:00.000Z",
+          "score": {
+            "total": 31,
+            "parts": {
+              "japan": 5,
+              "global": 3,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "銃撃",
+              "meaning": "銃で人をねらって撃つこと。米国では銃を持つ人が多く、事件が後を絶たない。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
