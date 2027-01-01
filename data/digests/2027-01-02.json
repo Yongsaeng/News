@@ -1,0 +1,1572 @@
+{
+  "date": "2027-01-02",
+  "generatedAt": "2027-01-01T22:03:21Z",
+  "headline": [
+    "トランプ氏がカナダ車の関税を35％に。台湾総統は「台湾は台湾」と強調。",
+    "食料品の消費税減税に効果の疑問。年明けは4086品目が値上げ、大雪で交通にも影響。",
+    "AnthropicやPlaudでデータの扱いに問題。米国株は年末に4カ月連続の下落。"
+  ],
+  "markets": [
+    {
+      "symbol": "^N225",
+      "name": "日経平均",
+      "price": 61060.46,
+      "change": 304.6514062499991,
+      "changePercent": 0.5014358516517857
+    },
+    {
+      "symbol": "^GSPC",
+      "name": "S&P 500",
+      "price": 7265.61,
+      "change": -65.82994140625033,
+      "changePercent": -0.8979128511229872
+    },
+    {
+      "symbol": "^IXIC",
+      "name": "NASDAQ",
+      "price": 24493.168,
+      "change": -236.65231249999852,
+      "changePercent": -0.95695120105818
+    },
+    {
+      "symbol": "^DJI",
+      "name": "NYダウ",
+      "price": 49520.78,
+      "change": -441.73171875000116,
+      "changePercent": -0.884126325026665
+    },
+    {
+      "symbol": "JPY=X",
+      "name": "ドル円",
+      "price": 162.55,
+      "change": 0.12299804687501137,
+      "changePercent": 0.07572512291429692
+    }
+  ],
+  "categories": [
+    {
+      "id": "economy",
+      "name": "経済",
+      "items": [
+        {
+          "title": "食料品の消費税減税、「2年後に戻す」で家計に不安",
+          "summary": [
+            "食料品の消費税減税に「コスパが悪い」との見方が出ている。",
+            "年明けには4086品目の値上げが予定されている。",
+            "高市総理は「本気で戻す」姿勢で、2年後は税率が7％上がる形に。"
+          ],
+          "source": "Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5NRm9NZnk2RXlyQ0VvdnBYZ25HdXFEYjFZN3NaMGp3T3BSd1VsRk5IVjU4cjU0QTJzLU1adVJaeUNCVjBhRGVmRFUwSWk4bWtmQ25vQjdleTJyV1hQLWlGZ3dERlpHdUVfQ09BeHVTUElkdUxzbVVTTHloOHlRTU0?oc=5",
+          "region": "国内",
+          "publishedAt": "2027-01-01T21:04:32.000Z",
+          "insight": {
+            "angle": "影響を受ける人",
+            "what": "食料品にかかる消費税を下げる政策について、効果に疑問の声が出ている。年明けには4086品目の値上げがあり、減税は2年後に元に戻す予定で、そのとき税率は7％上がる形になる。",
+            "why": "報道では食料品の税率は1％に下げたとされる。減税は物の値段を一時的に下げるが、同時に値上げが続けば効果は見えにくい。期限付きの減税は、終わるときに一気に負担が増える。10兆円規模の減税・給付に財源がないとの指摘もあり、国の借金が増える心配もある。",
+            "points": [
+              {
+                "label": "家計全体",
+                "text": "年明けの値上げで、減税の効果が打ち消される品目もありそう。",
+                "level": "大",
+                "when": "すぐ"
+              },
+              {
+                "label": "食費の割合が高い世帯",
+                "text": "2年後に税率が戻ると、食費の負担が一度に重くなる可能性がある。",
+                "level": "大",
+                "when": "数年後"
+              },
+              {
+                "label": "スーパー・食品メーカー",
+                "text": "減税が終わる前の駆け込み買いと、その後の買い控えが起きやすい。",
+                "level": "中",
+                "when": "数年後"
+              }
+            ],
+            "watch": "値上げの広がりと、減税を終える時期の議論が注目点。"
+          },
+          "score": {
+            "total": 100,
+            "parts": {
+              "people": 40,
+              "money": 30,
+              "certainty": 10,
+              "outlook": 10,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "消費税減税",
+              "meaning": "買い物のときに払う消費税の税率を下げること。同じ物を買っても支払う額が少なくなる。"
+            },
+            {
+              "word": "値上げ",
+              "meaning": "商品やサービスの値段が上がること。原材料費や人件費が上がると起きやすい。"
+            },
+            {
+              "word": "財源",
+              "meaning": "政策を行うためのお金の出どころ。税収や国の借金（国債）などがある。"
+            }
+          ]
+        },
+        {
+          "title": "日本海側中心に大雪、新幹線や飛行機に遅れの恐れ",
+          "summary": [
+            "日本海側を中心に大雪の予報が出ている。",
+            "JR東日本は2日、東北や上越などの新幹線で遅れや運休の可能性を示した。",
+            "宮城県内のJR在来線も2〜3日の運転見通しが出ている。"
+          ],
+          "source": "日テレNEWS NNN",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQMWphXzhEdkZXR25JQ1FIZDF5VmY3bFdxVjc0NDM5OTJWWmNibDBSaU9YTDE1NGo4Wk56TUJ1SlNFN2RqNHFmM0xCczJLRG11U3lwV3h0cFhXYmduZE9DUTBvWmk2aEs2SEtnTjFRbnJqeXN0V0kzUlBOb1RQTkxrWkVCUVpHdUE?oc=5",
+          "region": "国内",
+          "publishedAt": "2027-01-01T02:59:00.000Z",
+          "insight": {
+            "angle": "影響を受ける人",
+            "what": "日本海側を中心に大雪が予想され、JR東日本は2日、東北・上越などの新幹線で遅れや運休の可能性を示した。東京では強い風も観測された。",
+            "why": "冬型の気圧配置が強まると、日本海の水分を含んだ冷たい風が山にぶつかり、日本海側に大雪を降らせる。正月三が日は帰省先から戻るUターンの移動が集中する時期で、列車や飛行機が止まると影響を受ける人が多くなる。雪で線路のポイントが動かなくなるなどの理由で、運転を見合わせることもある。",
+            "points": [
+              {
+                "label": "帰省中の人",
+                "text": "2〜3日の移動は遅れや運休に備え、予定の変更も考える必要がありそう。",
+                "level": "大",
+                "when": "すぐ"
+              },
+              {
+                "label": "物流・小売",
+                "text": "雪で配送が遅れ、店に商品が届きにくくなる地域が出るかもしれない。",
+                "level": "中",
+                "when": "すぐ"
+              },
+              {
+                "label": "雪の多い地域の住民",
+                "text": "雪かきや停電、車の立ち往生などへの備えが必要になる。",
+                "level": "中",
+                "when": "すぐ"
+              }
+            ],
+            "watch": "JRや航空会社の運行情報と、雪のピークの時間帯が注目点。"
+          },
+          "score": {
+            "total": 60,
+            "parts": {
+              "people": 30,
+              "money": 15,
+              "certainty": 5,
+              "outlook": 0,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "運休",
+              "meaning": "電車やバスなどが予定していた運行を取りやめること。"
+            },
+            {
+              "word": "在来線",
+              "meaning": "新幹線以外の、昔からあるJRの鉄道路線のこと。"
+            },
+            {
+              "word": "Uターン",
+              "meaning": "帰省先や旅行先から自宅のある地域へ戻ること。年末年始やお盆の後に混み合う。"
+            }
+          ]
+        },
+        {
+          "title": "元日の年賀状、初めて3億通を下回る",
+          "summary": [
+            "ことし元日に配達される年賀状は2億8843万通だった。",
+            "前年から約20％減り、初めて3億通を下回った。",
+            "各地で配達の出発式が開かれ、販売期間も延長された。"
+          ],
+          "source": "Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9rSzhmdEdKNFZvUUNROXl6TFhpdkNHUlI3T244ZDM3dF9ONGxTa3lzam55dnM3Qy1wQ1RneERkbDMzUEc0bjFBUk5NbHNWUTR4VTlDZ1FranBlMDNBZXNud3oxTmEtT1RwdjRwczZlMFRVdEZPU1BqT0gwOW5ZS2M?oc=5",
+          "region": "国内",
+          "publishedAt": "2027-01-01T14:54:23.000Z",
+          "insight": {
+            "angle": "影響を受ける人",
+            "what": "元日に配達される年賀状は2億8843万通で、前年から約20％減り、初めて3億通を下回った。各地で配達の出発式が開かれ、年賀はがきの販売期間も延長された。",
+            "why": "新年のあいさつは、SNSやメッセージアプリで済ませる人が増えている。はがきの値段が上がったことも、出す枚数を減らすきっかけになったとみられる。年賀状は郵便事業にとって大きな収入源のため、減り続けると郵便のサービスや料金のあり方にも影響しうる。",
+            "points": [
+              {
+                "label": "郵便局・日本郵便",
+                "text": "大きな収入源が細り、配達体制や料金の見直しにつながる可能性がある。",
+                "level": "中",
+                "when": "数年後"
+              },
+              {
+                "label": "印刷会社・文具店",
+                "text": "年賀状の印刷やはがき関連の売り上げがさらに減りそう。",
+                "level": "中",
+                "when": "数カ月後"
+              },
+              {
+                "label": "高齢者",
+                "text": "年賀状でのやりとりが減り、交流の機会が少なくなる人もいそう。",
+                "level": "小",
+                "when": "数年後"
+              }
+            ],
+            "watch": "販売期間延長後の売れ行きと、郵便料金の議論が注目点。"
+          },
+          "score": {
+            "total": 55,
+            "parts": {
+              "people": 30,
+              "money": 0,
+              "certainty": 10,
+              "outlook": 5,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "年賀状",
+              "meaning": "新年のあいさつを書いて送るはがき。郵便局が元日にまとめて配達する。"
+            },
+            {
+              "word": "出発式",
+              "meaning": "配達などを始めるときに行う式典。関係者が集まり、無事を願って送り出す。"
+            },
+            {
+              "word": "販売期間",
+              "meaning": "商品を売る期間。年賀はがきは売れ行きを見て延長されることがある。"
+            }
+          ]
+        },
+        {
+          "title": "トランプ氏、カナダ車の関税を35％に引き上げ",
+          "summary": [
+            "トランプ米大統領が、カナダ産の自動車にかける関税を35％に上げると表明した。",
+            "貿易戦争がさらに激しくなった形だ。",
+            "専門家は、中国に次ぐ規模の北米の自動車産業が混乱すると指摘する。"
+          ],
+          "source": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+          "region": "海外",
+          "publishedAt": "2027-01-01T04:10:27.000Z",
+          "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/f9a0/live/ce48cbe0-0570-11f2-ae76-e99a99eb498d.jpg",
+          "insight": {
+            "angle": "日本への影響",
+            "what": "トランプ米大統領が、カナダで作られた自動車にかける関税を35％に引き上げると表明した。専門家は、北米の自動車産業が混乱するおそれがあると指摘している。",
+            "why": "米国・カナダ・メキシコの自動車産業は、部品や完成車が国境を何度も行き来する形でつながっている。カナダからの車に高い関税がかかると、米国で売る車の値段が上がり、メーカーは生産場所の見直しを迫られる。日本の自動車メーカーも北米で車を作っているため、ひとごとではない。",
+            "points": [
+              {
+                "label": "日本の自動車メーカー",
+                "text": "カナダで作って米国で売る車の利益が減り、生産計画の見直しを迫られる可能性がある。",
+                "level": "大",
+                "when": "数カ月後"
+              },
+              {
+                "label": "日本の株価",
+                "text": "自動車株が売られ、日経平均の重しになる可能性がある。",
+                "level": "中",
+                "when": "すぐ"
+              },
+              {
+                "label": "円相場",
+                "text": "貿易摩擦で世界経済への不安が強まると、円相場が大きく動くことがある。",
+                "level": "小",
+                "when": "数カ月後"
+              }
+            ],
+            "watch": "関税の発動時期と、カナダの対抗措置が注目点。"
+          },
+          "score": {
+            "total": 85,
+            "parts": {
+              "japan": 35,
+              "global": 20,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "関税",
+              "meaning": "外国から輸入する品物にかける税金。かけると輸入品が高くなり、国内の産業を守る狙いがある。"
+            },
+            {
+              "word": "貿易戦争",
+              "meaning": "国どうしが関税をかけ合い、互いの輸入を減らそうと争うこと。"
+            },
+            {
+              "word": "北米",
+              "meaning": "米国・カナダ・メキシコなどがある北アメリカの地域。"
+            }
+          ]
+        },
+        {
+          "title": "台湾総統「台湾は台湾、中国は中国」と強調",
+          "summary": [
+            "台湾の総統が「台湾と中国を混同してはならない」と強調した。",
+            "トランプ氏が「台湾は中国の一部」と発言し、懸念が広がっていた。",
+            "トランプ氏は半導体の輸出規制を強める法案に署名しなかったという。"
+          ],
+          "source": "NHKニュース",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1zcHFUUFVRQy1ldWZBTV9VMHFkcVdSWXJKT3g4SUdLT2RRZ2xwUjExNGthdEpaeVp5V2JsNVlJT3QyQXZrMnNnYXdNY1Z1NDN2RDQ1bi1rNW8tQTM1Z0NN?oc=5",
+          "region": "海外",
+          "publishedAt": "2027-01-01T06:18:49.000Z",
+          "insight": {
+            "angle": "日本への影響",
+            "what": "台湾の総統が「台湾は台湾、中国は中国、混同してはならない」と強調し、対米関係は「盤石」だと述べた。トランプ氏が「台湾は中国の一部」と発言し、台湾で懸念が広がる中での発言だ。",
+            "why": "報道では、トランプ氏は半導体の輸出規制を強める法案に署名せず、中国との関係を優先したとされる。専門家はこの発言を中国への歩み寄りの狙いとみる。米国の台湾への姿勢が揺らぐと、台湾海峡の緊張や、世界の半導体の供給に不安が出やすくなる。",
+            "points": [
+              {
+                "label": "安全保障",
+                "text": "台湾海峡の緊張が高まると、近くにある日本の防衛にも影響が出る。",
+                "level": "大",
+                "when": "数年後"
+              },
+              {
+                "label": "半導体・電子部品",
+                "text": "台湾は半導体の大生産地で、供給不安は日本の家電や車の生産に響きうる。",
+                "level": "中",
+                "when": "数カ月後"
+              },
+              {
+                "label": "日本の外交",
+                "text": "米国・中国・台湾との関係のバランスの取り方が難しくなりそう。",
+                "level": "中",
+                "when": "数カ月後"
+              }
+            ],
+            "watch": "米国の半導体規制の行方と、中国側の反応が注目点。"
+          },
+          "score": {
+            "total": 80,
+            "parts": {
+              "japan": 35,
+              "global": 20,
+              "timing": 5,
+              "certainty": 10,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "総統",
+              "meaning": "台湾のトップの呼び名。選挙で選ばれる。"
+            },
+            {
+              "word": "半導体",
+              "meaning": "電気を通したり止めたりする部品。スマホや車、AIなど多くの製品に欠かせない。"
+            },
+            {
+              "word": "輸出規制",
+              "meaning": "特定の品物を外国へ売ることを制限すること。技術が相手国に渡るのを防ぐ目的がある。"
+            }
+          ]
+        },
+        {
+          "title": "米ニューヨーク州のAI安全法が施行",
+          "summary": [
+            "米ニューヨーク州で、AIの安全を守るための法律が1月1日に施行された。",
+            "開発企業は重大なトラブルを72時間以内に報告する必要がある。",
+            "OpenAIやAnthropic、グーグル、メタなどが対象になる。"
+          ],
+          "source": "Reuters",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOTU5UOW9acFZRLXJWbGl4NGtGWU1haThZUWsyZUJvTnZiUmZQcXA3cjZqcFhycjVqWFpVaE1RbzdLMkpVbXQ3bEt5WXZ6M1dTaXVLS0tXM3MxY3U1Qi01NlkyMzNjTzVHcEk1bEk5YmNsX3F0d0VxUG90ZGRyeEFwTG9ESkxMQkp6N0JsLUZVN0h2aFZsTldfS05hME1icVMyQloxcDJsWVktT3l0RkdLaGFEbGJKZWtyUlhtTkdEZ29mMW40?oc=5",
+          "region": "海外",
+          "publishedAt": "2027-01-01T11:43:52.000Z",
+          "insight": {
+            "angle": "日本への影響",
+            "what": "米ニューヨーク州のAI安全法が1月1日に施行された。OpenAIやAnthropic、グーグル、メタなどのAI開発企業は、重大なトラブルを72時間以内に報告しなければならない。",
+            "why": "AIが急速に広がる一方で、誤作動や悪用への心配が高まっている。米国では国全体のルールづくりが進みにくく、州が独自に規制を作る動きが続いている。大手AI企業の多くは米国にあるため、州の規制でも世界中の利用者に影響しうる。",
+            "points": [
+              {
+                "label": "日本のAI利用企業",
+                "text": "米国製AIの安全対策が強まり、サービスの仕様や提供の仕方が変わる可能性がある。",
+                "level": "小",
+                "when": "数カ月後"
+              },
+              {
+                "label": "日本の政策",
+                "text": "日本のAIのルールづくりで、米国の州法が参考にされる可能性がある。",
+                "level": "中",
+                "when": "数年後"
+              }
+            ],
+            "watch": "最初の報告例や、ほかの州が後に続くかが注目点。"
+          },
+          "score": {
+            "total": 60,
+            "parts": {
+              "japan": 20,
+              "global": 10,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "施行",
+              "meaning": "成立した法律が、実際に効力を持ち始めること。"
+            },
+            {
+              "word": "OpenAI",
+              "meaning": "ChatGPTを開発した米国のAI企業。"
+            },
+            {
+              "word": "規制",
+              "meaning": "ルールを決めて、企業や人の行動を制限すること。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "politics",
+      "name": "政治",
+      "items": [
+        {
+          "title": "公立高の教員、5年で6000人増やす方針",
+          "summary": [
+            "公立高校の教員を5年間で6000人増やす方針が示された。",
+            "Yahoo!ニュースのトピックスが伝えた。",
+            "詳しい内容は見出しからは分からない。"
+          ],
+          "source": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/pickup/6608486?source=rss",
+          "region": "国内",
+          "publishedAt": "2027-01-01T12:07:27.000Z",
+          "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2027/1/1/391dd94a1901dfa3971093c3aca1868b6e39d65068eb50c47b6ef6a1a24659f3.jpg",
+          "insight": {
+            "angle": "影響を受ける人",
+            "what": "公立高校の教員を5年間で6000人増やす方針が示された。見出しの情報のみで、増やす理由や費用の詳しい内容は記事からは分からない。",
+            "why": "学校の先生は授業のほか、部活動や書類作成などで長時間働いていることが問題になってきた。先生になりたい人も減り、人手不足が続いている。人を増やせば一人あたりの負担が減り、生徒一人ひとりを見る時間も増えると期待される。ただ、人件費の財源や、なり手を確保できるかが課題になりそうだ。",
+            "points": [
+              {
+                "label": "高校生と保護者",
+                "text": "先生の数が増えれば、授業や進路相談が手厚くなる可能性がある。",
+                "level": "中",
+                "when": "数年後"
+              },
+              {
+                "label": "高校の先生",
+                "text": "一人あたりの仕事が減り、働き方改革が進むことが期待される。",
+                "level": "中",
+                "when": "数年後"
+              },
+              {
+                "label": "教員を目指す学生",
+                "text": "採用の枠が広がり、先生になりやすくなるかもしれない。",
+                "level": "小",
+                "when": "数カ月後"
+              }
+            ],
+            "watch": "増員の具体的な配置先と、予算の裏付けが注目点。"
+          },
+          "score": {
+            "total": 63,
+            "parts": {
+              "people": 30,
+              "money": 15,
+              "certainty": 5,
+              "outlook": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "公立高校",
+              "meaning": "都道府県や市が運営する高校。私立高校に比べて学費が安い。"
+            },
+            {
+              "word": "教員",
+              "meaning": "学校で授業や生徒の指導をする先生。"
+            },
+            {
+              "word": "働き方改革",
+              "meaning": "長時間労働を減らし、働きやすくするための取り組み。"
+            }
+          ]
+        },
+        {
+          "title": "災害用伝言ダイヤル「171」、三が日は体験可能",
+          "summary": [
+            "災害用伝言ダイヤル「171」が、正月三が日は体験できる期間になっている。",
+            "実際に電話をかけて使い方を試せる。",
+            "Yahoo!ニュースのトピックスが伝えた。"
+          ],
+          "source": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/pickup/6608470?source=rss",
+          "region": "国内",
+          "publishedAt": "2027-01-01T09:39:18.000Z",
+          "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2027/1/1/fc64710e77a61aedef21bde7e8f58f6b13473ec06062904fb2870b16357035b5.jpg",
+          "insight": {
+            "angle": "影響を受ける人",
+            "what": "災害用伝言ダイヤル「171」は、正月三が日に体験できる。見出しの情報のみで、体験の手順などは記事からは分からない。",
+            "why": "大きな災害のときは電話が集中してつながりにくくなる。171は、声のメッセージを録音し、家族が後から聞くことで安否確認ができる仕組みだ。いざという時に使い方が分からないと役に立たないため、家族が集まる正月などに試す機会が設けられている。能登半島地震から3年となる時期でもある。",
+            "points": [
+              {
+                "label": "離れて暮らす家族",
+                "text": "集まっている正月に試すと、災害時の連絡方法を共有しやすい。",
+                "level": "中",
+                "when": "すぐ"
+              },
+              {
+                "label": "高齢者",
+                "text": "使い方を一度体験しておけば、いざという時に慌てずに済む。",
+                "level": "中",
+                "when": "すぐ"
+              }
+            ],
+            "watch": "次の体験日や、家族で連絡方法を決めておくことが大切。"
+          },
+          "score": {
+            "total": 53,
+            "parts": {
+              "people": 40,
+              "money": 0,
+              "certainty": 10,
+              "outlook": 0,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "災害用伝言ダイヤル",
+              "meaning": "災害時に家族などの安否を声で伝え合うためのNTTのサービス。171にかけて使う。"
+            },
+            {
+              "word": "安否確認",
+              "meaning": "災害などのとき、家族や知人が無事かどうかを確かめること。"
+            },
+            {
+              "word": "能登半島地震",
+              "meaning": "2024年1月1日に石川県能登地方で起きた大地震。大きな被害が出た。"
+            }
+          ]
+        },
+        {
+          "title": "天皇陛下、新年に「希望を持って歩める年に」",
+          "summary": [
+            "天皇陛下が新年にあたっての感想を公表した。",
+            "「希望を持って歩める年に」との思いを示した。",
+            "Yahoo!ニュースのトピックスが伝えた。"
+          ],
+          "source": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/pickup/6608397?source=rss",
+          "region": "国内",
+          "publishedAt": "2026-12-31T22:18:27.000Z",
+          "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2027/1/1/47e631b1520942d033be786d995e3a317994915e9d67f2bb0d62a3ce72e5f2d9.jpg",
+          "insight": {
+            "angle": "影響を受ける人",
+            "what": "天皇陛下が新年にあたって、この年が「希望を持って歩める年に」なるようにとの思いを示した。見出しの情報のみで、ほかの内容は記事からは分からない。",
+            "why": "天皇は憲法で日本国と国民のまとまりの象徴とされ、政治には関わらない。毎年新年には国民への思いを公表しており、災害の被災地や苦しい立場の人へ心を寄せる言葉が注目されることが多い。首相の年頭所感とあわせ、新しい年の社会の空気を映すものとして受け止められる。",
+            "points": [
+              {
+                "label": "被災地の住民",
+                "text": "能登などの被災地へ心を寄せる言葉が、励みになる人もいそう。",
+                "level": "小",
+                "when": "すぐ"
+              },
+              {
+                "label": "国民全体",
+                "text": "新年の節目に、社会の課題を考えるきっかけになる。",
+                "level": "小",
+                "when": "すぐ"
+              }
+            ],
+            "watch": "2日の新年一般参賀での言葉も注目点。"
+          },
+          "score": {
+            "total": 53,
+            "parts": {
+              "people": 40,
+              "money": 0,
+              "certainty": 10,
+              "outlook": 0,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "天皇陛下",
+              "meaning": "日本国と日本国民のまとまりの象徴とされる天皇のこと。政治には関わらない。"
+            },
+            {
+              "word": "感想",
+              "meaning": "天皇が新年などにあたって公表する気持ちや考え。"
+            },
+            {
+              "word": "象徴",
+              "meaning": "形のないものを、わかりやすく表すもの。憲法で天皇は日本国の象徴とされている。"
+            }
+          ]
+        },
+        {
+          "title": "英国、イランの大使館から職員を一時退避",
+          "summary": [
+            "英外務省は、イランにある大使館の職員を一時的に退避させたと発表した。",
+            "トランプ氏がイランへの攻撃再開を検討しているとの報道があった。",
+            "トランプ氏は「差し迫った計画はない」と述べている。"
+          ],
+          "source": "BBC World",
+          "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
+          "region": "海外",
+          "publishedAt": "2027-01-01T20:52:08.000Z",
+          "image": "https://ichef.bbci.co.uk/ace/standard/976/cpsprodpb/07c4/live/37e377f0-0619-11f2-9cac-438565e350c9.jpg",
+          "insight": {
+            "angle": "日本への影響",
+            "what": "英国外務省が、イランにある大使館の職員を一時的に退避させた。トランプ氏がイランへの攻撃再開を検討しているとの報道を受けた動きで、トランプ氏は「差し迫った計画はない」と述べている。",
+            "why": "大使館の職員を引き揚げるのは、その国で危険が高まると判断したときだ。米国とイランの対立は続いており、攻撃が再開されれば中東の情勢は一気に不安定になる。中東は石油の大産地で、緊張が高まるだけでも原油の値段が上がりやすい。",
+            "points": [
+              {
+                "label": "ガソリン・電気代",
+                "text": "原油が上がれば、ガソリン代や電気代の値上がりにつながりうる。",
+                "level": "中",
+                "when": "数カ月後"
+              },
+              {
+                "label": "日本の株価",
+                "text": "中東の緊張で投資家がリスクを避け、株が売られる可能性がある。",
+                "level": "中",
+                "when": "すぐ"
+              },
+              {
+                "label": "在留邦人",
+                "text": "イランにいる日本人の安全確保や退避の判断が必要になるかもしれない。",
+                "level": "小",
+                "when": "すぐ"
+              }
+            ],
+            "watch": "米国の実際の動きと、他の国も職員を退避させるかが注目点。"
+          },
+          "score": {
+            "total": 85,
+            "parts": {
+              "japan": 35,
+              "global": 20,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "大使館",
+              "meaning": "外国に置かれ、自分の国を代表して外交や自国民の保護を行う役所。"
+            },
+            {
+              "word": "外務省",
+              "meaning": "外国との関係や外交を担当する役所。"
+            },
+            {
+              "word": "中東",
+              "meaning": "イランやサウジアラビアなど、アジアの西側の地域。石油の大産地。"
+            }
+          ]
+        },
+        {
+          "title": "習近平氏、新年演説で台湾側に呼びかけ",
+          "summary": [
+            "中国の習近平国家主席が新年の演説を行った。",
+            "その中で台湾側に呼びかけをした。",
+            "Yahoo!ニュースのトピックスが伝えた。"
+          ],
+          "source": "Yahoo!ニュース 国際",
+          "url": "https://news.yahoo.co.jp/pickup/6608420?source=rss",
+          "region": "海外",
+          "publishedAt": "2027-01-01T01:31:16.000Z",
+          "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2027/1/1/38c02350bdc79b5e822b251caa7ac706dcd523af448650f7f041c8eceabb4417.jpg",
+          "insight": {
+            "angle": "日本への影響",
+            "what": "中国の習近平国家主席が新年の演説で台湾側に呼びかけた。見出しの情報のみで、呼びかけの具体的な内容は記事からは分からない。",
+            "why": "中国は台湾を自国の一部とみなし、統一を目標に掲げている。一方、台湾の総統は「台湾は台湾」と強調している。米国の台湾への姿勢が揺れていると受け止められる中、中国のトップの言葉は、今後の圧力の強さを占う材料として注目される。",
+            "points": [
+              {
+                "label": "安全保障",
+                "text": "台湾海峡の緊張は、日本の南西地域の防衛に直接関わる。",
+                "level": "大",
+                "when": "数年後"
+              },
+              {
+                "label": "輸出企業",
+                "text": "中台関係が悪化すると、両地域と取引する日本企業の事業に影響しうる。",
+                "level": "中",
+                "when": "数カ月後"
+              }
+            ],
+            "watch": "台湾側の反応と、中国軍の台湾周辺での動きが注目点。"
+          },
+          "score": {
+            "total": 73,
+            "parts": {
+              "japan": 35,
+              "global": 20,
+              "timing": 5,
+              "certainty": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "国家主席",
+              "meaning": "中国の国のトップの肩書き。習近平氏が務めている。"
+            },
+            {
+              "word": "統一",
+              "meaning": "中国が台湾を自国の一部としてまとめること。中国政府が目標に掲げている。"
+            },
+            {
+              "word": "台湾海峡",
+              "meaning": "中国大陸と台湾の間の海。日本の船も多く通る重要な航路。"
+            }
+          ]
+        },
+        {
+          "title": "中国恒大の中核子会社が破産と報道",
+          "summary": [
+            "中国の不動産大手、中国恒大集団の中核子会社が破産したと報じられた。",
+            "Yahoo!ニュースのトピックスが伝えた。",
+            "詳しい内容は見出しからは分からない。"
+          ],
+          "source": "Yahoo!ニュース 国際",
+          "url": "https://news.yahoo.co.jp/pickup/6608472?source=rss",
+          "region": "海外",
+          "publishedAt": "2027-01-01T09:37:34.000Z",
+          "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2027/1/1/f5064ad7df81b7fb07d1d5468a9a9fc92725a5939383a1d136caf0a01788512a.jpg",
+          "insight": {
+            "angle": "日本への影響",
+            "what": "中国の不動産大手、中国恒大集団の中核となる子会社が破産したと報じられた。見出しの情報のみで、破産の規模などは記事からは分からない。",
+            "why": "中国では長年、借金をして住宅を建て続ける不動産会社が成長してきた。しかし政府が借金を抑える方針に転じてから資金が回らなくなり、恒大はその代表例として経営が行き詰まった。不動産は中国経済の大きな柱のため、不振が続くと景気全体の足を引っ張る。",
+            "points": [
+              {
+                "label": "輸出企業",
+                "text": "中国の景気が弱まると、日本から中国への輸出が減る可能性がある。",
+                "level": "中",
+                "when": "数カ月後"
+              },
+              {
+                "label": "日本の株価",
+                "text": "中国の不動産不安が再燃すると、中国関連株が売られることがある。",
+                "level": "小",
+                "when": "すぐ"
+              }
+            ],
+            "watch": "ほかの中国不動産会社への波及が注目点。"
+          },
+          "score": {
+            "total": 55,
+            "parts": {
+              "japan": 20,
+              "global": 20,
+              "timing": 10,
+              "certainty": 2,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "中国恒大集団",
+              "meaning": "中国の大手不動産会社。巨額の借金を抱えて経営が行き詰まった。"
+            },
+            {
+              "word": "子会社",
+              "meaning": "別の会社に経営を握られている会社。親会社が株の多くを持つ。"
+            },
+            {
+              "word": "破産",
+              "meaning": "借金を返せなくなった会社が、財産を整理して債権者に分けること。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tech",
+      "name": "テクノロジー",
+      "items": [
+        {
+          "title": "Amazon「スマイルSale」、3日から",
+          "summary": [
+            "Amazonのセール「スマイルSale」が1月3日に始まる。",
+            "予告品にはiPhone 17 Pro Maxなどが入っている。",
+            "POCO X8 Pro Maxなどのスマホも対象になる。"
+          ],
+          "source": "Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8zQTNvUUlxRHlCcGhybGk3b3g0UFE3ZnBjLW83UG00bnNYTjQtekk2enkzTm9NYkhtUGRiY0hXY2pfdmFreFduTUc1T1hIRXM0NHMtc2JVMjE0Mk1sSTA1eE5MbjduX2lKZlk5S0Q1cnZvRDBlVlRvRFZzLUlqYkk?oc=5",
+          "region": "国内",
+          "publishedAt": "2027-01-01T01:30:00.000Z",
+          "score": {
+            "total": 58,
+            "parts": {
+              "people": 30,
+              "money": 15,
+              "certainty": 10,
+              "outlook": 0,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "予告品",
+              "meaning": "セールが始まる前に、値下げ対象だと知らされた商品。"
+            },
+            {
+              "word": "iPhone 17 Pro Max",
+              "meaning": "アップルのスマホ「iPhone」の大画面の上位モデル。"
+            }
+          ]
+        },
+        {
+          "title": "2026年の情報漏えい、前年の23倍に",
+          "summary": [
+            "2026年に漏えいした情報の件数が、前年の23倍になったとの集計が出た。",
+            "Yahoo!ニュースのトピックスが伝えた。",
+            "詳しい集計方法は見出しからは分からない。"
+          ],
+          "source": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/pickup/6608451?source=rss",
+          "region": "国内",
+          "publishedAt": "2027-01-01T06:18:37.000Z",
+          "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2027/1/1/18b91e06fa32a5cfbd4d431b9d93744a72d5ae23632b8e07e22bbc1d0882e7a5.jpg",
+          "score": {
+            "total": 43,
+            "parts": {
+              "people": 30,
+              "money": 0,
+              "certainty": 5,
+              "outlook": 5,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "漏えい",
+              "meaning": "秘密にしておくべき情報が外に漏れること。"
+            },
+            {
+              "word": "集計",
+              "meaning": "データを集めて合計や割合を計算すること。"
+            }
+          ]
+        },
+        {
+          "title": "孫正義氏、ロボットで中国勢の先行を認める",
+          "summary": [
+            "ソフトバンクグループの孫正義氏が、ロボットで中国勢が先行していると認めた。",
+            "世界のロボット市場は中国と欧米に二分されるとの見方がある。",
+            "Yahoo!ニュースが伝えた。"
+          ],
+          "source": "Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE16UGZuR0dqbUpZU2dGM25nRVg4QjlMUkhiaHJNZy1mUjlKdGNMTDc4dXE0bjZXaG1IRW5qNmRQdENWSmM5YjFMWTlSc2V5Zms2RHFRUGppZ0pMZjlpa3V2TjlZVGs4OEszSnp2azFEWjZMUFhrc0NtRlhBSGNNZ3c?oc=5",
+          "region": "国内",
+          "publishedAt": "2027-01-01T03:30:21.000Z",
+          "score": {
+            "total": 25,
+            "parts": {
+              "people": 15,
+              "money": 0,
+              "certainty": 2,
+              "outlook": 5,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "ソフトバンクグループ",
+              "meaning": "孫正義氏が率いる日本の大手投資会社。AIやロボットなど世界の企業に投資している。"
+            },
+            {
+              "word": "孫正義",
+              "meaning": "ソフトバンクグループの創業者。AIへの大型投資で知られる。"
+            }
+          ]
+        },
+        {
+          "title": "テスラ、人型ロボットの量産モデルを公開",
+          "summary": [
+            "米テスラが人型ロボットの量産モデルを公開した。",
+            "Yahoo!ニュースのトピックスが伝えた。",
+            "詳しい性能や価格は見出しからは分からない。"
+          ],
+          "source": "Yahoo!ニュース",
+          "url": "https://news.yahoo.co.jp/pickup/6608490?source=rss",
+          "region": "海外",
+          "publishedAt": "2027-01-01T12:41:35.000Z",
+          "image": "https://news-pctr.c.yimg.jp/t/news-topics/images/tpc/2027/1/1/e2e80b76360f36b0bc98138583bcbc42f034adbe6fc2d3abbb09ca74eb5b1574.jpg",
+          "score": {
+            "total": 58,
+            "parts": {
+              "japan": 20,
+              "global": 20,
+              "timing": 5,
+              "certainty": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "人型ロボット",
+              "meaning": "人間のような体の形をしたロボット。工場や家庭での作業が期待されている。"
+            },
+            {
+              "word": "量産",
+              "meaning": "同じ製品をたくさん作ること。値段を下げやすくなる。"
+            }
+          ]
+        },
+        {
+          "title": "グーグル、Pixel 11を最大350ドル値上げ",
+          "summary": [
+            "グーグルがスマホ「Pixel 11」シリーズを値上げした。",
+            "512GBモデルは1019ドルから1099ドルになった。",
+            "上位のPixel 11 Proの値上げ幅が最も大きい。"
+          ],
+          "source": "The Verge",
+          "url": "https://www.theverge.com/tech/1063999/google-pixel-11-price-hike",
+          "region": "海外",
+          "publishedAt": "2027-01-01T18:03:32.000Z",
+          "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/08/Google-Pixel-11-Pro-review-photos-5.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+          "score": {
+            "total": 53,
+            "parts": {
+              "japan": 20,
+              "global": 10,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "Pixel",
+              "meaning": "グーグルが作っているスマホのブランド。"
+            },
+            {
+              "word": "512GB",
+              "meaning": "スマホに保存できるデータの量。数字が大きいほど写真などをたくさん保存できる。"
+            }
+          ]
+        },
+        {
+          "title": "米国で2027年に始まる新しいテック法",
+          "summary": [
+            "米国の多くの州で、1月1日から新しいネットのルールが始まった。",
+            "子ども向けのおすすめ表示の禁止や、AI偽動画の表示義務などがある。",
+            "最先端AIの開発企業に透明性を求める法律も含まれる。"
+          ],
+          "source": "The Verge",
+          "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+          "region": "海外",
+          "publishedAt": "2027-01-01T13:00:00.000Z",
+          "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK470_AI_LAW_CVIRGINIA_D.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+          "score": {
+            "total": 53,
+            "parts": {
+              "japan": 20,
+              "global": 10,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "おすすめ表示",
+              "meaning": "SNSが利用者の好みを分析し、見たくなりそうな投稿を並べる仕組み。"
+            },
+            {
+              "word": "AI偽動画",
+              "meaning": "AIで作った、本物そっくりのうその動画や画像。ディープフェイクとも呼ぶ。"
+            },
+            {
+              "word": "透明性",
+              "meaning": "外から中身や仕組みが見えること。企業が情報を公開することで高まる。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "name": "AI",
+      "items": [
+        {
+          "title": "日本の生成AI有料利用、7.7％に上昇",
+          "summary": [
+            "日本で生成AIの有料版を使う人の割合が7.7％に上がった。",
+            "「国際最下位の15.5％」という数字は2025年9月時点のものだという。",
+            "shiritomoが伝えた。"
+          ],
+          "source": "shiritomo",
+          "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1xTUs1bGVPUG9DLWkxN1BFMUpPZFRqTGJBbTJ3UUVyR0ZDRDFHV1NadnM1bVBZYmJzaDI0V1ZPUjhUZw?oc=5",
+          "region": "国内",
+          "publishedAt": "2027-01-01T14:19:57.000Z",
+          "score": {
+            "total": 63,
+            "parts": {
+              "people": 30,
+              "money": 15,
+              "certainty": 10,
+              "outlook": 5,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "生成AI",
+              "meaning": "文章や画像などを自動で作り出すAI。ChatGPTなどがある。"
+            },
+            {
+              "word": "有料版",
+              "meaning": "お金を払って使う版。無料版より機能や使える回数が多い。"
+            }
+          ]
+        },
+        {
+          "title": "2027年を「AI実装元年」にできるか",
+          "summary": [
+            "2026年は生成AIやAIエージェントが急速に広まった。",
+            "一方で、仕事で使う上での課題も次々に出てきた。",
+            "2027年に企業が何を目指すべきかをITmediaが解説する。"
+          ],
+          "source": "ITmedia AI+",
+          "url": "https://atmarkit.itmedia.co.jp/ait/articles/2701/02/news005.html",
+          "region": "国内",
+          "publishedAt": "2027-01-01T20:00:00.000Z",
+          "image": "https://image.itmedia.co.jp/ait/articles/2701/02/cover_news005.jpg",
+          "score": {
+            "total": 40,
+            "parts": {
+              "people": 15,
+              "money": 15,
+              "certainty": 2,
+              "outlook": 5,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "AIエージェント",
+              "meaning": "人の代わりに、調べ物や手続きなど複数の作業を自動でこなすAI。"
+            },
+            {
+              "word": "生成AI",
+              "meaning": "文章や画像などを自動で作り出すAI。ChatGPTなどがある。"
+            }
+          ]
+        },
+        {
+          "title": "ヒロアカ原画展、公式画像を無断でAI加工し謝罪",
+          "summary": [
+            "『ヒロアカ』の原画展が、公式画像を無断で生成AIで加工していた。",
+            "監修を受けた後にさらに加工し、再監修を受けずに投稿したという。",
+            "運営側は「決してあってはならない行為」と謝罪した。"
+          ],
+          "source": "山陽新聞",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBjc2U1WjkzOXZrTVlWajRKUkNMekpVazdpT1pjYnhFbkdwTl9KOUFIQ3dtcERhUWJfdEhHVDljYU4ycDNWUnE5WDdzeEFXMWlVSWtmeWV6NnFnTlBOSVV2ZDcwaU5RQ2VEY25DTjc4OA?oc=5",
+          "region": "国内",
+          "publishedAt": "2027-01-01T00:43:34.000Z",
+          "score": {
+            "total": 33,
+            "parts": {
+              "people": 15,
+              "money": 0,
+              "certainty": 10,
+              "outlook": 5,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "原画展",
+              "meaning": "アニメや漫画の元の絵を展示するイベント。"
+            },
+            {
+              "word": "監修",
+              "meaning": "内容が正しいかを、作品の権利を持つ側などが確認すること。"
+            },
+            {
+              "word": "生成AI",
+              "meaning": "文章や画像などを自動で作り出すAI。ChatGPTなどがある。"
+            }
+          ]
+        },
+        {
+          "title": "Anthropic、チャット情報などを外部に誤って送信",
+          "summary": [
+            "Anthropicが、Claudeのチャットのタイトルと位置情報を外部に送っていたと明らかにした。",
+            "送り先は不正防止サービスのSiftで、2年以上続いていた。",
+            "同社は「送るべきではなかった」と認めた。"
+          ],
+          "source": "The Verge",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+          "region": "海外",
+          "publishedAt": "2027-01-01T16:56:47.000Z",
+          "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/STK269_ANTHROPIC_2_A.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+          "score": {
+            "total": 60,
+            "parts": {
+              "japan": 20,
+              "global": 10,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "Anthropic",
+              "meaning": "米国のAI企業。対話AI「Claude」を開発している。"
+            },
+            {
+              "word": "位置情報",
+              "meaning": "スマホなどがどこにあるかを示す情報。"
+            },
+            {
+              "word": "不正防止",
+              "meaning": "なりすましや不正な利用を見つけて防ぐこと。"
+            }
+          ]
+        },
+        {
+          "title": "AI録音機のPlaud、録音データが不正アクセスされた恐れ",
+          "summary": [
+            "AIボイスレコーダーのPlaudが、データ流出を発表した。",
+            "ハッカーが録音や文字起こし、AI要約にアクセスした恐れがある。",
+            "Plaudは人気の高いAI録音機のブランドの一つだ。"
+          ],
+          "source": "The Verge",
+          "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+          "region": "海外",
+          "publishedAt": "2027-01-01T21:08:31.000Z",
+          "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/plaud-note-pro.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+          "score": {
+            "total": 53,
+            "parts": {
+              "japan": 20,
+              "global": 10,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "ボイスレコーダー",
+              "meaning": "音声を録音する機械。会議や取材の記録に使われる。"
+            },
+            {
+              "word": "文字起こし",
+              "meaning": "録音した話し言葉を文章に書き起こすこと。"
+            },
+            {
+              "word": "ハッカー",
+              "meaning": "コンピューターに不正に入り込む人。"
+            }
+          ]
+        },
+        {
+          "title": "メタのAIデータセンター、巨大な電力需要",
+          "summary": [
+            "メタが米ルイジアナ州に建てるAIデータセンターが注目された。",
+            "年間の電力使用量はニューオーリンズ市の3倍になると見込まれた。",
+            "地元の電力会社はガス発電所を3つ新設する計画だった。"
+          ],
+          "source": "The Verge",
+          "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+          "region": "海外",
+          "publishedAt": "2026-12-31T12:00:00.000Z",
+          "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/POWER-DATA.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+          "score": {
+            "total": 43,
+            "parts": {
+              "japan": 20,
+              "global": 10,
+              "timing": 5,
+              "certainty": 5,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "データセンター",
+              "meaning": "たくさんのコンピューターを置いて、データの保存や計算をする施設。"
+            },
+            {
+              "word": "電力会社",
+              "meaning": "発電所を持ち、家庭や企業に電気を届ける会社。"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "markets",
+      "name": "株価・マーケット",
+      "items": [
+        {
+          "title": "「為替介入大国」の転換点か、日経が論説",
+          "summary": [
+            "日本経済新聞が、日本の為替介入のあり方を論じた。",
+            "「たそがれの為替介入大国」と表現した。",
+            "プラザ合意後の時代に別れを告げる時だと提起している。"
+          ],
+          "source": "日本経済新聞",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4zZURDRXlLdmwyWTl5X1AybVFjZHZXbko5TVRZMmtXUFI0T2dwSzRsNXBGS21BbjFXcHk2LVVnMG42ZHFPNUFNM0ljbGJQaENUa3dyUl9uU1hUX0FudFlQM0ZvSUp1NjZEODhjMg?oc=5",
+          "region": "国内",
+          "publishedAt": "2027-01-01T20:04:10.000Z",
+          "score": {
+            "total": 40,
+            "parts": {
+              "people": 15,
+              "money": 15,
+              "certainty": 2,
+              "outlook": 5,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "為替介入",
+              "meaning": "円相場が急に動いたとき、政府と日銀が円やドルを売り買いして流れを変えようとすること。"
+            },
+            {
+              "word": "プラザ合意",
+              "meaning": "1985年に主要国がドル高を正すことで合意したもの。その後、急激な円高が進んだ。"
+            }
+          ]
+        },
+        {
+          "title": "S&P500、4カ月連続下落で年越し",
+          "summary": [
+            "米国の株価指数S&P500が、4カ月続けて下がって1年を終えた。",
+            "年末にこうなるのは1941年以来だという。",
+            "米国の投資情報サイトが伝えた。"
+          ],
+          "source": "The Motley Fool",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOQVFRMkljcC1FUWk5UWZLSXdCalRQRlhnTUlfOV9heGRUN1N3ekZEWjBRVjhaN3hLZ281elRvQi1rUzJLUi1GMW04Z1hGOHJTUE03YkJveEZ1Q1diTVNzYXgyV21kMkNRTXJtYVRZZ2toN3QteUFyX0JCbEk0X2V3X2lncEtFaTI4N1lVQmFQTFc0d1ZkelI2UzdBUFU2ZzNFaUpoSkdkWHNIZ2JFb05YcXgtZXdTWjVERW9NQ1pqd1ZHSWlqelAwR0dqSzRXM0U?oc=5",
+          "region": "海外",
+          "publishedAt": "2027-01-01T19:52:24.000Z",
+          "score": {
+            "total": 78,
+            "parts": {
+              "japan": 35,
+              "global": 20,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "S&P500",
+              "meaning": "米国の代表的な500社の株価をもとにした指数。米国株全体の動きを表す。"
+            },
+            {
+              "word": "株価指数",
+              "meaning": "たくさんの会社の株価をまとめて、市場全体の動きを表した数字。"
+            }
+          ]
+        },
+        {
+          "title": "韓国SKとサムスン、年末に株安",
+          "summary": [
+            "2026年末、韓国のSKとサムスンの株が下がった。",
+            "証券会社が目標株価を引き下げ、投資家が動揺した。",
+            "米国の規制の影響が背景にあるという。"
+          ],
+          "source": "日本経済新聞",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1sYmR4WVNrTlJVZnVzUEVLZ3BmcXZBOEprVGxxbGMtYVdkOHFLRjhGdnhQbnJibWdxbGRMcmZGdzFyRDVyMVdFZW9YOUM5TzU5UVlJOHpBZWxFQk5LY1NjNXRaR1lFMk5ONXhIMg?oc=5",
+          "region": "海外",
+          "publishedAt": "2027-01-01T19:30:00.000Z",
+          "score": {
+            "total": 68,
+            "parts": {
+              "japan": 35,
+              "global": 10,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "目標株価",
+              "meaning": "証券会社が予想する、その会社の株価の妥当な水準。"
+            },
+            {
+              "word": "サムスン",
+              "meaning": "韓国最大の電機メーカー。半導体やスマホを作っている。"
+            }
+          ]
+        },
+        {
+          "title": "米国株に「まれな警告サイン」、2027年の見通し",
+          "summary": [
+            "米国の株式市場が、まれな警告サインを出しているという。",
+            "過去の例から、この後に起こりうることを分析した。",
+            "Yahoo Financeが伝えた。"
+          ],
+          "source": "Yahoo Finance",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPaXNYMlZrcndqUFJVLWdsM1RkNGJobWZkMVRBb182aDlGaTgyLTZ1SnNzT016OC1PQldCQTlzQkhIZGpGMHhPWWtCc1FJM1NmMzFTTzZZTDQ1a1JsNGg4dFlZcWpiSHVUQ3RYcGI2U3BqekNrejBTXzhiamQ1ZVV1ZGlYS0dTWGFuN2hDc2FfcnRyVlc1dTExZFpGM2xRTXFa?oc=5",
+          "region": "海外",
+          "publishedAt": "2027-01-01T13:40:02.000Z",
+          "score": {
+            "total": 65,
+            "parts": {
+              "japan": 35,
+              "global": 20,
+              "timing": 5,
+              "certainty": 2,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "株式市場",
+              "meaning": "会社の株を売り買いする場。市場全体の値動きは景気の先行きを映す。"
+            },
+            {
+              "word": "警告サイン",
+              "meaning": "この先に下落などが起きる可能性を示すとされる兆し。"
+            }
+          ]
+        }
+      ],
+      "comment": "国内は正月休みで日経平均は年末の6万1060円のまま。米国株は年末最終日に主要3指数が約0.9％下落。ドル円は162円台半ば。"
+    },
+    {
+      "id": "crime",
+      "name": "犯罪・事件",
+      "items": [
+        {
+          "title": "渋谷の貴金属店に強盗、2人組が逃走",
+          "summary": [
+            "東京・渋谷の貴金属店に強盗が入り、2人組が逃げた。",
+            "店内の防犯カメラに犯行の一部始終が映っていた。",
+            "警察が行方を追っている。"
+          ],
+          "source": "NHKニュース",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9zdS0xbngweVRmRUZKVE12ZDVOZnMxRjB1a0Zhdkp5QklQMmZQUWswZ0t0cTFYZTRLemd6ajBqSmpiRTM5bFNiSnpvV3JpblE2eFZCY0N2cFdLdFVkOTRZ?oc=5",
+          "region": "国内",
+          "publishedAt": "2027-01-01T12:10:07.000Z",
+          "score": {
+            "total": 40,
+            "parts": {
+              "people": 15,
+              "money": 0,
+              "certainty": 10,
+              "outlook": 5,
+              "coverage": 10
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "貴金属",
+              "meaning": "金や銀、プラチナなど、値打ちの高い金属。"
+            },
+            {
+              "word": "防犯カメラ",
+              "meaning": "犯罪を防いだり記録したりするために設置されたカメラ。"
+            }
+          ]
+        },
+        {
+          "title": "別府ひき逃げ事件、容疑者の車が追跡する新映像",
+          "summary": [
+            "大分県別府市のひき逃げ殺傷事件で、新しい映像が公開された。",
+            "八田與一容疑者の車が被害者のバイクを追いかける様子が映っている。",
+            "直前に「爆音」をめぐるトラブルがあったという。"
+          ],
+          "source": "TBS NEWS DIG",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBfcjV0bHpvYi1ocTJlNjgwLU9Xa0N3Slk1ZWp6Y2Rsd0REWmVDSWRmdnR0R0lyMHE4ZjBfeVJZUEpKMDZaZGdxUFRLZ1JPWU5MSXp0OU5Rbw?oc=5",
+          "region": "国内",
+          "publishedAt": "2027-01-01T21:00:00.000Z",
+          "score": {
+            "total": 23,
+            "parts": {
+              "people": 5,
+              "money": 0,
+              "certainty": 10,
+              "outlook": 5,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "ひき逃げ",
+              "meaning": "車で人をはねた後、助けずにその場から逃げること。"
+            },
+            {
+              "word": "容疑者",
+              "meaning": "罪を犯した疑いがあるとして、警察が調べている人。"
+            }
+          ]
+        },
+        {
+          "title": "北海道の隣人男性殺害事件、女を再逮捕",
+          "summary": [
+            "北海道で隣に住む男性が殺害された事件で、女が再逮捕された。",
+            "なたのほかにも、複数の刃物が見つかったという。",
+            "テレ朝NEWSが伝えた。"
+          ],
+          "source": "テレ朝NEWS",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE82Q29vR0tmcTZxSVZPLXZCaWJhaU0xSF9TRzYwM2pKbGFUbjZMbUM4ZndfalMzSEE0MmkyZUlmT0JoSFZQRzNRUWxocm9ZTkxGUWN3THJ3MjdFR2VRSEtCVzE0SHY2Tk1VcG5WZXlBNEQ2UQ?oc=5",
+          "region": "国内",
+          "publishedAt": "2027-01-01T20:56:02.000Z",
+          "score": {
+            "total": 23,
+            "parts": {
+              "people": 5,
+              "money": 0,
+              "certainty": 10,
+              "outlook": 5,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "再逮捕",
+              "meaning": "すでに逮捕されている人を、別の疑いで改めて逮捕すること。"
+            },
+            {
+              "word": "なた",
+              "meaning": "まきを割ったり枝を切ったりするための、厚くて重い刃物。"
+            }
+          ]
+        },
+        {
+          "title": "特殊詐欺グループを率いた疑い、北朝鮮籍の男をカンボジアで拘束",
+          "summary": [
+            "北朝鮮籍の25歳の男がカンボジアで拘束された。",
+            "特殊詐欺グループを率いてお金をだまし取った疑いがある。",
+            "暗号資産の取引総額は約2000億円にのぼるとみられる。"
+          ],
+          "source": "Yahoo!ニュース",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1nR3hLa1plNmFPaFMtQVVvNkQyUTFFZUJkbE91OXVtMFBST3lvTU14clRLYnF3bmNJY21YYlprSnBRakE0eUdJc0FvMm90NTIzdUhJWHRGdDA0LXItTVlLeVBDVGI0aVNOWjdYQlY0eXlsRE1ub2t1Y1pfTHVvdzg?oc=5",
+          "region": "海外",
+          "publishedAt": "2027-01-01T06:25:31.000Z",
+          "score": {
+            "total": 53,
+            "parts": {
+              "japan": 20,
+              "global": 10,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "特殊詐欺",
+              "meaning": "電話やネットで相手をだまし、お金を振り込ませるなどする詐欺。"
+            },
+            {
+              "word": "暗号資産",
+              "meaning": "インターネット上でやりとりされるお金のようなデータ。ビットコインなど。"
+            },
+            {
+              "word": "拘束",
+              "meaning": "身柄を押さえて、自由に動けないようにすること。"
+            }
+          ]
+        },
+        {
+          "title": "元米下院候補、連邦政府の車両に細工した疑いで逮捕",
+          "summary": [
+            "米ジョージア州で、元下院議員候補が逮捕された。",
+            "連邦政府の車両に細工をした疑いがある。",
+            "CBSニュースが伝えた。"
+          ],
+          "source": "CBS News",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQUms0bUhNZlRYTUlfREtTRDRqWWg2aWQ3aEd2Z0xteXZ5WG1xWjlhQi1iN3gzakR5WFFiZ0JRTXJTYnE0QnktZ1kyc2tQemJDeTR1VkhnUzNtcndxd2tvTTJ3QnhlYVk4bEk5OHNPaEdHSDdNZFFIazhXUDNLRUpCLU1vNklrS3dBVzEtSjlSZFJjSVZTNks1WUhvRHktZkJONElRTjZYWTdlMlhaTEYwNlM1bF9ZZXBYRU9wNkJQMA?oc=5",
+          "region": "海外",
+          "publishedAt": "2027-01-01T19:49:19.000Z",
+          "score": {
+            "total": 31,
+            "parts": {
+              "japan": 5,
+              "global": 3,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "下院",
+              "meaning": "米国議会の2つの院の1つ。人口に応じて各州から議員が選ばれる。"
+            },
+            {
+              "word": "連邦政府",
+              "meaning": "米国全体を治める政府。州の政府とは別にある。"
+            }
+          ]
+        },
+        {
+          "title": "選挙の異議を担当した米インディアナ州の判事、大みそかに逮捕",
+          "summary": [
+            "米インディアナ州南部の判事が、大みそかに逮捕された。",
+            "この判事はフロイド郡の選挙への異議申し立てを担当していた。",
+            "地元テレビ局が伝えた。"
+          ],
+          "source": "WHAS11",
+          "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQVkdRX3RLRXJEemhBVDh4N05UWmxnTTBJOHdFczA1WmY5ME1CVDhoRUs4UG1SZnlCM2tzcjk1RzNGbFhTV2s5eWptMDJIZWN3X19Wb0xFWkI4Zjg3R1dCZUY0TXRnOTlaNVNraE1WVWNJSzNsVExkUEd0Ny1kQmhrTWtjUl94NzYtRVg3YzRTYXFCNDlKU0owWXNINWR4RENkcXE0b0N1V3JoZWMyRHQtdE5BWFV6RjgxYzdQakQycUdHN0RIYWY2VFkwemdVRHNHY0FCd1k4SmFzbDhFX3Jnb0k2LXJROTdLU2NhTDhoNlBoZUoxNWFuUw?oc=5",
+          "region": "海外",
+          "publishedAt": "2027-01-01T21:18:15.000Z",
+          "score": {
+            "total": 31,
+            "parts": {
+              "japan": 5,
+              "global": 3,
+              "timing": 10,
+              "certainty": 10,
+              "coverage": 3
+            },
+            "penalty": 0
+          },
+          "terms": [
+            {
+              "word": "判事",
+              "meaning": "裁判で判断を下す裁判官のこと。"
+            },
+            {
+              "word": "異議申し立て",
+              "meaning": "決定や結果に納得できないとして、見直しを求めること。"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
